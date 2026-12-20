@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+.env.local
+assets/jonathan-restauratore/
+tea-house.html
+*.log

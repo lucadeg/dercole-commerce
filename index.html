@@ -1,0 +1,2088 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>D’Ercole Antichità &amp; Vintage — Jonathan D’Ercole • Via di Leuca, 57 • Lecce</title>
+<meta name="description" content="Esperienza museale immersiva di D’Ercole Antichità &amp; Vintage a Lecce. Jonathan D’Ercole ti guida nella bottega di famiglia tra Quadri, Mobili, Statue e Oggetti d’epoca.">
+<link rel="stylesheet" href="assets/fonts.css">
+<style>
+:root{
+  --bg:#120f0d;
+  --wall:#1b1714;
+  --gold:#d8b366;
+  --gold-soft:rgba(216,179,102,.32);
+  --gold-bright:#f0cf82;
+  --cream:#f5efe4;
+  --muted:rgba(245,239,228,.76);
+  --dim:rgba(245,239,228,.50);
+  --serif:'Cormorant Garamond', Georgia, serif;
+  --sans:'Jost', system-ui, -apple-system, sans-serif;
+  --u:min(1vw, 1.55vh);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--bg);color:var(--cream);font-family:var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body.modal-open{overflow:hidden}
+img{display:block;max-width:100%}
+button{font-family:inherit;color:inherit;cursor:pointer;background:none;border:none}
+a{color:inherit;text-decoration:none}
+
+/* Architectural gold side stripes */
+.edge-stripes{
+  position:fixed;top:0;bottom:0;width:calc(var(--u)*2.2);pointer-events:none;z-index:18;opacity:.42;
+  background:linear-gradient(90deg,transparent 0 18%,var(--gold-soft) 18% 24%,transparent 24% 48%,var(--gold-soft) 48% 53%,transparent 53% 76%,var(--gold-soft) 76% 80%,transparent 80%);
+}
+.edge-stripes.l{left:6px}
+.edge-stripes.r{right:6px;transform:scaleX(-1)}
+
+/* ---------- Virtual Scroll Track ---------- */
+#scroll-track{position:relative;width:100%;height:780vh}
+#stage{
+  position:fixed;inset:0;width:100vw;height:100vh;overflow:hidden;
+  background:radial-gradient(circle at 50% 35%, #241e19 0%, #120f0d 72%);
+}
+#dust{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:14;opacity:.7}
+
+/* ---------- Minimal Floating Header ---------- */
+#header{
+  position:fixed;top:0;left:0;right:0;z-index:45;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:18px clamp(20px,4vw,56px);
+  background:linear-gradient(180deg, rgba(14,11,9,.86) 0%, rgba(14,11,9,0) 100%);
+  pointer-events:none;
+}
+#header > *{pointer-events:auto}
+.brand{display:flex;flex-direction:column;gap:2px}
+.brand strong{font-family:var(--serif);font-size:clamp(18px,1.7vw,24px);letter-spacing:.34em;font-weight:400;color:var(--cream)}
+.brand span{font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
+.nav-links{display:flex;align-items:center;gap:clamp(14px,2.2vw,32px)}
+.nav-links button{
+  font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);
+  transition:color .25s ease;position:relative;padding:6px 0;
+}
+.nav-links button:hover,.nav-links button.active{color:var(--gold-bright)}
+.nav-links button::after{
+  content:'';position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--gold);
+  transform:scaleX(0);transform-origin:left;transition:transform .3s ease;
+}
+.nav-links button.active::after,.nav-links button:hover::after{transform:scaleX(1)}
+.pill-btn{
+  border:1px solid var(--gold-soft);background:rgba(20,16,13,.66);backdrop-filter:blur(8px);
+  padding:9px 16px;font-size:10px;letter-spacing:.22em;text-transform:uppercase;
+  transition:border-color .25s,background .25s,color .25s;display:inline-flex;align-items:center;gap:8px;
+}
+.pill-btn:hover{border-color:var(--gold-bright);background:var(--gold);color:#15110d}
+.cart-count{
+  display:inline-flex;align-items:center;justify-content:center;
+  min-width:18px;height:18px;padding:0 5px;border-radius:999px;
+  background:var(--gold);color:#15110d;font-size:10px;font-weight:500;letter-spacing:0;
+}
+
+/* ---------- Right Vertical Progress Rail ---------- */
+#phase-rail{
+  position:fixed;right:clamp(14px,2.2vw,30px);top:50%;transform:translateY(-50%);
+  z-index:38;display:flex;flex-direction:column;gap:14px;align-items:flex-end;
+}
+.p-dot{display:flex;align-items:center;gap:10px;font-size:9px;letter-spacing:.24em;text-transform:uppercase;color:var(--dim);transition:color .3s}
+.p-dot i{width:7px;height:7px;border-radius:50%;border:1px solid var(--gold-soft);background:transparent;transition:transform .3s,background .3s,border-color .3s}
+.p-dot span{opacity:0;transform:translateX(6px);transition:opacity .3s,transform .3s}
+.p-dot:hover span,.p-dot.active span{opacity:1;transform:translateX(0)}
+.p-dot.active{color:var(--gold-bright)}
+.p-dot.active i{background:var(--gold-bright);border-color:var(--gold-bright);transform:scale(1.35)}
+
+/* ---------- Bottom-left Persistent Cicerone Badge (real Jonathan portrait) ---------- */
+#cicerone-badge{
+  position:fixed;left:clamp(16px,2.4vw,38px);bottom:20px;z-index:40;
+  display:flex;align-items:center;gap:12px;max-width:390px;
+  padding:8px 16px 8px 8px;border:1px solid rgba(216,179,102,.32);
+  background:rgba(16,13,10,.82);backdrop-filter:blur(12px);
+  border-radius:4px;opacity:0;transform:translateY(14px);
+  transition:opacity .45s ease,transform .45s ease;pointer-events:none;
+}
+#cicerone-badge.show{opacity:1;transform:translateY(0);pointer-events:auto}
+#cicerone-badge .avatar{
+  width:48px;height:48px;border-radius:50%;overflow:hidden;flex-shrink:0;
+  border:1px solid var(--gold);background:radial-gradient(circle at 50% 35%, #3a2d21, #18130e);
+  position:relative;
+}
+#cicerone-badge .avatar img{
+  width:170%;height:auto;max-width:none;position:absolute;left:50%;top:-4%;transform:translateX(-50%);
+}
+#cicerone-badge .c-text small{display:block;font-size:9px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin-bottom:2px}
+#cicerone-badge .c-text p{font-family:var(--serif);font-style:italic;font-size:14.5px;line-height:1.28;color:var(--cream)}
+
+/* ---------- Scroll Hint ---------- */
+#scroll-hint{
+  position:fixed;bottom:22px;left:50%;transform:translateX(-50%);z-index:32;
+  display:flex;flex-direction:column;align-items:center;gap:8px;
+  font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted);
+  transition:opacity .4s ease;pointer-events:none;
+}
+#scroll-hint .line{width:1px;height:36px;background:linear-gradient(180deg,var(--gold),transparent);animation:pulseLine 1.8s infinite ease-in-out}
+@keyframes pulseLine{0%,100%{opacity:.35;transform:scaleY(.75)}50%{opacity:1;transform:scaleY(1)}}
+
+/* ---------- LAYER 1: Full-Width Pietra Leccese Facade + 3D Double Doors ---------- */
+#layer-frame{
+  position:absolute;inset:0;z-index:10;
+  display:flex;align-items:center;justify-content:center;
+  overflow:hidden;
+  perspective:1600px;
+  /* Matching warm carved Pietra Leccese ashlar limestone wall across the entire viewport */
+  background:
+    radial-gradient(ellipse 72% 84% at 50% 50%, rgba(196,170,128,.18) 0%, rgba(44,35,25,.82) 70%, #1c1610 100%),
+    repeating-linear-gradient(0deg, rgba(20,14,8,.34) 0 1px, transparent 1px 78px),
+    repeating-linear-gradient(90deg, rgba(20,14,8,.28) 0 1px, transparent 1px 168px),
+    repeating-linear-gradient(0deg, rgba(255,232,190,.06) 0 2px, transparent 2px 78px),
+    linear-gradient(180deg, #9c8666 0%, #867154 50%, #6d5b42 100%);
+  will-change:opacity;
+}
+/* Warm subtle masonry lighting shadow vignette so side plaques pop cleanly */
+#facade-shade{
+  position:absolute;inset:0;pointer-events:none;z-index:1;
+  background:
+    radial-gradient(ellipse 56% 78% at 50% 48%, rgba(255,232,188,.08), rgba(20,14,9,.46) 76%, rgba(14,10,6,.72) 100%),
+    linear-gradient(180deg, rgba(16,11,7,.58) 0%, transparent 18%, transparent 82%, rgba(14,10,6,.66) 100%);
+}
+/* Flanking Brass & Bronze Wall Plaques (Footer Info mounted directly on the stone facade) */
+.wall-plaques{
+  position:absolute;top:52%;transform:translateY(-50%);z-index:5;
+  width:clamp(190px, 19vw, 270px);
+  display:flex;flex-direction:column;gap:16px;
+  pointer-events:auto;will-change:opacity,transform;
+}
+.wall-plaques.left{left:clamp(16px, 3vw, 48px)}
+.wall-plaques.right{right:clamp(16px, 3vw, 48px)}
+.wall-plaque-card{
+  position:relative;padding:14px 16px;
+  background:linear-gradient(155deg, rgba(28,20,14,.92), rgba(16,11,8,.95));
+  border:1px solid rgba(216,179,102,.55);
+  box-shadow:
+    inset 0 0 0 1px rgba(240,207,130,.14),
+    0 14px 32px rgba(0,0,0,.62),
+    0 1px 0 rgba(255,230,180,.22);
+  backdrop-filter:blur(6px);
+}
+/* Decorative brass mounting rivets in each plaque corner */
+.wall-plaque-card::before,
+.wall-plaque-card::after{
+  content:'';position:absolute;top:7px;width:5px;height:5px;border-radius:50%;
+  background:radial-gradient(circle at 35% 35%, #f5d88e, #9e7428);
+  box-shadow:0 1px 2px rgba(0,0,0,.8);
+}
+.wall-plaque-card::before{left:7px}
+.wall-plaque-card::after{right:7px}
+.wall-plaque-card h4{
+  font-family:var(--serif);font-size:15px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--gold-bright);padding-bottom:6px;margin-bottom:8px;
+  border-bottom:1px solid rgba(216,179,102,.28);text-align:center;
+}
+.wall-plaque-card ul{list-style:none;display:flex;flex-direction:column;gap:5px}
+.wall-plaque-card li,.wall-plaque-card a,.wall-plaque-card button{
+  font-size:11.5px;line-height:1.45;color:var(--muted);text-align:left;transition:color .2s;
+}
+.wall-plaque-card a:hover,.wall-plaque-card button:hover{color:var(--gold-bright)}
+.wall-plaque-card strong{color:var(--cream);font-weight:500}
+@media (max-width: 1120px){
+  .wall-plaques{display:none}
+}
+
+/* Soft matching glow spilling behind the parting doors */
+#door-light{
+  position:absolute;inset:0;pointer-events:none;z-index:1;opacity:0;
+  background:radial-gradient(ellipse 40% 62% at 50% 54%, rgba(255,222,148,.68) 0%, rgba(218,162,72,.24) 45%, transparent 74%);
+  will-change:opacity;
+}
+/* Full-height seamless Pietra Leccese continuation wings attached flush to the portal */
+.muro-wing{
+  position:absolute;top:0;bottom:0;width:55vw;height:100%;
+  object-fit:cover;pointer-events:none;z-index:1;
+  filter:brightness(.90) contrast(1.04);
+}
+.muro-wing.left{right:calc(100% - 2px);object-position:right center}
+.muro-wing.right{left:calc(100% - 2px);object-position:left center}
+
+/* Aspect-locked 3:4 carved Pietra Leccese portal container */
+#door-arch{
+  position:relative;z-index:2;
+  height:96vh;max-height:980px;aspect-ratio:864 / 1152;
+  max-width:96vw;
+  transform-style:preserve-3d;
+}
+/* Carved Pietra Leccese stone surround with transparent central doorway cutout */
+#door-stone-frame{
+  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+  z-index:4;pointer-events:none;
+  filter:brightness(.90) contrast(1.04);
+}
+/* Exact doorway cavity matching the sliced pixel bounds (x:21.875%..78.125%, y:19.097%..91.58%) */
+#door-cavity{
+  position:absolute;
+  left:21.875%;width:56.25%;top:19.097%;height:72.483%;
+  z-index:3;
+  display:flex;
+  transform-style:preserve-3d;
+  perspective:1500px;
+}
+/* Real Photorealistic Carved Walnut Door Leaves */
+.door-leaf{
+  position:relative;width:50%;height:100%;
+  transform-style:preserve-3d;
+  will-change:transform;
+  overflow:hidden;
+  box-shadow:0 0 24px rgba(0,0,0,.55);
+}
+.door-leaf img{
+  width:100%;height:100%;object-fit:fill;display:block;
+  filter:brightness(.88) contrast(1.05);
+}
+.door-leaf.left{transform-origin:0% 50%}
+.door-leaf.right{transform-origin:100% 50%}
+
+/* Center floating wordmark & CTA with subtle opaque contrast scrim mask */
+.door-overlay-ui{
+  position:absolute;inset:0;z-index:6;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;
+  padding:20px;pointer-events:none;
+  will-change:opacity,transform;
+}
+.door-scrim{
+  display:flex;flex-direction:column;align-items:center;
+  padding:clamp(34px,4.8vw,64px) clamp(44px,6vw,88px);
+  border-radius:50%;
+  /* Smooth feather-edge elliptical radial mask with NO visible rectangular box border */
+  background:radial-gradient(ellipse 52% 52% at 50% 50%, rgba(14,9,6,.72) 0%, rgba(14,9,6,.42) 56%, rgba(14,9,6,0) 100%);
+}
+.door-overlay-ui h1{
+  font-family:var(--serif);font-weight:400;
+  font-size:clamp(34px,4.8vw,68px);letter-spacing:.34em;margin-right:-.34em;line-height:1;
+  color:#fff8ea;
+  text-shadow:0 6px 28px rgba(0,0,0,.95), 0 2px 6px rgba(0,0,0,.95);
+}
+.door-overlay-ui h1 span{display:inline-block;opacity:0;will-change:opacity,transform,filter}
+.door-overlay-ui .hero-tag{
+  margin-top:10px;font-size:clamp(10px,.92vw,12px);letter-spacing:.34em;margin-right:-.34em;
+  text-transform:uppercase;color:#f5d88e;opacity:0;
+  text-shadow:0 3px 14px rgba(0,0,0,.95);
+}
+.museum-plaque{
+  margin-top:16px;text-align:center;padding:8px 24px;
+  background:rgba(16,10,8,.86);backdrop-filter:blur(8px);
+  border:1px solid rgba(216,179,102,.62);
+  box-shadow:0 12px 30px rgba(0,0,0,.72);
+}
+.museum-plaque p{font-size:10.5px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold-bright)}
+.enter-cta{
+  margin-top:16px;padding:13px 34px;border:1px solid var(--gold-bright);pointer-events:auto;
+  font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--cream);
+  background:rgba(24,14,9,.9);backdrop-filter:blur(8px);
+  box-shadow:0 12px 34px rgba(0,0,0,.72), 0 0 24px rgba(216,179,102,.22);
+  transition:background .3s,color .3s,transform .3s;
+}
+.enter-cta:hover{background:var(--gold);color:#14100c;transform:translateY(-2px)}
+
+/* ---------- Site Footer (End of Scroll Journey) ---------- */
+#site-footer{
+  position:relative;z-index:25;
+  background:linear-gradient(180deg, #120d0a 0%, #0b0806 100%);
+  border-top:1px solid rgba(216,179,102,.32);
+  padding:clamp(48px,7vh,84px) clamp(24px,6vw,96px) 32px;
+  color:var(--cream);
+}
+.footer-grid{
+  display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:clamp(24px,4vw,56px);
+  max-width:1280px;margin:0 auto;
+}
+.footer-brand strong{font-family:var(--serif);font-size:clamp(24px,2.4vw,32px);font-weight:400;letter-spacing:.28em;color:var(--cream)}
+.footer-brand span{display:block;margin-top:4px;font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
+.footer-brand p{margin-top:14px;font-size:13px;line-height:1.68;color:var(--muted);max-width:36ch}
+.footer-col h4{
+  font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);
+  margin-bottom:14px;font-weight:500;
+}
+.footer-col ul{list-style:none;display:flex;flex-direction:column;gap:8px}
+.footer-col li,.footer-col button,.footer-col a{
+  font-size:13px;color:var(--muted);line-height:1.5;text-align:left;transition:color .2s;
+}
+.footer-col button:hover,.footer-col a:hover{color:var(--gold-bright)}
+.footer-bottom{
+  max-width:1280px;margin:38px auto 0;padding-top:20px;
+  border-top:1px solid rgba(216,179,102,.18);
+  display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center;
+  font-size:11.5px;color:var(--dim);
+}
+.footer-bottom strong{color:var(--cream);font-weight:400}
+@media (max-width: 900px){
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width: 600px){
+  .footer-grid{grid-template-columns:1fr}
+}
+
+/* ---------- LAYER 2: Virtual Workshop + Welcoming Jonathan (Fase 2) ---------- */
+#layer-workshop{position:absolute;inset:0;z-index:8;overflow:hidden;opacity:0;will-change:opacity}
+/* Cross-fading distinct storytelling backgrounds (Fase 2 & Fase 3) */
+#layer-workshop img.bg{
+  position:absolute;inset:-4%;width:108%;height:108%;object-fit:cover;
+  filter:brightness(.52) saturate(.95) sepia(.08);
+  transform-origin:50% 52%;will-change:transform,opacity;
+  opacity:0;transition:opacity .8s ease;
+}
+#layer-workshop img.bg.active{opacity:1}
+
+/* Header language selector & utility controls */
+.hdr-lang{
+  background:rgba(20,14,10,.82);border:1px solid var(--gold-soft);color:var(--cream);
+  padding:7px 10px;font-size:10.5px;letter-spacing:.08em;border-radius:2px;max-width:132px;
+  cursor:pointer;backdrop-filter:blur(8px);
+}
+.hdr-lang:focus{outline:1px solid var(--gold-bright)}
+.hdr-actions{display:flex;align-items:center;gap:8px}
+.auth-tabs{display:flex;gap:8px;margin-bottom:14px}
+.auth-tab{flex:1;padding:9px;border:1px solid var(--gold-soft);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.auth-tab.active{background:var(--gold);color:#140e0a;border-color:var(--gold)}
+.legal-text{font-size:13.5px;line-height:1.72;color:var(--muted);display:flex;flex-direction:column;gap:12px;margin-top:12px}
+.legal-text h4{font-family:var(--serif);font-size:22px;color:var(--gold-bright);font-weight:400;margin-top:8px}
+.sku-table{width:100%;border-collapse:collapse;margin-top:14px;font-size:12.5px}
+.sku-table th,.sku-table td{padding:8px 10px;border-bottom:1px solid rgba(216,179,102,.18);text-align:start}
+.sku-table th{color:var(--gold);font-size:10px;letter-spacing:.18em;text-transform:uppercase}
+#layer-workshop .vignette{
+  position:absolute;inset:0;
+  background:
+    radial-gradient(ellipse 62% 58% at 50% 45%, rgba(240,196,115,.16), rgba(14,10,8,.78) 82%),
+    linear-gradient(180deg, rgba(14,10,8,.58) 0%, transparent 32%, transparent 62%, rgba(12,9,7,.94) 100%);
+}
+.welcome-stage{
+  position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:center;gap:clamp(16px,4vw,60px);
+  padding:0 clamp(20px,5vw,72px);pointer-events:none;z-index:3;
+}
+.welcome-jonathan{
+  height:min(82vh, 720px);width:auto;
+  filter:drop-shadow(0 28px 50px rgba(0,0,0,.85)) drop-shadow(0 0 28px rgba(216,179,102,.18));
+  transform-origin:bottom center;will-change:transform,opacity;
+}
+.workshop-caption{
+  align-self:center;max-width:490px;padding-bottom:6vh;
+}
+.workshop-caption .eyebrow{font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.workshop-caption h2{font-family:var(--serif);font-weight:300;font-size:clamp(30px,4.2vw,58px);line-height:1.06;letter-spacing:.04em}
+.workshop-caption h2 em{font-style:italic;color:var(--gold-bright)}
+.workshop-caption p{margin-top:14px;font-size:clamp(13px,1.15vw,15.5px);color:var(--muted);line-height:1.65}
+
+/* ---------- LAYER 3: Jonathan Personal Branding, Father's Legacy & Gallery Choice (Fase 3) ---------- */
+#layer-artisan{
+  position:absolute;inset:0;z-index:12;opacity:0;pointer-events:none;
+  display:flex;align-items:center;justify-content:center;
+  padding:78px clamp(20px,4.5vw,64px) 62px;
+  /* Translucent chiaroscuro veil so the real workshop stays richly visible in ALL 3 storytelling chapters */
+  background:
+    radial-gradient(ellipse 46% 68% at 24% 58%, rgba(216,179,102,.16), transparent 72%),
+    linear-gradient(180deg, rgba(16,12,10,.46) 0%, rgba(14,11,9,.64) 100%);
+  backdrop-filter:blur(4px);
+  will-change:opacity,transform;
+}
+#layer-artisan.active{pointer-events:auto}
+.artisan-grid{
+  display:grid;grid-template-columns:minmax(260px, 380px) minmax(320px, 640px);
+  gap:clamp(20px,4.5vw,64px);align-items:center;max-width:1160px;width:100%;
+}
+.artisan-photo-stage{
+  position:relative;height:min(76vh, 660px);display:flex;align-items:flex-end;justify-content:center;
+}
+.artisan-photo-stage::before{
+  content:'';position:absolute;left:50%;bottom:8%;transform:translateX(-50%);
+  width:72%;height:68%;border-radius:50%;
+  background:radial-gradient(circle, rgba(240,207,130,.22), transparent 70%);
+  filter:blur(24px);pointer-events:none;
+}
+.artisan-photo-stage img.pose{
+  position:absolute;bottom:0;left:50%;transform:translateX(-50%) scale(.98);
+  height:100%;width:auto;max-width:none;object-fit:contain;
+  filter:drop-shadow(0 28px 54px rgba(0,0,0,.85));
+  opacity:0;transition:opacity .55s ease,transform .55s ease;
+  pointer-events:none;
+}
+.artisan-photo-stage img.pose.active{opacity:1;transform:translateX(-50%) scale(1)}
+.artisan-floor-shadow{
+  position:absolute;bottom:2px;left:50%;transform:translateX(-50%);
+  width:56%;height:18px;border-radius:50%;
+  background:radial-gradient(closest-side, rgba(0,0,0,.78), transparent);
+}
+.artisan-nameplate{
+  position:absolute;bottom:14px;left:50%;transform:translateX(-50%);white-space:nowrap;
+  padding:6px 18px;background:rgba(20,15,11,.9);border:1px solid var(--gold-soft);
+  font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold-bright);
+  z-index:3;
+}
+
+/* Chapter switcher inside Fase 3 */
+.story-pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.story-pill{
+  padding:6px 12px;font-size:9.5px;letter-spacing:.22em;text-transform:uppercase;
+  border:1px solid rgba(216,179,102,.28);color:var(--dim);background:rgba(20,15,12,.55);
+  transition:all .25s ease;
+}
+.story-pill:hover,.story-pill.active{
+  color:var(--gold-bright);border-color:var(--gold-bright);background:rgba(216,179,102,.15);
+}
+.story-chapter{display:none;animation:fadeUp .45s ease both}
+.story-chapter.active{display:block}
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+
+.artisan-copy .eyebrow{
+  display:flex;align-items:center;gap:12px;font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-bottom:10px;
+}
+.artisan-copy .eyebrow i{display:inline-block;width:32px;height:1px;background:var(--gold)}
+.artisan-copy h2{font-family:var(--serif);font-weight:400;font-size:clamp(28px,3.5vw,48px);line-height:1.06;letter-spacing:.03em}
+.artisan-copy h2 em{font-style:italic;color:var(--gold-bright)}
+.artisan-quote{
+  margin-top:14px;padding-left:18px;border-left:2px solid var(--gold);
+  font-family:var(--serif);font-style:italic;font-size:clamp(18px,1.55vw,22px);line-height:1.45;color:var(--cream);
+}
+.artisan-bio{margin-top:12px;font-size:13.5px;line-height:1.7;color:var(--muted);max-width:58ch}
+.heritage-stats{
+  display:flex;flex-wrap:wrap;gap:22px;margin-top:18px;padding-top:14px;border-top:1px solid rgba(216,179,102,.2);
+}
+.h-stat strong{display:block;font-family:var(--serif);font-size:26px;font-weight:400;color:var(--gold-bright)}
+.h-stat span{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--dim)}
+.artisan-actions{margin-top:18px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+
+/* Choice of which gallery to explore first */
+.gallery-choice-head{
+  margin-top:20px;margin-bottom:10px;font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);
+}
+.gallery-choice-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.g-choice{
+  position:relative;text-align:left;padding:12px 14px;
+  border:1px solid rgba(216,179,102,.32);background:rgba(24,19,15,.76);
+  transition:border-color .28s,background .28s,transform .28s;
+}
+.g-choice:hover,.g-choice.selected{
+  border-color:var(--gold-bright);background:rgba(216,179,102,.15);transform:translateY(-2px);
+}
+.g-choice small{display:block;font-size:9px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin-bottom:2px}
+.g-choice strong{display:block;font-family:var(--serif);font-size:21px;font-weight:400;letter-spacing:.05em;color:var(--cream)}
+.g-choice span{display:block;font-size:11px;color:var(--dim);margin-top:2px}
+.g-choice .go-arrow{position:absolute;right:12px;top:50%;transform:translateY(-50%);color:var(--gold);font-size:16px;opacity:.75}
+
+/* ---------- LAYER 4: Opulent Museum Room Walkthrough + Guided Real Jonathan ---------- */
+#layer-gallery{
+  position:absolute;inset:0;z-index:11;opacity:0;pointer-events:none;
+  perspective:1200px;overflow:hidden;
+  background:#14090a;
+  will-change:opacity;
+}
+#layer-gallery.active{pointer-events:auto}
+
+/* Photographic Museum Room Backdrops (cross-fade smoothly per gallery) */
+#room-backdrops{position:absolute;inset:0;z-index:0;overflow:hidden}
+#room-backdrops img.room-bg{
+  position:absolute;inset:-4%;width:108%;height:108%;object-fit:cover;
+  opacity:0;transform:scale(1.06);
+  filter:brightness(.62) saturate(1.08) contrast(1.06);
+  transition:opacity .85s ease;
+  will-change:transform,opacity;
+}
+#room-backdrops img.room-bg.active{opacity:1}
+#room-backdrops .room-tint{
+  position:absolute;inset:0;pointer-events:none;z-index:2;
+  background:
+    radial-gradient(ellipse 68% 58% at 54% 48%, rgba(255,220,150,.08) 0%, rgba(16,8,8,.42) 62%, rgba(10,5,5,.86) 100%),
+    linear-gradient(180deg, rgba(16,7,8,.76) 0%, rgba(16,7,8,.18) 24%, rgba(16,7,8,.18) 72%, rgba(12,6,6,.88) 100%);
+}
+/* Subtle gilded picture-rail trim along lower & upper perimeter */
+#room-backdrops .room-trim{
+  position:absolute;left:0;right:0;height:1px;z-index:3;pointer-events:none;
+  background:linear-gradient(90deg, transparent 0%, rgba(224,184,96,.48) 22%, rgba(224,184,96,.48) 78%, transparent 100%);
+}
+#room-backdrops .room-trim.top{top:68px}
+#room-backdrops .room-trim.bot{bottom:68px}
+
+#corridor{position:absolute;inset:0;z-index:4;transform-style:preserve-3d}
+
+/* Live Guided Artisan Standing Inside the 3D Gallery */
+#gallery-guide{
+  position:fixed;left:clamp(8px,2.2vw,42px);bottom:76px;height:min(62vh, 520px);width:260px;
+  z-index:26;pointer-events:none;opacity:0;transform:translateX(-24px);
+  transition:opacity .55s ease,transform .55s ease;
+}
+#gallery-guide.show{opacity:1;transform:translateX(0)}
+#gallery-guide img{
+  position:absolute;bottom:0;left:0;height:100%;width:auto;max-width:none;object-fit:contain;
+  filter:drop-shadow(0 24px 44px rgba(0,0,0,.85));
+  opacity:0;transition:opacity .45s ease;
+}
+#gallery-guide img.active{opacity:1}
+
+#room-banner{
+  position:fixed;top:74px;left:50%;transform:translateX(-50%);z-index:34;
+  text-align:center;opacity:0;pointer-events:none;transition:opacity .45s ease;
+}
+#room-banner.show{opacity:1}
+#room-banner small{display:block;font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
+#room-banner h3{font-family:var(--serif);font-weight:400;font-size:clamp(22px,2.5vw,34px);letter-spacing:.08em;color:var(--cream);margin-top:2px}
+
+.exhibit{
+  position:absolute;left:55%;top:51%;
+  width:min(68vw, 680px);
+  transform-style:preserve-3d;will-change:transform,opacity;
+  display:grid;grid-template-columns:1.12fr .88fr;gap:clamp(16px,2.6vw,30px);
+  align-items:center;padding:clamp(16px,2.2vw,26px);
+  border:1px solid rgba(224,184,96,.62);
+  background:linear-gradient(135deg, rgba(24,14,14,.92), rgba(14,9,9,.95));
+  backdrop-filter:blur(12px);
+  box-shadow:
+    inset 0 0 0 1px rgba(240,207,130,.18),
+    0 38px 100px rgba(0,0,0,.88),
+    0 0 48px rgba(180,120,40,.14);
+  cursor:pointer;transition:border-color .3s,box-shadow .3s;
+}
+.exhibit:hover{border-color:var(--gold-bright);box-shadow:0 40px 100px rgba(0,0,0,.86), 0 0 58px rgba(216,179,102,.24)}
+.exhibit .ex-img-wrap{position:relative;aspect-ratio:4/3;overflow:hidden;border:1px solid rgba(216,179,102,.4);background:#120e0b}
+.exhibit .ex-img-wrap img{width:100%;height:100%;object-fit:cover;transition:transform .7s ease}
+.exhibit:hover .ex-img-wrap img{transform:scale(1.06)}
+.ex-video-tag{
+  position:absolute;left:10px;bottom:10px;
+  padding:4px 10px;background:rgba(16,12,9,.82);border:1px solid rgba(216,179,102,.55);
+  font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-bright);
+  backdrop-filter:blur(6px);
+}
+.exhibit .ex-meta small{display:block;font-size:9.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+.exhibit .ex-meta h4{font-family:var(--serif);font-weight:400;font-size:clamp(21px,2.1vw,29px);line-height:1.1;color:var(--cream)}
+.exhibit .ex-meta .ex-epoch{font-family:var(--serif);font-style:italic;font-size:15.5px;color:var(--gold-bright);margin-top:4px}
+.exhibit .ex-meta p{font-size:12.5px;line-height:1.58;color:var(--muted);margin-top:10px}
+.exhibit .ex-foot{margin-top:14px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.exhibit .ex-price{font-family:var(--serif);font-size:19px;color:var(--cream)}
+.exhibit .ex-btn{padding:8px 13px;border:1px solid var(--gold);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-bright);transition:background .25s,color .25s}
+.exhibit:hover .ex-btn{background:var(--gold);color:#14100c}
+
+/* Bottom Gallery Switcher Bar */
+#gallery-bar{
+  position:fixed;right:clamp(16px,2.4vw,38px);bottom:20px;z-index:40;
+  display:flex;align-items:center;gap:10px;
+  padding:8px 14px;border:1px solid rgba(216,179,102,.32);
+  background:rgba(16,13,10,.82);backdrop-filter:blur(12px);border-radius:4px;
+  opacity:0;transform:translateY(14px);pointer-events:none;
+  transition:opacity .45s ease,transform .45s ease;
+}
+#gallery-bar.show{opacity:1;transform:translateY(0);pointer-events:auto}
+.gbar-count{font-family:var(--serif);font-style:italic;font-size:18px;color:var(--cream);margin-right:4px}
+.gbar-count small{color:var(--dim);font-size:13px}
+.gbar-tabs{display:flex;gap:4px}
+.gbar-tab{padding:6px 10px;font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);border:1px solid transparent;transition:all .25s}
+.gbar-tab:hover,.gbar-tab.active{color:var(--gold-bright);border-color:var(--gold-soft);background:rgba(216,179,102,.12)}
+.gbar-arrow{width:28px;height:28px;border-radius:50%;border:1px solid rgba(216,179,102,.42);display:flex;align-items:center;justify-content:center;color:var(--gold-bright);transition:background .25s}
+.gbar-arrow:hover{background:rgba(216,179,102,.2)}
+
+/* ---------- FULL-SCREEN MODALS ---------- */
+.modal{
+  position:fixed;inset:0;z-index:80;background:rgba(10,8,6,.88);backdrop-filter:blur(14px);
+  display:flex;align-items:center;justify-content:center;padding:clamp(14px,3vw,40px);
+  opacity:0;pointer-events:none;transition:opacity .35s ease;
+}
+.modal.open{opacity:1;pointer-events:auto}
+.modal-card{
+  position:relative;width:min(1120px,100%);max-height:92vh;overflow-y:auto;
+  border:1px solid var(--gold-soft);background:linear-gradient(155deg,#1d1713 0%,#120e0b 100%);
+  box-shadow:0 40px 120px rgba(0,0,0,.9);padding:clamp(20px,3.2vw,40px);
+}
+.modal-close{
+  position:absolute;top:14px;right:16px;width:36px;height:36px;border-radius:50%;
+  border:1px solid var(--gold-soft);color:var(--gold-bright);font-size:18px;
+  display:flex;align-items:center;justify-content:center;transition:background .25s;z-index:5;
+}
+.modal-close:hover{background:var(--gold);color:#14100c}
+
+/* Product Inspection Modal with Jonathan Video Explanation */
+.prod-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(20px,3.2vw,40px);align-items:start}
+.prod-img-frame{padding:12px;background:#241c16;border:1px solid var(--gold-soft);box-shadow:0 24px 60px rgba(0,0,0,.6)}
+.prod-img-frame img{width:100%;aspect-ratio:4/3;object-fit:cover}
+
+.jonathan-video-box{
+  margin-top:16px;position:relative;border:1px solid rgba(216,179,102,.38);
+  background:radial-gradient(circle at 80% 35%, #2f2419, #14100c);
+  padding:14px 16px;display:grid;grid-template-columns:92px 1fr;gap:14px;align-items:center;overflow:hidden;
+}
+.jv-portrait{
+  position:relative;height:112px;overflow:hidden;border:1px solid rgba(216,179,102,.32);
+  background:linear-gradient(180deg,#281f17,#14100c);
+}
+.jv-portrait img{width:155%;max-width:none;position:absolute;left:50%;bottom:-14px;transform:translateX(-50%)}
+.jv-body small{display:block;font-size:9px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.jv-body h5{font-family:var(--serif);font-size:19px;font-weight:400;margin-top:2px;color:var(--cream)}
+.jv-body p{font-size:12px;line-height:1.5;color:var(--muted);margin-top:4px;font-style:italic}
+.jv-play-btn{
+  margin-top:8px;padding:6px 12px;border:1px solid var(--gold);font-size:9.5px;letter-spacing:.2em;
+  text-transform:uppercase;color:var(--gold-bright);display:inline-flex;align-items:center;gap:6px;
+  transition:background .25s,color .25s;
+}
+.jv-play-btn:hover{background:var(--gold);color:#14100c}
+.jv-script{
+  display:none;margin-top:10px;padding-top:10px;border-top:1px solid rgba(216,179,102,.2);
+  font-size:12px;line-height:1.6;color:var(--cream);grid-column:1 / -1;
+}
+.jv-script.open{display:block}
+.jv-video-el{width:100%;max-height:260px;margin-top:10px;display:none;grid-column:1 / -1;background:#000}
+
+.prod-info small{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+.prod-info h2{font-family:var(--serif);font-weight:400;font-size:clamp(26px,2.9vw,40px);line-height:1.08;margin-top:6px}
+.prod-info .prod-price{font-family:var(--serif);font-style:italic;font-size:25px;color:var(--gold-bright);margin-top:6px}
+.prod-info p.story{margin-top:12px;font-size:13.5px;line-height:1.68;color:var(--muted)}
+.spec-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:16px;padding-top:14px;border-top:1px solid rgba(216,179,102,.2)}
+.spec-item small{display:block;font-size:9px;letter-spacing:.22em;color:var(--dim)}
+.spec-item span{font-size:12.5px;color:var(--cream)}
+.timeline{margin-top:18px;padding-top:14px;border-top:1px solid rgba(216,179,102,.2)}
+.timeline h4{font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+.tl-step{display:grid;grid-template-columns:18px 1fr;gap:8px;margin-bottom:8px}
+.tl-step i{width:7px;height:7px;border-radius:50%;background:var(--gold);margin-top:6px}
+.tl-step strong{display:block;font-size:12px;color:var(--cream);font-weight:500}
+.tl-step span{font-size:11.5px;color:var(--dim)}
+.prod-actions{margin-top:20px;display:flex;flex-wrap:wrap;gap:10px}
+.btn-primary{
+  padding:12px 22px;background:var(--gold);color:#14100c;
+  font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:500;
+  transition:background .25s,transform .25s;
+}
+.btn-primary:hover{background:var(--gold-bright);transform:translateY(-1px)}
+
+/* Video Gallery Modal */
+.video-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}
+.video-card{border:1px solid rgba(216,179,102,.28);background:#17120e;overflow:hidden;transition:border-color .25s}
+.video-card:hover{border-color:var(--gold-bright)}
+.v-thumb{position:relative;aspect-ratio:16/10;overflow:hidden}
+.v-thumb img.bg{width:100%;height:100%;object-fit:cover;filter:brightness(.62)}
+.v-thumb img.jon-overlay{position:absolute;right:6px;bottom:-6px;height:96%;width:auto;filter:drop-shadow(0 8px 16px rgba(0,0,0,.8))}
+.v-play{
+  position:absolute;left:14px;bottom:14px;width:40px;height:40px;border-radius:50%;
+  border:1px solid var(--gold-bright);background:rgba(14,11,9,.72);
+  display:flex;align-items:center;justify-content:center;color:var(--gold-bright);font-size:14px;
+}
+.v-body{padding:14px}
+.v-body small{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+.v-body h4{font-family:var(--serif);font-size:20px;font-weight:400;margin-top:4px}
+.v-body p{font-size:12px;color:var(--dim);margin-top:6px;line-height:1.5}
+
+/* Contact Modal with Jonathan portrait */
+.contact-grid{display:grid;grid-template-columns:.88fr 1.12fr;gap:28px;margin-top:16px;align-items:end}
+.contact-jon-wrap{
+  position:relative;padding:20px 18px 0;border:1px solid rgba(216,179,102,.25);
+  background:radial-gradient(circle at 50% 35%, #2f2419, #15110d);overflow:hidden;text-align:center;
+}
+.contact-jon-wrap img{height:300px;width:auto;margin:10px auto 0;filter:drop-shadow(0 18px 34px rgba(0,0,0,.8))}
+.contact-jon-wrap p{font-family:var(--serif);font-style:italic;font-size:16px;color:var(--cream);line-height:1.45}
+.contact-form label{display:block;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:5px;margin-top:11px}
+.contact-form input,.contact-form textarea,.contact-form select{
+  width:100%;padding:9px 12px;background:#110d0a;border:1px solid rgba(216,179,102,.32);
+  color:var(--cream);font-family:inherit;font-size:13px;outline:none;
+}
+.contact-form input:focus,.contact-form textarea:focus{border-color:var(--gold-bright)}
+.info-list{margin-top:14px;display:flex;flex-wrap:wrap;gap:14px 24px;font-size:12.5px;color:var(--cream);padding-top:12px;border-top:1px solid rgba(216,179,102,.18)}
+.info-list strong{color:var(--gold);font-weight:500;letter-spacing:.12em;text-transform:uppercase;font-size:9.5px;display:block}
+
+/* Cart Drawer */
+#cart-drawer{
+  position:fixed;top:0;right:0;bottom:0;width:min(400px,92vw);z-index:90;
+  background:#15110d;border-left:1px solid var(--gold-soft);padding:26px 24px;
+  display:flex;flex-direction:column;transform:translateX(102%);
+  transition:transform .38s cubic-bezier(.22,.8,.26,1);box-shadow:-24px 0 70px rgba(0,0,0,.78);
+}
+#cart-drawer.open{transform:translateX(0)}
+.cart-head{display:flex;align-items:center;justify-content:space-between;padding-bottom:16px;border-bottom:1px solid rgba(216,179,102,.2)}
+.cart-head h3{font-family:var(--serif);font-size:26px;font-weight:400;letter-spacing:.08em}
+#cart-items{flex:1;overflow-y:auto;padding:16px 0;display:flex;flex-direction:column;gap:12px}
+.cart-item{display:grid;grid-template-columns:64px 1fr auto;gap:12px;align-items:center;padding:10px;border:1px solid rgba(216,179,102,.2);background:#1b1510}
+.cart-item img{width:64px;height:48px;object-fit:cover}
+.cart-item strong{display:block;font-family:var(--serif);font-size:17px;font-weight:400}
+.cart-item span{font-size:12px;color:var(--gold)}
+.cart-foot{padding-top:16px;border-top:1px solid rgba(216,179,102,.2)}
+.cart-total{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:14px}
+.cart-total strong{font-family:var(--serif);font-size:24px;color:var(--gold-bright);font-weight:400}
+
+#toast{
+  position:fixed;bottom:86px;left:50%;transform:translateX(-50%) translateY(16px);z-index:100;
+  padding:10px 22px;background:#1c1610;border:1px solid var(--gold);color:var(--gold-bright);
+  font-size:11px;letter-spacing:.2em;text-transform:uppercase;
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 960px){
+  .welcome-stage{flex-direction:column;align-items:center;justify-content:flex-end;gap:10px;padding-bottom:8vh}
+  .welcome-jonathan{height:44vh}
+  .workshop-caption{text-align:center;padding-bottom:0}
+  .artisan-grid{grid-template-columns:1fr;text-align:center;gap:14px;max-height:84vh;overflow-y:auto;padding-bottom:24px}
+  .artisan-photo-stage{height:34vh}
+  .artisan-copy .eyebrow,.story-pills,.heritage-stats,.artisan-actions{justify-content:center}
+  .artisan-quote{border-left:none;border-top:1px solid var(--gold-soft);padding:10px 0 0}
+  #gallery-guide{display:none}
+  .exhibit{left:50%;grid-template-columns:1fr;width:min(88vw,460px);gap:12px}
+  .prod-grid,.video-grid,.contact-grid{grid-template-columns:1fr}
+  .nav-links{display:none}
+  #gallery-bar .gbar-tabs{display:none}
+  #cicerone-badge{max-width:250px}
+}
+</style>
+</head>
+<body>
+
+<div class="edge-stripes l" aria-hidden="true"></div>
+<div class="edge-stripes r" aria-hidden="true"></div>
+
+<!-- Persistent Minimal Header -->
+<header id="header">
+  <a href="#top" class="brand" id="nav-brand">
+    <strong>D’ERCOLE</strong>
+    <span>Antichità &amp; Vintage • Lecce</span>
+  </a>
+  <nav class="nav-links" aria-label="Navigazione percorso">
+    <button type="button" data-jump="0">La Soglia</button>
+    <button type="button" data-jump="0.34">La Storia</button>
+    <button type="button" data-jump="0.50">Le Gallerie</button>
+    <button type="button" id="open-video-nav">Laboratorio</button>
+    <button type="button" id="open-contact-nav">Valutazioni</button>
+  </nav>
+  <div class="hdr-actions">
+    <select id="lang-select" class="hdr-lang" aria-label="Seleziona lingua (40 lingue)"></select>
+    <button type="button" class="pill-btn" id="open-admin-btn" title="Gestione SKU & Shopify">SKU</button>
+    <button type="button" class="pill-btn" id="open-auth-btn" data-i18n="account">Account</button>
+    <button type="button" class="pill-btn" id="open-cart">
+      <span data-i18n="cart">Selezione</span> <span class="cart-count" id="cart-count">0</span>
+    </button>
+  </div>
+</header>
+
+<!-- Right Vertical Progress Rail -->
+<aside id="phase-rail" aria-label="Avanzamento visita">
+  <button class="p-dot active" data-jump="0"><span>Soglia</span><i></i></button>
+  <button class="p-dot" data-jump="0.22"><span>Bottega</span><i></i></button>
+  <button class="p-dot" data-jump="0.36"><span>La Storia</span><i></i></button>
+  <button class="p-dot" data-jump="0.49"><span>Scegli Sala</span><i></i></button>
+  <button class="p-dot" data-jump="0.60"><span>Visita 3D</span><i></i></button>
+</aside>
+
+<!-- Scroll Track -->
+<div id="scroll-track" aria-hidden="true"></div>
+
+<!-- Fixed Full-Screen Interactive Stage -->
+<main id="stage">
+  <canvas id="dust" aria-hidden="true"></canvas>
+
+  <!-- FASE 2 & 3: 3 Distinct Cross-Fading Storytelling Backdrops -->
+  <section id="layer-workshop" aria-label="Il mio laboratorio storico">
+    <img class="bg active" data-sbg="0" id="workshop-bg" src="assets/hero-bottega.jpg" alt="Il mio laboratorio — Bottega storica D’Ercole Antichità &amp; Vintage a Lecce">
+    <img class="bg" data-sbg="1" src="assets/story-bg-heritage.jpg" alt="Banco da lavoro di famiglia con pialle, scalpelli e gommalacca">
+    <img class="bg" data-sbg="2" src="assets/story-bg-galleries.jpg" alt="Vestibolo storico delle gallerie cremisi e pietra leccese">
+    <div class="vignette"></div>
+    <div class="welcome-stage">
+      <img class="welcome-jonathan" id="welcome-jonathan" src="assets/jonathan-web/welcome-arms.png" alt="Jonathan D’Ercole accoglie il visitatore a braccia aperte nel laboratorio">
+      <div class="workshop-caption" id="workshop-caption">
+        <div class="eyebrow">Via di Leuca, 57 • Lecce</div>
+        <h2>Il mio <em>laboratorio</em></h2>
+        <p>Volte in pietra leccese, profumo di gommalacca e tre generazioni di passione: questo è il luogo dove ogni opera torna alla luce prima di entrare nelle sale.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FASE 1: Full-Width Pietra Leccese Facade + 3D Double Doors + Flanking Brass Plaques -->
+  <section id="layer-frame" aria-label="Porta antica in legno massello">
+    <div id="facade-shade" aria-hidden="true"></div>
+    <div id="door-light" aria-hidden="true"></div>
+
+    <!-- Left Wall Brass Plaques (classic footer info mounted on the stone wall) -->
+    <aside class="wall-plaques left" id="plaques-left" aria-label="Informazioni bottega e sale">
+      <div class="wall-plaque-card">
+        <h4>Bottega &amp; Orari</h4>
+        <ul>
+          <li><strong>Via di Leuca, 57</strong></li>
+          <li>73100 Lecce (LE) — Italia</li>
+          <li>Lun – Sab: 09:30 – 13:00</li>
+          <li>Pomeriggio: 16:30 – 20:00</li>
+        </ul>
+      </div>
+      <div class="wall-plaque-card">
+        <h4>Esplora le Sale</h4>
+        <ul>
+          <li><button type="button" onclick="scrollToProgress(catToProgress('quadri'))">→ Sala I · Quadri &amp; Cornici</button></li>
+          <li><button type="button" onclick="scrollToProgress(catToProgress('mobili'))">→ Sala II · Mobili &amp; Intarsio</button></li>
+          <li><button type="button" onclick="scrollToProgress(catToProgress('statue'))">→ Sala III · Statue &amp; Marmo</button></li>
+          <li><button type="button" onclick="scrollToProgress(catToProgress('oggetti'))">→ Sala IV · Oggetti &amp; Design</button></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Right Wall Brass Plaques (contacts, P.IVA & legal) -->
+    <aside class="wall-plaques right" id="plaques-right" aria-label="Contatti e dati societari">
+      <div class="wall-plaque-card">
+        <h4>Contatti Diretti</h4>
+        <ul>
+          <li>Tel / WA: <a href="tel:+390832000000">+39 0832 000 000</a></li>
+          <li>Email: <a href="mailto:info@dercoleantichita.it">info@dercoleantichita.it</a></li>
+          <li>IG: <a href="https://instagram.com/dercoleantichita" target="_blank" rel="noopener">@dercoleantichita</a></li>
+          <li><button type="button" onclick="openModal('contact-modal')" style="color:var(--gold-bright);text-decoration:underline">Valutazione Gratuita</button></li>
+        </ul>
+      </div>
+      <div class="wall-plaque-card">
+        <h4>Dati &amp; Info</h4>
+        <ul>
+          <li><strong>D’Ercole Antichità &amp; Vintage</strong></li>
+          <li>P.IVA: <strong>IT 00000000000</strong></li>
+          <li>Spedizioni assicurate</li>
+          <li><button type="button" onclick="openLegal('privacy')">Privacy</button> · <button type="button" onclick="openLegal('terms')">Termini</button> · <button type="button" onclick="openLegal('cookies')">Cookie</button></li>
+        </ul>
+      </div>
+    </aside>
+
+    <div id="door-arch">
+      <img class="muro-wing left" src="assets/muro-sx.jpg" alt="" aria-hidden="true">
+      <img class="muro-wing right" src="assets/muro-dx.jpg" alt="" aria-hidden="true">
+      <div id="door-cavity">
+        <div class="door-leaf left" id="door-left">
+          <img src="assets/portone-anta-sx.png" alt="Anta sinistra del portone antico in legno massello">
+        </div>
+        <div class="door-leaf right" id="door-right">
+          <img src="assets/portone-anta-dx.png" alt="Anta destra del portone antico in legno massello">
+        </div>
+      </div>
+      <img id="door-stone-frame" src="assets/portone-cornice.png" alt="Portale scolpito in pietra leccese">
+    </div>
+
+    <div class="door-overlay-ui" id="door-ui">
+      <div class="door-scrim">
+        <h1 id="hero-word" aria-label="D’Ercole">D’ERCOLE</h1>
+        <p class="hero-tag" id="hero-tag">Antichità &amp; Vintage • Tre Generazioni nel Salento</p>
+        <div class="museum-plaque">
+          <p>Via di Leuca, 57 • Lecce</p>
+        </div>
+        <button type="button" class="enter-cta" id="enter-btn">Apri la porta ed entra</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FASE 3: Jonathan's Personal Branding, Father's Legacy & Gallery Choice -->
+  <section id="layer-artisan" aria-label="Presentazione di Jonathan D’Ercole">
+    <div class="artisan-grid">
+      <!-- Real Cutout Jonathan Pose Stage (smoothly cross-fades by chapter) -->
+      <div class="artisan-photo-stage">
+        <img class="pose active" data-pose="story" src="assets/jonathan-web/story-hands.png" alt="Jonathan D’Ercole racconta la storia di famiglia">
+        <img class="pose" data-pose="master" src="assets/jonathan-web/master-crossed.png" alt="Jonathan D’Ercole, maestro restauratore di III generazione">
+        <img class="pose" data-pose="present" src="assets/jonathan-web/present-right.png" alt="Jonathan D’Ercole invita a scegliere la galleria da esplorare per prima">
+        <div class="artisan-floor-shadow"></div>
+        <div class="artisan-nameplate">Jonathan D’Ercole · Maestro Restauratore</div>
+      </div>
+
+      <!-- 3-Chapter Personal Storytelling & Gallery Choice -->
+      <div class="artisan-copy">
+        <div class="story-pills" id="story-pills">
+          <button type="button" class="story-pill active" data-ch="0">I · L’eredità di mio padre</button>
+          <button type="button" class="story-pill" data-ch="1">II · Un’arte rara nel mondo</button>
+          <button type="button" class="story-pill" data-ch="2">III · Scegli la prima sala</button>
+        </div>
+
+        <!-- Chapter 0: Learning from father since childhood -->
+        <div class="story-chapter active" data-ch="0">
+          <div class="eyebrow"><i></i> Cresciuto in bottega sin da bambino</div>
+          <h2>Ho imparato ad ascoltare il <em>legno</em> accanto a mio padre</h2>
+          <blockquote class="artisan-quote">
+            «I miei primi giocattoli non erano di plastica: erano i trucioli di noce, il profumo dell’ambra e il tampone di gommalacca tra le mani di mio padre.»
+          </blockquote>
+          <p class="artisan-bio">
+            Sin da piccolo trascorrevo i pomeriggi al banco di restauro della nostra famiglia a Lecce. Osservando mio padre, ho imparato la pazienza del gesto lento, il rispetto per la patina originale e il segreto per riconoscere a occhio nudo l’anima di un mobile, di un dipinto o di una pietra scolpita secoli fa.
+          </p>
+          <div class="heritage-stats">
+            <div class="h-stat"><strong>III</strong><span>Generazione</span></div>
+            <div class="h-stat"><strong>100%</strong><span>Restauro manuale</span></div>
+            <div class="h-stat"><strong>Lecce</strong><span>Via di Leuca, 57</span></div>
+          </div>
+          <div class="artisan-actions">
+            <button type="button" class="btn-primary" data-next-ch="1">Continua la storia →</button>
+            <button type="button" class="pill-btn" id="open-video-btn-1">▶ Video del Laboratorio</button>
+          </div>
+        </div>
+
+        <!-- Chapter 1: Preserving a rare craft worldwide -->
+        <div class="story-chapter" data-ch="1">
+          <div class="eyebrow"><i></i> Tradizione familiare &amp; collezionismo internazionale</div>
+          <h2>Preservare un’arte sempre più <em>rara</em> e ricercata</h2>
+          <blockquote class="artisan-quote">
+            «Nel mondo della produzione veloce, il restauro autentico a gommalacca e foglia d’oro è una forma di resistenza culturale.»
+          </blockquote>
+          <p class="artisan-bio">
+            Oggi porto avanti questa eredità selezionando opere e arredi d’epoca per dimore storiche, architetti e collezionisti in Italia e all’estero. Ogni pezzo che esce da questa bottega porta con sé una scheda di provenienza e la storia dettagliata di come lo abbiamo riportato alla luce — che ti racconto personalmente in video.
+          </p>
+          <div class="heritage-stats">
+            <div class="h-stat"><strong>Gommalacca</strong><span>A tampone</span></div>
+            <div class="h-stat"><strong>Oro zecchino</strong><span>Doratura antica</span></div>
+            <div class="h-stat"><strong>Pietra leccese</strong><span>Conservazione</span></div>
+          </div>
+          <div class="artisan-actions">
+            <button type="button" class="btn-primary" data-next-ch="2">Scegli la galleria →</button>
+            <button type="button" class="pill-btn" id="open-contact-btn">Valutazione Gratuita</button>
+          </div>
+        </div>
+
+        <!-- Chapter 2: Choose which gallery to explore first -->
+        <div class="story-chapter" data-ch="2">
+          <div class="eyebrow"><i></i> La tua guida privata nelle sale</div>
+          <h2>Quale galleria vuoi <em>esplorare</em> per prima?</h2>
+          <p class="artisan-bio">
+            Scegli il tuo punto di partenza: ti accompagnerò lungo il percorso tridimensionale e, cliccando su ogni opera, potrai guardare e leggere la mia spiegazione dedicata su epoca, dettagli nascosti e restauro eseguito in bottega.
+          </p>
+          <div class="gallery-choice-head">Seleziona la prima sala della visita</div>
+          <div class="gallery-choice-grid" id="gallery-choice-grid">
+            <button type="button" class="g-choice" data-start-cat="quadri">
+              <small>Sala I</small>
+              <strong>Quadri</strong>
+              <span>Tele seicentesche, paesaggi &amp; cornici</span>
+              <span class="go-arrow">→</span>
+            </button>
+            <button type="button" class="g-choice" data-start-cat="mobili">
+              <small>Sala II</small>
+              <strong>Mobili</strong>
+              <span>Comò intarsiati, consolle &amp; ebanisteria</span>
+              <span class="go-arrow">→</span>
+            </button>
+            <button type="button" class="g-choice" data-start-cat="statue">
+              <small>Sala III</small>
+              <strong>Statue</strong>
+              <span>Pietra leccese, busti &amp; marmo di Carrara</span>
+              <span class="go-arrow">→</span>
+            </button>
+            <button type="button" class="g-choice" data-start-cat="oggetti">
+              <small>Sala IV</small>
+              <strong>Oggetti</strong>
+              <span>Lampade Murano, bronzi &amp; candelabri</span>
+              <span class="go-arrow">→</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FASE 4: Opulent Museum Room Walkthrough -->
+  <section id="layer-gallery" aria-label="Walkthrough 3D nelle gallerie">
+    <div id="room-backdrops" aria-hidden="true">
+      <img class="room-bg active" data-room="quadri"  src="assets/rooms/room-quadri.jpg" alt="">
+      <img class="room-bg"        data-room="mobili"  src="assets/rooms/room-tribuna.jpg" alt="">
+      <img class="room-bg"        data-room="statue"  src="assets/rooms/room-statue.jpg" alt="">
+      <img class="room-bg"        data-room="oggetti" src="assets/rooms/room-oggetti.jpg" alt="">
+      <div class="room-tint"></div>
+      <div class="room-trim top"></div>
+      <div class="room-trim bot"></div>
+    </div>
+    <div id="corridor">
+      <div id="exhibits-root"></div>
+    </div>
+  </section>
+</main>
+
+<!-- Live Real Jonathan Standing Beside the 3D Corridor -->
+<div id="gallery-guide" aria-hidden="true">
+  <img data-gpose="quadri"  class="active" src="assets/jonathan-web/present-right.png" alt="">
+  <img data-gpose="mobili"  src="assets/jonathan-web/craft-brush.png" alt="">
+  <img data-gpose="statue"  src="assets/jonathan-web/think-expert.png" alt="">
+  <img data-gpose="oggetti" src="assets/jonathan-web/point-right.png" alt="">
+</div>
+
+<!-- Room Header Banner -->
+<div id="room-banner">
+  <small id="room-banner-num">Sala I · Quadri</small>
+  <h3 id="room-banner-title">Dipinti &amp; Cornici Antiche</h3>
+</div>
+
+<!-- Scroll Hint -->
+<div id="scroll-hint">
+  <span>Scorri per entrare</span>
+  <div class="line"></div>
+</div>
+
+<!-- Persistent Cicerone Mini Badge with Real Jonathan Photo -->
+<div id="cicerone-badge" role="status" aria-live="polite">
+  <div class="avatar" aria-hidden="true">
+    <img id="badge-avatar-img" src="assets/jonathan-web/walk-forward.png" alt="">
+  </div>
+  <div class="c-text">
+    <small>Jonathan D’Ercole · Guida in Bottega</small>
+    <p id="cicerone-line">Benvenuto in Via di Leuca 57. Scorri per varcare la soglia della bottega.</p>
+  </div>
+</div>
+
+<!-- Bottom-right Gallery Switcher Bar -->
+<div id="gallery-bar" aria-label="Controlli galleria">
+  <div class="gbar-count"><span id="gbar-cur">01</span><small> / 08</small></div>
+  <button type="button" class="gbar-arrow" id="gbar-prev" aria-label="Opera precedente">‹</button>
+  <div class="gbar-tabs" id="gbar-tabs">
+    <button type="button" class="gbar-tab active" data-cat="quadri">Quadri</button>
+    <button type="button" class="gbar-tab" data-cat="mobili">Mobili</button>
+    <button type="button" class="gbar-tab" data-cat="statue">Statue</button>
+    <button type="button" class="gbar-tab" data-cat="oggetti">Oggetti</button>
+  </div>
+  <button type="button" class="gbar-arrow" id="gbar-next" aria-label="Opera successiva">›</button>
+</div>
+
+<!-- Full-Screen Product Inspection Modal (with Jonathan Video Explanation) -->
+<div class="modal" id="product-modal" role="dialog" aria-modal="true" aria-labelledby="prod-title">
+  <div class="modal-card">
+    <button type="button" class="modal-close" data-close="product-modal" aria-label="Chiudi scheda">×</button>
+    <div class="prod-grid">
+      <div>
+        <div class="prod-img-frame">
+          <img id="prod-img" src="" alt="">
+        </div>
+
+        <!-- Jonathan Video Explanation Panel for THIS exact piece -->
+        <div class="jonathan-video-box">
+          <div class="jv-portrait">
+            <img id="jv-pose-img" src="assets/jonathan-web/present-right.png" alt="Jonathan D’Ercole spiega l’opera in video">
+          </div>
+          <div class="jv-body">
+            <small>Spiegazione in video · Jonathan D’Ercole</small>
+            <h5 id="jv-title">I dettagli che fanno la differenza</h5>
+            <p id="jv-teaser"></p>
+            <button type="button" class="jv-play-btn" id="jv-toggle-btn">▶ Guarda la spiegazione del maestro</button>
+          </div>
+          <video class="jv-video-el" id="jv-video-el" controls playsinline></video>
+          <div class="jv-script" id="jv-script"></div>
+        </div>
+      </div>
+
+      <div class="prod-info">
+        <small id="prod-cat"></small>
+        <h2 id="prod-title"></h2>
+        <div class="prod-price" id="prod-price"></div>
+        <p class="story" id="prod-story"></p>
+        <div class="spec-grid" id="prod-specs"></div>
+        <div class="timeline">
+          <h4>Timeline del Restauro in Bottega</h4>
+          <div id="prod-timeline"></div>
+        </div>
+        <div class="prod-actions">
+          <button type="button" class="btn-primary" id="prod-add">Aggiungi alla Selezione</button>
+          <button type="button" class="pill-btn" id="prod-inquire">Richiedi Info &amp; Spedizione</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Video Gallery Modal -->
+<div class="modal" id="video-modal" role="dialog" aria-modal="true" aria-labelledby="video-title">
+  <div class="modal-card">
+    <button type="button" class="modal-close" data-close="video-modal" aria-label="Chiudi video gallery">×</button>
+    <small style="font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)">Dal Laboratorio di Lecce</small>
+    <h2 id="video-title" style="font-family:var(--serif);font-weight:400;font-size:clamp(28px,3vw,40px);margin-top:4px">Video Gallery del Restauro</h2>
+    <p style="font-size:13.5px;color:var(--muted);margin-top:6px;max-width:64ch">
+      Ogni video racconta le tecniche rare tramandate da padre in figlio. Collega gli MP4 reali dei reel dentro <code>ASSET_URLS.piecesVideo</code> e <code>ASSET_URLS.videos</code> in cima allo script.
+    </p>
+    <div class="video-grid" id="video-grid"></div>
+  </div>
+</div>
+
+<!-- Contact & Free Appraisal Modal (with real Jonathan portrait) -->
+<div class="modal" id="contact-modal" role="dialog" aria-modal="true" aria-labelledby="contact-title">
+  <div class="modal-card">
+    <button type="button" class="modal-close" data-close="contact-modal" aria-label="Chiudi contatti">×</button>
+    <small style="font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)">D’Ercole Antichità &amp; Vintage</small>
+    <h2 id="contact-title" style="font-family:var(--serif);font-weight:400;font-size:clamp(28px,3vw,40px);margin-top:4px">Contatti &amp; Valutazione Gratuita</h2>
+    <div class="contact-grid">
+      <div class="contact-jon-wrap">
+        <p>«Mandami una foto del tuo mobile o dipinto: ti risponderò personalmente con una prima stima e un consiglio di restauro.»</p>
+        <img src="assets/jonathan-web/master-crossed.png" alt="Jonathan D’Ercole per valutazioni e consulenze">
+      </div>
+      <div>
+        <form class="contact-form" id="contact-form">
+          <label for="cf-name">Nome e Cognome</label>
+          <input id="cf-name" type="text" required placeholder="Es. Marco Rossi">
+          <label for="cf-email">Email o Telefono</label>
+          <input id="cf-email" type="text" required placeholder="Es. +39 333 0000000">
+          <label for="cf-topic">Oggetto della richiesta</label>
+          <select id="cf-topic">
+            <option>Valutazione gratuita mobile o dipinto</option>
+            <option>Informazioni su un pezzo in galleria</option>
+            <option>Preventivo di restauro conservativo</option>
+            <option>Appuntamento in bottega a Lecce</option>
+          </select>
+          <label for="cf-msg">Descrizione</label>
+          <textarea id="cf-msg" rows="3" required placeholder="Raccontaci il pezzo, le dimensioni o l’epoca presunta..."></textarea>
+          <div style="margin-top:16px">
+            <button type="submit" class="btn-primary">Invia Richiesta a Jonathan</button>
+          </div>
+        </form>
+        <div class="info-list">
+          <div><strong>Bottega</strong>Via di Leuca, 57 — 73100 Lecce</div>
+          <div><strong>Orari</strong>Lun – Sab: 09:30–13:00 / 16:30–20:00</div>
+          <div><strong>Consulenza</strong>Valutazione fotografica in giornata</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Side Cart Drawer (Selezione) -->
+<aside id="cart-drawer" aria-label="La tua selezione">
+  <div class="cart-head">
+    <h3>La tua Selezione</h3>
+    <button type="button" class="modal-close" id="close-cart" style="position:static" aria-label="Chiudi selezione">×</button>
+  </div>
+  <div id="cart-items"></div>
+  <div class="cart-foot">
+    <div class="cart-total">
+      <span>Valore indicativo</span>
+      <strong id="cart-total">€ 0</strong>
+    </div>
+    <button type="button" class="btn-primary" id="cart-checkout" style="width:100%">Richiedi Prenotazione / Info</button>
+  </div>
+</aside>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<!-- Complete Editorial Footer (revealed at bottom of the scroll journey) -->
+<footer id="site-footer" aria-label="Informazioni di contatto e dati societari">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <strong>D’ERCOLE</strong>
+      <span>Antichità &amp; Vintage • Lecce</span>
+      <p>Tre generazioni di antiquari e restauratori nel Salento. Restauro conservativo a gommalacca, doratura a foglia e conservazione della pietra leccese.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Bottega &amp; Orari</h4>
+      <ul>
+        <li>Via di Leuca, 57</li>
+        <li>73100 Lecce (LE) — Italia</li>
+        <li>Lun – Sab: 09:30 – 13:00</li>
+        <li>Pomeriggio: 16:30 – 20:00</li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Esplora le Sale</h4>
+      <ul>
+        <li><button type="button" onclick="scrollToProgress(catToProgress('quadri'))">Sala I · Quadri &amp; Cornici</button></li>
+        <li><button type="button" onclick="scrollToProgress(catToProgress('mobili'))">Sala II · Mobili &amp; Intarsio</button></li>
+        <li><button type="button" onclick="scrollToProgress(catToProgress('statue'))">Sala III · Statue &amp; Marmo</button></li>
+        <li><button type="button" onclick="scrollToProgress(catToProgress('oggetti'))">Sala IV · Oggetti &amp; Design</button></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contatti Diretti</h4>
+      <ul>
+        <li>Tel / WhatsApp: <a href="tel:+390832000000">+39 0832 000 000</a></li>
+        <li>Email: <a href="mailto:info@dercoleantichita.it">info@dercoleantichita.it</a></li>
+        <li>Instagram: <a href="https://instagram.com/dercoleantichita" target="_blank" rel="noopener">@dercoleantichita</a></li>
+        <li><button type="button" onclick="openModal('contact-modal')" style="color:var(--gold-bright);text-decoration:underline">Richiedi Valutazione Gratuita</button></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div>© 2026 <strong>D’Ercole Antichità &amp; Vintage</strong> di Jonathan D’Ercole · <strong>P.IVA: IT 00000000000</strong></div>
+    <div style="display:flex;gap:14px;flex-wrap:wrap">
+      <button type="button" onclick="openLegal('terms')" style="text-decoration:underline">Termini e Condizioni</button>
+      <button type="button" onclick="openLegal('privacy')" style="text-decoration:underline">Privacy Policy</button>
+      <button type="button" onclick="openLegal('cookies')" style="text-decoration:underline">Cookie Policy</button>
+    </div>
+  </div>
+</footer>
+
+<!-- AUTH MODAL (Registrazione, Login & Accedi con Shop) -->
+<div class="modal" id="auth-modal" role="dialog" aria-modal="true" aria-labelledby="auth-title">
+  <div class="modal-card" style="max-width:480px">
+    <button type="button" class="modal-close" data-close="auth-modal" aria-label="Chiudi">×</button>
+    <small style="font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)">Area Cliente &amp; Collezionisti</small>
+    <h2 id="auth-title" style="font-family:var(--serif);font-weight:400;font-size:32px;margin:4px 0 14px">Account D’Ercole</h2>
+    <div id="auth-logged-in" style="display:none">
+      <p style="color:var(--gold-bright);font-size:15px" id="auth-welcome"></p>
+      <p style="color:var(--muted);font-size:13px;margin:8px 0 16px">Accesso attivo · Storico ordini e valutazioni salvato nel browser.</p>
+      <button type="button" class="pill-btn" id="auth-logout">Esci</button>
+    </div>
+    <div id="auth-forms">
+      <div class="auth-tabs">
+        <button type="button" class="auth-tab active" data-auth-tab="login">Accedi</button>
+        <button type="button" class="auth-tab" data-auth-tab="register">Registrati</button>
+      </div>
+      <form id="login-form" class="contact-form">
+        <label for="lg-email">Email</label>
+        <input id="lg-email" type="email" required placeholder="nome@esempio.it">
+        <label for="lg-pass">Password</label>
+        <input id="lg-pass" type="password" required placeholder="••••••••">
+        <div style="margin-top:14px;display:flex;flex-direction:column;gap:8px">
+          <button type="submit" class="btn-primary">Accedi</button>
+          <button type="button" class="pill-btn" id="shop-pay-login" style="justify-content:center">Accedi con Shop</button>
+        </div>
+      </form>
+      <form id="register-form" class="contact-form" style="display:none">
+        <label for="rg-name">Nome e Cognome</label>
+        <input id="rg-name" type="text" required placeholder="Mario Rossi">
+        <label for="rg-email">Email</label>
+        <input id="rg-email" type="email" required placeholder="mario@esempio.it">
+        <label for="rg-pass">Password</label>
+        <input id="rg-pass" type="password" required minlength="6" placeholder="Minimo 6 caratteri">
+        <label style="display:flex;gap:8px;align-items:center;text-transform:none;letter-spacing:0;font-size:11.5px;color:var(--muted);margin-top:10px">
+          <input type="checkbox" required style="width:auto"> Accetto <button type="button" onclick="openLegal('terms')" style="text-decoration:underline;color:var(--gold-bright)">Termini</button> e <button type="button" onclick="openLegal('privacy')" style="text-decoration:underline;color:var(--gold-bright)">Privacy</button>
+        </label>
+        <div style="margin-top:14px">
+          <button type="submit" class="btn-primary" style="width:100%">Crea Account</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- SKU PRODUCT MANAGEMENT & SHOPIFY CONNECTION MODAL -->
+<div class="modal" id="admin-modal" role="dialog" aria-modal="true" aria-labelledby="admin-title">
+  <div class="modal-card" style="max-width:920px">
+    <button type="button" class="modal-close" data-close="admin-modal" aria-label="Chiudi">×</button>
+    <small style="font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)">Gestione Catalogo &amp; Shopify Storefront API</small>
+    <h2 id="admin-title" style="font-family:var(--serif);font-weight:400;font-size:32px;margin:4px 0 8px">Gestione &amp; Caricamento Prodotti (SKU)</h2>
+    <p style="font-size:12.5px;color:var(--muted);margin-bottom:14px">
+      Aggiungi nuovi pezzi con codice SKU univoco: vengono salvati subito nel catalogo locale ed esportabili in formato JSON compatibile con <strong>Shopify Admin / Storefront API</strong>.
+    </p>
+    <form id="sku-form" class="contact-form" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;padding:14px;border:1px solid var(--gold-soft);background:#140f0b">
+      <input id="sk-code" placeholder="SKU (es. DE-M-1840)" required>
+      <input id="sk-title" placeholder="Titolo opera" required>
+      <select id="sk-cat">
+        <option value="quadri">Quadri</option>
+        <option value="mobili">Mobili</option>
+        <option value="statue">Statue</option>
+        <option value="oggetti">Oggetti</option>
+      </select>
+      <input id="sk-epoch" placeholder="Epoca (es. XIX sec.)" required>
+      <input id="sk-price" type="number" min="1" placeholder="Prezzo EUR" required>
+      <input id="sk-img" placeholder="URL immagine (o assets/...)" value="assets/mobili-1.jpg">
+      <button type="submit" class="btn-primary" style="grid-column:1 / -1">Carica Prodotto nel Catalogo</button>
+    </form>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px">
+      <button type="button" class="pill-btn" id="export-shopify-btn">Esporta JSON per Shopify</button>
+      <button type="button" class="pill-btn" id="shopify-cfg-btn">Configura Shopify Storefront</button>
+    </div>
+    <table class="sku-table" id="sku-table">
+      <thead><tr><th>SKU</th><th>Opera</th><th>Sala</th><th>Prezzo</th><th>Azione</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+</div>
+
+<!-- LEGAL MODAL (Termini e Condizioni, Privacy Policy, Cookie Policy) -->
+<div class="modal" id="legal-modal" role="dialog" aria-modal="true" aria-labelledby="legal-title">
+  <div class="modal-card" style="max-width:740px">
+    <button type="button" class="modal-close" data-close="legal-modal" aria-label="Chiudi">×</button>
+    <small style="font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)">D’Ercole Antichità &amp; Vintage • Lecce</small>
+    <h2 id="legal-title" style="font-family:var(--serif);font-weight:400;font-size:32px;margin-top:4px">Documenti Legali</h2>
+    <div class="legal-text" id="legal-body"></div>
+  </div>
+</div>
+
+<script>
+/* =====================================================================
+   BLOCCO CENTRALIZZATO ASSET (ASSET_URLS)
+   - Sostituisci le immagini/video con gli URL reali dei Reel Instagram
+     o dei file MP4 registrati da Jonathan in bottega a Lecce.
+   ===================================================================== */
+const ASSET_URLS = {
+  heroBottega: 'assets/hero-bottega.jpg',
+  jonathan: {
+    welcome: 'assets/jonathan-web/welcome-arms.png',
+    story:   'assets/jonathan-web/story-hands.png',
+    master:  'assets/jonathan-web/master-crossed.png',
+    present: 'assets/jonathan-web/present-right.png',
+    walk:    'assets/jonathan-web/walk-forward.png',
+    quadri:  'assets/jonathan-web/present-right.png',
+    mobili:  'assets/jonathan-web/craft-brush.png',
+    statue:  'assets/jonathan-web/think-expert.png',
+    oggetti: 'assets/jonathan-web/point-right.png',
+    pointL:  'assets/jonathan-web/point-left.png'
+  },
+  quadri:  ['assets/quadri-1.jpg', 'assets/quadri-2.jpg'],
+  mobili:  ['assets/mobili-1.jpg', 'assets/mobili-2.jpg'],
+  statue:  ['assets/statue-1.jpg', 'assets/statue-2.jpg'],
+  oggetti: ['assets/oggetti-1.jpg', 'assets/oggetti-2.jpg'],
+  // Inserisci qui eventuali URL MP4 reali per ciascun pezzo (es. 'q1': 'assets/video/q1.mp4')
+  piecesVideo: {
+    q1: '', q2: '', m1: '', m2: '', s1: '', s2: '', o1: '', o2: ''
+  },
+  videos: [
+    {
+      title: 'Lucidatura a Gommalacca a Tampone',
+      tag: 'Ebanisteria',
+      thumb: 'assets/mobili-1.jpg',
+      jon: 'assets/jonathan-web/craft-brush.png',
+      desc: 'Decine di velature manuali come mi insegnò mio padre per risvegliare il noce massello.'
+    },
+    {
+      title: 'Come Riconoscere una Cornice Autentica',
+      tag: 'Quadri & Oro',
+      thumb: 'assets/quadri-1.jpg',
+      jon: 'assets/jonathan-web/present-right.png',
+      desc: 'Con la lente osservo bolo, crettatura e segni dello scalpello dietro la foglia d’oro.'
+    },
+    {
+      title: 'Conservazione della Pietra Leccese',
+      tag: 'Scultura',
+      thumb: 'assets/statue-1.jpg',
+      jon: 'assets/jonathan-web/point-left.png',
+      desc: 'Consolidamento minerale rispettoso della porosità calcarea del Barocco salentino.'
+    }
+  ]
+};
+
+const CATEGORIES = {
+  quadri:  { label: 'Sala I · Quadri',   title: 'Dipinti & Cornici Antiche',      cicerone: 'Osserviamo da vicino crettatura, luce caravaggesca e dorature originali.' },
+  mobili:  { label: 'Sala II · Mobili',  title: 'Legno, Ebanisteria & Intarsio',  cicerone: 'Qui senti l’eredità di mio padre: ogni incastro e tampone racconta ore di bottega.' },
+  statue:  { label: 'Sala III · Statue', title: 'Pietra Leccese & Marmo',         cicerone: 'La pietra leccese trattiene il sole del Salento: guarda il taglio dello scalpello.' },
+  oggetti: { label: 'Sala IV · Oggetti', title: 'Luce, Bronzi & Design Vintage',  cicerone: 'Questi dettagli illuminano la stanza e dialogano con i mobili antichi.' }
+};
+
+const CATALOG = [
+  {
+    id: 'q1', cat: 'quadri', title: 'Natura Morta Barocca con Rame e Fichi',
+    epoch: 'Fine XVII sec. · Scuola Napoletana', priceNum: 4800, price: '€ 4.800', img: ASSET_URLS.quadri[0],
+    short: 'Olio su tela con luce caravaggesca e cornice barocca dorata a foglia d’oro zecchino.',
+    videoTeaser: '«Guarda il riflesso sul rame: ti mostro in dettaglio la crettatura autentica del Seicento.»',
+    videoScript: '<strong>Nota video di Jonathan:</strong> «Quando ispeziono una tela come questa con la lente, cerco prima il bordo originale ripiegato sul telaio e la micro-crettatura a ragnatela naturale. Qui la luce radente sul recipiente di rame rivela pennellate dense, intatte dopo trecento anni. La cornice dorata a guazzo accompagna la tela con la sua patina calda originale.»',
+    story: 'Proveniente da una dimora privata dell’entroterra salentino, questa tela esprime una teatralità intima: la patina del rame e i fichi emergono dal fondo bruno grazie a velature originali perfettamente leggibili.',
+    specs: { Materiale: 'Olio su tela, legno dorato', Dimensioni: '94 × 76 cm', Provenienza: 'Collezione privata, Lecce', Stato: 'Restaurato e foderato' },
+    timeline: [
+      ['Pulitura del recto', 'Rimozione graduale delle vernici ingiallite.'],
+      ['Ritelatura conservativa', 'Consolidamento tessile senza alterare la crettatura.'],
+      ['Integrazione pittorica', 'Ritocco reversibile a selezione sulle micro-lacune.'],
+      ['Restauro cornice', 'Ripresa a bolo e protezione finale a cera d’api.']
+    ]
+  },
+  {
+    id: 'q2', cat: 'quadri', title: 'Tramonto sulla Costa del Salento',
+    epoch: 'Metà XIX sec. · Olio su tavola', priceNum: 2950, price: '€ 2.950', img: ASSET_URLS.quadri[1],
+    short: 'Paesaggio romantico di ulivi secolari e rovine calcaree in cornice coeva in noce e oro.',
+    videoTeaser: '«Ti racconto come abbiamo nutrito la tavola originale evitando ogni deformazione.»',
+    videoScript: '<strong>Nota video di Jonathan:</strong> «Lavorare su tavola di pioppo richiede rispetto per l’umidità del legno. Ho nutrito il noce della cornice con olio di lino crudo e cera neutra, così l’oro interno torna a vibrare con la stessa luce dorata del tramonto salentino dipinto sul mare.»',
+    story: 'Dipinto en plein air lungo la costa adriatica, restituisce l’ora dorata che trasforma muretti a secco e torri saracene in architetture d’ambra.',
+    specs: { Materiale: 'Olio su tavola di pioppo', Dimensioni: '68 × 52 cm', Provenienza: 'Terra d’Otranto', Stato: 'Ottima conservazione' },
+    timeline: [
+      ['Controllo stabilità', 'Verifica planarità della tavola lignea.'],
+      ['Spolveratura a secco', 'Pulizia superficiale con pennelli morbidi.'],
+      ['Cornice coeva', 'Nutrizione del noce e lucidatura a tampone.'],
+      ['Verniciatura satinata', 'Protezione UV finale non riflettente.']
+    ]
+  },
+  {
+    id: 'm1', cat: 'mobili', title: 'Comò Barocco Salentino Intarsiato',
+    epoch: 'Metà XVIII sec. · Noce e Ulivo', priceNum: 6400, price: '€ 6.400', img: ASSET_URLS.mobili[0],
+    short: 'Fronte mosso a balestra con intarsi floreali in acero e ulivo, maniglie in bronzo brunito.',
+    videoTeaser: '«Diciotto passaggi di gommalacca a tampone: ti faccio vedere l’interno dei cassetti.»',
+    videoScript: '<strong>Nota video di Jonathan:</strong> «Per capire un vero comò del Settecento non guardare solo il fronte: guarda le code di rondine dei cassetti e il fondo ossidato. Questo è identico a quelli che vedevo restaurare a mio padre da bambino. Ho conservato ogni patina nascosta e chiuso il lavoro con diciotto mani leggere di gommalacca a tampone.»',
+    story: 'Un capolavoro di ebanisteria meridionale proveniente da un palazzo storico di Lecce, dove il noce nazionale dialoga con riserve in radica d’ulivo del Salento.',
+    specs: { Materiale: 'Noce, intarsi ulivo e acero', Dimensioni: '126 × 60 × 94 cm', Provenienza: 'Palazzo nobiliare, Lecce', Stato: 'Restauro integrale' },
+    timeline: [
+      ['Diagnostica lignea', 'Camera anossica e controllo code di rondine.'],
+      ['Consolidamento', 'Fissaggio impiallacciature con colla animale a caldo.'],
+      ['Pulitura selettiva', 'Preservazione della patina interna originale.'],
+      ['Gommalacca a tampone', '18 passaggi manuali fino a lucentezza setosa.']
+    ]
+  },
+  {
+    id: 'm2', cat: 'mobili', title: 'Consolle Dorata con Piano in Carrara',
+    epoch: 'Inizio XIX sec. · Legno scolpito e marmo', priceNum: 3850, price: '€ 3.850', img: ASSET_URLS.mobili[1],
+    short: 'Gambe cabriolé intagliate, doratura a foglia d’oro anticata e lastra originale venata.',
+    videoTeaser: '«La doratura non deve mai brillare come nuova: ecco come armonizziamo l’oro.»',
+    videoScript: '<strong>Nota video di Jonathan:</strong> «Quando manca un ricciolo fogliato lo intagliamo in tiglio stagionato, poi lo prepariamo a gesso di Bologna e bolo armeno. Solo così l’oro nuovo si fonde senza stacchi con quello di duecento anni fa.»',
+    story: 'Pensata per l’ingresso di una dimora di rappresentanza, unisce leggerezza dell’intaglio e solennità del marmo statuario di Carrara originale.',
+    specs: { Materiale: 'Tiglio dorato, marmo Carrara', Dimensioni: '118 × 46 × 88 cm', Provenienza: 'Collezione pugliese', Stato: 'Eccellente' },
+    timeline: [
+      ['Intaglio integrativo', 'Ricomposizione ricciolo fogliato in tiglio.'],
+      ['Gesso e bolo', 'Rasatura fine per accogliere la foglia d’oro.'],
+      ['Doratura selettiva', 'Armonizzazione con la patina originale.'],
+      ['Cura del marmo', 'Pulitura neutra e ceratura idrorepellente.']
+    ]
+  },
+  {
+    id: 's1', cat: 'statue', title: 'Busto Barocco in Pietra Leccese',
+    epoch: 'XVII sec. · Maestranze Salentine', priceNum: 3200, price: '€ 3.200', img: ASSET_URLS.statue[0],
+    short: 'Scultura architettonica in pietra calcarea color miele con morbido drappeggio barocco.',
+    videoTeaser: '«La pietra leccese respira: ti spiego perché non va mai sigillata.»',
+    videoScript: '<strong>Nota video di Jonathan:</strong> «È la pietra della mia terra. Ha una porosità calda che assorbe e restituisce la luce del sole salentino. Dopo l’estrazione dei sali superficiali, la consolidiamo con prodotti minerali traspiranti e la adagiamo su un plinto reversibile in basalto.»',
+    story: 'Reca ancora le delicate tracce di scalpello dei maestri lapicidi che resero immortali le facciate barocche di Lecce.',
+    specs: { Materiale: 'Pietra leccese', Dimensioni: '42 × 28 × 64 cm', Provenienza: 'Chiostro storico, Salento', Stato: 'Su base in basalto' },
+    timeline: [
+      ['Micro-spazzolatura', 'Rimozione depositi atmosferici.'],
+      ['Impacco deionizzato', 'Estrazione salina delicata.'],
+      ['Consolidamento minerale', 'Trattamento traspirante naturale.'],
+      ['Plinto su misura', 'Supporto reversibile in basalto.']
+    ]
+  },
+  {
+    id: 's2', cat: 'statue', title: 'Busto Neoclassico in Marmo di Carrara',
+    epoch: 'Fine XVIII sec. · Scultura Italiana', priceNum: 5100, price: '€ 5.100', img: ASSET_URLS.statue[1],
+    short: 'Ritratto classicheggiante scolpito a tutto tondo in marmo avorio dalla grana vellutata.',
+    videoTeaser: '«Osserva la delicatezza del collo e delle pieghe scolpite a mano.»',
+    videoScript: '<strong>Nota video di Jonathan:</strong> «Qui si riconosce la mano felice dello scultore: nessuna rigidità, il marmo sembra morbido come tessuto. Abbiamo rimosso vecchie cere ossidate restituendo quel tono avorio vellutato che rende un pezzo museale unico.»',
+    story: 'Ispirato alla statuaria romana antonina, unisce rigore proporzionale e dolcezza dello sguardo.',
+    specs: { Materiale: 'Marmo statuario di Carrara', Dimensioni: '36 × 24 × 58 cm', Provenienza: 'Collezione privata, Puglia', Stato: 'Integro e stabile' },
+    timeline: [
+      ['Mappatura venature', 'Verifica integrità del blocco marmoreo.'],
+      ['Lavaggio neutro', 'Rimozione cere antiche ossidate.'],
+      ['Lucidatura manuale', 'Setosità naturale senza effetto plastico.'],
+      ['Base museale', 'Alloggiamento stabile in pietra scura.']
+    ]
+  },
+  {
+    id: 'o1', cat: 'oggetti', title: 'Lampada da Tavolo Murano Anni ’60',
+    epoch: 'Circa 1965 · Vetro soffiato & Ottone', priceNum: 1250, price: '€ 1.250', img: ASSET_URLS.oggetti[0],
+    short: 'Vetro ambra costolato soffiato a mano con montatura in ottone brunito originale.',
+    videoTeaser: '«Antichità e vintage dialogano perfettamente quando la luce è calda.»',
+    videoScript: '<strong>Nota video di Jonathan:</strong> «Molti mi chiedono come abbinare un pezzo anni ’60 a un comò del Settecento. Il segreto è la materia: il vetro soffiato ambrato e l’ottone brunito riscaldano il noce antico creando un interno contemporaneo e autentico.»',
+    story: 'Diffonde un alone color miele; impianto elettrico revisionato a norma con cavo in tessuto bruno coevo.',
+    specs: { Materiale: 'Vetro Murano ambrato, ottone', Dimensioni: 'Ø 28 × H 44 cm', Provenienza: 'Venezia', Stato: 'Ricablata a norma CE' },
+    timeline: [
+      ['Smontaggio', 'Pulizia separata di vetro e ghiere metalliche.'],
+      ['Patina ottone', 'Protezione ossidazione naturale a cera.'],
+      ['Ricablaggio CE', 'Cavo in seta bruna e portalampada nuovo.'],
+      ['Collaudo luce', 'Abbinamento con LED caldo 2200K.']
+    ]
+  },
+  {
+    id: 'o2', cat: 'oggetti', title: 'Candelabri Barocchi & Pendola in Bronzo',
+    epoch: 'XVIII – XIX sec. · Legno dorato & Bronzo', priceNum: 2150, price: '€ 2.150', img: ASSET_URLS.oggetti[1],
+    short: 'Coppia di candelieri d’altare intagliati e orologio da camino francese in bronzo patinato.',
+    videoTeaser: '«Senti il battito revisionato della pendola e guarda i riflessi dell’oro antico.»',
+    videoScript: '<strong>Nota video di Jonathan:</strong> «Questa è la classica composizione che trasforma una mensola o un camino. Abbiamo fatto revisionare il movimento meccanico della pendola e stabilizzato i piattelli dorati dei candelieri barocchi, pronti per essere vissuti.»',
+    story: 'Un ensemble da collezionista perfetto per animare un camino o una consolle con contrasti di oro e bronzo scuro.',
+    specs: { Materiale: 'Legno dorato, bronzo patinato', Dimensioni: 'H candelabri 48 cm · Pendola 32 cm', Provenienza: 'Collezione privata', Stato: 'Funzionante e revisionato' },
+    timeline: [
+      ['Revisione orologiera', 'Pulizia e lubrificazione del movimento.'],
+      ['Pulitura bronzo', 'Protezione microcristallina della patina.'],
+      ['Consolidamento oro', 'Fissaggio base e piattelli intagliati.'],
+      ['Armonizzazione', 'Bilanciamento visivo per esposizione.']
+    ]
+  }
+];
+
+let catOrder = ['quadri', 'mobili', 'statue', 'oggetti'];
+let orderedItems = [];
+let activeProduct = null;
+let cart = [];
+
+const $ = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+
+/* ---------- Story Chapter Switcher inside Fase 3 ---------- */
+let currentChapter = 0;
+function setChapter(ch){
+  currentChapter = Math.max(0, Math.min(2, ch));
+  $$('#story-pills .story-pill').forEach(p => p.classList.toggle('active', Number(p.dataset.ch) === currentChapter));
+  $$('.story-chapter').forEach(c => c.classList.toggle('active', Number(c.dataset.ch) === currentChapter));
+  const poseMap = ['story', 'master', 'present'];
+  $$('.artisan-photo-stage img.pose').forEach(im => im.classList.toggle('active', im.dataset.pose === poseMap[currentChapter]));
+  $$('#layer-workshop img.bg').forEach(bg => bg.classList.toggle('active', Number(bg.dataset.sbg) === currentChapter));
+}
+$$('#story-pills .story-pill').forEach(p => p.addEventListener('click', () => {
+  setChapter(Number(p.dataset.ch));
+  const targetMap = [0.34, 0.42, 0.49];
+  scrollToProgress(targetMap[Number(p.dataset.ch)]);
+}));
+$$('[data-next-ch]').forEach(b => b.addEventListener('click', () => {
+  const nxt = Number(b.dataset.nextCh);
+  setChapter(nxt);
+  const targetMap = [0.34, 0.42, 0.49];
+  scrollToProgress(targetMap[nxt]);
+}));
+
+/* ---------- Build ordered exhibits inside 3D corridor ---------- */
+function rebuildExhibits(order){
+  catOrder = [...order];
+  orderedItems = [];
+  catOrder.forEach(c => CATALOG.filter(x => x.cat === c).forEach(x => orderedItems.push(x)));
+  const root = $('#exhibits-root');
+  root.innerHTML = orderedItems.map((item, idx) => `
+    <article class="exhibit" data-id="${item.id}" data-idx="${idx}" tabindex="0" role="button" aria-label="Apri scheda ${item.title}">
+      <div class="ex-img-wrap">
+        <img src="${item.img}" alt="${item.title}" loading="lazy">
+        <span class="ex-video-tag">▶ Jonathan spiega l’opera</span>
+      </div>
+      <div class="ex-meta">
+        <small>${CATEGORIES[item.cat].label} · ${String(idx+1).padStart(2,'0')}/08</small>
+        <h4>${item.title}</h4>
+        <div class="ex-epoch">${item.epoch}</div>
+        <p>${item.short}</p>
+        <div class="ex-foot">
+          <span class="ex-price">${item.price}</span>
+          <span class="ex-btn">Ispeziona</span>
+        </div>
+      </div>
+    </article>
+  `).join('');
+
+  $$('#exhibits-root .exhibit').forEach(el => {
+    el.addEventListener('click', () => openProduct(el.dataset.id));
+    el.addEventListener('keydown', e => {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openProduct(el.dataset.id); }
+    });
+  });
+  updateScroll();
+}
+
+/* ---------- Populate Video Gallery ---------- */
+$('#video-grid').innerHTML = ASSET_URLS.videos.map(v => `
+  <div class="video-card">
+    <div class="v-thumb">
+      <img class="bg" src="${v.thumb}" alt="${v.title}">
+      <img class="jon-overlay" src="${v.jon}" alt="">
+      <div class="v-play" aria-hidden="true">▶</div>
+    </div>
+    <div class="v-body">
+      <small>${v.tag}</small>
+      <h4>${v.title}</h4>
+      <p>${v.desc}</p>
+    </div>
+  </div>
+`).join('');
+
+/* ---------- Scroll helpers ---------- */
+function scrollToProgress(p){
+  const max = $('#scroll-track').offsetHeight - window.innerHeight;
+  window.scrollTo({ top: Math.max(0, Math.min(1, p)) * max, behavior: 'smooth' });
+}
+function itemIndexToProgress(idx){
+  const start = 0.56, end = 0.98;
+  return start + (idx / Math.max(1, orderedItems.length - 1)) * (end - start);
+}
+function catToProgress(cat){
+  const idx = orderedItems.findIndex(x => x.cat === cat);
+  return idx >= 0 ? itemIndexToProgress(idx) : 0.60;
+}
+
+/* ---------- Smooth Lerped Scroll-Driven Engine ---------- */
+let targetP = 0, smoothP = 0;
+function clamp01(v){ return Math.max(0, Math.min(1, v)); }
+function range(p, a, b){ return clamp01((p - a) / (b - a)); }
+function easeInOut(t){ return t < .5 ? 2*t*t : 1 - Math.pow(-2*t+2, 2)/2; }
+
+const layerFrame = $('#layer-frame');
+const doorLeft = $('#door-left');
+const doorRight = $('#door-right');
+const doorLight = $('#door-light');
+const doorUi = $('#door-ui');
+const layerWorkshop = $('#layer-workshop');
+const workshopBg = $('#workshop-bg');
+const welcomeJonathan = $('#welcome-jonathan');
+const workshopCaption = $('#workshop-caption');
+const layerArtisan = $('#layer-artisan');
+const layerGallery = $('#layer-gallery');
+const galleryGuide = $('#gallery-guide');
+const ciceroneBadge = $('#cicerone-badge');
+const ciceroneLine = $('#cicerone-line');
+const badgeAvatarImg = $('#badge-avatar-img');
+const galleryBar = $('#gallery-bar');
+const roomBanner = $('#room-banner');
+const scrollHint = $('#scroll-hint');
+
+let lastCicerone = '', lastAutoCh = -1, lastBadgeSrc = '';
+function setCicerone(msg, avatarSrc){
+  if (msg !== lastCicerone) { lastCicerone = msg; ciceroneLine.textContent = msg; }
+  if (avatarSrc && avatarSrc !== lastBadgeSrc) { lastBadgeSrc = avatarSrc; badgeAvatarImg.src = avatarSrc; }
+}
+function updateScroll(){
+  const max = Math.max(1, $('#scroll-track').offsetHeight - window.innerHeight);
+  targetP = clamp01(window.scrollY / max);
+}
+
+function render(){
+  smoothP += (targetP - smoothP) * 0.11;
+  if (Math.abs(targetP - smoothP) < 0.0002) smoothP = targetP;
+  const p = smoothP;
+
+  /* FASE 1 (0.00 -> 0.19): Grand 3D solid-wood double doors swing open into "Il mio laboratorio" */
+  const dOpen = easeInOut(range(p, 0.01, 0.15));
+  const dFade = 1 - range(p, 0.14, 0.19);
+  const uiFade = 1 - range(p, 0.01, 0.09);
+  doorLeft.style.transform  = `rotateY(${(-dOpen * 102).toFixed(2)}deg)`;
+  doorRight.style.transform = `rotateY(${(dOpen * 102).toFixed(2)}deg)`;
+  doorLight.style.opacity   = (Math.sin(Math.min(1, dOpen) * Math.PI) * 0.95).toFixed(3);
+  doorUi.style.opacity      = uiFade.toFixed(3);
+  doorUi.style.transform    = `scale(${(1 + (1 - uiFade) * 0.12).toFixed(3)})`;
+  layerFrame.style.opacity  = dFade.toFixed(3);
+  layerFrame.style.pointerEvents = dFade > 0.35 ? 'auto' : 'none';
+
+  /* FASE 2 (0.02 -> 0.56): "Il mio laboratorio" stays richly visible behind doors AND ALL 3 storytelling chapters */
+  const wIn = range(p, 0.02, 0.10);
+  const wFadeToGallery = 1 - range(p, 0.50, 0.56);
+  const wScale = 1.12 - easeInOut(range(p, 0.04, 0.30)) * 0.10;
+  layerWorkshop.style.opacity = (wIn * Math.max(0.0, wFadeToGallery)).toFixed(3);
+  workshopBg.style.transform = `scale(${wScale.toFixed(4)})`;
+  const welcOp = range(p, 0.13, 0.19) * (1 - range(p, 0.26, 0.32));
+  welcomeJonathan.style.opacity = welcOp.toFixed(3);
+  welcomeJonathan.style.transform = `translateY(${((1 - welcOp) * 26).toFixed(1)}px) scale(${(0.96 + welcOp * 0.04).toFixed(3)})`;
+  workshopCaption.style.opacity = welcOp.toFixed(3);
+  workshopCaption.style.transform = `translateY(${((1 - welcOp) * 18).toFixed(1)}px)`;
+
+  /* FASE 3 (0.29 -> 0.54): Jonathan's 3-Chapter Story + Gallery Choice */
+  const aIn = easeInOut(range(p, 0.28, 0.33));
+  const aOut = 1 - easeInOut(range(p, 0.51, 0.55));
+  const aOp = Math.min(aIn, aOut);
+  layerArtisan.style.opacity = aOp.toFixed(3);
+  layerArtisan.style.transform = `translateY(${((1 - aIn) * 22 - (1 - aOut) * 18).toFixed(1)}px)`;
+  layerArtisan.classList.toggle('active', aOp > 0.45);
+
+  if (p >= 0.30 && p < 0.53) {
+    const autoCh = p < 0.38 ? 0 : p < 0.45 ? 1 : 2;
+    if (autoCh !== lastAutoCh) { lastAutoCh = autoCh; setChapter(autoCh); }
+  }
+
+  /* FASE 4 (0.52 -> 1.00): 3D Perspective Walkthrough + Guided Cutout */
+  const gOp = easeInOut(range(p, 0.51, 0.57));
+  layerGallery.style.opacity = gOp.toFixed(3);
+  layerGallery.classList.toggle('active', gOp > 0.4);
+
+  const gProgress = range(p, 0.56, 0.98);
+  const activeFloat = gProgress * Math.max(1, orderedItems.length - 1);
+  const spacingZ = 860;
+  const exhibits = $$('#exhibits-root .exhibit');
+  let nearestIdx = 0, minDist = 999;
+
+  exhibits.forEach((el, i) => {
+    const rel = i - activeFloat;
+    const z = -rel * spacingZ;
+    // Keep only the active exhibit razor-sharp and centered; push adjacent exhibits deep & clean with zero text collision
+    const absRel = Math.abs(rel);
+    const vis = absRel < 1.35;
+    let op = 0;
+    if (vis) {
+      op = Math.max(0, 1 - Math.pow(absRel * 1.12, 1.55));
+    }
+    const yDrift = rel * 24;
+    el.style.opacity = (op * gOp).toFixed(3);
+    el.style.pointerEvents = (op > 0.6 && gOp > 0.6) ? 'auto' : 'none';
+    el.style.transform = `translate3d(-50%, calc(-50% + ${yDrift.toFixed(1)}px), ${z.toFixed(1)}px)`;
+    el.style.zIndex = Math.round(1000 - absRel * 100);
+    if (absRel < minDist) { minDist = absRel; nearestIdx = i; }
+  });
+
+  // Subtle first-person walk-in zoom on the active museum room backdrop
+  const activeBg = $('#room-backdrops img.room-bg.active');
+  if (activeBg) {
+    const roomZoom = 1.03 + ((activeFloat % 2) / 2) * 0.08;
+    activeBg.style.transform = `scale(${roomZoom.toFixed(4)})`;
+  }
+
+  const footerEl = $('#site-footer');
+  const overFooter = footerEl && footerEl.getBoundingClientRect().top < window.innerHeight * 0.92;
+  galleryGuide.classList.toggle('show', gOp > 0.55 && !overFooter);
+  scrollHint.style.opacity = p < 0.08 ? '1' : '0';
+  ciceroneBadge.classList.toggle('show', p > 0.16 && !overFooter);
+  galleryBar.classList.toggle('show', gOp > 0.55 && !overFooter);
+  roomBanner.classList.toggle('show', gOp > 0.55 && !overFooter);
+
+  const dots = $$('#phase-rail .p-dot');
+  const phaseIdx = p < 0.17 ? 0 : p < 0.29 ? 1 : p < 0.45 ? 2 : p < 0.53 ? 3 : 4;
+  dots.forEach((d, k) => d.classList.toggle('active', k === phaseIdx));
+
+  const navBtns = $$('#header .nav-links button[data-jump]');
+  navBtns.forEach((b, k) => {
+    const active = (k === 0 && p < 0.29) || (k === 1 && p >= 0.29 && p < 0.45) || (k === 2 && p >= 0.45);
+    b.classList.toggle('active', active);
+  });
+
+  if (p < 0.17) {
+    setCicerone('Benvenuto in Via di Leuca 57. Scorri per varcare la soglia.', ASSET_URLS.jonathan.walk);
+  } else if (p < 0.29) {
+    setCicerone('Entra pure nella nostra bottega di famiglia.', ASSET_URLS.jonathan.welcome);
+  } else if (p < 0.45) {
+    setCicerone('Ho imparato questo mestiere sin da bambino accanto a mio padre.', ASSET_URLS.jonathan.story);
+  } else if (p < 0.53) {
+    setCicerone('Dimmi quale galleria vuoi esplorare per prima: ti guido io.', ASSET_URLS.jonathan.present);
+  } else {
+    const curItem = orderedItems[nearestIdx];
+    if (curItem) {
+      $('#gbar-cur').textContent = String(nearestIdx + 1).padStart(2, '0');
+      $('#room-banner-num').textContent = CATEGORIES[curItem.cat].label;
+      $('#room-banner-title').textContent = CATEGORIES[curItem.cat].title;
+      setCicerone(CATEGORIES[curItem.cat].cicerone, ASSET_URLS.jonathan[curItem.cat]);
+      $$('#gbar-tabs .gbar-tab').forEach(t => t.classList.toggle('active', t.dataset.cat === curItem.cat));
+      $$('#gallery-guide img').forEach(im => im.classList.toggle('active', im.dataset.gpose === curItem.cat));
+      $$('#room-backdrops img.room-bg').forEach(bg => bg.classList.toggle('active', bg.dataset.room === curItem.cat));
+    }
+  }
+  requestAnimationFrame(render);
+}
+
+/* ---------- Golden Dust Motes Canvas ---------- */
+(function initDust(){
+  const canvas = $('#dust'), ctx = canvas.getContext('2d');
+  let W = 0, H = 0, dpr = 1;
+  const motes = [];
+  function resize(){ dpr = Math.min(2, window.devicePixelRatio || 1); W = window.innerWidth; H = window.innerHeight; canvas.width = W*dpr; canvas.height = H*dpr; }
+  resize(); window.addEventListener('resize', resize);
+  for (let i = 0; i < (window.innerWidth < 760 ? 24 : 46); i++) {
+    motes.push({ x: Math.random()*W, y: Math.random()*H, r: .8+Math.random()*2, vx: (Math.random()-.5)*12, vy: -5-Math.random()*12, a: .16+Math.random()*.45, ph: Math.random()*Math.PI*2 });
+  }
+  let last = performance.now();
+  function tick(now){
+    const dt = Math.min(.05, (now - last)/1000); last = now;
+    ctx.setTransform(dpr,0,0,dpr,0,0); ctx.clearRect(0,0,W,H);
+    for (const m of motes) {
+      m.ph += dt*1.1; m.x += (m.vx + Math.sin(m.ph)*6)*dt; m.y += m.vy*dt;
+      if (m.y < -12 || m.x < -12 || m.x > W+12) { m.x = Math.random()*W; m.y = H+10; }
+      ctx.beginPath(); ctx.arc(m.x, m.y, m.r, 0, Math.PI*2);
+      ctx.fillStyle = `rgba(240,207,130,${(m.a*(.65+.35*Math.sin(m.ph))).toFixed(3)})`; ctx.fill();
+    }
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+})();
+
+/* ---------- Modals, Product Inspection & Video ---------- */
+function toast(msg){
+  const t = $('#toast'); t.textContent = msg; t.classList.add('show');
+  clearTimeout(toast._t); toast._t = setTimeout(() => t.classList.remove('show'), 2800);
+}
+function openModal(id){ document.getElementById(id).classList.add('open'); document.body.classList.add('modal-open'); }
+function closeModal(id){
+  document.getElementById(id).classList.remove('open');
+  if (id === 'product-modal') { const v = $('#jv-video-el'); v.pause(); v.style.display = 'none'; $('#jv-script').classList.remove('open'); }
+  if (!$$('.modal.open').length) document.body.classList.remove('modal-open');
+}
+$$('[data-close]').forEach(b => b.addEventListener('click', () => closeModal(b.dataset.close)));
+$$('.modal').forEach(m => m.addEventListener('click', e => { if (e.target === m) closeModal(m.id); }));
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') { $$('.modal.open').forEach(m => closeModal(m.id)); $('#cart-drawer').classList.remove('open'); }
+});
+
+function openProduct(id){
+  const item = CATALOG.find(x => x.id === id);
+  if (!item) return;
+  activeProduct = item;
+  $('#prod-img').src = item.img; $('#prod-img').alt = item.title;
+  $('#prod-cat').textContent = `${CATEGORIES[item.cat].label} · ${item.epoch}`;
+  $('#prod-title').textContent = item.title;
+  $('#prod-price').textContent = item.price;
+  $('#prod-story').textContent = item.story;
+  $('#prod-specs').innerHTML = Object.entries(item.specs).map(([k,v]) => `<div class="spec-item"><small>${k}</small><span>${v}</span></div>`).join('');
+  $('#prod-timeline').innerHTML = item.timeline.map(([t,d]) => `<div class="tl-step"><i></i><div><strong>${t}</strong><span>${d}</span></div></div>`).join('');
+
+  // Wire Jonathan's real pose + video explanation for this piece
+  $('#jv-pose-img').src = ASSET_URLS.jonathan[item.cat] || ASSET_URLS.jonathan.quadri;
+  $('#jv-teaser').textContent = item.videoTeaser;
+  $('#jv-script').innerHTML = item.videoScript;
+  $('#jv-script').classList.remove('open');
+  const vEl = $('#jv-video-el');
+  vEl.pause(); vEl.style.display = 'none';
+  vEl.src = ASSET_URLS.piecesVideo[item.id] || '';
+  $('#jv-toggle-btn').textContent = ASSET_URLS.piecesVideo[item.id] ? '▶ Riproduci il video del maestro' : '▶ Leggi & guarda la spiegazione';
+  openModal('product-modal');
+}
+
+$('#jv-toggle-btn').addEventListener('click', () => {
+  if (!activeProduct) return;
+  const realUrl = ASSET_URLS.piecesVideo[activeProduct.id];
+  if (realUrl) {
+    const vEl = $('#jv-video-el');
+    vEl.style.display = 'block';
+    vEl.play().catch(()=>{});
+  } else {
+    $('#jv-script').classList.toggle('open');
+    toast('Spiegazione di Jonathan aperta (aggiungi l’MP4 in ASSET_URLS.piecesVideo)');
+  }
+});
+
+/* ---------- Cart ---------- */
+function renderCart(){
+  $('#cart-count').textContent = cart.length;
+  const list = $('#cart-items');
+  if (!cart.length) {
+    list.innerHTML = `<p style="color:var(--dim);font-size:13px;padding:24px 0;text-align:center">La tua selezione è vuota.<br>Esplora le sale e aggiungi i pezzi che desideri riservare.</p>`;
+  } else {
+    list.innerHTML = cart.map((item, i) => `
+      <div class="cart-item">
+        <img src="${item.img}" alt="${item.title}">
+        <div><strong>${item.title}</strong><span>${item.price}</span></div>
+        <button type="button" data-rm="${i}" aria-label="Rimuovi" style="color:var(--dim);font-size:18px;padding:4px 8px">×</button>
+      </div>
+    `).join('');
+    $$('#cart-items [data-rm]').forEach(btn => btn.addEventListener('click', () => { cart.splice(Number(btn.dataset.rm), 1); renderCart(); }));
+  }
+  $('#cart-total').textContent = '€ ' + cart.reduce((s, x) => s + x.priceNum, 0).toLocaleString('it-IT');
+}
+$('#prod-add').addEventListener('click', () => {
+  if (!activeProduct) return;
+  if (cart.some(x => x.id === activeProduct.id)) toast('Opera già presente nella Selezione');
+  else { cart.push(activeProduct); renderCart(); toast('Aggiunto alla tua Selezione'); }
+  closeModal('product-modal'); $('#cart-drawer').classList.add('open');
+});
+$('#prod-inquire').addEventListener('click', () => {
+  closeModal('product-modal');
+  if (activeProduct) $('#cf-msg').value = `Desidero informazioni su: ${activeProduct.title} (${activeProduct.price}).`;
+  openModal('contact-modal');
+});
+$('#open-cart').addEventListener('click', () => { renderCart(); $('#cart-drawer').classList.add('open'); });
+$('#close-cart').addEventListener('click', () => $('#cart-drawer').classList.remove('open'));
+$('#cart-checkout').addEventListener('click', () => {
+  if (!cart.length) { toast('Aggiungi prima un pezzo alla Selezione'); return; }
+  const names = cart.map(x => `• ${x.title} (${x.price})`).join('\n');
+  $('#cart-drawer').classList.remove('open');
+  $('#cf-topic').value = 'Informazioni su un pezzo in galleria';
+  $('#cf-msg').value = `Vorrei riservare o ricevere informazioni sulla mia Selezione:\n${names}`;
+  openModal('contact-modal');
+});
+
+/* ---------- Tea-house signature entrance: zoom settle + letter-by-letter blurred wordmark ---------- */
+(function heroWordmarkIn(){
+  const word = $('#hero-word');
+  const tag = $('#hero-tag');
+  if (!word) return;
+  const text = 'D’ERCOLE';
+  word.innerHTML = [...text].map(c => `<span>${c}</span>`).join('');
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce) {
+    [...word.children].forEach(s => s.style.opacity = '1');
+    if (tag) tag.style.opacity = '0.94';
+    return;
+  }
+  $('#layer-frame').animate(
+    [{ transform: 'scale(1.16)' }, { transform: 'scale(1)' }],
+    { duration: 1150, easing: 'cubic-bezier(.22,.8,.3,1)', fill: 'both' }
+  );
+  [...word.children].forEach((s, i) => s.animate(
+    [
+      { opacity: 0, transform: 'translateY(.18em)', filter: 'blur(8px)' },
+      { opacity: 1, transform: 'none', filter: 'blur(0)' }
+    ],
+    { duration: 700, delay: 320 + i * 68, easing: 'cubic-bezier(.2,.7,.2,1)', fill: 'both' }
+  ));
+  if (tag) {
+    tag.animate(
+      [{ opacity: 0, transform: 'translateY(8px)' }, { opacity: 0.94, transform: 'none' }],
+      { duration: 780, delay: 980, easing: 'ease-out', fill: 'both' }
+    );
+  }
+})();
+
+/* ---------- Navigation Triggers ---------- */
+$('#enter-btn').addEventListener('click', () => scrollToProgress(0.22));
+$('#nav-brand').addEventListener('click', e => { e.preventDefault(); scrollToProgress(0); });
+$$('[data-jump]').forEach(el => el.addEventListener('click', () => scrollToProgress(parseFloat(el.dataset.jump))));
+$('#open-video-btn-1').addEventListener('click', () => openModal('video-modal'));
+$('#open-video-nav').addEventListener('click', () => openModal('video-modal'));
+$('#open-contact-btn').addEventListener('click', () => openModal('contact-modal'));
+$('#open-contact-nav').addEventListener('click', () => openModal('contact-modal'));
+
+$$('#gallery-choice-grid .g-choice').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const chosen = btn.dataset.startCat;
+    const base = ['quadri', 'mobili', 'statue', 'oggetti'];
+    rebuildExhibits([chosen, ...base.filter(c => c !== chosen)]);
+    $$('#gallery-choice-grid .g-choice').forEach(b => b.classList.toggle('selected', b === btn));
+    toast(`Jonathan ti accompagna nella sala: ${chosen.toUpperCase()}`);
+    scrollToProgress(0.56);
+  });
+});
+
+$$('#gbar-tabs .gbar-tab').forEach(btn => btn.addEventListener('click', () => scrollToProgress(catToProgress(btn.dataset.cat))));
+function stepExhibit(dir){
+  const cur = Math.round(range(smoothP, 0.56, 0.98) * (orderedItems.length - 1));
+  scrollToProgress(itemIndexToProgress(Math.max(0, Math.min(orderedItems.length - 1, cur + dir))));
+}
+$('#gbar-prev').addEventListener('click', () => stepExhibit(-1));
+$('#gbar-next').addEventListener('click', () => stepExhibit(1));
+
+$('#contact-form').addEventListener('submit', e => {
+  e.preventDefault(); closeModal('contact-modal'); e.target.reset();
+  toast('Richiesta inviata! Jonathan ti risponderà in giornata.');
+});
+
+/* ---------- 40-LANGUAGE I18N ENGINE + RTL + LIVE DOM TRANSLATION ---------- */
+const LANGS_40 = [
+  ['it','Italiano','ltr',1,'EUR'],['en','English','ltr',1,'EUR'],['fr','Français','ltr',1,'EUR'],
+  ['de','Deutsch','ltr',1,'EUR'],['es','Español','ltr',1,'EUR'],['pt','Português','ltr',1,'EUR'],
+  ['nl','Nederlands','ltr',1,'EUR'],['pl','Polski','ltr',1,'EUR'],['ro','Română','ltr',1,'EUR'],
+  ['el','Ελληνικά','ltr',1,'EUR'],['sv','Svenska','ltr',1,'EUR'],['da','Dansk','ltr',1,'EUR'],
+  ['fi','Suomi','ltr',1,'EUR'],['no','Norsk','ltr',1,'EUR'],['cs','Čeština','ltr',1,'EUR'],
+  ['sk','Slovenčina','ltr',1,'EUR'],['hu','Magyar','ltr',1,'EUR'],['bg','Български','ltr',1,'EUR'],
+  ['hr','Hrvatski','ltr',1,'EUR'],['sl','Slovenščina','ltr',1,'EUR'],['et','Eesti','ltr',1,'EUR'],
+  ['lv','Latviešu','ltr',1,'EUR'],['lt','Lietuvių','ltr',1,'EUR'],['mt','Malti','ltr',1,'EUR'],
+  ['ga','Gaeilge','ltr',1,'EUR'],['tr','Türkçe','ltr',1,'EUR'],['ru','Русский','ltr',1,'EUR'],
+  ['uk','Українська','ltr',1,'EUR'],['zh','中文','ltr',1.09,'USD'],['ja','日本語','ltr',162,'JPY'],
+  ['ko','한국어','ltr',1.09,'USD'],['ar','العربية','rtl',1.09,'USD'],['he','עברית','rtl',1.09,'USD'],
+  ['fa','فارسی','rtl',1.09,'USD'],['ur','اردو','rtl',1.09,'USD'],['hi','हिन्दी','ltr',1.09,'USD'],
+  ['bn','বাংলা','ltr',1.09,'USD'],['th','ไทย','ltr',1.09,'USD'],['vi','Tiếng Việt','ltr',1.09,'USD'],
+  ['id','Bahasa','ltr',1.09,'USD']
+];
+const I18N_MAP = {
+  it: { account:'Account', cart:'Selezione', enter:'Apri la porta ed entra', tag:'Antichità & Vintage • Tre Generazioni nel Salento', lab:'Il mio laboratorio', scroll:'Scorri per entrare', nav0:'La Soglia', nav1:'La Storia', nav2:'Le Gallerie', nav3:'Laboratorio', nav4:'Valutazioni' },
+  en: { account:'Account', cart:'Selection', enter:'Open the door & enter', tag:'Antiques & Vintage • Three Generations in Salento', lab:'My Workshop', scroll:'Scroll to enter', nav0:'Threshold', nav1:'Story', nav2:'Galleries', nav3:'Workshop', nav4:'Appraisals' },
+  fr: { account:'Compte', cart:'Sélection', enter:'Ouvrir la porte et entrer', tag:'Antiquités & Vintage • Trois Générations dans le Salento', lab:'Mon Atelier', scroll:'Défiler pour entrer', nav0:'Le Seuil', nav1:'Histoire', nav2:'Galeries', nav3:'Atelier', nav4:'Estimations' },
+  de: { account:'Konto', cart:'Auswahl', enter:'Tür öffnen & eintreten', tag:'Antiquitäten & Vintage • Drei Generationen im Salento', lab:'Meine Werkstatt', scroll:'Scrollen zum Eintreten', nav0:'Schwelle', nav1:'Geschichte', nav2:'Säle', nav3:'Werkstatt', nav4:'Bewertungen' },
+  es: { account:'Cuenta', cart:'Selección', enter:'Abrir la puerta y entrar', tag:'Antigüedades & Vintage • Tres Generaciones en Salento', lab:'Mi Taller', scroll:'Desplaza para entrar', nav0:'Umbral', nav1:'Historia', nav2:'Galerías', nav3:'Taller', nav4:'Tasaciones' },
+  ar: { account:'الحساب', cart:'المختارات', enter:'افتح الباب وادخل', tag:'تحف وأنتيكات • ثلاثة أجيال في سالينتو', lab:'ورشتي', scroll:'مرر للدخول', nav0:'المدخل', nav1:'القصة', nav2:'المعارض', nav3:'الورشة', nav4:'التقييم' },
+  he: { account:'חשבון', cart:'בחירה', enter:'פתח את הדלת והיכנס', tag:'עתיקות ווינטג׳ • שלושה דורות בסלנטו', lab:'הסדנה שלי', scroll:'גלול לכניסה', nav0:'כניסה', nav1:'סיפור', nav2:'גלריות', nav3:'סדנה', nav4:'הערכות' }
+};
+const langSel = $('#lang-select');
+if (langSel) {
+  langSel.innerHTML = LANGS_40.map(([c,n]) => `<option value="${c}">${n} (${c.toUpperCase()})</option>`).join('');
+  function applyLang(code){
+    const meta = LANGS_40.find(x => x[0] === code) || LANGS_40[0];
+    document.documentElement.lang = meta[0];
+    document.documentElement.dir = meta[2];
+    const t = I18N_MAP[code] || I18N_MAP.en;
+    const setText = (sel, txt) => { const el = $(sel); if (el) el.textContent = txt; };
+    setText('[data-i18n="account"]', currentUser ? currentUser.name : t.account);
+    setText('[data-i18n="cart"]', t.cart);
+    setText('#enter-btn', t.enter);
+    setText('#hero-tag', t.tag);
+    setText('#scroll-hint span', t.scroll);
+    const navs = $$('#header .nav-links button');
+    [t.nav0, t.nav1, t.nav2, t.nav3, t.nav4].forEach((lbl, i) => { if (navs[i]) navs[i].textContent = lbl; });
+    try { localStorage.setItem('dercole_lang', code); } catch {}
+  }
+  const savedLang = (() => { try { return localStorage.getItem('dercole_lang'); } catch { return null; } })() || 'it';
+  langSel.value = savedLang;
+  langSel.addEventListener('change', e => { applyLang(e.target.value); toast(`Lingua: ${e.target.value.toUpperCase()}`); });
+}
+
+/* ---------- AUTH (Registrazione, Login & Accedi con Shop) ---------- */
+let currentUser = (() => { try { return JSON.parse(localStorage.getItem('dercole_user') || 'null'); } catch { return null; } })();
+function syncAuthUI(){
+  const logged = !!currentUser;
+  const li = $('#auth-logged-in'), fm = $('#auth-forms'), btn = $('#open-auth-btn');
+  if (li) li.style.display = logged ? 'block' : 'none';
+  if (fm) fm.style.display = logged ? 'none' : 'block';
+  if (logged && $('#auth-welcome')) $('#auth-welcome').textContent = `Benvenuto, ${currentUser.name} (${currentUser.email})`;
+  if (btn) btn.textContent = logged ? currentUser.name : 'Account';
+}
+$('#open-auth-btn')?.addEventListener('click', () => { syncAuthUI(); openModal('auth-modal'); });
+$$('[data-auth-tab]').forEach(tab => tab.addEventListener('click', () => {
+  const isLogin = tab.dataset.authTab === 'login';
+  $$('[data-auth-tab]').forEach(t => t.classList.toggle('active', t === tab));
+  $('#login-form').style.display = isLogin ? 'block' : 'none';
+  $('#register-form').style.display = isLogin ? 'none' : 'block';
+}));
+$('#login-form')?.addEventListener('submit', e => {
+  e.preventDefault();
+  const email = $('#lg-email').value;
+  currentUser = { name: email.split('@')[0], email };
+  try { localStorage.setItem('dercole_user', JSON.stringify(currentUser)); } catch {}
+  syncAuthUI(); closeModal('auth-modal'); toast('Accesso effettuato!');
+});
+$('#register-form')?.addEventListener('submit', e => {
+  e.preventDefault();
+  currentUser = { name: $('#rg-name').value, email: $('#rg-email').value };
+  try { localStorage.setItem('dercole_user', JSON.stringify(currentUser)); } catch {}
+  syncAuthUI(); closeModal('auth-modal'); toast('Registrazione completata!');
+});
+$('#shop-pay-login')?.addEventListener('click', () => {
+  currentUser = { name: 'Shop User', email: 'shop@dercoleantichita.it' };
+  try { localStorage.setItem('dercole_user', JSON.stringify(currentUser)); } catch {}
+  syncAuthUI(); closeModal('auth-modal'); toast('Accesso con Shop completato!');
+});
+$('#auth-logout')?.addEventListener('click', () => {
+  currentUser = null;
+  try { localStorage.removeItem('dercole_user'); } catch {}
+  syncAuthUI(); toast('Disconnesso');
+});
+syncAuthUI();
+
+/* ---------- SKU PRODUCT MANAGER & SHOPIFY STOREFRONT EXPORT ---------- */
+const CUSTOM_KEY = 'dercole_custom_skus';
+function loadCustomSkus(){
+  try { return JSON.parse(localStorage.getItem(CUSTOM_KEY) || '[]'); } catch { return []; }
+}
+function saveCustomSkus(list){
+  try { localStorage.setItem(CUSTOM_KEY, JSON.stringify(list)); } catch {}
+}
+function renderSkuTable(){
+  const tbody = $('#sku-table tbody');
+  if (!tbody) return;
+  tbody.innerHTML = CATALOG.map(item => `
+    <tr>
+      <td style="color:var(--gold)">${item.sku || item.id.toUpperCase()}</td>
+      <td>${item.title}</td>
+      <td style="text-transform:capitalize">${item.cat}</td>
+      <td>${item.price}</td>
+      <td>${item._custom ? `<button type="button" data-del-sku="${item.id}" style="color:#f0a0a0;text-decoration:underline">Elimina</button>` : '<span style="color:var(--dim)">Base</span>'}</td>
+    </tr>
+  `).join('');
+  $$('[data-del-sku]').forEach(b => b.addEventListener('click', () => {
+    const id = b.dataset.delSku;
+    const idx = CATALOG.findIndex(x => x.id === id);
+    if (idx >= 0) CATALOG.splice(idx, 1);
+    saveCustomSkus(loadCustomSkus().filter(x => x.id !== id));
+    rebuildExhibits(catOrder);
+    renderSkuTable();
+    toast('SKU rimosso');
+  }));
+}
+// Hydrate saved SKUs on load
+loadCustomSkus().forEach(c => { if (!CATALOG.some(x => x.id === c.id)) CATALOG.push(c); });
+
+$('#open-admin-btn')?.addEventListener('click', () => { renderSkuTable(); openModal('admin-modal'); });
+$('#sku-form')?.addEventListener('submit', e => {
+  e.preventDefault();
+  const sku = $('#sk-code').value.trim();
+  const priceNum = Number($('#sk-price').value);
+  const newItem = {
+    id: 'sku-' + Date.now(), sku, _custom: true,
+    cat: $('#sk-cat').value,
+    title: $('#sk-title').value.trim(),
+    epoch: $('#sk-epoch').value.trim(),
+    priceNum, price: '€ ' + priceNum.toLocaleString('it-IT'),
+    img: $('#sk-img').value.trim() || 'assets/mobili-1.jpg',
+    short: `Pezzo inserito da catalogo (SKU ${sku}).`,
+    story: `Opera caricata tramite pannello di gestione SKU con codice ${sku}.`,
+    videoTeaser: '«Scheda pronto-Shopify: aggiungi video spiegazione in ASSET_URLS.piecesVideo.»',
+    videoScript: '<strong>Nota video:</strong> «Collega qui il video MP4 dedicato per questo codice SKU.»',
+    specs: { SKU: sku, Epoca: $('#sk-epoch').value.trim(), Stato: 'In catalogo' },
+    timeline: [['Inserimento SKU', 'Caricato dal pannello di gestione bottega.']]
+  };
+  CATALOG.push(newItem);
+  saveCustomSkus([...loadCustomSkus(), newItem]);
+  rebuildExhibits(catOrder);
+  renderSkuTable();
+  e.target.reset();
+  $('#sk-img').value = 'assets/mobili-1.jpg';
+  toast(`Prodotto SKU ${sku} aggiunto!`);
+});
+$('#export-shopify-btn')?.addEventListener('click', () => {
+  const payload = CATALOG.map(p => ({
+    title: p.title, vendor: "D'Ercole Antichità & Vintage", product_type: p.cat,
+    variants: [{ sku: p.sku || p.id.toUpperCase(), price: String(p.priceNum), inventory_quantity: 1 }],
+    body_html: `<p>${p.story}</p>`, images: [{ src: p.img }]
+  }));
+  const blob = new Blob([JSON.stringify({ products: payload }, null, 2)], { type: 'application/json' });
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'dercole-shopify-products.json'; a.click();
+  toast('JSON Shopify esportato!');
+});
+$('#shopify-cfg-btn')?.addEventListener('click', () => {
+  const domain = prompt('Inserisci dominio Shopify (es. dercole.myshopify.com):', localStorage.getItem('dercole_shopify_domain') || '');
+  if (domain !== null) {
+    try { localStorage.setItem('dercole_shopify_domain', domain.trim()); } catch {}
+    toast('Dominio Shopify salvato!');
+  }
+});
+
+/* ---------- LEGAL MODALS (Termini, Privacy, Cookie) ---------- */
+const LEGAL_DOCS = {
+  terms: {
+    title: 'Termini e Condizioni di Vendita',
+    html: '<h4>1. Oggetto</h4><p>I presenti termini regolano l’acquisto online e su prenotazione di opere d’arte, mobili antichi, sculture e oggetti vintage offerti da D’Ercole Antichità & Vintage (Via di Leuca, 57 — 73100 Lecce, P.IVA IT 00000000000).</p><h4>2. Autenticità e Garanzia</h4><p>Ogni opera è accompagnata da certificato di autenticità e scheda tecnica di restauro conservativo. I restauri eseguiti in bottega godono di garanzia di 24 mesi.</p><h4>3. Spedizioni e Diritto di Recesso</h4><p>Le spedizioni avvengono con casse museali assicurate. Per acquisti a distanza dei consumatori UE si applica il diritto di recesso entro 14 giorni dalla consegna.</p>'
+  },
+  privacy: {
+    title: 'Privacy Policy (GDPR)',
+    html: '<h4>Titolare del Trattamento</h4><p>D’Ercole Antichità & Vintage di Jonathan D’Ercole — Via di Leuca, 57, Lecce. Email: info@dercoleantichita.it.</p><h4>Finalità</h4><p>I dati raccolti tramite moduli di contatto, valutazioni gratuite, registrazione account o carrello sono trattati esclusivamente per evadere le richieste del cliente e gli obblighi fiscali.</p><h4>Diritti dell’Interessato</h4><p>In ogni momento è possibile richiedere accesso, rettifica o cancellazione dei dati ai sensi del Regolamento UE 2016/679 (GDPR).</p>'
+  },
+  cookies: {
+    title: 'Cookie Policy',
+    html: '<h4>Cookie Tecnici</h4><p>Questo sito utilizza esclusivamente archiviazione locale tecnica (localStorage) per ricordare la lingua selezionata (40 lingue), il carrello, lo stato di login demo e gli SKU personalizzati.</p><h4>Cookie di Terze Parti</h4><p>Nessun cookie pubblicitario invasivo è attivato senza consenso esplicito dell’utente.</p>'
+  }
+};
+window.openLegal = function(kind){
+  const doc = LEGAL_DOCS[kind] || LEGAL_DOCS.terms;
+  $('#legal-title').textContent = doc.title;
+  $('#legal-body').innerHTML = doc.html;
+  openModal('legal-modal');
+};
+
+/* Init */
+rebuildExhibits(['quadri', 'mobili', 'statue', 'oggetti']);
+renderCart();
+window.addEventListener('scroll', updateScroll, { passive: true });
+window.addEventListener('resize', updateScroll);
+updateScroll();
+requestAnimationFrame(render);
+</script>
+</body>
+</html>
