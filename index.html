@@ -460,7 +460,7 @@ a{color:inherit;text-decoration:none}
   filter:blur(24px);pointer-events:none;
 }
 .artisan-photo-stage img.pose{
-  position:absolute;bottom:0;left:50%;transform:translateX(-50%) scale(.98);
+  position:absolute;bottom:0;left:58%;transform:translateX(-50%) scale(.98);z-index:3;
   height:100%;width:auto;max-width:none;object-fit:contain;
   filter:drop-shadow(0 28px 54px rgba(0,0,0,.85));
   opacity:0;transition:opacity .55s ease,transform .55s ease;
@@ -879,64 +879,42 @@ a{color:inherit;text-decoration:none}
 }
 
 
-/* Falling antique noble wood planks descending gently between Jonathan's hands (Chapter I) */
+/* Real photorealistic HORIZONTAL raw hand-hewn timber beams dropping one-by-one into Jonathan's hands */
 .wood-planks{
-  position:absolute;left:50%;top:22%;width:210px;height:210px;
-  transform:translateX(-50%);pointer-events:none;z-index:4;
-  display:flex;align-items:flex-end;justify-content:center;gap:10px;
-  opacity:0;transition:opacity .5s ease;
+  position:absolute;left:58%;top:37%;width:210px;height:130px;
+  transform:translateX(-50%);pointer-events:none;z-index:5;
+  opacity:0;transition:opacity .45s ease;
 }
 .wood-planks.show{opacity:1}
-.plank{
-  border-radius:3px;position:relative;
-  box-shadow:0 16px 28px rgba(0,0,0,.72), inset 1px 0 0 rgba(255,225,170,.24);
-  transform-origin:center bottom;
+.timber-beam{
+  position:absolute;left:50%;width:185px;height:auto;
+  transform-origin:center center;
   opacity:0;
+  filter:drop-shadow(0 12px 18px rgba(0,0,0,.82));
 }
-.wood-planks.show .plank{
-  animation:plankDrop 1.35s cubic-bezier(.22,.82,.28,1) forwards;
-}
-.plank.p1{
-  width:28px;height:132px;animation-delay:.08s;
-  background:repeating-linear-gradient(90deg,rgba(20,10,4,.22) 0 2px,transparent 2px 6px),linear-gradient(180deg,#5b361b,#361c0c 60%,#251206);
-  --rot:-16deg;
-}
-.plank.p2{
-  width:32px;height:148px;animation-delay:.22s;
-  background:repeating-linear-gradient(90deg,rgba(45,25,10,.18) 0 2px,transparent 2px 7px),linear-gradient(180deg,#9c7344,#6f4c24 58%,#4a3114);
-  --rot:-5deg;
-}
-.plank.p3{
-  width:30px;height:140px;animation-delay:.36s;
-  background:repeating-linear-gradient(90deg,rgba(30,12,6,.2) 0 2px,transparent 2px 6px),linear-gradient(180deg,#6e301d,#461b0e 60%,#2d1007);
-  --rot:7deg;
-}
-.plank.p4{
-  width:26px;height:124px;animation-delay:.5s;
-  background:repeating-linear-gradient(90deg,rgba(35,20,10,.18) 0 2px,transparent 2px 5px),linear-gradient(180deg,#7c6042,#533c26 60%,#362516);
-  --rot:17deg;
-}
-.plank::after{
-  content:attr(data-wood);position:absolute;bottom:8px;left:50%;
-  transform:translateX(-50%) rotate(-90deg);transform-origin:center;
-  font-size:8px;letter-spacing:.16em;text-transform:uppercase;
-  color:rgba(255,235,200,.72);white-space:nowrap;
-}
-@keyframes plankDrop{
-  0%{opacity:0;transform:translateY(-190px) rotate(calc(var(--rot) * 1.4))}
-  68%{opacity:1;transform:translateY(8px) rotate(var(--rot))}
-  100%{opacity:.96;transform:translateY(0) rotate(var(--rot))}
+.timber-beam.b1{bottom:2px;  --ry:-24deg; filter:drop-shadow(0 12px 18px rgba(0,0,0,.85)) brightness(.92)}
+.timber-beam.b2{bottom:26px; --ry:-21deg; filter:drop-shadow(0 10px 16px rgba(0,0,0,.78)) sepia(.32) brightness(1.18) saturate(.95)}
+.timber-beam.b3{bottom:50px; --ry:-26deg; filter:drop-shadow(0 10px 16px rgba(0,0,0,.76)) sepia(.45) hue-rotate(-18deg) saturate(1.25) brightness(1.02)}
+.wood-planks.show .timber-beam.b1{animation:beamDrop 0.9s cubic-bezier(.22,.82,.26,1) 0.12s forwards}
+.wood-planks.show .timber-beam.b2{animation:beamDrop 0.9s cubic-bezier(.22,.82,.26,1) 0.62s forwards}
+.wood-planks.show .timber-beam.b3{animation:beamDrop 0.9s cubic-bezier(.22,.82,.26,1) 1.12s forwards}
+@keyframes beamDrop{
+  0%  {opacity:0; transform:translate(-50%, -180px) rotate(calc(var(--ry) - 6deg)) scale(.96)}
+  72% {opacity:1; transform:translate(-50%, 5px)    rotate(var(--ry)) scale(1)}
+  100%{opacity:1; transform:translate(-50%, 0)      rotate(var(--ry)) scale(1)}
 }
 
-/* Elderly artisan father standing warmly beside Jonathan (Chapter I) */
+/* Elderly artisan father standing cleanly BESIDE and slightly behind Jonathan (zero overlap on neck/shirt) */
 .father-figure{
-  position:absolute;bottom:0;left:18%;height:96%;width:auto;max-width:none;
+  position:absolute;bottom:0;left:6%;height:88%;width:auto;max-width:none;
   z-index:1;opacity:0;pointer-events:none;
-  transform:translateX(-46%) scale(.98);
-  filter:drop-shadow(0 24px 44px rgba(0,0,0,.85)) sepia(.12);
+  transform:translateX(-34%) scale(.96);
+  filter:drop-shadow(0 20px 38px rgba(0,0,0,.82)) sepia(.08);
   transition:opacity .7s ease,transform .7s ease;
+  -webkit-mask-image:linear-gradient(90deg, #000 0%, #000 68%, transparent 94%);
+  mask-image:linear-gradient(90deg, #000 0%, #000 68%, transparent 94%);
 }
-.father-figure.show{opacity:.95;transform:translateX(-46%) scale(1)}
+.father-figure.show{opacity:.94;transform:translateX(-34%) scale(1)}
 
 </style>
 </head>
@@ -1084,12 +1062,11 @@ a{color:inherit;text-decoration:none}
       <!-- Real Cutout Jonathan Pose Stage (smoothly cross-fades by chapter) -->
       <div class="artisan-photo-stage">
         <div class="wood-planks show" id="wood-planks" aria-hidden="true">
-          <div class="plank p1" data-wood="Noce"></div>
-          <div class="plank p2" data-wood="Ulivo"></div>
-          <div class="plank p3" data-wood="Mogano"></div>
-          <div class="plank p4" data-wood="Castagno"></div>
+          <img class="timber-beam b1" src="assets/trave-legno-grezzo.png" alt="">
+          <img class="timber-beam b2" src="assets/trave-legno-grezzo.png" alt="">
+          <img class="timber-beam b3" src="assets/trave-legno-grezzo.png" alt="">
         </div>
-        <img class="father-figure" id="father-figure" src="assets/jonathan-web/padre-artigiano.png" alt="Il padre di Jonathan, vecchio maestro restauratore, con la mano sulla spalla" onerror="this.style.display='none'">
+        <img class="father-figure"  id="father-figure" src="assets/jonathan-web/padre-artigiano.png" alt="Il padre di Jonathan, vecchio maestro restauratore, con la mano sulla spalla" onerror="this.style.display='none'">
         <img class="pose active" data-pose="story" src="assets/jonathan-web/story-hands.png" alt="Jonathan D’Ercole racconta la storia di famiglia">
         <img class="pose" data-pose="master" src="assets/jonathan-web/master-crossed.png" alt="Jonathan D’Ercole, maestro restauratore di III generazione">
         <img class="pose" data-pose="present" src="assets/jonathan-web/present-right.png" alt="Jonathan D’Ercole invita a scegliere la galleria da esplorare per prima">
