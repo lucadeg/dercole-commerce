@@ -358,7 +358,7 @@ a{color:inherit;text-decoration:none}
 /* Cross-fading distinct storytelling backgrounds (Fase 2 & Fase 3) */
 #layer-workshop img.bg{
   position:absolute;inset:-4%;width:108%;height:108%;object-fit:cover;
-  filter:brightness(.52) saturate(.95) sepia(.08);
+  filter:brightness(.74) saturate(1.06) contrast(1.04);
   transform-origin:50% 52%;will-change:transform,opacity;
   opacity:0;transition:opacity .8s ease;
 }
@@ -410,9 +410,9 @@ a{color:inherit;text-decoration:none}
   padding:78px clamp(20px,4.5vw,64px) 62px;
   /* Translucent chiaroscuro veil so the real workshop stays richly visible in ALL 3 storytelling chapters */
   background:
-    radial-gradient(ellipse 46% 68% at 24% 58%, rgba(216,179,102,.16), transparent 72%),
-    linear-gradient(180deg, rgba(16,12,10,.46) 0%, rgba(14,11,9,.64) 100%);
-  backdrop-filter:blur(4px);
+    radial-gradient(ellipse 42% 66% at 24% 56%, rgba(216,179,102,.14), transparent 70%),
+    linear-gradient(90deg, rgba(16,12,10,.14) 0%, rgba(16,12,10,.56) 46%, rgba(12,9,7,.78) 100%);
+  backdrop-filter:none;
   will-change:opacity,transform;
 }
 #layer-artisan.active{pointer-events:auto}
@@ -848,6 +848,66 @@ a{color:inherit;text-decoration:none}
   .ec-trust,.ec-blog-grid{grid-template-columns:1fr}
 }
 
+
+/* Falling antique noble wood planks descending gently between Jonathan's hands (Chapter I) */
+.wood-planks{
+  position:absolute;left:50%;top:22%;width:210px;height:210px;
+  transform:translateX(-50%);pointer-events:none;z-index:4;
+  display:flex;align-items:flex-end;justify-content:center;gap:10px;
+  opacity:0;transition:opacity .5s ease;
+}
+.wood-planks.show{opacity:1}
+.plank{
+  border-radius:3px;position:relative;
+  box-shadow:0 16px 28px rgba(0,0,0,.72), inset 1px 0 0 rgba(255,225,170,.24);
+  transform-origin:center bottom;
+  opacity:0;
+}
+.wood-planks.show .plank{
+  animation:plankDrop 1.35s cubic-bezier(.22,.82,.28,1) forwards;
+}
+.plank.p1{
+  width:28px;height:132px;animation-delay:.08s;
+  background:repeating-linear-gradient(90deg,rgba(20,10,4,.22) 0 2px,transparent 2px 6px),linear-gradient(180deg,#5b361b,#361c0c 60%,#251206);
+  --rot:-16deg;
+}
+.plank.p2{
+  width:32px;height:148px;animation-delay:.22s;
+  background:repeating-linear-gradient(90deg,rgba(45,25,10,.18) 0 2px,transparent 2px 7px),linear-gradient(180deg,#9c7344,#6f4c24 58%,#4a3114);
+  --rot:-5deg;
+}
+.plank.p3{
+  width:30px;height:140px;animation-delay:.36s;
+  background:repeating-linear-gradient(90deg,rgba(30,12,6,.2) 0 2px,transparent 2px 6px),linear-gradient(180deg,#6e301d,#461b0e 60%,#2d1007);
+  --rot:7deg;
+}
+.plank.p4{
+  width:26px;height:124px;animation-delay:.5s;
+  background:repeating-linear-gradient(90deg,rgba(35,20,10,.18) 0 2px,transparent 2px 5px),linear-gradient(180deg,#7c6042,#533c26 60%,#362516);
+  --rot:17deg;
+}
+.plank::after{
+  content:attr(data-wood);position:absolute;bottom:8px;left:50%;
+  transform:translateX(-50%) rotate(-90deg);transform-origin:center;
+  font-size:8px;letter-spacing:.16em;text-transform:uppercase;
+  color:rgba(255,235,200,.72);white-space:nowrap;
+}
+@keyframes plankDrop{
+  0%{opacity:0;transform:translateY(-190px) rotate(calc(var(--rot) * 1.4))}
+  68%{opacity:1;transform:translateY(8px) rotate(var(--rot))}
+  100%{opacity:.96;transform:translateY(0) rotate(var(--rot))}
+}
+
+/* Elderly artisan father standing warmly beside Jonathan (Chapter I) */
+.father-figure{
+  position:absolute;bottom:0;left:18%;height:96%;width:auto;max-width:none;
+  z-index:1;opacity:0;pointer-events:none;
+  transform:translateX(-46%) scale(.98);
+  filter:drop-shadow(0 24px 44px rgba(0,0,0,.85)) sepia(.12);
+  transition:opacity .7s ease,transform .7s ease;
+}
+.father-figure.show{opacity:.95;transform:translateX(-46%) scale(1)}
+
 </style>
 </head>
 <body>
@@ -993,6 +1053,13 @@ a{color:inherit;text-decoration:none}
     <div class="artisan-grid">
       <!-- Real Cutout Jonathan Pose Stage (smoothly cross-fades by chapter) -->
       <div class="artisan-photo-stage">
+        <div class="wood-planks show" id="wood-planks" aria-hidden="true">
+          <div class="plank p1" data-wood="Noce"></div>
+          <div class="plank p2" data-wood="Ulivo"></div>
+          <div class="plank p3" data-wood="Mogano"></div>
+          <div class="plank p4" data-wood="Castagno"></div>
+        </div>
+        <img class="father-figure" id="father-figure" src="assets/jonathan-web/padre-artigiano.png" alt="Il padre di Jonathan, vecchio maestro restauratore, con la mano sulla spalla" onerror="this.style.display='none'">
         <img class="pose active" data-pose="story" src="assets/jonathan-web/story-hands.png" alt="Jonathan D’Ercole racconta la storia di famiglia">
         <img class="pose" data-pose="master" src="assets/jonathan-web/master-crossed.png" alt="Jonathan D’Ercole, maestro restauratore di III generazione">
         <img class="pose" data-pose="present" src="assets/jonathan-web/present-right.png" alt="Jonathan D’Ercole invita a scegliere la galleria da esplorare per prima">
@@ -1637,6 +1704,8 @@ function setChapter(ch){
   const poseMap = ['story', 'master', 'present'];
   $$('.artisan-photo-stage img.pose').forEach(im => im.classList.toggle('active', im.dataset.pose === poseMap[currentChapter]));
   $$('#layer-workshop img.bg').forEach(bg => bg.classList.toggle('active', Number(bg.dataset.sbg) === currentChapter));
+  const wp = $('#wood-planks'); if (wp) wp.classList.toggle('show', currentChapter === 0);
+  const ff = $('#father-figure'); if (ff) ff.classList.toggle('show', currentChapter === 0);
 }
 $$('#story-pills .story-pill').forEach(p => p.addEventListener('click', () => {
   setChapter(Number(p.dataset.ch));
