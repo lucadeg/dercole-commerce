@@ -757,9 +757,105 @@ a{color:inherit;text-decoration:none}
   #gallery-bar .gbar-tabs{display:none}
   #cicerone-badge{max-width:250px}
 }
+
+/* ---------- LIVE ENTERPRISE E-COMMERCE SECTIONS ---------- */
+.promo-ribbon{
+  position:fixed;top:0;left:0;right:0;z-index:52;height:28px;
+  background:linear-gradient(90deg,#3b0d14,#611622,#3b0d14);
+  border-bottom:1px solid rgba(216,179,102,.35);
+  display:flex;align-items:center;justify-content:center;gap:14px;
+  font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--cream);
+  padding:0 12px;white-space:nowrap;overflow:hidden;
+}
+.promo-ribbon strong{color:var(--gold-bright)}
+#header{top:28px}
+#room-banner{top:102px}
+#commerce-sections{
+  position:relative;z-index:24;background:linear-gradient(180deg,#120d0a 0%,#16100c 100%);
+  border-top:1px solid rgba(216,179,102,.28);
+}
+.ec-trust{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:14px;
+  padding:22px clamp(18px,5vw,76px);border-bottom:1px solid rgba(216,179,102,.18);background:#17110d;
+}
+.ec-trust div strong{display:block;font-size:12.5px;color:var(--gold-bright);letter-spacing:.08em}
+.ec-trust div span{font-size:12px;color:var(--muted)}
+.ec-press{
+  display:flex;flex-wrap:wrap;justify-content:space-around;gap:18px;
+  padding:18px clamp(18px,5vw,76px);border-bottom:1px solid rgba(216,179,102,.12);
+  font-family:var(--serif);letter-spacing:.26em;font-size:15px;color:rgba(240,207,130,.68);
+}
+.ec-sec{max-width:1280px;margin:0 auto;padding:clamp(42px,6vh,72px) clamp(18px,4vw,56px)}
+.ec-head small{font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
+.ec-head h2{font-family:var(--serif);font-size:clamp(28px,3.4vw,44px);font-weight:400;margin-top:4px}
+.ec-controls{
+  display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:20px 0 22px;
+  padding:14px;border:1px solid rgba(216,179,102,.22);background:#18120d;
+}
+.ec-search{
+  flex:1;min-width:210px;padding:9px 12px;background:#100b08;
+  border:1px solid rgba(216,179,102,.32);color:var(--cream);font-size:13px;
+}
+.ec-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(268px,1fr));gap:20px}
+.ec-card{
+  border:1px solid rgba(216,179,102,.24);background:#18120d;display:flex;flex-direction:column;
+  overflow:hidden;transition:border-color .25s,transform .25s;
+}
+.ec-card:hover{border-color:var(--gold-bright);transform:translateY(-3px)}
+.ec-card img{width:100%;aspect-ratio:4/3;object-fit:cover;cursor:pointer}
+.ec-card-body{padding:14px;display:flex;flex-direction:column;gap:7px;flex:1}
+.ec-card-body small{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.ec-card-body h3{font-family:var(--serif);font-size:20px;font-weight:400;line-height:1.15}
+.ec-card-foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:8px;padding-top:8px}
+.ec-price{font-family:var(--serif);font-size:20px;color:var(--gold-bright)}
+.ec-ba{
+  position:relative;max-width:920px;aspect-ratio:16/9;margin:22px auto 0;overflow:hidden;
+  border:1px solid rgba(216,179,102,.38);user-select:none;touch-action:none;
+}
+.ec-ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.ec-ba img.raw{filter:sepia(.58) contrast(.78) brightness(.72) saturate(.5)}
+.ec-ba-clip{position:absolute;inset:0;overflow:hidden}
+.ec-ba-handle{position:absolute;top:0;bottom:0;width:3px;background:var(--gold-bright);cursor:ew-resize;z-index:5}
+.ec-ba-knob{
+  position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+  width:38px;height:38px;border-radius:50%;background:var(--gold);color:#140e0a;
+  display:flex;align-items:center;justify-content:center;font-weight:700;
+}
+.ec-ba-lbl{
+  position:absolute;top:12px;padding:4px 10px;background:rgba(14,10,8,.82);
+  border:1px solid rgba(216,179,102,.35);font-size:9.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-bright);z-index:4;
+}
+.ec-ba-lbl.l{inset-inline-start:12px}.ec-ba-lbl.r{inset-inline-end:12px}
+.ec-blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
+.ec-blog-card{border:1px solid rgba(216,179,102,.22);background:#18120d;overflow:hidden}
+.ec-blog-card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.ec-blog-card div{padding:14px}
+.ec-faq{display:flex;flex-direction:column;gap:9px;margin-top:18px;max-width:900px}
+.ec-faq details{border:1px solid rgba(216,179,102,.22);background:#18120d}
+.ec-faq summary{padding:12px 16px;cursor:pointer;font-family:var(--serif);font-size:19px;color:var(--cream)}
+.ec-faq p{padding:0 16px 14px;font-size:13px;line-height:1.65;color:var(--muted)}
+#btt-btn{
+  position:fixed;bottom:22px;inset-inline-end:22px;z-index:46;
+  width:40px;height:40px;border-radius:50%;border:1px solid var(--gold-soft);
+  background:rgba(20,14,10,.86);color:var(--gold-bright);display:none;
+  align-items:center;justify-content:center;font-size:16px;backdrop-filter:blur(8px);
+}
+#btt-btn.show{display:flex}
+@media (max-width:860px){
+  .ec-trust,.ec-blog-grid{grid-template-columns:1fr 1fr}
+  .promo-ribbon{font-size:8.5px}
+}
+@media (max-width:560px){
+  .ec-trust,.ec-blog-grid{grid-template-columns:1fr}
+}
+
 </style>
 </head>
 <body>
+<div class="promo-ribbon" role="region" aria-label="Promozione">
+  <span id="promo-text">Spedizione assicurata in tutta Europa · Consulenza privata con Jonathan D’Ercole</span>
+  <span><strong id="promo-timer">48:19:42</strong></span>
+</div>
 
 <div class="edge-stripes l" aria-hidden="true"></div>
 <div class="edge-stripes r" aria-hidden="true"></div>
@@ -1170,6 +1266,77 @@ a{color:inherit;text-decoration:none}
 </aside>
 
 <div id="toast" role="status" aria-live="polite"></div>
+
+
+<div id="commerce-sections">
+  <section class="ec-trust" aria-label="Garanzie">
+    <div><strong id="tr1t">Autenticità Certificata</strong><span id="tr1d">Perizia e provenienza firmata</span></div>
+    <div><strong id="tr2t">Spedizioni Assicurate UE</strong><span id="tr2d">Casse museali su misura</span></div>
+    <div><strong id="tr3t">Garanzia Restauro 24 Mesi</strong><span id="tr3d">Gommalacca &amp; orologeria</span></div>
+    <div><strong id="tr4t">III Generazione · Lecce</strong><span id="tr4d">Via di Leuca, 57</span></div>
+  </section>
+  <div class="ec-press"><span>AD ITALIA</span><span>ELLE DECOR</span><span>ART &amp; ANTIQUES</span><span>SALENTO STORICO</span><span>CASA VOGUE</span></div>
+
+  <section class="ec-sec" id="ec-catalogo">
+    <div class="ec-head">
+      <small id="ec-cat-eye">Catalogo Interattivo · Scoperta del Prodotto</small>
+      <h2 id="ec-cat-title">Esplora la Collezione Completa</h2>
+    </div>
+    <div class="ec-controls">
+      <input id="ec-search" class="ec-search" type="search" placeholder="Cerca opera, epoca, materiale..." aria-label="Cerca nel catalogo">
+      <select id="ec-cat-filter" class="hdr-lang" aria-label="Filtra per sala">
+        <option value="all">Tutte le Sale</option>
+        <option value="quadri">Quadri</option>
+        <option value="mobili">Mobili</option>
+        <option value="statue">Statue</option>
+        <option value="oggetti">Oggetti</option>
+      </select>
+      <select id="ec-sort" class="hdr-lang" aria-label="Ordina prodotti">
+        <option value="featured">In evidenza</option>
+        <option value="asc">Prezzo crescente</option>
+        <option value="desc">Prezzo decrescente</option>
+      </select>
+    </div>
+    <div class="ec-grid" id="ec-grid"></div>
+  </section>
+
+  <section class="ec-sec" id="ec-restauro" style="padding-top:0">
+    <div class="ec-head">
+      <small id="ec-ba-eye">Immagini a scorrimento Prima e Dopo</small>
+      <h2 id="ec-ba-title">La Magia della Gommalacca a Tampone</h2>
+    </div>
+    <div class="ec-ba" id="ec-ba" role="slider" aria-label="Prima e dopo il restauro" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0">
+      <img class="raw" src="assets/mobili-1.jpg" alt="Prima del restauro">
+      <div class="ec-ba-clip" id="ec-ba-clip" style="clip-path:inset(0 50% 0 0)">
+        <img src="assets/mobili-1.jpg" alt="Dopo il restauro a gommalacca">
+      </div>
+      <span class="ec-ba-lbl l" id="ba-lbl-after">Dopo Gommalacca</span>
+      <span class="ec-ba-lbl r" id="ba-lbl-before">Prima del Restauro</span>
+      <div class="ec-ba-handle" id="ec-ba-handle" style="left:50%"><div class="ec-ba-knob">↔</div></div>
+    </div>
+  </section>
+
+  <section class="ec-sec" id="ec-storie" style="padding-top:0">
+    <div class="ec-head">
+      <small id="ec-blog-eye">Journal &amp; Tradizione</small>
+      <h2 id="ec-blog-title">Dal Diario di Bottega</h2>
+    </div>
+    <div class="ec-blog-grid">
+      <article class="ec-blog-card"><img src="assets/mobili-1.jpg" alt="Gommalacca a tampone"><div><small style="color:var(--gold);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase">Restauro</small><h3 style="font-family:var(--serif);font-size:20px;font-weight:400;margin:6px 0">Diciotto mani di gommalacca</h3><p style="font-size:12.5px;color:var(--muted)">Perché nessun lucidante sintetico può eguagliare la profondità del tampone manuale.</p></div></article>
+      <article class="ec-blog-card"><img src="assets/statue-1.jpg" alt="Pietra leccese"><div><small style="color:var(--gold);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase">Salento</small><h3 style="font-family:var(--serif);font-size:20px;font-weight:400;margin:6px 0">La luce della pietra leccese</h3><p style="font-size:12.5px;color:var(--muted)">Come proteggere e conservare la porosità naturale dei manufatti seicenteschi.</p></div></article>
+      <article class="ec-blog-card"><img src="assets/oggetti-1.jpg" alt="Murano vintage"><div><small style="color:var(--gold);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase">Design</small><h3 style="font-family:var(--serif);font-size:20px;font-weight:400;margin:6px 0">Murano anni ’60 &amp; Settecento</h3><p style="font-size:12.5px;color:var(--muted)">Abbinare lampade in vetro ambrato e noce antico senza effetto museo.</p></div></article>
+    </div>
+
+    <h3 id="ec-faq-title" style="font-family:var(--serif);font-size:30px;font-weight:400;margin:40px 0 8px">Domande Frequenti (FAQ)</h3>
+    <div class="ec-faq">
+      <details><summary>Come funzionano le spedizioni assicurate internazionali?</summary><p>Costruiamo casse lignee su misura con assicurazione all-risk in tutta Europa e nel mondo.</p></details>
+      <details><summary>Ogni opera include il certificato di autenticità?</summary><p>Sì: ogni pezzo è accompagnato da scheda tecnica, provenienza e timeline del restauro eseguito a Lecce.</p></details>
+      <details><summary>Posso ritirare in negozio a Via di Leuca, 57?</summary><p>Certamente: concorderemo un incontro privato in bottega con Jonathan D’Ercole.</p></details>
+      <details><summary>Offrite valutazioni gratuite?</summary><p>Sì, invia fotografie tramite il modulo Valutazione Gratuita: rispondiamo in giornata.</p></details>
+    </div>
+  </section>
+</div>
+<button type="button" id="btt-btn" aria-label="Torna all'inizio" title="Torna all'inizio">↑</button>
 
 <!-- Complete Editorial Footer (revealed at bottom of the scroll journey) -->
 <footer id="site-footer" aria-label="Informazioni di contatto e dati societari">
@@ -1661,7 +1828,7 @@ function render(){
     activeBg.style.transform = `scale(${roomZoom.toFixed(4)})`;
   }
 
-  const footerEl = $('#site-footer');
+  const footerEl = $('#commerce-sections') || $('#site-footer');
   const overFooter = footerEl && footerEl.getBoundingClientRect().top < window.innerHeight * 0.92;
   galleryGuide.classList.toggle('show', gOp > 0.55 && !overFooter);
   scrollHint.style.opacity = p < 0.08 ? '1' : '0';
@@ -2044,6 +2211,98 @@ const I18N_MAP = {
     cartTitle:'Tu Selección', cartBtn:'Solicitar Reserva / Info', cartValue:'Valor indicativo',
     exTag:'▶ Jonathan explica la obra'
   },
+  pt: {
+    account:'Conta', cart:'Seleção', enter:'Abrir a porta e entrar',
+    tag:'Antiguidades & Vintage • Três Gerações no Salento', scroll:'Role para entrar',
+    nav0:'Limiar', nav1:'História', nav2:'Galerias', nav3:'Ateliê', nav4:'Avaliações',
+    labTitle:'Meu <em>ateliê</em>', labDesc:'Abóbadas de pedra de Lecce, goma-laca e três gerações de restauro.',
+    pills:['I · O legado do meu pai','II · Uma arte rara','III · Escolha a sala'],
+    ch0Eye:'Criado na oficina desde criança', ch0Title:'Aprendi a ouvir a <em>madeira</em> com meu pai',
+    ch0Quote:'«Meus primeiros brinquedos foram aparas de nogueira e goma-laca.»',
+    ch0Bio:'Desde pequeno aprendi em Lecce a paciência e o respeito pela pátina original.',
+    ch1Eye:'Tradição familiar', ch1Title:'Preservar uma arte cada vez mais <em>rara</em>',
+    ch1Quote:'«A restauração artesanal é resistência cultural.»',
+    ch1Bio:'Hoje levo esse legado a casas históricas e colecionadores no mundo todo.',
+    ch2Eye:'Seu guia privado', ch2Title:'Qual galeria quer <em>explorar</em> primeiro?',
+    ch2Bio:'Escolha seu ponto de partida para ver os detalhes de cada obra.',
+    choiceHead:'Selecione a primeira sala', btnNext1:'Continuar →', btnNext2:'Escolher galeria →',
+    btnVideo:'▶ Vídeos do Ateliê', btnEval:'Avaliação Gratuita',
+    cats:{ quadri:'Quadros', mobili:'Móveis', statue:'Estátuas', oggetti:'Objetos' },
+    roomTitles:{ quadri:'Pinturas & Molduras', mobili:'Madeira & Marchetaria', statue:'Pedra de Lecce & Mármore', oggetti:'Luz, Bronze & Vintage' },
+    inspect:'Ver peça', addCart:'Adicionar à Seleção', askInfo:'Info & Envio',
+    pShop:'Ateliê & Horários', pRooms:'Galerias', pContacts:'Contatos', pLegal:'Dados & Legal',
+    cartTitle:'Sua Seleção', cartBtn:'Solicitar Reserva', cartValue:'Valor estimado',
+    exTag:'▶ Jonathan explica a obra'
+  },
+  zh: {
+    account:'账户', cart:'已选作品', enter:'推门而入',
+    tag:'古董与复古 • 萨伦托三代传承', scroll:'向下滚动进入',
+    nav0:'门廊', nav1:'故事', nav2:'展厅', nav3:'工坊', nav4:'估价',
+    labTitle:'我的<em>修复工坊</em>', labDesc:'莱切石灰岩拱顶、虫胶漆香气与三代修复匠心。',
+    pills:['I · 父亲的传承','II · 稀世工艺','III · 选择展厅'],
+    ch0Eye:'自幼在工坊长大', ch0Title:'我在父亲身旁学会聆听<em>木头</em>',
+    ch0Quote:'“我童年的玩具是胡桃木刨花与父亲手中的虫胶棉垫。”',
+    ch0Bio:'自小我在莱切学会耐心与对古老包浆的敬畏。',
+    ch1Eye:'家族传承与国际收藏', ch1Title:'守护日益<em>稀缺</em>的手工艺术',
+    ch1Quote:'“传统虫胶与金箔修复是对文化的守护。”',
+    ch1Bio:'如今我为世界各地的历史宅邸与藏家精选并修复珍品。',
+    ch2Eye:'您的私人导览', ch2Title:'您想先<em>探索</em>哪个展厅？',
+    ch2Bio:'选择起点，我将为您讲解每件作品的细节与修复故事。',
+    choiceHead:'选择第一个展厅', btnNext1:'继续故事 →', btnNext2:'选择展厅 →',
+    btnVideo:'▶ 工坊视频', btnEval:'免费估价',
+    cats:{ quadri:'画作', mobili:'家具', statue:'雕塑', oggetti:'器物' },
+    roomTitles:{ quadri:'古典油画与画框', mobili:'古典木作与镶嵌', statue:'莱切石与大理石', oggetti:'灯具、青铜与复古' },
+    inspect:'鉴赏', addCart:'加入已选', askInfo:'咨询与运输',
+    pShop:'工坊与时间', pRooms:'浏览展厅', pContacts:'联系我们', pLegal:'公司与条款',
+    cartTitle:'已选作品', cartBtn:'预约 / 咨询', cartValue:'参考总价',
+    exTag:'▶ 乔纳森讲解作品'
+  },
+  ja: {
+    account:'アカウント', cart:'セレクション', enter:'扉を開けて入る',
+    tag:'アンティーク＆ヴィンテージ • サレント三代継承', scroll:'スクロールして入場',
+    nav0:'入口', nav1:'物語', nav2:'ギャラリー', nav3:'工房', nav4:'査定',
+    labTitle:'私の<em>工房</em>', labDesc:'レッチェ石灰岩のアーチ、セラックの香り、三代にわたる修復技術。',
+    pills:['I · 父の継承','II · 希少な伝統技術','III · 展室を選ぶ'],
+    ch0Eye:'幼少期から工房で育つ', ch0Title:'父のそばで<em>木</em>の声を聴く',
+    ch0Quote:'「最初のおもちゃは胡桃の木屑とセラックのタンポンでした。」',
+    ch0Bio:'レッチェで忍耐と本来のパティーナへの敬意を学びました。',
+    ch1Eye:'家族の伝統と世界的なコレクション', ch1Title:'失われゆく<em>希少</em>な技を守る',
+    ch1Quote:'「伝統のセラックと金箔修復は文化を守ることです。」',
+    ch1Bio:'世界中の歴史的邸宅やコレクターへ作品をお届けしています。',
+    ch2Eye:'プライベートガイド', ch2Title:'最初にどのギャラリーを<em>見学</em>しますか？',
+    ch2Bio:'出発点を選べば、各作品の細部と修復工程をご案内します。',
+    choiceHead:'最初のギャラリーを選択', btnNext1:'物語を続ける →', btnNext2:'ギャラリーを選ぶ →',
+    btnVideo:'▶ 工房ビデオ', btnEval:'無料査定',
+    cats:{ quadri:'絵画', mobili:'家具', statue:'彫刻', oggetti:'工芸・照明' },
+    roomTitles:{ quadri:'古典絵画と額縁', mobili:'木工・象嵌家具', statue:'レッチェ石と大理石', oggetti:'照明・ブロンズ・ヴィンテージ' },
+    inspect:'詳細を見る', addCart:'セレクションに追加', askInfo:'お問合せ・配送',
+    pShop:'工房・営業時間', pRooms:'ギャラリー', pContacts:'連絡先', pLegal:'規約・情報',
+    cartTitle:'セレクション', cartBtn:'予約・お問合せ', cartValue:'概算金額',
+    exTag:'▶ ジョナサンによる解説'
+  },
+  ru: {
+    account:'Аккаунт', cart:'Подборка', enter:'Открыть дверь и войти',
+    tag:'Антиквариат и Винтаж • Три поколения в Саленто', scroll:'Листайте, чтобы войти',
+    nav0:'Вход', nav1:'История', nav2:'Залы', nav3:'Мастерская', nav4:'Оценка',
+    labTitle:'Моя <em>мастерская</em>', labDesc:'Своды из камня Лечче, аромат шеллака и три поколения мастерства.',
+    pills:['I · Наследие отца','II · Редкое искусство','III · Выбор зала'],
+    ch0Eye:'С детства в мастерской', ch0Title:'Я научился слушать <em>дерево</em> рядом с отцом',
+    ch0Quote:'«Моими первыми игрушками были стружка ореха и тампон с шеллаком.»',
+    ch0Bio:'В Лечче я научился терпению и уважению к подлинной патине.',
+    ch1Eye:'Семейная традиция и коллекционеры', ch1Title:'Сохраняя <em>редкое</em> искусство',
+    ch1Quote:'«Подлинная реставрация шеллаком и сусальным золотом — это сохранение культуры.»',
+    ch1Bio:'Сегодня я продолжаю это наследие для исторических домов и коллекционеров мира.',
+    ch2Eye:'Ваш личный гид', ch2Title:'Какой зал вы хотите <em>посетить</em> первым?',
+    ch2Bio:'Выберите отправную точку, и я расскажу о каждой работе.',
+    choiceHead:'Выберите первый зал', btnNext1:'Продолжить историю →', btnNext2:'Выбрать зал →',
+    btnVideo:'▶ Видео мастерской', btnEval:'Бесплатная оценка',
+    cats:{ quadri:'Картины', mobili:'Мебель', statue:'Скульптура', oggetti:'Предметы' },
+    roomTitles:{ quadri:'Старинные картины и рамы', mobili:'Дерево и маркетри', statue:'Камень Лечче и мрамор', oggetti:'Свет, бронза и винтаж' },
+    inspect:'Смотреть', addCart:'В подборку', askInfo:'Запрос и доставка',
+    pShop:'Мастерская и часы', pRooms:'Залы', pContacts:'Контакты', pLegal:'Информация',
+    cartTitle:'Ваша подборка', cartBtn:'Запросить бронь', cartValue:'Ориентир. сумма',
+    exTag:'▶ Джонатан рассказывает'
+  },
   ar: {
     account:'الحساب', cart:'المختارات', enter:'افتح الباب وادخل',
     tag:'تحف وأنتيكات • ثلاثة أجيال في سالينتو', scroll:'مرر للدخول',
@@ -2237,6 +2496,81 @@ window.addEventListener('scroll', updateScroll, { passive: true });
 window.addEventListener('resize', updateScroll);
 updateScroll();
 requestAnimationFrame(render);
+
+/* ---------- LIVE COUNTDOWN, CATALOG DISCOVERY, BEFORE/AFTER & BACK TO TOP ---------- */
+(function initEnterpriseExtras(){
+  // Countdown timer
+  let secs = 48*3600 + 19*60 + 42;
+  const tEl = $('#promo-timer');
+  if (tEl) setInterval(() => {
+    secs = secs > 0 ? secs - 1 : 48*3600;
+    const h = String(Math.floor(secs/3600)).padStart(2,'0');
+    const m = String(Math.floor((secs%3600)/60)).padStart(2,'0');
+    const s = String(secs%60).padStart(2,'0');
+    tEl.textContent = `${h}:${m}:${s}`;
+  }, 1000);
+
+  // Interactive Catalog Grid with Search, Category Filter & Price Sort
+  function renderEcGrid(){
+    const grid = $('#ec-grid'); if (!grid) return;
+    const q = ($('#ec-search')?.value || '').trim().toLowerCase();
+    const cf = $('#ec-cat-filter')?.value || 'all';
+    const so = $('#ec-sort')?.value || 'featured';
+    let list = CATALOG.filter(item => {
+      if (cf !== 'all' && item.cat !== cf) return false;
+      if (q && !(`${item.title} ${item.epoch} ${item.short} ${item.cat}`).toLowerCase().includes(q)) return false;
+      return true;
+    });
+    if (so === 'asc') list = [...list].sort((a,b) => a.priceNum - b.priceNum);
+    if (so === 'desc') list = [...list].sort((a,b) => b.priceNum - a.priceNum);
+    grid.innerHTML = list.map(item => `
+      <article class="ec-card">
+        <img src="${item.img}" alt="${item.title}" loading="lazy" data-open-ec="${item.id}">
+        <div class="ec-card-body">
+          <small>${item.cat} · ${item.epoch}</small>
+          <h3>${item.title}</h3>
+          <p style="font-size:12px;color:var(--muted);line-height:1.5">${item.short}</p>
+          <div class="ec-card-foot">
+            <span class="ec-price">${item.price}</span>
+            <button type="button" class="pill-btn" data-open-ec="${item.id}" style="padding:6px 10px">Dettagli</button>
+          </div>
+        </div>
+      </article>
+    `).join('');
+    $$('[data-open-ec]').forEach(el => el.addEventListener('click', () => openProduct(el.dataset.openEc)));
+  }
+  $('#ec-search')?.addEventListener('input', renderEcGrid);
+  $('#ec-cat-filter')?.addEventListener('change', renderEcGrid);
+  $('#ec-sort')?.addEventListener('change', renderEcGrid);
+  renderEcGrid();
+
+  // Interactive Before / After Slider
+  const ba = $('#ec-ba'), clip = $('#ec-ba-clip'), handle = $('#ec-ba-handle');
+  if (ba && clip && handle) {
+    const setBa = pct => {
+      pct = Math.max(4, Math.min(96, pct));
+      clip.style.clipPath = `inset(0 ${100 - pct}% 0 0)`;
+      handle.style.left = `${pct}%`;
+      ba.setAttribute('aria-valuenow', String(Math.round(pct)));
+    };
+    const fromEvt = e => { const r = ba.getBoundingClientRect(); setBa(((e.clientX - r.left) / r.width) * 100); };
+    ba.addEventListener('pointerdown', fromEvt);
+    ba.addEventListener('pointermove', e => { if (e.buttons === 1) fromEvt(e); });
+    ba.addEventListener('keydown', e => {
+      const cur = Number(ba.getAttribute('aria-valuenow') || 50);
+      if (e.key === 'ArrowLeft') setBa(cur - 5);
+      if (e.key === 'ArrowRight') setBa(cur + 5);
+    });
+  }
+
+  // Back to Top
+  const btt = $('#btt-btn');
+  if (btt) {
+    btt.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+    window.addEventListener('scroll', () => btt.classList.toggle('show', window.scrollY > window.innerHeight * 1.4), { passive: true });
+  }
+})();
+
 </script>
 </body>
 </html>
