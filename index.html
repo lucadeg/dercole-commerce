@@ -237,18 +237,18 @@ a{color:inherit;text-decoration:none}
 .muro-wing.left{right:calc(100% - 2px);object-position:right center}
 .muro-wing.right{left:calc(100% - 2px);object-position:left center}
 
-/* Aspect-locked 3:4 carved Pietra Leccese portal container */
+/* Aspect-locked 3:4 carved Pietra Leccese portal container (flat stacking context for rock-solid PNG compositing) */
 #door-arch{
   position:relative;z-index:2;
   height:96vh;max-height:980px;aspect-ratio:864 / 1152;
   max-width:96vw;
-  transform-style:preserve-3d;
+  isolation:isolate;
 }
 /* Carved Pietra Leccese stone surround with transparent central doorway cutout */
 #door-stone-frame{
   position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
-  z-index:4;pointer-events:none;
-  filter:brightness(.90) contrast(1.04);
+  z-index:4;pointer-events:none;transform:translateZ(0);
+  filter:brightness(.92) contrast(1.04);
 }
 /* Exact doorway cavity matching the sliced pixel bounds (x:21.875%..78.125%, y:19.097%..91.58%) */
 #door-cavity{
@@ -1904,13 +1904,192 @@ const LANGS_40 = [
   ['id','Bahasa','ltr',1.09,'USD']
 ];
 const I18N_MAP = {
-  it: { account:'Account', cart:'Selezione', enter:'Apri la porta ed entra', tag:'Antichità & Vintage • Tre Generazioni nel Salento', lab:'Il mio laboratorio', scroll:'Scorri per entrare', nav0:'La Soglia', nav1:'La Storia', nav2:'Le Gallerie', nav3:'Laboratorio', nav4:'Valutazioni' },
-  en: { account:'Account', cart:'Selection', enter:'Open the door & enter', tag:'Antiques & Vintage • Three Generations in Salento', lab:'My Workshop', scroll:'Scroll to enter', nav0:'Threshold', nav1:'Story', nav2:'Galleries', nav3:'Workshop', nav4:'Appraisals' },
-  fr: { account:'Compte', cart:'Sélection', enter:'Ouvrir la porte et entrer', tag:'Antiquités & Vintage • Trois Générations dans le Salento', lab:'Mon Atelier', scroll:'Défiler pour entrer', nav0:'Le Seuil', nav1:'Histoire', nav2:'Galeries', nav3:'Atelier', nav4:'Estimations' },
-  de: { account:'Konto', cart:'Auswahl', enter:'Tür öffnen & eintreten', tag:'Antiquitäten & Vintage • Drei Generationen im Salento', lab:'Meine Werkstatt', scroll:'Scrollen zum Eintreten', nav0:'Schwelle', nav1:'Geschichte', nav2:'Säle', nav3:'Werkstatt', nav4:'Bewertungen' },
-  es: { account:'Cuenta', cart:'Selección', enter:'Abrir la puerta y entrar', tag:'Antigüedades & Vintage • Tres Generaciones en Salento', lab:'Mi Taller', scroll:'Desplaza para entrar', nav0:'Umbral', nav1:'Historia', nav2:'Galerías', nav3:'Taller', nav4:'Tasaciones' },
-  ar: { account:'الحساب', cart:'المختارات', enter:'افتح الباب وادخل', tag:'تحف وأنتيكات • ثلاثة أجيال في سالينتو', lab:'ورشتي', scroll:'مرر للدخول', nav0:'المدخل', nav1:'القصة', nav2:'المعارض', nav3:'الورشة', nav4:'التقييم' },
-  he: { account:'חשבון', cart:'בחירה', enter:'פתח את הדלת והיכנס', tag:'עתיקות ווינטג׳ • שלושה דורות בסלנטו', lab:'הסדנה שלי', scroll:'גלול לכניסה', nav0:'כניסה', nav1:'סיפור', nav2:'גלריות', nav3:'סדנה', nav4:'הערכות' }
+  it: {
+    account:'Account', cart:'Selezione', enter:'Apri la porta ed entra',
+    tag:'Antichità & Vintage • Tre Generazioni nel Salento', scroll:'Scorri per entrare',
+    nav0:'La Soglia', nav1:'La Storia', nav2:'Le Gallerie', nav3:'Laboratorio', nav4:'Valutazioni',
+    labTitle:'Il mio <em>laboratorio</em>',
+    labDesc:'Volte in pietra leccese, profumo di gommalacca e tre generazioni di passione: questo è il luogo dove ogni opera torna alla luce prima di entrare nelle sale.',
+    pills:['I · L’eredità di mio padre','II · Un’arte rara nel mondo','III · Scegli la prima sala'],
+    ch0Eye:'Cresciuto in bottega sin da bambino',
+    ch0Title:'Ho imparato ad ascoltare il <em>legno</em> accanto a mio padre',
+    ch0Quote:'«I miei primi giocattoli non erano di plastica: erano i trucioli di noce, il profumo dell’ambra e il tampone di gommalacca tra le mani di mio padre.»',
+    ch0Bio:'Sin da piccolo trascorrevo i pomeriggi al banco di restauro della nostra famiglia a Lecce. Osservando mio padre, ho imparato la pazienza del gesto lento e il rispetto per la patina originale.',
+    ch1Eye:'Tradizione familiare & collezionismo internazionale',
+    ch1Title:'Preservare un’arte sempre più <em>rara</em> e ricercata',
+    ch1Quote:'«Nel mondo della produzione veloce, il restauro autentico a gommalacca e foglia d’oro è una forma di resistenza culturale.»',
+    ch1Bio:'Oggi porto avanti questa eredità selezionando opere e arredi d’epoca per dimore storiche, architetti e collezionisti in Italia e all’estero.',
+    ch2Eye:'La tua guida privata nelle sale',
+    ch2Title:'Quale galleria vuoi <em>esplorare</em> per prima?',
+    ch2Bio:'Scegli il tuo punto di partenza: ti accompagnerò lungo il percorso nelle sale spiegandoti ogni dettaglio e restauro.',
+    choiceHead:'Seleziona la prima sala della visita',
+    btnNext1:'Continua la storia →', btnNext2:'Scegli la galleria →',
+    btnVideo:'▶ Video del Laboratorio', btnEval:'Valutazione Gratuita',
+    cats:{ quadri:'Quadri', mobili:'Mobili', statue:'Statue', oggetti:'Oggetti' },
+    roomTitles:{ quadri:'Dipinti & Cornici Antiche', mobili:'Legno, Ebanisteria & Intarsio', statue:'Pietra Leccese & Marmo', oggetti:'Luce, Bronzi & Design Vintage' },
+    inspect:'Ispeziona', addCart:'Aggiungi alla Selezione', askInfo:'Richiedi Info & Spedizione',
+    pShop:'Bottega & Orari', pRooms:'Esplora le Sale', pContacts:'Contatti Diretti', pLegal:'Dati & Info',
+    cartTitle:'La tua Selezione', cartBtn:'Richiedi Prenotazione / Info', cartValue:'Valore indicativo',
+    exTag:'▶ Jonathan spiega l’opera'
+  },
+  en: {
+    account:'Account', cart:'Selection', enter:'Open the door & enter',
+    tag:'Antiques & Vintage • Three Generations in Salento', scroll:'Scroll to enter',
+    nav0:'Threshold', nav1:'Story', nav2:'Galleries', nav3:'Workshop', nav4:'Appraisals',
+    labTitle:'My <em>workshop</em>',
+    labDesc:'Lecce limestone vaults, the scent of shellac and three generations of craft: this is where every antique returns to light.',
+    pills:['I · My father’s legacy','II · A rare art worldwide','III · Choose the first gallery'],
+    ch0Eye:'Raised in the workshop since childhood',
+    ch0Title:'I learned to listen to <em>wood</em> beside my father',
+    ch0Quote:'“My first toys were walnut shavings, amber resin and the shellac pad in my father’s hands.”',
+    ch0Bio:'Since childhood I spent my afternoons at our family restoration bench in Lecce, learning patience and respect for authentic patina.',
+    ch1Eye:'Family heritage & international collecting',
+    ch1Title:'Preserving an increasingly <em>rare</em> and sought-after art',
+    ch1Quote:'“Authentic shellac and gold-leaf restoration is a quiet act of cultural preservation.”',
+    ch1Bio:'Today I carry this legacy forward for historic homes, architects and collectors across Italy and worldwide.',
+    ch2Eye:'Your private guide through the halls',
+    ch2Title:'Which gallery would you like to <em>explore</em> first?',
+    ch2Bio:'Choose your starting point: I will guide you through each gallery explaining hidden details and restoration notes.',
+    choiceHead:'Select your first gallery',
+    btnNext1:'Continue the story →', btnNext2:'Choose a gallery →',
+    btnVideo:'▶ Workshop Videos', btnEval:'Free Appraisal',
+    cats:{ quadri:'Paintings', mobili:'Furniture', statue:'Statues', oggetti:'Objects' },
+    roomTitles:{ quadri:'Antique Paintings & Frames', mobili:'Wood, Cabinetmaking & Inlay', statue:'Lecce Stone & Marble', oggetti:'Lighting, Bronze & Vintage Design' },
+    inspect:'Inspect', addCart:'Add to Selection', askInfo:'Request Info & Shipping',
+    pShop:'Shop & Hours', pRooms:'Explore Galleries', pContacts:'Direct Contacts', pLegal:'Company & Legal',
+    cartTitle:'Your Selection', cartBtn:'Request Reservation / Info', cartValue:'Estimated value',
+    exTag:'▶ Jonathan explains this piece'
+  },
+  fr: {
+    account:'Compte', cart:'Sélection', enter:'Ouvrir la porte et entrer',
+    tag:'Antiquités & Vintage • Trois Générations dans le Salento', scroll:'Défiler pour entrer',
+    nav0:'Le Seuil', nav1:'Histoire', nav2:'Galeries', nav3:'Atelier', nav4:'Estimations',
+    labTitle:'Mon <em>atelier</em>',
+    labDesc:'Voûtes en pierre de Lecce, parfum de gomme-laque et trois générations de savoir-faire.',
+    pills:['I · L’héritage de mon père','II · Un art rare dans le monde','III · Choisir la salle'],
+    ch0Eye:'Élevé dans l’atelier depuis l’enfance',
+    ch0Title:'J’ai appris à écouter le <em>bois</em> auprès de mon père',
+    ch0Quote:'« Mes premiers jouets étaient les copeaux de noyer et le tampon de gomme-laque dans les mains de mon père. »',
+    ch0Bio:'Dès l’enfance j’ai appris la patience du geste lent et le respect absolu de la patine d’origine à Lecce.',
+    ch1Eye:'Tradition familiale & collectionneurs internationaux',
+    ch1Title:'Préserver un art toujours plus <em>rare</em> et recherché',
+    ch1Quote:'« La restauration authentique à la gomme-laque et à la feuille d’or est un acte culturel. »',
+    ch1Bio:'Je poursuis aujourd’hui cet héritage pour des demeures historiques, architectes et collectionneurs.',
+    ch2Eye:'Votre guide privé dans les salles',
+    ch2Title:'Quelle galerie souhaitez-vous <em>explorer</em> en premier ?',
+    ch2Bio:'Choisissez votre point de départ : je vous accompagne dans chaque salle.',
+    choiceHead:'Sélectionnez la première salle',
+    btnNext1:'Continuer l’histoire →', btnNext2:'Choisir la galerie →',
+    btnVideo:'▶ Vidéos de l’Atelier', btnEval:'Estimation Gratuite',
+    cats:{ quadri:'Tableaux', mobili:'Meubles', statue:'Statues', oggetti:'Objets' },
+    roomTitles:{ quadri:'Tableaux & Cadres Anciens', mobili:'Bois, Ébénisterie & Marqueterie', statue:'Pierre de Lecce & Marbre', oggetti:'Lumière, Bronzes & Vintage' },
+    inspect:'Inspecter', addCart:'Ajouter à la Sélection', askInfo:'Infos & Livraison',
+    pShop:'Atelier & Horaires', pRooms:'Explorer les Salles', pContacts:'Contacts Directs', pLegal:'Infos & Mentions',
+    cartTitle:'Votre Sélection', cartBtn:'Demander Réservation / Infos', cartValue:'Valeur indicative',
+    exTag:'▶ Jonathan explique l’œuvre'
+  },
+  de: {
+    account:'Konto', cart:'Auswahl', enter:'Tür öffnen & eintreten',
+    tag:'Antiquitäten & Vintage • Drei Generationen im Salento', scroll:'Scrollen zum Eintreten',
+    nav0:'Schwelle', nav1:'Geschichte', nav2:'Säle', nav3:'Werkstatt', nav4:'Bewertungen',
+    labTitle:'Meine <em>Werkstatt</em>',
+    labDesc:'Gewölbe aus Lecce-Kalkstein, Schellackduft und drei Generationen Handwerkskunst.',
+    pills:['I · Das Erbe meines Vaters','II · Eine seltene Kunst','III · Ersten Saal wählen'],
+    ch0Eye:'Seit der Kindheit in der Werkstatt',
+    ch0Title:'Ich lernte dem <em>Holz</em> zuzuhören',
+    ch0Quote:'„Mein erstes Spielzeug waren Nussholzspäne und der Schellackballen meines Vaters.“',
+    ch0Bio:'Schon als Kind lernte ich in Lecce Geduld und den Respekt vor echter Patina.',
+    ch1Eye:'Familientradition & internationale Sammler',
+    ch1Title:'Eine immer <em>seltenere</em> Kunst bewahren',
+    ch1Quote:'„Authentische Schellack- und Blattgoldrestaurierung ist gelebter Kulturerhalt.“',
+    ch1Bio:'Heute führe ich dieses Erbe für historische Anwesen, Architekten und Sammler weltweit fort.',
+    ch2Eye:'Ihr privater Führer durch die Säle',
+    ch2Title:'Welche Galerie möchten Sie <em>zuerst</em> entdecken?',
+    ch2Bio:'Wählen Sie Ihren Startpunkt: Ich begleite Sie zu jedem Werk.',
+    choiceHead:'Wählen Sie den ersten Saal',
+    btnNext1:'Geschichte fortsetzen →', btnNext2:'Galerie wählen →',
+    btnVideo:'▶ Werkstatt-Videos', btnEval:'Kostenlose Schätzung',
+    cats:{ quadri:'Gemälde', mobili:'Möbel', statue:'Skulpturen', oggetti:'Objekte' },
+    roomTitles:{ quadri:'Antike Gemälde & Rahmen', mobili:'Holz, Tischlerei & Intarsien', statue:'Lecce-Stein & Marmor', oggetti:'Licht, Bronze & Vintage' },
+    inspect:'Ansehen', addCart:'Zur Auswahl', askInfo:'Info & Versand',
+    pShop:'Atelier & Zeiten', pRooms:'Säle entdecken', pContacts:'Kontakt', pLegal:'Impressum & Recht',
+    cartTitle:'Ihre Auswahl', cartBtn:'Reservierung / Info anfragen', cartValue:'Richtwert',
+    exTag:'▶ Jonathan erklärt das Werk'
+  },
+  es: {
+    account:'Cuenta', cart:'Selección', enter:'Abrir la puerta y entrar',
+    tag:'Antigüedades & Vintage • Tres Generaciones en Salento', scroll:'Desplaza para entrar',
+    nav0:'Umbral', nav1:'Historia', nav2:'Galerías', nav3:'Taller', nav4:'Tasaciones',
+    labTitle:'Mi <em>taller</em>',
+    labDesc:'Bóvedas de piedra de Lecce, aroma de goma laca y tres generaciones de restauración.',
+    pills:['I · El legado de mi padre','II · Un arte raro','III · Elige la primera sala'],
+    ch0Eye:'Criado en el taller desde niño',
+    ch0Title:'Aprendí a escuchar la <em>madera</em> junto a mi padre',
+    ch0Quote:'«Mis primeros juguetes eran las virutas de nogal y la goma laca en manos de mi padre.»',
+    ch0Bio:'Desde pequeño aprendí en Lecce la paciencia del gesto lento y el respeto por la pátina.',
+    ch1Eye:'Tradición familiar y coleccionismo',
+    ch1Title:'Preservar un arte cada vez más <em>raro</em>',
+    ch1Quote:'«La restauración con goma laca y pan de oro es resistencia cultural.»',
+    ch1Bio:'Hoy continúo este legado para casas históricas y coleccionistas de todo el mundo.',
+    ch2Eye:'Tu guía privado en las salas',
+    ch2Title:'¿Qué galería quieres <em>explorar</em> primero?',
+    ch2Bio:'Elige tu punto de partida: te acompañaré en cada obra.',
+    choiceHead:'Selecciona la primera sala',
+    btnNext1:'Continuar la historia →', btnNext2:'Elegir galería →',
+    btnVideo:'▶ Videos del Taller', btnEval:'Tasación Gratuita',
+    cats:{ quadri:'Cuadros', mobili:'Muebles', statue:'Estatuas', oggetti:'Objetos' },
+    roomTitles:{ quadri:'Pinturas y Marcos Antiguos', mobili:'Madera, Ebanistería e Intarsia', statue:'Piedra de Lecce y Mármol', oggetti:'Luz, Bronces y Vintage' },
+    inspect:'Inspeccionar', addCart:'Añadir a la Selección', askInfo:'Info y Envío',
+    pShop:'Taller y Horarios', pRooms:'Explorar Salas', pContacts:'Contacto Directo', pLegal:'Datos y Legal',
+    cartTitle:'Tu Selección', cartBtn:'Solicitar Reserva / Info', cartValue:'Valor indicativo',
+    exTag:'▶ Jonathan explica la obra'
+  },
+  ar: {
+    account:'الحساب', cart:'المختارات', enter:'افتح الباب وادخل',
+    tag:'تحف وأنتيكات • ثلاثة أجيال في سالينتو', scroll:'مرر للدخول',
+    nav0:'المدخل', nav1:'القصة', nav2:'المعارض', nav3:'الورشة', nav4:'التقييم',
+    labTitle:'<em>ورشتي</em>', labDesc:'أقواس حجر ليتشي ورائحة الشيلاك وثلاثة أجيال من شغف الترميم الأصيل.',
+    pills:['١ · إرث والدي','٢ · فن نادر','٣ · اختر المعرض'],
+    ch0Eye:'نشأت في الورشة منذ الطفولة', ch0Title:'تعلمت الاستماع إلى <em>الخشب</em> بجانب والدي',
+    ch0Quote:'«لم تكن ألعابي الأولى من البلاستيك، بل من نشارة الجوز وقطعة الشيلاك في يد والدي.»',
+    ch0Bio:'منذ صغري تعلمت الصبر واحترام الباتينا الأصلية في قلب ليتشي.',
+    ch1Eye:'إرث عائلي ومقتنيات عالمية', ch1Title:'الحفاظ على فن يزداد <em>ندرة</em> وقيمة',
+    ch1Quote:'«الترميم الأصيل بالشيلاك وورق الذهب هو حفظ للتراث الثقافي.»',
+    ch1Bio:'اليوم أواصل هذا الإرث باختيار قطع نادرة للمنازل التاريخية والمقتنين حول العالم.',
+    ch2Eye:'دليلك الخاص داخل الصالات', ch2Title:'أي معرض ترغب في <em>استكشافه</em> أولاً؟',
+    ch2Bio:'اختر نقطة البداية وسأرافقك لشرح تفاصيل كل قطعة وترميمها.',
+    choiceHead:'اختر الصالة الأولى', btnNext1:'تابع القصة →', btnNext2:'اختر المعرض →',
+    btnVideo:'▶ فيديوهات الورشة', btnEval:'تقييم مجاني',
+    cats:{ quadri:'اللوحات', mobili:'الأثاث', statue:'التماثيل', oggetti:'التحف' },
+    roomTitles:{ quadri:'اللوحات والإطارات الأثرية', mobili:'الخشب والترصيع الفني', statue:'حجر ليتشي والرخام', oggetti:'الإضاءة والبرونز' },
+    inspect:'استكشف', addCart:'أضف إلى المختارات', askInfo:'طلب معلومات وشحن',
+    pShop:'الورشة والمواعيد', pRooms:'استكشف المعارض', pContacts:'تواصل مباشر', pLegal:'معلومات قانونية',
+    cartTitle:'مختاراتك', cartBtn:'طلب حجز / معلومات', cartValue:'القيمة التقديرية',
+    exTag:'▶ جوناثان يشرح القطعة'
+  },
+  he: {
+    account:'חשבון', cart:'בחירה', enter:'פתח את הדלת והיכנס',
+    tag:'עתיקות ווינטג׳ • שלושה דורות בסלנטו', scroll:'גלול לכניסה',
+    nav0:'כניסה', nav1:'סיפור', nav2:'גלריות', nav3:'סדנה', nav4:'הערכות',
+    labTitle:'ה<em>סדנה</em> שלי', labDesc:'קמרונות אבן לצ׳ה, ניחוח שללאק ושלושה דורות של מלאכת שימור אותנטית.',
+    pills:['I · מורשת אבי','II · אמנות נדירה','III · בחר גלריה'],
+    ch0Eye:'גדלתי בסדנה מילדות', ch0Title:'למדתי להקשיב ל<em>עץ</em> לצד אבי',
+    ch0Quote:'״הצעצועים הראשונים שלי היו שבבי אגוז ומטלית שללאק בידיו של אבי.״',
+    ch0Bio:'כבר מילדותי בלצ׳ה למדתי סבלנות וכבוד לפטינה המקורית.',
+    ch1Eye:'מסורת משפחתית ואספנות', ch1Title:'שימור אמנות <em>נדירה</em> ומבוקשת',
+    ch1Quote:'״שחזור אותנטי בשללאק ועלה זהב הוא שימור תרבותי.״',
+    ch1Bio:'כיום אני ממשיך את המורשת הזו עבור בתים היסטוריים ואספנים בעולם.',
+    ch2Eye:'המדריך האישי שלך', ch2Title:'איזו גלריה תרצה <em>לחקור</em> ראשונה?',
+    ch2Bio:'בחר נקודת התחלה ואלווה אותך בכל יצירה.',
+    choiceHead:'בחר את הגלריה הראשונה', btnNext1:'המשך בסיפור →', btnNext2:'בחר גלריה →',
+    btnVideo:'▶ וידאו מהסדנה', btnEval:'הערכה חינם',
+    cats:{ quadri:'ציורים', mobili:'ריהוט', statue:'פסלים', oggetti:'חפצים' },
+    roomTitles:{ quadri:'ציורים ומסגרות עתיקות', mobili:'עץ ונגרות אמנותית', statue:'אבן לצ׳ה ושיש', oggetti:'תאורה, ברונזה ווינטג׳' },
+    inspect:'צפה', addCart:'הוסף לבחירה', askInfo:'מידע ומשלוח',
+    pShop:'סדנה ושעות', pRooms:'חקור גלריות', pContacts:'קשר ישיר', pLegal:'מידע משפטי',
+    cartTitle:'הבחירה שלך', cartBtn:'בקשת הזמנה / מידע', cartValue:'שווי משוער',
+    exTag:'▶ ג׳ונתן מסביר את היצירה'
+  }
 };
 const langSel = $('#lang-select');
 if (langSel) {
@@ -1920,18 +2099,68 @@ if (langSel) {
     document.documentElement.lang = meta[0];
     document.documentElement.dir = meta[2];
     const t = I18N_MAP[code] || I18N_MAP.en;
-    const setText = (sel, txt) => { const el = $(sel); if (el) el.textContent = txt; };
-    setText('[data-i18n="account"]', currentUser ? currentUser.name : t.account);
-    setText('[data-i18n="cart"]', t.cart);
-    setText('#enter-btn', t.enter);
-    setText('#hero-tag', t.tag);
-    setText('#scroll-hint span', t.scroll);
+    const setT = (sel, txt) => { const el = $(sel); if (el) el.textContent = txt; };
+    const setH = (sel, html) => { const el = $(sel); if (el) el.innerHTML = html; };
+    setT('[data-i18n="account"]', currentUser ? currentUser.name : t.account);
+    setT('[data-i18n="cart"]', t.cart);
+    setT('#enter-btn', t.enter);
+    setT('#hero-tag', t.tag);
+    setT('#scroll-hint span', t.scroll);
     const navs = $$('#header .nav-links button');
     [t.nav0, t.nav1, t.nav2, t.nav3, t.nav4].forEach((lbl, i) => { if (navs[i]) navs[i].textContent = lbl; });
+    setH('#workshop-caption h2', t.labTitle);
+    setT('#workshop-caption p', t.labDesc);
+    $$('#story-pills .story-pill').forEach((p, i) => { if (t.pills[i]) p.textContent = t.pills[i]; });
+    const chs = $$('.story-chapter');
+    if (chs[0]) {
+      chs[0].querySelector('.eyebrow').innerHTML = `<i></i> ${t.ch0Eye}`;
+      chs[0].querySelector('h2').innerHTML = t.ch0Title;
+      chs[0].querySelector('.artisan-quote').textContent = t.ch0Quote;
+      chs[0].querySelector('.artisan-bio').textContent = t.ch0Bio;
+      chs[0].querySelector('[data-next-ch="1"]').textContent = t.btnNext1;
+      const v1 = chs[0].querySelector('#open-video-btn-1'); if (v1) v1.textContent = t.btnVideo;
+    }
+    if (chs[1]) {
+      chs[1].querySelector('.eyebrow').innerHTML = `<i></i> ${t.ch1Eye}`;
+      chs[1].querySelector('h2').innerHTML = t.ch1Title;
+      chs[1].querySelector('.artisan-quote').textContent = t.ch1Quote;
+      chs[1].querySelector('.artisan-bio').textContent = t.ch1Bio;
+      chs[1].querySelector('[data-next-ch="2"]').textContent = t.btnNext2;
+      const ev = chs[1].querySelector('#open-contact-btn'); if (ev) ev.textContent = t.btnEval;
+    }
+    if (chs[2]) {
+      chs[2].querySelector('.eyebrow').innerHTML = `<i></i> ${t.ch2Eye}`;
+      chs[2].querySelector('h2').innerHTML = t.ch2Title;
+      chs[2].querySelector('.artisan-bio').textContent = t.ch2Bio;
+      const gh = chs[2].querySelector('.gallery-choice-head'); if (gh) gh.textContent = t.choiceHead;
+    }
+    $$('#gallery-choice-grid .g-choice').forEach(btn => {
+      const cat = btn.dataset.startCat;
+      if (t.cats[cat]) btn.querySelector('strong').textContent = t.cats[cat];
+    });
+    ['quadri','mobili','statue','oggetti'].forEach((cat, idx) => {
+      CATEGORIES[cat].title = t.roomTitles[cat];
+      CATEGORIES[cat].label = `${['Sala I','Sala II','Sala III','Sala IV'][idx]} · ${t.cats[cat]}`;
+    });
+    $$('#gbar-tabs .gbar-tab').forEach(b => { if (t.cats[b.dataset.cat]) b.textContent = t.cats[b.dataset.cat]; });
+    $$('#exhibits-root .ex-btn').forEach(b => { b.textContent = t.inspect; });
+    $$('#exhibits-root .ex-video-tag').forEach(b => { b.textContent = t.exTag; });
+    const pLeft = $$('#plaques-left h4'); if (pLeft[0]) pLeft[0].textContent = t.pShop; if (pLeft[1]) pLeft[1].textContent = t.pRooms;
+    const pRight = $$('#plaques-right h4'); if (pRight[0]) pRight[0].textContent = t.pContacts; if (pRight[1]) pRight[1].textContent = t.pLegal;
+    const fCols = $$('#site-footer .footer-col h4');
+    if (fCols[0]) fCols[0].textContent = t.pShop;
+    if (fCols[1]) fCols[1].textContent = t.pRooms;
+    if (fCols[2]) fCols[2].textContent = t.pContacts;
+    setT('#cart-drawer .cart-head h3', t.cartTitle);
+    setT('#cart-checkout', t.cartBtn);
+    setT('#cart-drawer .cart-total span', t.cartValue);
+    setT('#prod-add', t.addCart);
+    setT('#prod-inquire', t.askInfo);
     try { localStorage.setItem('dercole_lang', code); } catch {}
   }
   const savedLang = (() => { try { return localStorage.getItem('dercole_lang'); } catch { return null; } })() || 'it';
   langSel.value = savedLang;
+  applyLang(savedLang);
   langSel.addEventListener('change', e => { applyLang(e.target.value); toast(`Lingua: ${e.target.value.toUpperCase()}`); });
 }
 
