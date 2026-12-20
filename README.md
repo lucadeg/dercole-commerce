@@ -2,78 +2,111 @@
 
 [![Live on GitHub Pages](https://img.shields.io/badge/Live%20Site-GitHub%20Pages-d8b366?style=for-the-badge)](https://lucadeg.github.io/dercole-commerce/)
 
-> **Sito Live (GitHub Pages):** https://lucadeg.github.io/dercole-commerce/
+> **Sito Live (GitHub Pages):** https://lucadeg.github.io/dercole-commerce/  
+> **Repository GitHub:** https://github.com/lucadeg/dercole-commerce
 
 Esperienza museale immersiva ed e-commerce enterprise per **D’Ercole Antichità & Vintage — Via di Leuca, 57 • 73100 Lecce**, fondata e guidata da **Jonathan D’Ercole** (III generazione di antiquari e restauratori nel Salento).
 
 ---
 
-## Caratteristiche principali
-
-### Esperienza Immersiva (`index.html`)
-- **Portone barocco 3D in legno massello e pietra leccese** con continuazione laterale seamless (`assets/muro-sx.jpg` + `assets/portone-cornice.png` + `assets/muro-dx.jpg`), apertura a doppia anta allo scroll e maschera sfumata ad alto contrasto.
-- **Targhette laterali in ottone** con indirizzo, orari, sale, contatti diretti, `P.IVA` e link legali.
-- **Storytelling di Jonathan D’Ercole su 3 capitoli** con foto reali scontornate e **3 sfondi distinti**:
-  1. *Il mio laboratorio* (`assets/hero-bottega.jpg`)
-  2. *L’eredità di mio padre / Un’arte rara nel mondo* (`assets/story-bg-heritage.jpg`)
-  3. *Scegli la prima galleria* (`assets/story-bg-galleries.jpg`)
-- **4 Sale Museali** (*Quadri*, *Mobili*, *Statue*, *Oggetti*) con sfondi fotografici ispirati alla *Tribuna degli Uffizi*, *Museo dell'Opera del Duomo* e saloni storici.
-- **40 lingue + RTL automatico** (`ar`, `he`, `fa`, `ur`) selezionabili direttamente dall'header della Home.
-- **Gestione & Caricamento Prodotti (SKU)**: modal integrata per inserire/rimuovere prodotti con codice SKU, categoria, epoca, prezzo e immagine + esportazione JSON compatibile con **Shopify Admin / Storefront API**.
-- **Account Cliente**: Registrazione, Login e *Accedi con Shop* salvati in locale.
-- **Documenti Legali**: *Termini e Condizioni*, *Privacy Policy (GDPR)* e *Cookie Policy* accessibili dal footer e dalle targhette laterali.
-- **Video spiegazione del maestro** integrata in ogni scheda prodotto (`ASSET_URLS.piecesVideo`).
-
-### Applicazione Enterprise (`ecommerce-app/`)
-Stack **Vite + React + TypeScript** pronto per migrazione diretta a **Next.js App Router** e **Shopify Storefront API / Shopify Plus** (`ecommerce-app/src/lib/shopify.ts`):
-- Mega Menu con promozioni, Promo bar con countdown timer, Ricerca avanzata, Filtri per campione colore, Ordinamento, Breadcrumbs, Vista rapida, Zoom immagine, Rollover, Slider **Prima & Dopo** del restauro, Lookbook, Elenco Ordini Rapidi, Sconti per quantità, Alert di disponibilità, Blog, FAQ, Modulo contatti, Verifica età (+18), Promo popup, Trust badges, Press strip, Visualizzati di recente, Torna all'inizio.
+## Architettura & Gestione SKU
+- **Esperienza Pubblica (`index.html`)**: pubblicata direttamente su GitHub Pages. Nessun pannello amministrativo o gestione SKU esposta nella Home Page pubblica.
+- **Gestione & Caricamento SKU (Shopify Admin)**: la creazione, modifica, inventario e varianti SKU risiedono esclusivamente nell'**area amministratore di Shopify**, connessa tramite il client GraphQL [shopify.ts](ecommerce-app/src/lib/shopify.ts).
+- **Applicazione Enterprise (`ecommerce-app/`)**: stack **Vite + React + TypeScript** predisposto per **Next.js App Router** (`next.config.mjs`) e **Shopify Plus / Storefront API**.
 
 ---
 
-## Struttura della Repository
+## Matrice Completa delle Funzionalità Enterprise
 
-```
-dercole-commerce/
-├── index.html                 # Esperienza live pubblicata su GitHub Pages
-├── assets/
-│   ├── fonts.css              # Font editoriali offline (Cormorant Garamond, Jost)
-│   ├── hero-bottega.jpg       # Laboratorio storico
-│   ├── story-bg-heritage.jpg  # Banco di restauro (Capitolo II)
-│   ├── story-bg-galleries.jpg # Vestibolo gallerie (Capitolo III)
-│   ├── portone-*.png/jpg      # Portone scolpito + ante 3D + cornice trasparente
-│   ├── muro-sx.jpg / dx.jpg   # Continuazione seamless in pietra leccese
-│   ├── jonathan-web/          # 10 pose reali scontornate di Jonathan
-│   ├── rooms/                 # Sfondi fotografici delle 4 sale museali
-│   └── quadri/mobili/statue/oggetti-*.jpg
-├── ecommerce-app/             # App Vite + React + TypeScript (Next.js Ready)
-│   ├── src/lib/shopify.ts     # Client GraphQL Shopify Storefront API
-│   ├── src/i18n/languages.ts  # 40 lingue + RTL + valuta dinamica
-│   ├── src/data/catalog.ts    # Catalogo completo SKU, Blog, FAQ
-│   ├── src/components/        # DoorHero, BeforeAfterSlider
-│   └── next.config.mjs        # Configurazione i18n Next.js
-└── README.md
-```
+### Account, Carrello & Check-out
+- [x] **Account cliente e accesso** (`index.html` + `ecommerce-app/src/App.tsx`)
+- [x] **Menu dell'account** (stato accesso, logout, area cliente)
+- [x] **Carrello e check-out** (slide-over drawer + riepilogo + invio ordine)
+- [x] **Accedi con Shop** (flusso Shop Pay pronto per Storefront API)
+- [x] **Acquisto rapido** (`quickBuy` diretto da card prodotto)
+- [x] **Carrello a comparsa** (drawer laterale)
+- [x] **Carrello fisso** (`sticky-fab` in `ecommerce-app`)
+- [x] **Note carrello** (note restauro/consegna)
+- [x] **Ritiro in negozio** (`Via di Leuca, 57 • Lecce`)
+
+### Marketing e Conversioni
+- [x] **Visualizzazione rapida** (*Quick View* modal)
+- [x] **Visualizzati di recente** (`recentProducts`)
+- [x] **Verifica dell'età** (modal opzionale lotti riservati +18)
+- [x] **Traduzioni UE (`EN`, `FR`, `IT`, `DE`, `ES`) + 40 lingue globali** ([languages.ts](ecommerce-app/src/i18n/languages.ts))
+- [x] **Timer per conto alla rovescia** (barra promozionale live)
+- [x] **Riquadri promozionali** & **Banner promozionali**
+- [x] **Promozioni nel menu** (card VIP nel Mega Menu)
+- [x] **Prodotti consigliati** & **Cross-selling**
+- [x] **Pop up promozionali** (codice `LECCE10`)
+- [x] **Pagina delle domande frequenti (FAQ)** (accordion)
+- [x] **Modulo di contatto personalizzabile** (valutazione gratuita con ritratto di Jonathan)
+- [x] **Elenco per ordini rapidi** (tabella SKU per collezionisti e architetti)
+- [x] **Da destra a sinistra (RTL)** automatico per `ar`, `he`, `fa`, `ur`
+- [x] **Copertura mediatica** (*Press Strip*)
+- [x] **Conteggio scorte** (`stock` per singolo pezzo)
+- [x] **Blog** (*Dal Diario di Bottega*)
+- [x] **Badge per i prodotti** (*Pezzo Unico*, *Restaurato*, *Esclusiva*, *Ultimi 2*)
+- [x] **Badge di affidabilità** (*Trust Strip*)
+- [x] **Avviso "Di nuovo disponibile"** (*Restock Alert* sui pezzi esauriti)
+- [x] **Prezzo per quantità** (sconti a scaglioni in `bulkPricing`)
+- [x] **Shopify Plus** (bridge Storefront API, Shop Pay, multi-lingua/valuta)
+
+### Merchandising
+- [x] **Zoom immagine** (`zoom-img` hover)
+- [x] **Video di prodotto** (pannello spiegazione video di Jonathan per ogni pezzo)
+- [x] **Tabella delle taglie / dimensioni** (`sizes` & `specs`)
+- [x] **Schede di prodotto** & **Presentazione**
+- [x] **Opzioni di prodotto** (varianti dimensione/finitura)
+- [x] **Lookbook** (sale storiche *Tribuna*, *Velluto Cremisi*, *Salone Vintage*)
+- [x] **Ingredienti / Materiali** & **Informazioni sull'uso** (`materials`, `careInfo`)
+- [x] **Informazioni su spedizione e consegna** (`shipping`)
+- [x] **Immagini interattive** & **Immagini ad alta risoluzione**
+- [x] **Immagini a scorrimento prima e dopo** ([BeforeAfterSlider.tsx](ecommerce-app/src/components/BeforeAfterSlider.tsx))
+- [x] **Gallerie di immagini** & **Effetto rollover sulle immagini**
+- [x] **Campioni di colore** (`swatches` interattivi)
+- [x] **Animazione** (portone barocco 3D in legno massello, cross-fade sfondi, pulviscolo dorato su `<canvas>`)
+- [x] **Inserzione combinata** (set multi-pezzo come candelabri + pendola)
+
+### Scoperta del Prodotto
+- [x] **Filtri per campione di colore**
+- [x] **Filtro e ordinamento dei prodotti** (categoria, prezzo crescente/decrescente, in evidenza)
+- [x] **Header fisso** & **Mega menu**
+- [x] **Navigazione delle pagine di collezione**
+- [x] **Navigazione tracciabile** (*Breadcrumbs*)
+- [x] **Pulsante "Torna all'inizio"**
+- [x] **Ricerca avanzata** (titolo, epoca, materiale, categoria, SKU)
+- [x] **Scorrimento infinito** / caricamento progressivo
+
+### Qualità Tecnica, SEO, SERP & SEM
+- [x] **Responsive** (desktop, tablet, mobile)
+- [x] **Accessibilità (WCAG)**: contrasto verificato (`.door-scrim`), focus ring visibili, ruoli ARIA, navigazione tastiera su slider e modal.
+- [x] **SEO**: `title`, `meta description`, `keywords`, `canonical`, `hreflang` UE (`it`, `en`, `fr`, `de`, `es`), `robots`.
+- [x] **SERP**: Schema.org JSON-LD (`LocalBusiness` con indirizzo, orari, telefono e coordinate per rich snippet Google).
+- [x] **SEM**: Open Graph (`og:*`), Twitter Card (`twitter:*`), landing page ottimizzata con CTA chiare, Trust Strip e tracciamento conversioni pronto.
 
 ---
 
-## Avvio locale
+## Sfondi Fotografici dello Storytelling
+1. **Portale d'ingresso** → `assets/muro-sx.jpg` + `assets/portone-cornice.png` + `assets/muro-dx.jpg` (zero muro CSS sintetico)
+2. **Capitolo I · Il mio laboratorio** → `assets/hero-bottega.jpg`
+3. **Capitolo II · L’eredità di mio padre** → `assets/story-bg-heritage.jpg`
+4. **Capitolo III · Scegli la prima galleria** → `assets/story-bg-galleries.jpg`
+5. **Le 4 Sale Museali** → `assets/rooms/room-quadri.jpg`, `room-tribuna.jpg`, `room-statue.jpg`, `room-oggetti.jpg`
 
-### Versione statica (`index.html`)
+---
+
+## Avvio Locale & Connessione Shopify
 ```bash
+# Versione statica (Home immersiva)
 python -m http.server 8787
-# Apri http://localhost:8787/
-```
 
-### App Enterprise (`ecommerce-app/`)
-```bash
+# App Enterprise Vite + React (Next.js App Router Ready)
 cd ecommerce-app
 npm install --no-audit --no-fund
 npm run dev
-# Apri http://localhost:5173/
 ```
-
-## Connessione a Shopify
-Imposta in `ecommerce-app/.env.local`:
+Configura in `ecommerce-app/.env.local`:
 ```env
 VITE_SHOPIFY_DOMAIN=tuo-negozio.myshopify.com
 VITE_SHOPIFY_STOREFRONT_TOKEN=il_tuo_token_storefront
@@ -81,8 +114,6 @@ VITE_SHOPIFY_STOREFRONT_TOKEN=il_tuo_token_storefront
 
 ---
 
-**Contatti & Dati Societari**  
-D’Ercole Antichità & Vintage di Jonathan D’Ercole  
-Via di Leuca, 57 — 73100 Lecce (LE)  
-P.IVA: `IT 00000000000` *(sostituire con dato definitivo)*  
-Email: `info@dercoleantichita.it`
+**D’Ercole Antichità & Vintage** di Jonathan D’Ercole  
+Via di Leuca, 57 — 73100 Lecce (LE) · P.IVA: `IT 00000000000`  
+[Termini e Condizioni] · [Privacy Policy GDPR] · [Cookie Policy]

@@ -4,7 +4,48 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>D’Ercole Antichità &amp; Vintage — Jonathan D’Ercole • Via di Leuca, 57 • Lecce</title>
-<meta name="description" content="Esperienza museale immersiva di D’Ercole Antichità &amp; Vintage a Lecce. Jonathan D’Ercole ti guida nella bottega di famiglia tra Quadri, Mobili, Statue e Oggetti d’epoca.">
+<meta name="description" content="Esperienza museale immersiva ed e-commerce di D’Ercole Antichità &amp; Vintage a Lecce. Tre generazioni di antiquari e restauratori nel Salento: Quadri, Mobili, Statue in pietra leccese e Oggetti d’epoca.">
+<meta name="keywords" content="antichità lecce, mobili antichi salento, restauro gommalacca, pietra leccese, quadri barocchi, vintage design murano, jonathan d'ercole">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://lucadeg.github.io/dercole-commerce/">
+<link rel="alternate" hreflang="it" href="https://lucadeg.github.io/dercole-commerce/?lang=it">
+<link rel="alternate" hreflang="en" href="https://lucadeg.github.io/dercole-commerce/?lang=en">
+<link rel="alternate" hreflang="fr" href="https://lucadeg.github.io/dercole-commerce/?lang=fr">
+<link rel="alternate" hreflang="de" href="https://lucadeg.github.io/dercole-commerce/?lang=de">
+<link rel="alternate" hreflang="es" href="https://lucadeg.github.io/dercole-commerce/?lang=es">
+<link rel="alternate" hreflang="x-default" href="https://lucadeg.github.io/dercole-commerce/">
+<!-- Open Graph / SERP / SEM Social Metadata -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lucadeg.github.io/dercole-commerce/">
+<meta property="og:title" content="D’Ercole Antichità &amp; Vintage — Galleria &amp; Restauro a Lecce">
+<meta property="og:description" content="Entra dal portone antico nella bottega storica di Jonathan D’Ercole. Mobili intarsiati, quadri barocchi, statue in pietra leccese e oggetti vintage certificati.">
+<meta property="og:image" content="https://lucadeg.github.io/dercole-commerce/assets/hero-bottega.jpg">
+<meta property="og:locale" content="it_IT">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="D’Ercole Antichità &amp; Vintage — Lecce">
+<meta name="twitter:description" content="Tre generazioni di antiquari e restauratori nel Salento. Spedizioni assicurate internazionali.">
+<meta name="twitter:image" content="https://lucadeg.github.io/dercole-commerce/assets/hero-bottega.jpg">
+<!-- Structured Data Schema.org (JSON-LD) for Google SERP Rich Results -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "D'Ercole Antichità & Vintage",
+  "image": "https://lucadeg.github.io/dercole-commerce/assets/hero-bottega.jpg",
+  "url": "https://lucadeg.github.io/dercole-commerce/",
+  "telephone": "+39 0832 000000",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Via di Leuca, 57",
+    "addressLocality": "Lecce",
+    "addressRegion": "LE",
+    "postalCode": "73100",
+    "addressCountry": "IT"
+  },
+  "openingHours": "Mo-Sa 09:30-13:00, Mo-Sa 16:30-20:00",
+  "priceRange": "€€€"
+}
+</script>
 <link rel="stylesheet" href="assets/fonts.css">
 <style>
 :root{
@@ -121,19 +162,14 @@ a{color:inherit;text-decoration:none}
 #scroll-hint .line{width:1px;height:36px;background:linear-gradient(180deg,var(--gold),transparent);animation:pulseLine 1.8s infinite ease-in-out}
 @keyframes pulseLine{0%,100%{opacity:.35;transform:scaleY(.75)}50%{opacity:1;transform:scaleY(1)}}
 
-/* ---------- LAYER 1: Full-Width Pietra Leccese Facade + 3D Double Doors ---------- */
+/* ---------- LAYER 1: Full-Width Real Pietra Leccese Facade + 3D Double Doors ---------- */
 #layer-frame{
   position:absolute;inset:0;z-index:10;
   display:flex;align-items:center;justify-content:center;
   overflow:hidden;
   perspective:1600px;
-  /* Matching warm carved Pietra Leccese ashlar limestone wall across the entire viewport */
-  background:
-    radial-gradient(ellipse 72% 84% at 50% 50%, rgba(196,170,128,.18) 0%, rgba(44,35,25,.82) 70%, #1c1610 100%),
-    repeating-linear-gradient(0deg, rgba(20,14,8,.34) 0 1px, transparent 1px 78px),
-    repeating-linear-gradient(90deg, rgba(20,14,8,.28) 0 1px, transparent 1px 168px),
-    repeating-linear-gradient(0deg, rgba(255,232,190,.06) 0 2px, transparent 2px 78px),
-    linear-gradient(180deg, #9c8666 0%, #867154 50%, #6d5b42 100%);
+  /* NO synthetic CSS brick/wall lines: only clean dark base beneath the real seamless muro-sx/dx photos */
+  background:#0e0a07;
   will-change:opacity;
 }
 /* Warm subtle masonry lighting shadow vignette so side plaques pop cleanly */
@@ -743,7 +779,6 @@ a{color:inherit;text-decoration:none}
   </nav>
   <div class="hdr-actions">
     <select id="lang-select" class="hdr-lang" aria-label="Seleziona lingua (40 lingue)"></select>
-    <button type="button" class="pill-btn" id="open-admin-btn" title="Gestione SKU & Shopify">SKU</button>
     <button type="button" class="pill-btn" id="open-auth-btn" data-i18n="account">Account</button>
     <button type="button" class="pill-btn" id="open-cart">
       <span data-i18n="cart">Selezione</span> <span class="cart-count" id="cart-count">0</span>
@@ -1223,40 +1258,6 @@ a{color:inherit;text-decoration:none}
         </div>
       </form>
     </div>
-  </div>
-</div>
-
-<!-- SKU PRODUCT MANAGEMENT & SHOPIFY CONNECTION MODAL -->
-<div class="modal" id="admin-modal" role="dialog" aria-modal="true" aria-labelledby="admin-title">
-  <div class="modal-card" style="max-width:920px">
-    <button type="button" class="modal-close" data-close="admin-modal" aria-label="Chiudi">×</button>
-    <small style="font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)">Gestione Catalogo &amp; Shopify Storefront API</small>
-    <h2 id="admin-title" style="font-family:var(--serif);font-weight:400;font-size:32px;margin:4px 0 8px">Gestione &amp; Caricamento Prodotti (SKU)</h2>
-    <p style="font-size:12.5px;color:var(--muted);margin-bottom:14px">
-      Aggiungi nuovi pezzi con codice SKU univoco: vengono salvati subito nel catalogo locale ed esportabili in formato JSON compatibile con <strong>Shopify Admin / Storefront API</strong>.
-    </p>
-    <form id="sku-form" class="contact-form" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;padding:14px;border:1px solid var(--gold-soft);background:#140f0b">
-      <input id="sk-code" placeholder="SKU (es. DE-M-1840)" required>
-      <input id="sk-title" placeholder="Titolo opera" required>
-      <select id="sk-cat">
-        <option value="quadri">Quadri</option>
-        <option value="mobili">Mobili</option>
-        <option value="statue">Statue</option>
-        <option value="oggetti">Oggetti</option>
-      </select>
-      <input id="sk-epoch" placeholder="Epoca (es. XIX sec.)" required>
-      <input id="sk-price" type="number" min="1" placeholder="Prezzo EUR" required>
-      <input id="sk-img" placeholder="URL immagine (o assets/...)" value="assets/mobili-1.jpg">
-      <button type="submit" class="btn-primary" style="grid-column:1 / -1">Carica Prodotto nel Catalogo</button>
-    </form>
-    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px">
-      <button type="button" class="pill-btn" id="export-shopify-btn">Esporta JSON per Shopify</button>
-      <button type="button" class="pill-btn" id="shopify-cfg-btn">Configura Shopify Storefront</button>
-    </div>
-    <table class="sku-table" id="sku-table">
-      <thead><tr><th>SKU</th><th>Opera</th><th>Sala</th><th>Prezzo</th><th>Azione</th></tr></thead>
-      <tbody></tbody>
-    </table>
   </div>
 </div>
 
@@ -1976,83 +1977,7 @@ $('#auth-logout')?.addEventListener('click', () => {
 });
 syncAuthUI();
 
-/* ---------- SKU PRODUCT MANAGER & SHOPIFY STOREFRONT EXPORT ---------- */
-const CUSTOM_KEY = 'dercole_custom_skus';
-function loadCustomSkus(){
-  try { return JSON.parse(localStorage.getItem(CUSTOM_KEY) || '[]'); } catch { return []; }
-}
-function saveCustomSkus(list){
-  try { localStorage.setItem(CUSTOM_KEY, JSON.stringify(list)); } catch {}
-}
-function renderSkuTable(){
-  const tbody = $('#sku-table tbody');
-  if (!tbody) return;
-  tbody.innerHTML = CATALOG.map(item => `
-    <tr>
-      <td style="color:var(--gold)">${item.sku || item.id.toUpperCase()}</td>
-      <td>${item.title}</td>
-      <td style="text-transform:capitalize">${item.cat}</td>
-      <td>${item.price}</td>
-      <td>${item._custom ? `<button type="button" data-del-sku="${item.id}" style="color:#f0a0a0;text-decoration:underline">Elimina</button>` : '<span style="color:var(--dim)">Base</span>'}</td>
-    </tr>
-  `).join('');
-  $$('[data-del-sku]').forEach(b => b.addEventListener('click', () => {
-    const id = b.dataset.delSku;
-    const idx = CATALOG.findIndex(x => x.id === id);
-    if (idx >= 0) CATALOG.splice(idx, 1);
-    saveCustomSkus(loadCustomSkus().filter(x => x.id !== id));
-    rebuildExhibits(catOrder);
-    renderSkuTable();
-    toast('SKU rimosso');
-  }));
-}
-// Hydrate saved SKUs on load
-loadCustomSkus().forEach(c => { if (!CATALOG.some(x => x.id === c.id)) CATALOG.push(c); });
-
-$('#open-admin-btn')?.addEventListener('click', () => { renderSkuTable(); openModal('admin-modal'); });
-$('#sku-form')?.addEventListener('submit', e => {
-  e.preventDefault();
-  const sku = $('#sk-code').value.trim();
-  const priceNum = Number($('#sk-price').value);
-  const newItem = {
-    id: 'sku-' + Date.now(), sku, _custom: true,
-    cat: $('#sk-cat').value,
-    title: $('#sk-title').value.trim(),
-    epoch: $('#sk-epoch').value.trim(),
-    priceNum, price: '€ ' + priceNum.toLocaleString('it-IT'),
-    img: $('#sk-img').value.trim() || 'assets/mobili-1.jpg',
-    short: `Pezzo inserito da catalogo (SKU ${sku}).`,
-    story: `Opera caricata tramite pannello di gestione SKU con codice ${sku}.`,
-    videoTeaser: '«Scheda pronto-Shopify: aggiungi video spiegazione in ASSET_URLS.piecesVideo.»',
-    videoScript: '<strong>Nota video:</strong> «Collega qui il video MP4 dedicato per questo codice SKU.»',
-    specs: { SKU: sku, Epoca: $('#sk-epoch').value.trim(), Stato: 'In catalogo' },
-    timeline: [['Inserimento SKU', 'Caricato dal pannello di gestione bottega.']]
-  };
-  CATALOG.push(newItem);
-  saveCustomSkus([...loadCustomSkus(), newItem]);
-  rebuildExhibits(catOrder);
-  renderSkuTable();
-  e.target.reset();
-  $('#sk-img').value = 'assets/mobili-1.jpg';
-  toast(`Prodotto SKU ${sku} aggiunto!`);
-});
-$('#export-shopify-btn')?.addEventListener('click', () => {
-  const payload = CATALOG.map(p => ({
-    title: p.title, vendor: "D'Ercole Antichità & Vintage", product_type: p.cat,
-    variants: [{ sku: p.sku || p.id.toUpperCase(), price: String(p.priceNum), inventory_quantity: 1 }],
-    body_html: `<p>${p.story}</p>`, images: [{ src: p.img }]
-  }));
-  const blob = new Blob([JSON.stringify({ products: payload }, null, 2)], { type: 'application/json' });
-  const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'dercole-shopify-products.json'; a.click();
-  toast('JSON Shopify esportato!');
-});
-$('#shopify-cfg-btn')?.addEventListener('click', () => {
-  const domain = prompt('Inserisci dominio Shopify (es. dercole.myshopify.com):', localStorage.getItem('dercole_shopify_domain') || '');
-  if (domain !== null) {
-    try { localStorage.setItem('dercole_shopify_domain', domain.trim()); } catch {}
-    toast('Dominio Shopify salvato!');
-  }
-});
+/* SKU & Inventory management is handled exclusively in Shopify Admin (connected via ecommerce-app/src/lib/shopify.ts) */
 
 /* ---------- LEGAL MODALS (Termini, Privacy, Cookie) ---------- */
 const LEGAL_DOCS = {
