@@ -3017,6 +3017,7 @@ const I18N_MAP = {
     exTag:'▶ ג׳ונתן מסביר את היצירה'
   }
 };
+let currentUser = (() => { try { return JSON.parse(localStorage.getItem('dercole_user') || 'null'); } catch { return null; } })();
 const langSel = $('#lang-select');
 if (langSel) {
   langSel.innerHTML = LANGS_40.map(([c,n]) => `<option value="${c}">${n} (${c.toUpperCase()})</option>`).join('');
@@ -3153,12 +3154,11 @@ if (langSel) {
   }
   const savedLang = (() => { try { return localStorage.getItem('dercole_lang'); } catch { return null; } })() || 'it';
   langSel.value = savedLang;
-  applyLang(savedLang);
+  window.__applyLangInit = () => applyLang(savedLang);
   langSel.addEventListener('change', e => { applyLang(e.target.value); toast(`Lingua: ${e.target.value.toUpperCase()}`); });
 }
 
 /* ---------- AUTH (Registrazione, Login & Accedi con Shop) ---------- */
-let currentUser = (() => { try { return JSON.parse(localStorage.getItem('dercole_user') || 'null'); } catch { return null; } })();
 function syncAuthUI(){
   const logged = !!currentUser;
   const li = $('#auth-logged-in'), fm = $('#auth-forms'), btn = $('#open-auth-btn');
@@ -3226,6 +3226,7 @@ window.openLegal = function(kind){
 /* Init */
 rebuildExhibits(['quadri', 'mobili', 'statue', 'oggetti']);
 renderCart();
+if (window.__applyLangInit) window.__applyLangInit();
 window.addEventListener('scroll', updateScroll, { passive: true });
 window.addEventListener('resize', updateScroll);
 updateScroll();
