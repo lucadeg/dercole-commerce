@@ -186,7 +186,7 @@ a{color:inherit;text-decoration:none}
 /* ---------- LAYER 1: Full-Width Real Pietra Leccese Facade + 3D Double Doors ---------- */
 #layer-frame{
   position:absolute;inset:0;z-index:10;
-  display:flex;align-items:center;justify-content:center;
+  display:block;
   overflow:hidden;
   perspective:1600px;
   /* NO synthetic CSS brick/wall lines: only clean dark base beneath the real seamless muro-sx/dx photos */
@@ -257,21 +257,19 @@ a{color:inherit;text-decoration:none}
   background:radial-gradient(ellipse 40% 62% at 50% 54%, rgba(255,222,148,.68) 0%, rgba(218,162,72,.24) 45%, transparent 74%);
   will-change:opacity;
 }
-/* Full-height seamless Pietra Leccese continuation wings attached flush to the portal */
+/* Full-height seamless Pietra Leccese continuation wings attached flush to the dead-centered portal */
 .muro-wing{
-  position:absolute;top:0;bottom:0;width:55vw;height:100%;
+  position:absolute;top:0;bottom:0;width:65vw;height:100%;
   object-fit:cover;pointer-events:none;z-index:1;
   filter:brightness(.90) contrast(1.04);
 }
 .muro-wing.left{right:calc(100% - 2px);object-position:right center}
 .muro-wing.right{left:calc(100% - 2px);object-position:left center}
 
-/* Aspect-locked 3:4 carved Pietra Leccese portal container (flat stacking context for rock-solid PNG compositing) */
+/* Dead-centered exact 3:4 (864/1152 = 0.75) Pietra Leccese portal — rock solid in LTR, RTL & ultrawide */
 #door-arch{
-  position:relative;z-index:2;
-  height:96vh;max-height:980px;aspect-ratio:864 / 1152;
-  max-width:96vw;
-  isolation:isolate;
+  position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+  height:100vh;width:75vh;max-width:none;z-index:2;
 }
 /* Carved Pietra Leccese stone surround with transparent central doorway cutout */
 #door-stone-frame{
@@ -3181,10 +3179,20 @@ if (langSel) {
     const lLis = $$('#plaques-left .wall-plaque-card:first-child li');
     if (lLis[2]) lLis[2].textContent = sc.hours;
     if (lLis[3]) lLis[3].textContent = sc.pm;
+    const hallWords = {it:'Sala',en:'Hall',fr:'Salle',de:'Saal',es:'Sala',pt:'Sala',nl:'Zaal',pl:'Sala',ro:'Sala',el:'Αίθουσα',sv:'Sal',da:'Sal',fi:'Sali',no:'Sal',cs:'Sál',sk:'Sála',hu:'Terem',bg:'Зала',hr:'Dvorana',sl:'Dvorana',et:'Saal',lv:'Zāle',lt:'Salė',mt:'Sala',ga:'Halla',tr:'Salon',ru:'Зал',uk:'Зал',zh:'展厅',ja:'展室',ko:'전시실',ar:'صالة',he:'אולם',fa:'تالار',ur:'ہال',hi:'कक्ष',bn:'কক্ষ',th:'ห้อง',vi:'Phòng',id:'Ruang'};
+    const hw = hallWords[code] || hallWords.en;
+    const rom = ['I','II','III','IV'];
+    ['quadri','mobili','statue','oggetti'].forEach((cat, idx) => {
+      CATEGORIES[cat].label = `${hw} ${rom[idx]} · ${t.cats[cat]}`;
+    });
     const lRooms = $$('#plaques-left .wall-plaque-card:last-child button');
     ['quadri','mobili','statue','oggetti'].forEach((cat, idx) => {
       if (lRooms[idx] && t.cats[cat]) lRooms[idx].textContent = `→ ${CATEGORIES[cat].label}`;
     });
+    const legBtns = $$('#plaques-right .wall-plaque-card:last-child button');
+    const legMap = {it:['Privacy','Termini','Cookie'],en:['Privacy','Terms','Cookies'],fr:['Confidentialité','Conditions','Cookies'],de:['Datenschutz','AGB','Cookies'],es:['Privacidad','Términos','Cookies'],pt:['Privacidade','Termos','Cookies'],nl:['Privacy','Voorwaarden','Cookies'],pl:['Prywatność','Regulamin','Cookies'],ru:['Приватность','Условия','Cookie'],uk:['Приватність','Умови','Cookie'],zh:['隐私','条款','Cookie'],ja:['プライバシー','規約','Cookie'],ko:['개인정보','약관','쿠키'],ar:['الخصوصية','الشروط','كوكيز'],he:['פרטיות','תנאים','עוגיות'],fa:['حریم خصوصی','شرایط','کوکی'],ur:['رازداری','شرائط','کوکیز'],tr:['Gizlilik','Koşullar','Çerez']};
+    const lb = legMap[code] || legMap.en;
+    legBtns.forEach((b, i) => { if (lb[i]) b.textContent = lb[i]; });
     const rEval = $('#plaques-right .wall-plaque-card:first-child button');
     if (rEval) rEval.textContent = sc.eval;
     const rShip = $$('#plaques-right .wall-plaque-card:last-child li')[2];
