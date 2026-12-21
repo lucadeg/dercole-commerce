@@ -458,11 +458,14 @@ a{color:inherit;text-decoration:none}
   filter:blur(24px);pointer-events:none;
 }
 .artisan-photo-stage img.pose{
-  position:absolute;bottom:0;left:58%;transform:translateX(-50%) scale(.98);z-index:3;
+  position:absolute;bottom:0;left:50%;transform:translateX(-50%) scale(.98);z-index:3;
   height:100%;width:auto;max-width:none;object-fit:contain;
   filter:drop-shadow(0 28px 54px rgba(0,0,0,.85));
   opacity:0;transition:opacity .55s ease,transform .55s ease;
   pointer-events:none;
+}
+.artisan-photo-stage img.pose[data-pose="story"]{
+  height:96%;max-width:118%;bottom:0;
 }
 .artisan-photo-stage img.pose.active{opacity:1;transform:translateX(-50%) scale(1)}
 .artisan-floor-shadow{
@@ -877,42 +880,7 @@ a{color:inherit;text-decoration:none}
 }
 
 
-/* Real photorealistic HORIZONTAL raw hand-hewn timber beams dropping one-by-one into Jonathan's hands */
-.wood-planks{
-  position:absolute;left:58%;top:37%;width:210px;height:130px;
-  transform:translateX(-50%);pointer-events:none;z-index:5;
-  opacity:0;transition:opacity .45s ease;
-}
-.wood-planks.show{opacity:1}
-.timber-beam{
-  position:absolute;left:50%;width:185px;height:auto;
-  transform-origin:center center;
-  opacity:0;
-  filter:drop-shadow(0 12px 18px rgba(0,0,0,.82));
-}
-.timber-beam.b1{bottom:2px;  --ry:-24deg; filter:drop-shadow(0 12px 18px rgba(0,0,0,.85)) brightness(.92)}
-.timber-beam.b2{bottom:26px; --ry:-21deg; filter:drop-shadow(0 10px 16px rgba(0,0,0,.78)) sepia(.32) brightness(1.18) saturate(.95)}
-.timber-beam.b3{bottom:50px; --ry:-26deg; filter:drop-shadow(0 10px 16px rgba(0,0,0,.76)) sepia(.45) hue-rotate(-18deg) saturate(1.25) brightness(1.02)}
-.wood-planks.show .timber-beam.b1{animation:beamDrop 0.9s cubic-bezier(.22,.82,.26,1) 0.12s forwards}
-.wood-planks.show .timber-beam.b2{animation:beamDrop 0.9s cubic-bezier(.22,.82,.26,1) 0.62s forwards}
-.wood-planks.show .timber-beam.b3{animation:beamDrop 0.9s cubic-bezier(.22,.82,.26,1) 1.12s forwards}
-@keyframes beamDrop{
-  0%  {opacity:0; transform:translate(-50%, -180px) rotate(calc(var(--ry) - 6deg)) scale(.96)}
-  72% {opacity:1; transform:translate(-50%, 5px)    rotate(var(--ry)) scale(1)}
-  100%{opacity:1; transform:translate(-50%, 0)      rotate(var(--ry)) scale(1)}
-}
-
-/* Elderly artisan father standing cleanly BESIDE and slightly behind Jonathan (zero overlap on neck/shirt) */
-.father-figure{
-  position:absolute;bottom:0;left:6%;height:88%;width:auto;max-width:none;
-  z-index:1;opacity:0;pointer-events:none;
-  transform:translateX(-34%) scale(.96);
-  filter:drop-shadow(0 20px 38px rgba(0,0,0,.82)) sepia(.08);
-  transition:opacity .7s ease,transform .7s ease;
-  -webkit-mask-image:linear-gradient(90deg, #000 0%, #000 68%, transparent 94%);
-  mask-image:linear-gradient(90deg, #000 0%, #000 68%, transparent 94%);
-}
-.father-figure.show{opacity:.94;transform:translateX(-34%) scale(1)}
+/* Father & son unified transparent portrait handles Chapter 0 cleanly without overlapping wood props */
 
 </style>
 </head>
@@ -1059,13 +1027,7 @@ a{color:inherit;text-decoration:none}
     <div class="artisan-grid">
       <!-- Real Cutout Jonathan Pose Stage (smoothly cross-fades by chapter) -->
       <div class="artisan-photo-stage">
-        <div class="wood-planks show" id="wood-planks" aria-hidden="true">
-          <img class="timber-beam b1" src="assets/trave-legno-grezzo.png" alt="">
-          <img class="timber-beam b2" src="assets/trave-legno-grezzo.png" alt="">
-          <img class="timber-beam b3" src="assets/trave-legno-grezzo.png" alt="">
-        </div>
-        <img class="father-figure"  id="father-figure" src="assets/jonathan-web/padre-artigiano.png" alt="Il padre di Jonathan, vecchio maestro restauratore, con la mano sulla spalla" onerror="this.style.display='none'">
-        <img class="pose active" data-pose="story" src="assets/jonathan-web/story-hands.png" alt="Jonathan D’Ercole racconta la storia di famiglia">
+        <img class="pose active" data-pose="story" src="assets/jonathan-web/padre-e-jonathan.png" alt="Il padre di Jonathan, vecchio maestro restauratore, con la mano sulla spalla del figlio Jonathan D’Ercole">
         <img class="pose" data-pose="master" src="assets/jonathan-web/master-crossed.png" alt="Jonathan D’Ercole, maestro restauratore di III generazione">
         <img class="pose" data-pose="present" src="assets/jonathan-web/present-right.png" alt="Jonathan D’Ercole invita a scegliere la galleria da esplorare per prima">
         <div class="artisan-floor-shadow"></div>
@@ -1509,6 +1471,7 @@ a{color:inherit;text-decoration:none}
   </div>
 </div>
 
+<script src="assets/i18n-extra.js"></script>
 <script>
 /* =====================================================================
    BLOCCO CENTRALIZZATO ASSET (ASSET_URLS)
@@ -1709,8 +1672,8 @@ function setChapter(ch){
   const poseMap = ['story', 'master', 'present'];
   $$('.artisan-photo-stage img.pose').forEach(im => im.classList.toggle('active', im.dataset.pose === poseMap[currentChapter]));
   $$('#layer-workshop img.bg').forEach(bg => bg.classList.toggle('active', Number(bg.dataset.sbg) === currentChapter));
-  const wp = $('#wood-planks'); if (wp) wp.classList.toggle('show', currentChapter === 0);
-  const ff = $('#father-figure'); if (ff) ff.classList.toggle('show', currentChapter === 0);
+  const wp = null;
+  const ff = null;
 }
 $$('#story-pills .story-pill').forEach(p => p.addEventListener('click', () => {
   setChapter(Number(p.dataset.ch));
@@ -1724,30 +1687,68 @@ $$('[data-next-ch]').forEach(b => b.addEventListener('click', () => {
   scrollToProgress(targetMap[nxt]);
 }));
 
+/* ---------- Localization Helpers (Catalog, Extra UI, Legal) ---------- */
+window.__currentLang = 'it';
+function getUiExtra(code){
+  const ex = window.DERCOLE_I18N_EXTRA && window.DERCOLE_I18N_EXTRA.ui;
+  if (!ex) return null;
+  return ex[code] || ex.en || ex.it;
+}
+function getItemLoc(item, code){
+  if (!code || code === 'it') return item;
+  const catEx = window.DERCOLE_I18N_EXTRA && window.DERCOLE_I18N_EXTRA.catalog;
+  if (!catEx) return item;
+  const dict = catEx[code] || catEx.en;
+  const tr = dict && dict[item.id];
+  if (!tr) return item;
+  return { ...item, ...tr };
+}
+function getActiveLangMeta(code){
+  const c = code || window.__currentLang || 'it';
+  return (typeof LANGS_40 !== 'undefined' && LANGS_40.find(x => x[0] === c)) || ['it','Italiano','ltr',1,'EUR'];
+}
+function formatLocalPrice(priceNum, code){
+  try {
+    const meta = getActiveLangMeta(code);
+    const fmt = new Intl.NumberFormat(meta[0] === 'it' ? 'it-IT' : 'en-US', { style:'currency', currency: meta[4], maximumFractionDigits:0 });
+    return fmt.format(Math.round(priceNum * meta[3]));
+  } catch {
+    return '€ ' + priceNum.toLocaleString('it-IT');
+  }
+}
+
 /* ---------- Build ordered exhibits inside 3D corridor ---------- */
 function rebuildExhibits(order){
   catOrder = [...order];
   orderedItems = [];
   catOrder.forEach(c => CATALOG.filter(x => x.cat === c).forEach(x => orderedItems.push(x)));
   const root = $('#exhibits-root');
-  root.innerHTML = orderedItems.map((item, idx) => `
-    <article class="exhibit" data-id="${item.id}" data-idx="${idx}" tabindex="0" role="button" aria-label="Apri scheda ${item.title}">
+  const code = window.__currentLang || 'it';
+  const t = (typeof I18N_MAP !== 'undefined' && (I18N_MAP[code] || I18N_MAP.en)) || null;
+  root.innerHTML = orderedItems.map((raw, idx) => {
+    const item = getItemLoc(raw, code);
+    const priceStr = formatLocalPrice(raw.priceNum, code);
+    const exTag = t ? t.exTag : '▶ Jonathan spiega l’opera';
+    const exBtn = t ? t.inspect : 'Ispeziona';
+    return `
+    <article class="exhibit" data-id="${raw.id}" data-idx="${idx}" tabindex="0" role="button" aria-label="${exBtn}: ${item.title}">
       <div class="ex-img-wrap">
-        <img src="${item.img}" alt="${item.title}" loading="lazy">
-        <span class="ex-video-tag">▶ Jonathan spiega l’opera</span>
+        <img src="${raw.img}" alt="${item.title}" loading="lazy">
+        <span class="ex-video-tag">${exTag}</span>
       </div>
       <div class="ex-meta">
-        <small>${CATEGORIES[item.cat].label} · ${String(idx+1).padStart(2,'0')}/08</small>
+        <small>${CATEGORIES[raw.cat].label} · ${String(idx+1).padStart(2,'0')}/08</small>
         <h4>${item.title}</h4>
         <div class="ex-epoch">${item.epoch}</div>
         <p>${item.short}</p>
         <div class="ex-foot">
-          <span class="ex-price">${item.price}</span>
-          <span class="ex-btn">Ispeziona</span>
+          <span class="ex-price">${priceStr}</span>
+          <span class="ex-btn">${exBtn}</span>
         </div>
       </div>
     </article>
-  `).join('');
+  `;
+  }).join('');
 
   $$('#exhibits-root .exhibit').forEach(el => {
     el.addEventListener('click', () => openProduct(el.dataset.id));
@@ -1985,26 +1986,35 @@ document.addEventListener('keydown', e => {
 });
 
 function openProduct(id){
-  const item = CATALOG.find(x => x.id === id);
-  if (!item) return;
-  activeProduct = item;
-  $('#prod-img').src = item.img; $('#prod-img').alt = item.title;
-  $('#prod-cat').textContent = `${CATEGORIES[item.cat].label} · ${item.epoch}`;
+  const raw = CATALOG.find(x => x.id === id);
+  if (!raw) return;
+  const code = window.__currentLang || 'it';
+  const item = getItemLoc(raw, code);
+  const ux = getUiExtra(code);
+  activeProduct = raw;
+  $('#prod-img').src = raw.img; $('#prod-img').alt = item.title;
+  $('#prod-cat').textContent = `${CATEGORIES[raw.cat].label} · ${item.epoch}`;
   $('#prod-title').textContent = item.title;
-  $('#prod-price').textContent = item.price;
+  $('#prod-price').textContent = formatLocalPrice(raw.priceNum, code);
   $('#prod-story').textContent = item.story;
   $('#prod-specs').innerHTML = Object.entries(item.specs).map(([k,v]) => `<div class="spec-item"><small>${k}</small><span>${v}</span></div>`).join('');
   $('#prod-timeline').innerHTML = item.timeline.map(([t,d]) => `<div class="tl-step"><i></i><div><strong>${t}</strong><span>${d}</span></div></div>`).join('');
+  if (ux) {
+    const tlH4 = document.querySelector('#product-modal .timeline h4'); if (tlH4) tlH4.textContent = ux.prodTimelineTitle;
+    const jvSm = document.querySelector('#product-modal .jv-body small'); if (jvSm) jvSm.textContent = ux.jvEye;
+    const jvT = $('#jv-title'); if (jvT) jvT.textContent = ux.jvTitle;
+  }
 
   // Wire Jonathan's real pose + video explanation for this piece
-  $('#jv-pose-img').src = ASSET_URLS.jonathan[item.cat] || ASSET_URLS.jonathan.quadri;
+  $('#jv-pose-img').src = ASSET_URLS.jonathan[raw.cat] || ASSET_URLS.jonathan.quadri;
   $('#jv-teaser').textContent = item.videoTeaser;
   $('#jv-script').innerHTML = item.videoScript;
   $('#jv-script').classList.remove('open');
   const vEl = $('#jv-video-el');
   vEl.pause(); vEl.style.display = 'none';
-  vEl.src = ASSET_URLS.piecesVideo[item.id] || '';
-  $('#jv-toggle-btn').textContent = ASSET_URLS.piecesVideo[item.id] ? '▶ Riproduci il video del maestro' : '▶ Leggi & guarda la spiegazione';
+  vEl.src = ASSET_URLS.piecesVideo[raw.id] || '';
+  const hasVid = !!ASSET_URLS.piecesVideo[raw.id];
+  $('#jv-toggle-btn').textContent = ux ? (hasVid ? ux.jvTogglePlay : ux.jvToggleRead) : (hasVid ? '▶ Riproduci il video del maestro' : '▶ Leggi & guarda la spiegazione');
   openModal('product-modal');
 }
 
@@ -2025,19 +2035,24 @@ $('#jv-toggle-btn').addEventListener('click', () => {
 function renderCart(){
   $('#cart-count').textContent = cart.length;
   const list = $('#cart-items');
+  const code = window.__currentLang || 'it';
+  const ux = getUiExtra(code);
   if (!cart.length) {
-    list.innerHTML = `<p style="color:var(--dim);font-size:13px;padding:24px 0;text-align:center">La tua selezione è vuota.<br>Esplora le sale e aggiungi i pezzi che desideri riservare.</p>`;
+    list.innerHTML = `<p style="color:var(--dim);font-size:13px;padding:24px 0;text-align:center">${ux ? ux.cartEmpty : 'La tua selezione è vuota.<br>Esplora le sale e aggiungi i pezzi che desideri riservare.'}</p>`;
   } else {
-    list.innerHTML = cart.map((item, i) => `
+    list.innerHTML = cart.map((raw, i) => {
+      const item = getItemLoc(raw, code);
+      return `
       <div class="cart-item">
-        <img src="${item.img}" alt="${item.title}">
-        <div><strong>${item.title}</strong><span>${item.price}</span></div>
+        <img src="${raw.img}" alt="${item.title}">
+        <div><strong>${item.title}</strong><span>${formatLocalPrice(raw.priceNum, code)}</span></div>
         <button type="button" data-rm="${i}" aria-label="Rimuovi" style="color:var(--dim);font-size:18px;padding:4px 8px">×</button>
       </div>
-    `).join('');
+    `;
+    }).join('');
     $$('#cart-items [data-rm]').forEach(btn => btn.addEventListener('click', () => { cart.splice(Number(btn.dataset.rm), 1); renderCart(); }));
   }
-  $('#cart-total').textContent = '€ ' + cart.reduce((s, x) => s + x.priceNum, 0).toLocaleString('it-IT');
+  $('#cart-total').textContent = formatLocalPrice(cart.reduce((s, x) => s + x.priceNum, 0), code);
 }
 $('#prod-add').addEventListener('click', () => {
   if (!activeProduct) return;
@@ -3097,9 +3112,11 @@ if (langSel) {
   langSel.innerHTML = LANGS_40.map(([c,n]) => `<option value="${c}">${n} (${c.toUpperCase()})</option>`).join('');
   function applyLang(code){
     const meta = LANGS_40.find(x => x[0] === code) || LANGS_40[0];
+    window.__currentLang = meta[0];
     document.documentElement.lang = meta[0];
     document.documentElement.dir = meta[2];
     const t = I18N_MAP[code] || I18N_MAP.en;
+    const ux = getUiExtra(code);
     const setT = (sel, txt) => { const el = $(sel); if (el) el.textContent = txt; };
     const setH = (sel, html) => { const el = $(sel); if (el) el.innerHTML = html; };
     setT('[data-i18n="account"]', currentUser ? currentUser.name : t.account);
@@ -3252,18 +3269,77 @@ if (langSel) {
     setT('#ec-blog-eye', ec.blogEye); setT('#ec-blog-title', ec.blogTitle);
     setT('#ec-faq-title', ec.faq);
 
-
-    // Update live currency display across exhibits & catalog cards
-    try {
-      const fmt = new Intl.NumberFormat(meta[0] === 'it' ? 'it-IT' : 'en-US', { style:'currency', currency: meta[4], maximumFractionDigits:0 });
-      $$('#exhibits-root .ex-price').forEach((el, idx) => { if (orderedItems[idx]) el.textContent = fmt.format(Math.round(orderedItems[idx].priceNum * meta[3])); });
-      $$('#ec-grid .ec-price').forEach(el => {
-        const card = el.closest('.ec-card');
-        const id = card?.querySelector('[data-open-ec]')?.getAttribute('data-open-ec');
-        const found = CATALOG.find(x => x.id === id);
-        if (found) el.textContent = fmt.format(Math.round(found.priceNum * meta[3]));
+    // Extended translations: catalog filters, sort, cards, journal/blog, FAQ, footer & plaques
+    if (ux) {
+      const cfSel = $('#ec-cat-filter');
+      if (cfSel) {
+        const opts = cfSel.querySelectorAll('option');
+        if (opts[0]) opts[0].textContent = ux.allHalls;
+        if (opts[1]) opts[1].textContent = t.cats.quadri;
+        if (opts[2]) opts[2].textContent = t.cats.mobili;
+        if (opts[3]) opts[3].textContent = t.cats.statue;
+        if (opts[4]) opts[4].textContent = t.cats.oggetti;
+      }
+      const soSel = $('#ec-sort');
+      if (soSel) {
+        const opts = soSel.querySelectorAll('option');
+        if (opts[0]) opts[0].textContent = ux.sortFeatured;
+        if (opts[1]) opts[1].textContent = ux.sortAsc;
+        if (opts[2]) opts[2].textContent = ux.sortDesc;
+      }
+      // Journal / Blog cards
+      $$('#ec-storie .ec-blog-card').forEach((card, i) => {
+        const b = ux.blog[i]; if (!b) return;
+        const sm = card.querySelector('small'); if (sm) sm.textContent = b.tag;
+        const h3 = card.querySelector('h3'); if (h3) h3.textContent = b.title;
+        const p = card.querySelector('p'); if (p) p.textContent = b.desc;
       });
-    } catch {}
+      // FAQ items
+      $$('#ec-storie .ec-faq details').forEach((det, i) => {
+        const f = ux.faq[i]; if (!f) return;
+        const su = det.querySelector('summary'); if (su) su.textContent = f.q;
+        const p = det.querySelector('p'); if (p) p.textContent = f.a;
+      });
+      // Header brand subtitle & back-to-top
+      const btt = $('#btt-btn');
+      if (btt) { btt.setAttribute('aria-label', ux.bttLabel); btt.title = ux.bttLabel; }
+      // Wall plaque country line
+      const lp1 = $$('#plaques-left .wall-plaque-card:first-child li');
+      if (lp1[1]) lp1[1].textContent = ux.footerCountry;
+      // Complete footer translations
+      setT('#site-footer .footer-brand span', ux.brandSub);
+      setT('#site-footer .footer-brand p', ux.footerDesc);
+      const fc = $$('#site-footer .footer-col');
+      if (fc[0]) {
+        const lis = fc[0].querySelectorAll('li');
+        if (lis[1]) lis[1].textContent = ux.footerCountry;
+        if (lis[2]) lis[2].textContent = ux.footerHours;
+        if (lis[3]) lis[3].textContent = ux.footerPm;
+      }
+      if (fc[1]) {
+        fc[1].querySelectorAll('button').forEach((b, i) => {
+          if (ux.footerRooms[i]) b.textContent = ux.footerRooms[i];
+        });
+      }
+      if (fc[2]) {
+        const cta = fc[2].querySelector('button');
+        if (cta) cta.textContent = ux.footerEvalCta;
+      }
+      const fb = $('#site-footer .footer-bottom');
+      if (fb) {
+        const leftDiv = fb.querySelector('div:first-child');
+        if (leftDiv) leftDiv.innerHTML = `© 2026 <strong>D’Ercole Antichità &amp; Vintage</strong> ${ux.footerBy} · <strong>${ux.vatLabel}: IT 00000000000</strong>`;
+        const legLinks = fb.querySelectorAll('button');
+        if (legLinks[0]) legLinks[0].textContent = ux.legalTerms;
+        if (legLinks[1]) legLinks[1].textContent = ux.legalPrivacy;
+        if (legLinks[2]) legLinks[2].textContent = ux.legalCookies;
+      }
+    }
+
+    // Re-render catalog grid & 3D exhibits & cart in the newly selected language
+    if (window.__renderEcGrid) window.__renderEcGrid();
+    if (typeof orderedItems !== 'undefined' && orderedItems.length) rebuildExhibits(catOrder);
+    renderCart();
 
     try { localStorage.setItem('dercole_lang', code); } catch {}
   }
@@ -3280,7 +3356,10 @@ function syncAuthUI(){
   if (li) li.style.display = logged ? 'block' : 'none';
   if (fm) fm.style.display = logged ? 'none' : 'block';
   if (logged && $('#auth-welcome')) $('#auth-welcome').textContent = `Benvenuto, ${currentUser.name} (${currentUser.email})`;
-  if (btn) btn.textContent = logged ? currentUser.name : 'Account';
+  if (btn) {
+    const t = (typeof I18N_MAP !== 'undefined' && (I18N_MAP[window.__currentLang] || I18N_MAP.en)) || null;
+    btn.textContent = logged ? currentUser.name : (t ? t.account : 'Account');
+  }
 }
 $('#open-auth-btn')?.addEventListener('click', () => { syncAuthUI(); openModal('auth-modal'); });
 $$('[data-auth-tab]').forEach(tab => tab.addEventListener('click', () => {
@@ -3332,7 +3411,8 @@ const LEGAL_DOCS = {
   }
 };
 window.openLegal = function(kind){
-  const doc = LEGAL_DOCS[kind] || LEGAL_DOCS.terms;
+  const ux = getUiExtra(window.__currentLang || 'it');
+  const doc = (ux && ux.legal && ux.legal[kind]) || LEGAL_DOCS[kind] || LEGAL_DOCS.terms;
   $('#legal-title').textContent = doc.title;
   $('#legal-body').innerHTML = doc.html;
   openModal('legal-modal');
@@ -3360,35 +3440,50 @@ requestAnimationFrame(render);
     tEl.textContent = `${h}:${m}:${s}`;
   }, 1000);
 
-  // Interactive Catalog Grid with Search, Category Filter & Price Sort
+  // Interactive Catalog Grid with Search, Category Filter & Price Sort (fully localized)
   function renderEcGrid(){
     const grid = $('#ec-grid'); if (!grid) return;
+    const code = window.__currentLang || 'it';
+    const t = (typeof I18N_MAP !== 'undefined' && (I18N_MAP[code] || I18N_MAP.en)) || null;
+    const ux = getUiExtra(code);
     const q = ($('#ec-search')?.value || '').trim().toLowerCase();
     const cf = $('#ec-cat-filter')?.value || 'all';
     const so = $('#ec-sort')?.value || 'featured';
-    let list = CATALOG.filter(item => {
-      if (cf !== 'all' && item.cat !== cf) return false;
-      if (q && !(`${item.title} ${item.epoch} ${item.short} ${item.cat}`).toLowerCase().includes(q)) return false;
+    let list = CATALOG.filter(raw => {
+      if (cf !== 'all' && raw.cat !== cf) return false;
+      const item = getItemLoc(raw, code);
+      const catLbl = (t && t.cats && t.cats[raw.cat]) || raw.cat;
+      if (q && !(`${item.title} ${item.epoch} ${item.short} ${raw.cat} ${catLbl}`).toLowerCase().includes(q)) return false;
       return true;
     });
     if (so === 'asc') list = [...list].sort((a,b) => a.priceNum - b.priceNum);
     if (so === 'desc') list = [...list].sort((a,b) => b.priceNum - a.priceNum);
-    grid.innerHTML = list.map(item => `
+    if (!list.length) {
+      grid.innerHTML = `<p style="color:var(--muted);font-size:13.5px;grid-column:1/-1;padding:18px 0">${ux ? ux.noResults : 'Nessuna opera trovata.'}</p>`;
+      return;
+    }
+    grid.innerHTML = list.map(raw => {
+      const item = getItemLoc(raw, code);
+      const catLbl = (t && t.cats && t.cats[raw.cat]) || raw.cat;
+      const btnLbl = ux ? ux.detailsBtn : 'Dettagli';
+      return `
       <article class="ec-card">
-        <img src="${item.img}" alt="${item.title}" loading="lazy" data-open-ec="${item.id}">
+        <img src="${raw.img}" alt="${item.title}" loading="lazy" data-open-ec="${raw.id}">
         <div class="ec-card-body">
-          <small>${item.cat} · ${item.epoch}</small>
+          <small>${catLbl} · ${item.epoch}</small>
           <h3>${item.title}</h3>
           <p style="font-size:12px;color:var(--muted);line-height:1.5">${item.short}</p>
           <div class="ec-card-foot">
-            <span class="ec-price">${item.price}</span>
-            <button type="button" class="pill-btn" data-open-ec="${item.id}" style="padding:6px 10px">Dettagli</button>
+            <span class="ec-price">${formatLocalPrice(raw.priceNum, code)}</span>
+            <button type="button" class="pill-btn" data-open-ec="${raw.id}" style="padding:6px 10px">${btnLbl}</button>
           </div>
         </div>
       </article>
-    `).join('');
+    `;
+    }).join('');
     $$('[data-open-ec]').forEach(el => el.addEventListener('click', () => openProduct(el.dataset.openEc)));
   }
+  window.__renderEcGrid = renderEcGrid;
   $('#ec-search')?.addEventListener('input', renderEcGrid);
   $('#ec-cat-filter')?.addEventListener('change', renderEcGrid);
   $('#ec-sort')?.addEventListener('change', renderEcGrid);
