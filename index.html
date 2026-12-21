@@ -472,7 +472,7 @@ a{color:inherit;text-decoration:none}
 }
 .artisan-photo-stage .pose.active{opacity:1;transform:translateX(-50%) scale(1)}
 .wood-beams-stage{
-  position:absolute;left:72.5%;top:35.2%;width:45%;aspect-ratio:620 / 240;
+  position:absolute;left:72.5%;top:30.8%;width:42%;aspect-ratio:620 / 240;
   transform:translate(-50%,-50%);pointer-events:none;z-index:5;
 }
 .scroll-beam{
@@ -1501,6 +1501,7 @@ a{color:inherit;text-decoration:none}
 </div>
 
 <script src="assets/i18n-extra.js"></script>
+<script src="assets/i18n-40.js"></script>
 <script>
 /* =====================================================================
    BLOCCO CENTRALIZZATO ASSET (ASSET_URLS)
@@ -1716,6 +1717,11 @@ $$('[data-next-ch]').forEach(b => b.addEventListener('click', () => {
 
 /* ---------- Localization Helpers (Catalog, Extra UI, Legal) ---------- */
 window.__currentLang = 'it';
+function getLang40(code){
+  const d = window.DERCOLE_I18N_40;
+  if (!d) return null;
+  return d[code || window.__currentLang || 'it'] || d.en || d.it;
+}
 function getUiExtra(code){
   const ex = window.DERCOLE_I18N_EXTRA && window.DERCOLE_I18N_EXTRA.ui;
   if (!ex) return null;
@@ -1897,14 +1903,8 @@ function render(){
   const beamEls = $$('#wood-beams-stage .scroll-beam');
   const beamLbl = $('#wood-beam-label');
   if (beamEls.length === 3) {
-    const woodNames = {
-      it: ['Noce Nazionale', 'Ulivo del Salento', 'Ciliegio Antico'],
-      en: ['Dark Walnut', 'Salento Olive Wood', 'Antique Cherry'],
-      fr: ['Noyer Ancien', 'Olivier du Salento', 'Cerisier Ancien'],
-      de: ['Nussbaum Antik', 'Salento-Olivenholz', 'Kirschholz Antik'],
-      es: ['Nogal Antiguo', 'Olivo del Salento', 'Cerezo Antiguo']
-    };
-    const wNames = woodNames[window.__currentLang] || woodNames.en;
+    const l40w = getLang40(window.__currentLang);
+    const wNames = (l40w && l40w.woods) || ['Dark Walnut', 'Salento Olive Wood', 'Antique Cherry'];
     if (currentChapter !== 0 || p < 0.28 || p > 0.39) {
       beamEls.forEach(el => { el.style.opacity = '0'; });
       if (beamLbl) beamLbl.classList.remove('show');
@@ -2007,21 +2007,30 @@ function render(){
     b.classList.toggle('active', active);
   });
 
+  const l40c = getLang40(window.__currentLang);
+  const cicArr = (l40c && l40c.cicerone) || [
+    'Benvenuto in Via di Leuca 57. Scorri per varcare la soglia.',
+    'Entra pure nella nostra bottega di famiglia.',
+    'Ho imparato questo mestiere sin da bambino accanto a mio padre.',
+    'Dimmi quale galleria vuoi esplorare per prima: ti guido io.',
+    CATEGORIES.quadri.cicerone, CATEGORIES.mobili.cicerone, CATEGORIES.statue.cicerone, CATEGORIES.oggetti.cicerone
+  ];
+  const catCicIdx = { quadri: 4, mobili: 5, statue: 6, oggetti: 7 };
   if (p < 0.17) {
-    setCicerone('Benvenuto in Via di Leuca 57. Scorri per varcare la soglia.', ASSET_URLS.jonathan.walk);
+    setCicerone(cicArr[0], ASSET_URLS.jonathan.walk);
   } else if (p < 0.29) {
-    setCicerone('Entra pure nella nostra bottega di famiglia.', ASSET_URLS.jonathan.welcome);
+    setCicerone(cicArr[1], ASSET_URLS.jonathan.welcome);
   } else if (p < 0.45) {
-    setCicerone('Ho imparato questo mestiere sin da bambino accanto a mio padre.', ASSET_URLS.jonathan.story);
+    setCicerone(cicArr[2], ASSET_URLS.jonathan.story);
   } else if (p < 0.53) {
-    setCicerone('Dimmi quale galleria vuoi esplorare per prima: ti guido io.', ASSET_URLS.jonathan.present);
+    setCicerone(cicArr[3], ASSET_URLS.jonathan.present);
   } else {
     const curItem = orderedItems[nearestIdx];
     if (curItem) {
       $('#gbar-cur').textContent = String(nearestIdx + 1).padStart(2, '0');
       $('#room-banner-num').textContent = CATEGORIES[curItem.cat].label;
       $('#room-banner-title').textContent = CATEGORIES[curItem.cat].title;
-      setCicerone(CATEGORIES[curItem.cat].cicerone, ASSET_URLS.jonathan[curItem.cat]);
+      setCicerone(cicArr[catCicIdx[curItem.cat]] || CATEGORIES[curItem.cat].cicerone, ASSET_URLS.jonathan[curItem.cat]);
       $$('#gbar-tabs .gbar-tab').forEach(t => t.classList.toggle('active', t.dataset.cat === curItem.cat));
       $$('#gallery-guide img').forEach(im => im.classList.toggle('active', im.dataset.gpose === curItem.cat));
       $$('#room-backdrops img.room-bg').forEach(bg => bg.classList.toggle('active', bg.dataset.room === curItem.cat));
@@ -3274,15 +3283,36 @@ if (langSel) {
       he:{ mat:'ברוכים הבאים, גללו לכניסה', sub:['ציורים מהמאה ה-17 ומסגרות','שידות משובצות ונגרות אמן','אבן לצ׳ה, פסלים ושיש קרארה','מנורות מוראנו, ברונזה ופמוטים'], rail:['כניסה','סדנה','סיפור','בחר אולם','סיור'], hours:'ב׳ – ש׳: 09:30 – 13:00', pm:'אחה״צ: 16:30 – 20:00', ship:'משלוח מבוטח', eval:'הערכה חינם', cic:'ברוכים הבאים ללצ׳ה. גללו לכניסה.' }
     };
     const sc = secMap[code] || secMap.en;
-    setT('#scroll-hint span', sc.mat);
-    $$('#gallery-choice-grid .g-choice').forEach((btn, idx) => {
-      const sp = btn.querySelector('span:not(.go-arrow)');
-      if (sp && sc.sub[idx]) sp.textContent = sc.sub[idx];
-    });
-    $$('#phase-rail .p-dot span').forEach((sp, idx) => { if (sc.rail[idx]) sp.textContent = sc.rail[idx]; });
-    const lLis = $$('#plaques-left .wall-plaque-card:first-child li');
-    if (lLis[2]) lLis[2].textContent = sc.hours;
-    if (lLis[3]) lLis[3].textContent = sc.pm;
+    const l40 = getLang40(code);
+    if (l40) {
+      setT('#cicerone-badge .c-text small', l40.ciceroneRole);
+      setT('.artisan-nameplate', l40.nameplate);
+      setT('#scroll-hint span', l40.mat);
+      $$('#gallery-choice-grid .g-choice').forEach((btn, idx) => {
+        const sp = btn.querySelector('span:not(.go-arrow)');
+        if (sp && l40.sub[idx]) sp.textContent = l40.sub[idx];
+      });
+      $$('#phase-rail .p-dot span').forEach((sp, idx) => { if (l40.rail[idx]) sp.textContent = l40.rail[idx]; });
+      const lLis40 = $$('#plaques-left .wall-plaque-card:first-child li');
+      if (lLis40[2]) lLis40[2].textContent = l40.hours;
+      if (lLis40[3]) lLis40[3].textContent = l40.pm;
+      ['quadri','mobili','statue','oggetti'].forEach((cat, idx) => {
+        if (l40.cicerone && l40.cicerone[4 + idx]) CATEGORIES[cat].cicerone = l40.cicerone[4 + idx];
+      });
+      // Immediately refresh active cicerone line in the new language
+      lastCicerone = '';
+      if (l40.cicerone && l40.cicerone[0]) setCicerone(l40.cicerone[0], lastBadgeSrc || ASSET_URLS.jonathan.walk);
+    } else {
+      setT('#scroll-hint span', sc.mat);
+      $$('#gallery-choice-grid .g-choice').forEach((btn, idx) => {
+        const sp = btn.querySelector('span:not(.go-arrow)');
+        if (sp && sc.sub[idx]) sp.textContent = sc.sub[idx];
+      });
+      $$('#phase-rail .p-dot span').forEach((sp, idx) => { if (sc.rail[idx]) sp.textContent = sc.rail[idx]; });
+      const lLis = $$('#plaques-left .wall-plaque-card:first-child li');
+      if (lLis[2]) lLis[2].textContent = sc.hours;
+      if (lLis[3]) lLis[3].textContent = sc.pm;
+    }
     const hallWords = {it:'Sala',en:'Hall',fr:'Salle',de:'Saal',es:'Sala',pt:'Sala',nl:'Zaal',pl:'Sala',ro:'Sala',el:'Αίθουσα',sv:'Sal',da:'Sal',fi:'Sali',no:'Sal',cs:'Sál',sk:'Sála',hu:'Terem',bg:'Зала',hr:'Dvorana',sl:'Dvorana',et:'Saal',lv:'Zāle',lt:'Salė',mt:'Sala',ga:'Halla',tr:'Salon',ru:'Зал',uk:'Зал',zh:'展厅',ja:'展室',ko:'전시실',ar:'صالة',he:'אולם',fa:'تالار',ur:'ہال',hi:'कक्ष',bn:'কক্ষ',th:'ห้อง',vi:'Phòng',id:'Ruang'};
     const hw = hallWords[code] || hallWords.en;
     const rom = ['I','II','III','IV'];
@@ -3295,13 +3325,13 @@ if (langSel) {
     });
     const legBtns = $$('#plaques-right .wall-plaque-card:last-child button');
     const legMap = {it:['Privacy','Termini','Cookie'],en:['Privacy','Terms','Cookies'],fr:['Confidentialité','Conditions','Cookies'],de:['Datenschutz','AGB','Cookies'],es:['Privacidad','Términos','Cookies'],pt:['Privacidade','Termos','Cookies'],nl:['Privacy','Voorwaarden','Cookies'],pl:['Prywatność','Regulamin','Cookies'],ru:['Приватность','Условия','Cookie'],uk:['Приватність','Умови','Cookie'],zh:['隐私','条款','Cookie'],ja:['プライバシー','規約','Cookie'],ko:['개인정보','약관','쿠키'],ar:['الخصوصية','الشروط','كوكيز'],he:['פרטיות','תנאים','עוגיות'],fa:['حریم خصوصی','شرایط','کوکی'],ur:['رازداری','شرائط','کوکیز'],tr:['Gizlilik','Koşullar','Çerez']};
-    const lb = legMap[code] || legMap.en;
+    const lb = (l40 && l40.leg) || legMap[code] || legMap.en;
     legBtns.forEach((b, i) => { if (lb[i]) b.textContent = lb[i]; });
     const rEval = $('#plaques-right .wall-plaque-card:first-child button');
-    if (rEval) rEval.textContent = sc.eval;
+    if (rEval) rEval.textContent = (l40 && l40.eval) || sc.eval;
     const rShip = $$('#plaques-right .wall-plaque-card:last-child li')[2];
-    if (rShip) rShip.textContent = sc.ship;
-    setCicerone(sc.cic, lastBadgeSrc || ASSET_URLS.jonathan.walk);
+    if (rShip) rShip.textContent = (l40 && l40.ship) || sc.ship;
+    if (!l40) setCicerone(sc.cic, lastBadgeSrc || ASSET_URLS.jonathan.walk);
 
     // Live-translate enterprise e-commerce sections (#commerce-sections)
     const ecStrings = {
@@ -3356,12 +3386,12 @@ if (langSel) {
     setT('#ec-blog-eye', ec.blogEye); setT('#ec-blog-title', ec.blogTitle);
     setT('#ec-faq-title', ec.faq);
 
-    // Extended translations: catalog filters, sort, cards, journal/blog, FAQ, footer & plaques
-    if (ux) {
+    // Extended translations: catalog filters, sort, cards, journal/blog, FAQ, footer & plaques (40 languages)
+    if (l40 || ux) {
       const cfSel = $('#ec-cat-filter');
       if (cfSel) {
         const opts = cfSel.querySelectorAll('option');
-        if (opts[0]) opts[0].textContent = ux.allHalls;
+        if (opts[0]) opts[0].textContent = (l40 && l40.allHalls) || ux.allHalls;
         if (opts[1]) opts[1].textContent = t.cats.quadri;
         if (opts[2]) opts[2].textContent = t.cats.mobili;
         if (opts[3]) opts[3].textContent = t.cats.statue;
@@ -3370,56 +3400,60 @@ if (langSel) {
       const soSel = $('#ec-sort');
       if (soSel) {
         const opts = soSel.querySelectorAll('option');
-        if (opts[0]) opts[0].textContent = ux.sortFeatured;
-        if (opts[1]) opts[1].textContent = ux.sortAsc;
-        if (opts[2]) opts[2].textContent = ux.sortDesc;
+        if (opts[0]) opts[0].textContent = (l40 && l40.sort && l40.sort[0]) || ux.sortFeatured;
+        if (opts[1]) opts[1].textContent = (l40 && l40.sort && l40.sort[1]) || ux.sortAsc;
+        if (opts[2]) opts[2].textContent = (l40 && l40.sort && l40.sort[2]) || ux.sortDesc;
       }
       // Journal / Blog cards
-      $$('#ec-storie .ec-blog-card').forEach((card, i) => {
-        const b = ux.blog[i]; if (!b) return;
-        const sm = card.querySelector('small'); if (sm) sm.textContent = b.tag;
-        const h3 = card.querySelector('h3'); if (h3) h3.textContent = b.title;
-        const p = card.querySelector('p'); if (p) p.textContent = b.desc;
-      });
-      // FAQ items
-      $$('#ec-storie .ec-faq details').forEach((det, i) => {
-        const f = ux.faq[i]; if (!f) return;
-        const su = det.querySelector('summary'); if (su) su.textContent = f.q;
-        const p = det.querySelector('p'); if (p) p.textContent = f.a;
-      });
-      // Header brand subtitle & back-to-top
-      const btt = $('#btt-btn');
-      if (btt) { btt.setAttribute('aria-label', ux.bttLabel); btt.title = ux.bttLabel; }
+      if (ux) {
+        $$('#ec-storie .ec-blog-card').forEach((card, i) => {
+          const b = ux.blog[i]; if (!b) return;
+          const sm = card.querySelector('small'); if (sm) sm.textContent = b.tag;
+          const h3 = card.querySelector('h3'); if (h3) h3.textContent = b.title;
+          const p = card.querySelector('p'); if (p) p.textContent = b.desc;
+        });
+        // FAQ items
+        $$('#ec-storie .ec-faq details').forEach((det, i) => {
+          const f = ux.faq[i]; if (!f) return;
+          const su = det.querySelector('summary'); if (su) su.textContent = f.q;
+          const p = det.querySelector('p'); if (p) p.textContent = f.a;
+        });
+        const btt = $('#btt-btn');
+        if (btt) { btt.setAttribute('aria-label', ux.bttLabel); btt.title = ux.bttLabel; }
+      }
       // Wall plaque country line
       const lp1 = $$('#plaques-left .wall-plaque-card:first-child li');
-      if (lp1[1]) lp1[1].textContent = ux.footerCountry;
-      // Complete footer translations
-      setT('#site-footer .footer-brand span', ux.brandSub);
-      setT('#site-footer .footer-brand p', ux.footerDesc);
+      if (lp1[1]) lp1[1].textContent = (l40 && l40.footerCountry) || ux.footerCountry;
+      // Complete footer translations across all 40 languages
+      setT('#site-footer .footer-brand span', (l40 && l40.brandSub) || ux.brandSub);
+      setT('#site-footer .footer-brand p', (l40 && l40.footerDesc) || ux.footerDesc);
       const fc = $$('#site-footer .footer-col');
       if (fc[0]) {
         const lis = fc[0].querySelectorAll('li');
-        if (lis[1]) lis[1].textContent = ux.footerCountry;
-        if (lis[2]) lis[2].textContent = ux.footerHours;
-        if (lis[3]) lis[3].textContent = ux.footerPm;
+        if (lis[1]) lis[1].textContent = (l40 && l40.footerCountry) || ux.footerCountry;
+        if (lis[2]) lis[2].textContent = (l40 && l40.hours) || ux.footerHours;
+        if (lis[3]) lis[3].textContent = (l40 && l40.pm) || ux.footerPm;
       }
       if (fc[1]) {
+        const rooms = (l40 && l40.footerRooms) || ux.footerRooms;
         fc[1].querySelectorAll('button').forEach((b, i) => {
-          if (ux.footerRooms[i]) b.textContent = ux.footerRooms[i];
+          if (rooms && rooms[i]) b.textContent = rooms[i];
         });
       }
       if (fc[2]) {
         const cta = fc[2].querySelector('button');
-        if (cta) cta.textContent = ux.footerEvalCta;
+        if (cta) cta.textContent = (l40 && l40.footerEvalCta) || ux.footerEvalCta;
       }
       const fb = $('#site-footer .footer-bottom');
       if (fb) {
         const leftDiv = fb.querySelector('div:first-child');
-        if (leftDiv) leftDiv.innerHTML = `© 2026 <strong>D’Ercole Antichità &amp; Vintage</strong> ${ux.footerBy} · <strong>${ux.vatLabel}: IT 00000000000</strong>`;
+        const byTxt = (l40 && l40.footerBy) || ux.footerBy;
+        const vatTxt = (l40 && l40.vatLabel) || ux.vatLabel;
+        if (leftDiv) leftDiv.innerHTML = `© 2026 <strong>D’Ercole Antichità &amp; Vintage</strong> ${byTxt} · <strong>${vatTxt}: IT 00000000000</strong>`;
         const legLinks = fb.querySelectorAll('button');
-        if (legLinks[0]) legLinks[0].textContent = ux.legalTerms;
-        if (legLinks[1]) legLinks[1].textContent = ux.legalPrivacy;
-        if (legLinks[2]) legLinks[2].textContent = ux.legalCookies;
+        if (legLinks[0]) legLinks[0].textContent = (l40 && l40.legalTerms) || ux.legalTerms;
+        if (legLinks[1]) legLinks[1].textContent = (l40 && l40.legalPrivacy) || ux.legalPrivacy;
+        if (legLinks[2]) legLinks[2].textContent = (l40 && l40.legalCookies) || ux.legalCookies;
       }
     }
 
@@ -3552,7 +3586,7 @@ requestAnimationFrame(render);
     grid.innerHTML = list.map(raw => {
       const item = getItemLoc(raw, code);
       const catLbl = (t && t.cats && t.cats[raw.cat]) || raw.cat;
-      const btnLbl = ux ? ux.detailsBtn : 'Dettagli';
+      const btnLbl = (getLang40(code) && getLang40(code).detailsBtn) || (ux ? ux.detailsBtn : 'Dettagli');
       return `
       <article class="ec-card">
         <img src="${raw.img}" alt="${item.title}" loading="lazy" data-open-ec="${raw.id}">
