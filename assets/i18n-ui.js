@@ -4478,3 +4478,1757 @@ window.DERCOLE_MODAL_COPY = {
     "session": "Login demo aktif. Data profil hanya disimpan di peramban ini."
   }
 };
+
+/* Product specification translations; narratives retain explicitly tagged fallback language. */
+window.DERCOLE_SPEC_LOCALES = {
+  "pt": {
+    "q1": {
+      "Material": "Óleo sobre tela, madeira dourada",
+      "Dimensões": "94 × 76 cm",
+      "Proveniência": "Coleção privada, Lecce",
+      "Estado": "Restaurado e reentelado"
+    },
+    "q2": {
+      "Material": "Óleo sobre tábua de choupo",
+      "Dimensões": "68 × 52 cm",
+      "Proveniência": "Terra d’Otranto",
+      "Estado": "Excelente conservação"
+    },
+    "m1": {
+      "Material": "Marchetaria de nogueira, oliveira e bordo",
+      "Dimensões": "126 × 60 × 94 cm",
+      "Proveniência": "Palácio nobre, Lecce",
+      "Estado": "Restauro integral"
+    },
+    "m2": {
+      "Material": "Madeira de tília dourada, mármore de Carrara",
+      "Dimensões": "118 × 46 × 88 cm",
+      "Proveniência": "Coleção da Apúlia",
+      "Estado": "Excelente"
+    },
+    "s1": {
+      "Material": "Calcário de Lecce",
+      "Dimensões": "42 × 28 × 64 cm",
+      "Proveniência": "Claustro histórico, Salento",
+      "Estado": "Sobre base de basalto"
+    },
+    "s2": {
+      "Material": "Mármore estatuário de Carrara",
+      "Dimensões": "36 × 24 × 58 cm",
+      "Proveniência": "Coleção privada, Apúlia",
+      "Estado": "Íntegro e estável"
+    },
+    "o1": {
+      "Material": "Vidro âmbar de Murano, latão",
+      "Dimensões": "Ø 28 × Altura 44 cm",
+      "Proveniência": "Veneza",
+      "Estado": "Instalação elétrica refeita segundo as normas CE"
+    },
+    "o2": {
+      "Material": "Madeira dourada, bronze patinado",
+      "Dimensões": "Castiçais · Altura 48 cm · Relógio 32 cm",
+      "Proveniência": "Coleção privada",
+      "Estado": "Revisto e em funcionamento"
+    }
+  },
+  "nl": {
+    "q1": {
+      "Materiaal": "Olieverf op doek, verguld hout",
+      "Afmetingen": "94 × 76 cm",
+      "Herkomst": "Privécollectie, Lecce",
+      "Conditie": "Gerestaureerd en gedoubleerd"
+    },
+    "q2": {
+      "Materiaal": "Olieverf op populieren paneel",
+      "Afmetingen": "68 × 52 cm",
+      "Herkomst": "Terra d’Otranto",
+      "Conditie": "Uitstekend bewaard"
+    },
+    "m1": {
+      "Materiaal": "Inlegwerk van noten-, olijf- en esdoornhout",
+      "Afmetingen": "126 × 60 × 94 cm",
+      "Herkomst": "Adellijk palazzo, Lecce",
+      "Conditie": "Volledige restauratie"
+    },
+    "m2": {
+      "Materiaal": "Verguld lindehout, Carrara-marmer",
+      "Afmetingen": "118 × 46 × 88 cm",
+      "Herkomst": "Collectie uit Apulië",
+      "Conditie": "Uitstekend"
+    },
+    "s1": {
+      "Materiaal": "Lecce-kalksteen",
+      "Afmetingen": "42 × 28 × 64 cm",
+      "Herkomst": "Historisch klooster, Salento",
+      "Conditie": "Op basaltvoet"
+    },
+    "s2": {
+      "Materiaal": "Carrara-beeldhouwmarmer",
+      "Afmetingen": "36 × 24 × 58 cm",
+      "Herkomst": "Privécollectie, Apulië",
+      "Conditie": "Intact en stabiel"
+    },
+    "o1": {
+      "Materiaal": "Amberkleurig Murano-glas, messing",
+      "Afmetingen": "Ø 28 × Hoogte 44 cm",
+      "Herkomst": "Venetië",
+      "Conditie": "Opnieuw bedraad volgens CE-normen"
+    },
+    "o2": {
+      "Materiaal": "Verguld hout, gepatineerd brons",
+      "Afmetingen": "Kandelaars · Hoogte 48 cm · Klok 32 cm",
+      "Herkomst": "Privécollectie",
+      "Conditie": "Onderhouden en werkend"
+    }
+  },
+  "pl": {
+    "q1": {
+      "Materiał": "Olej na płótnie, złocone drewno",
+      "Wymiary": "94 × 76 cm",
+      "Pochodzenie": "Kolekcja prywatna, Lecce",
+      "Stan": "Odrestaurowany i zdublowany"
+    },
+    "q2": {
+      "Materiał": "Olej na desce topolowej",
+      "Wymiary": "68 × 52 cm",
+      "Pochodzenie": "Terra d’Otranto",
+      "Stan": "Doskonały stan zachowania"
+    },
+    "m1": {
+      "Materiał": "Intarsja z orzecha, oliwki i klonu",
+      "Wymiary": "126 × 60 × 94 cm",
+      "Pochodzenie": "Szlachecki pałac, Lecce",
+      "Stan": "Pełna konserwacja"
+    },
+    "m2": {
+      "Materiał": "Złocone drewno lipowe, marmur z Carrary",
+      "Wymiary": "118 × 46 × 88 cm",
+      "Pochodzenie": "Kolekcja z Apulii",
+      "Stan": "Doskonały"
+    },
+    "s1": {
+      "Materiał": "Wapień z Lecce",
+      "Wymiary": "42 × 28 × 64 cm",
+      "Pochodzenie": "Zabytkowy krużganek, Salento",
+      "Stan": "Na cokole bazaltowym"
+    },
+    "s2": {
+      "Materiał": "Marmur rzeźbiarski z Carrary",
+      "Wymiary": "36 × 24 × 58 cm",
+      "Pochodzenie": "Kolekcja prywatna, Apulia",
+      "Stan": "Nienaruszony i stabilny"
+    },
+    "o1": {
+      "Materiał": "Bursztynowe szkło Murano, mosiądz",
+      "Wymiary": "Ø 28 × Wysokość 44 cm",
+      "Pochodzenie": "Wenecja",
+      "Stan": "Instalacja elektryczna wymieniona zgodnie z normami CE"
+    },
+    "o2": {
+      "Materiał": "Złocone drewno, patynowany brąz",
+      "Wymiary": "Świeczniki · Wysokość 48 cm · Zegar 32 cm",
+      "Pochodzenie": "Kolekcja prywatna",
+      "Stan": "Po serwisie, sprawny"
+    }
+  },
+  "ro": {
+    "q1": {
+      "Material": "Ulei pe pânză, lemn aurit",
+      "Dimensiuni": "94 × 76 cm",
+      "Proveniență": "Colecție privată, Lecce",
+      "Stare": "Restaurat și dublat"
+    },
+    "q2": {
+      "Material": "Ulei pe panou de plop",
+      "Dimensiuni": "68 × 52 cm",
+      "Proveniență": "Terra d’Otranto",
+      "Stare": "Conservare excelentă"
+    },
+    "m1": {
+      "Material": "Intarsie din nuc, măslin și arțar",
+      "Dimensiuni": "126 × 60 × 94 cm",
+      "Proveniență": "Palat nobiliar, Lecce",
+      "Stare": "Restaurare integrală"
+    },
+    "m2": {
+      "Material": "Lemn de tei aurit, marmură de Carrara",
+      "Dimensiuni": "118 × 46 × 88 cm",
+      "Proveniență": "Colecție din Puglia",
+      "Stare": "Excelentă"
+    },
+    "s1": {
+      "Material": "Calcar de Lecce",
+      "Dimensiuni": "42 × 28 × 64 cm",
+      "Proveniență": "Claustru istoric, Salento",
+      "Stare": "Pe soclu de bazalt"
+    },
+    "s2": {
+      "Material": "Marmură statuară de Carrara",
+      "Dimensiuni": "36 × 24 × 58 cm",
+      "Proveniență": "Colecție privată, Puglia",
+      "Stare": "Intact și stabil"
+    },
+    "o1": {
+      "Material": "Sticlă Murano chihlimbar, alamă",
+      "Dimensiuni": "Ø 28 × Înălțime 44 cm",
+      "Proveniență": "Veneția",
+      "Stare": "Instalație electrică refăcută conform standardelor CE"
+    },
+    "o2": {
+      "Material": "Lemn aurit, bronz patinat",
+      "Dimensiuni": "Sfeșnice · Înălțime 48 cm · Ceas 32 cm",
+      "Proveniență": "Colecție privată",
+      "Stare": "Revizuit și funcțional"
+    }
+  },
+  "el": {
+    "q1": {
+      "Υλικό": "Λάδι σε καμβά, επιχρυσωμένο ξύλο",
+      "Διαστάσεις": "94 × 76 cm",
+      "Προέλευση": "Ιδιωτική συλλογή, Λέτσε",
+      "Κατάσταση": "Συντηρημένο και ενισχυμένο με δεύτερο καμβά"
+    },
+    "q2": {
+      "Υλικό": "Λάδι σε πάνελ λεύκας",
+      "Διαστάσεις": "68 × 52 cm",
+      "Προέλευση": "Terra d’Otranto",
+      "Κατάσταση": "Εξαιρετική διατήρηση"
+    },
+    "m1": {
+      "Υλικό": "Ένθετα καρυδιάς, ελιάς και σφενδάμου",
+      "Διαστάσεις": "126 × 60 × 94 cm",
+      "Προέλευση": "Αριστοκρατικό παλάτι, Λέτσε",
+      "Κατάσταση": "Πλήρης συντήρηση"
+    },
+    "m2": {
+      "Υλικό": "Επιχρυσωμένο ξύλο φλαμουριάς, μάρμαρο Καράρα",
+      "Διαστάσεις": "118 × 46 × 88 cm",
+      "Προέλευση": "Συλλογή από την Απουλία",
+      "Κατάσταση": "Εξαιρετική"
+    },
+    "s1": {
+      "Υλικό": "Ασβεστόλιθος του Λέτσε",
+      "Διαστάσεις": "42 × 28 × 64 cm",
+      "Προέλευση": "Ιστορική μονή, Σαλέντο",
+      "Κατάσταση": "Σε βάθρο βασάλτη"
+    },
+    "s2": {
+      "Υλικό": "Γλυπτικό μάρμαρο Καράρα",
+      "Διαστάσεις": "36 × 24 × 58 cm",
+      "Προέλευση": "Ιδιωτική συλλογή, Απουλία",
+      "Κατάσταση": "Ακέραιο και σταθερό"
+    },
+    "o1": {
+      "Υλικό": "Κεχριμπαρένιο γυαλί Μουράνο, ορείχαλκος",
+      "Διαστάσεις": "Ø 28 × Ύψος 44 cm",
+      "Προέλευση": "Βενετία",
+      "Κατάσταση": "Νέα καλωδίωση σύμφωνα με τα πρότυπα CE"
+    },
+    "o2": {
+      "Υλικό": "Επιχρυσωμένο ξύλο, μπρούντζος με πατίνα",
+      "Διαστάσεις": "Κηροπήγια · Ύψος 48 cm · Ρολόι 32 cm",
+      "Προέλευση": "Ιδιωτική συλλογή",
+      "Κατάσταση": "Συντηρημένο και λειτουργικό"
+    }
+  },
+  "sv": {
+    "q1": {
+      "Material": "Olja på duk, förgyllt trä",
+      "Mått": "94 × 76 cm",
+      "Proveniens": "Privat samling, Lecce",
+      "Skick": "Restaurerad och dubblerad"
+    },
+    "q2": {
+      "Material": "Olja på poppelpannå",
+      "Mått": "68 × 52 cm",
+      "Proveniens": "Terra d’Otranto",
+      "Skick": "Utmärkt bevarad"
+    },
+    "m1": {
+      "Material": "Intarsia i valnöt, olivträ och lönn",
+      "Mått": "126 × 60 × 94 cm",
+      "Proveniens": "Adelspalats, Lecce",
+      "Skick": "Fullständig restaurering"
+    },
+    "m2": {
+      "Material": "Förgyllt lindträ, Carraramarmor",
+      "Mått": "118 × 46 × 88 cm",
+      "Proveniens": "Samling från Apulien",
+      "Skick": "Utmärkt"
+    },
+    "s1": {
+      "Material": "Lecce-kalksten",
+      "Mått": "42 × 28 × 64 cm",
+      "Proveniens": "Historisk klostergård, Salento",
+      "Skick": "På basaltsockel"
+    },
+    "s2": {
+      "Material": "Carrara-statuärmarmor",
+      "Mått": "36 × 24 × 58 cm",
+      "Proveniens": "Privat samling, Apulien",
+      "Skick": "Intakt och stabil"
+    },
+    "o1": {
+      "Material": "Bärnstensfärgat Muranoglas, mässing",
+      "Mått": "Ø 28 × Höjd 44 cm",
+      "Proveniens": "Venedig",
+      "Skick": "Omkopplad enligt CE-standarder"
+    },
+    "o2": {
+      "Material": "Förgyllt trä, patinerad brons",
+      "Mått": "Ljusstakar · Höjd 48 cm · Klocka 32 cm",
+      "Proveniens": "Privat samling",
+      "Skick": "Servad och fungerande"
+    }
+  },
+  "da": {
+    "q1": {
+      "Materiale": "Olie på lærred, forgyldt træ",
+      "Mål": "94 × 76 cm",
+      "Proveniens": "Privat samling, Lecce",
+      "Stand": "Restaureret og dubleret"
+    },
+    "q2": {
+      "Materiale": "Olie på poppelpanel",
+      "Mål": "68 × 52 cm",
+      "Proveniens": "Terra d’Otranto",
+      "Stand": "Fremragende bevaringstilstand"
+    },
+    "m1": {
+      "Materiale": "Intarsia af valnød, oliven og ahorn",
+      "Mål": "126 × 60 × 94 cm",
+      "Proveniens": "Adelspalads, Lecce",
+      "Stand": "Fuld restaurering"
+    },
+    "m2": {
+      "Materiale": "Forgyldt lindetræ, Carrara-marmor",
+      "Mål": "118 × 46 × 88 cm",
+      "Proveniens": "Samling fra Apulien",
+      "Stand": "Fremragende"
+    },
+    "s1": {
+      "Materiale": "Lecce-kalksten",
+      "Mål": "42 × 28 × 64 cm",
+      "Proveniens": "Historisk klostergård, Salento",
+      "Stand": "På basaltsokkel"
+    },
+    "s2": {
+      "Materiale": "Carrara-statuemarmor",
+      "Mål": "36 × 24 × 58 cm",
+      "Proveniens": "Privat samling, Apulien",
+      "Stand": "Intakt og stabil"
+    },
+    "o1": {
+      "Materiale": "Ravfarvet Muranoglas, messing",
+      "Mål": "Ø 28 × Højde 44 cm",
+      "Proveniens": "Venedig",
+      "Stand": "Nye ledninger efter CE-standarder"
+    },
+    "o2": {
+      "Materiale": "Forgyldt træ, patineret bronze",
+      "Mål": "Lysestager · Højde 48 cm · Ur 32 cm",
+      "Proveniens": "Privat samling",
+      "Stand": "Serviceret og fungerende"
+    }
+  },
+  "fi": {
+    "q1": {
+      "Materiaali": "Öljy kankaalle, kullattu puu",
+      "Mitat": "94 × 76 cm",
+      "Alkuperä": "Yksityiskokoelma, Lecce",
+      "Kunto": "Restauroitu ja tukikankaalla vahvistettu"
+    },
+    "q2": {
+      "Materiaali": "Öljy poppelilevylle",
+      "Mitat": "68 × 52 cm",
+      "Alkuperä": "Terra d’Otranto",
+      "Kunto": "Erinomaisesti säilynyt"
+    },
+    "m1": {
+      "Materiaali": "Pähkinä-, oliivi- ja vaahterapuuintarsia",
+      "Mitat": "126 × 60 × 94 cm",
+      "Alkuperä": "Aatelispalatsi, Lecce",
+      "Kunto": "Täydellinen restaurointi"
+    },
+    "m2": {
+      "Materiaali": "Kullattu lehmuspuu, Carraran marmori",
+      "Mitat": "118 × 46 × 88 cm",
+      "Alkuperä": "Apulialainen kokoelma",
+      "Kunto": "Erinomainen"
+    },
+    "s1": {
+      "Materiaali": "Leccen kalkkikivi",
+      "Mitat": "42 × 28 × 64 cm",
+      "Alkuperä": "Historiallinen luostarikäytävä, Salento",
+      "Kunto": "Basalttijalustalla"
+    },
+    "s2": {
+      "Materiaali": "Carraran veistosmarmori",
+      "Mitat": "36 × 24 × 58 cm",
+      "Alkuperä": "Yksityiskokoelma, Apulia",
+      "Kunto": "Ehjä ja vakaa"
+    },
+    "o1": {
+      "Materiaali": "Meripihkanvärinen Murano-lasi, messinki",
+      "Mitat": "Ø 28 × Korkeus 44 cm",
+      "Alkuperä": "Venetsia",
+      "Kunto": "Johdotus uusittu CE-standardien mukaisesti"
+    },
+    "o2": {
+      "Materiaali": "Kullattu puu, patinoitu pronssi",
+      "Mitat": "Kynttilänjalat · Korkeus 48 cm · Kello 32 cm",
+      "Alkuperä": "Yksityiskokoelma",
+      "Kunto": "Huollettu ja toimiva"
+    }
+  },
+  "no": {
+    "q1": {
+      "Materiale": "Olje på lerret, forgylt tre",
+      "Mål": "94 × 76 cm",
+      "Proveniens": "Privat samling, Lecce",
+      "Tilstand": "Restaurert og dublert"
+    },
+    "q2": {
+      "Materiale": "Olje på poppelpanel",
+      "Mål": "68 × 52 cm",
+      "Proveniens": "Terra d’Otranto",
+      "Tilstand": "Utmerket bevart"
+    },
+    "m1": {
+      "Materiale": "Intarsia av valnøtt, oliventre og lønn",
+      "Mål": "126 × 60 × 94 cm",
+      "Proveniens": "Adelspalass, Lecce",
+      "Tilstand": "Full restaurering"
+    },
+    "m2": {
+      "Materiale": "Forgylt lindetre, Carrara-marmor",
+      "Mål": "118 × 46 × 88 cm",
+      "Proveniens": "Samling fra Apulia",
+      "Tilstand": "Utmerket"
+    },
+    "s1": {
+      "Materiale": "Lecce-kalkstein",
+      "Mål": "42 × 28 × 64 cm",
+      "Proveniens": "Historisk klostergang, Salento",
+      "Tilstand": "På basaltsokkel"
+    },
+    "s2": {
+      "Materiale": "Carrara-skulpturmarmor",
+      "Mål": "36 × 24 × 58 cm",
+      "Proveniens": "Privat samling, Apulia",
+      "Tilstand": "Intakt og stabil"
+    },
+    "o1": {
+      "Materiale": "Ravfarget Murano-glass, messing",
+      "Mål": "Ø 28 × Høyde 44 cm",
+      "Proveniens": "Venezia",
+      "Tilstand": "Omkoblet etter CE-standarder"
+    },
+    "o2": {
+      "Materiale": "Forgylt tre, patinert bronse",
+      "Mål": "Lysestaker · Høyde 48 cm · Klokke 32 cm",
+      "Proveniens": "Privat samling",
+      "Tilstand": "Vedlikeholdt og fungerende"
+    }
+  },
+  "cs": {
+    "q1": {
+      "Materiál": "Olej na plátně, zlacené dřevo",
+      "Rozměry": "94 × 76 cm",
+      "Původ": "Soukromá sbírka, Lecce",
+      "Stav": "Restaurováno a opatřeno dubláží"
+    },
+    "q2": {
+      "Materiál": "Olej na topolové desce",
+      "Rozměry": "68 × 52 cm",
+      "Původ": "Terra d’Otranto",
+      "Stav": "Výborně zachováno"
+    },
+    "m1": {
+      "Materiál": "Intarzie z ořechu, olivy a javoru",
+      "Rozměry": "126 × 60 × 94 cm",
+      "Původ": "Šlechtický palác, Lecce",
+      "Stav": "Úplné restaurování"
+    },
+    "m2": {
+      "Materiál": "Zlacené lipové dřevo, carrarský mramor",
+      "Rozměry": "118 × 46 × 88 cm",
+      "Původ": "Apulijská sbírka",
+      "Stav": "Výborný"
+    },
+    "s1": {
+      "Materiál": "Vápenec z Lecce",
+      "Rozměry": "42 × 28 × 64 cm",
+      "Původ": "Historický klášter, Salento",
+      "Stav": "Na čedičovém podstavci"
+    },
+    "s2": {
+      "Materiál": "Carrarský sochařský mramor",
+      "Rozměry": "36 × 24 × 58 cm",
+      "Původ": "Soukromá sbírka, Apulie",
+      "Stav": "Neporušený a stabilní"
+    },
+    "o1": {
+      "Materiál": "Jantarové sklo Murano, mosaz",
+      "Rozměry": "Ø 28 × Výška 44 cm",
+      "Původ": "Benátky",
+      "Stav": "Elektroinstalace obnovena dle norem CE"
+    },
+    "o2": {
+      "Materiál": "Zlacené dřevo, patinovaný bronz",
+      "Rozměry": "Svícny · Výška 48 cm · Hodiny 32 cm",
+      "Původ": "Soukromá sbírka",
+      "Stav": "Po servisu a funkční"
+    }
+  },
+  "sk": {
+    "q1": {
+      "Materiál": "Olej na plátne, pozlátené drevo",
+      "Rozmery": "94 × 76 cm",
+      "Pôvod": "Súkromná zbierka, Lecce",
+      "Stav": "Zreštaurované a zdublované"
+    },
+    "q2": {
+      "Materiál": "Olej na topoľovej doske",
+      "Rozmery": "68 × 52 cm",
+      "Pôvod": "Terra d’Otranto",
+      "Stav": "Výborné zachovanie"
+    },
+    "m1": {
+      "Materiál": "Intarzia z orecha, olivy a javora",
+      "Rozmery": "126 × 60 × 94 cm",
+      "Pôvod": "Šľachtický palác, Lecce",
+      "Stav": "Úplné reštaurovanie"
+    },
+    "m2": {
+      "Materiál": "Pozlátené lipové drevo, carrarský mramor",
+      "Rozmery": "118 × 46 × 88 cm",
+      "Pôvod": "Apúlska zbierka",
+      "Stav": "Výborný"
+    },
+    "s1": {
+      "Materiál": "Vápenec z Lecce",
+      "Rozmery": "42 × 28 × 64 cm",
+      "Pôvod": "Historický kláštor, Salento",
+      "Stav": "Na čadičovom podstavci"
+    },
+    "s2": {
+      "Materiál": "Carrarský sochársky mramor",
+      "Rozmery": "36 × 24 × 58 cm",
+      "Pôvod": "Súkromná zbierka, Apúlia",
+      "Stav": "Neporušený a stabilný"
+    },
+    "o1": {
+      "Materiál": "Jantárové sklo Murano, mosadz",
+      "Rozmery": "Ø 28 × Výška 44 cm",
+      "Pôvod": "Benátky",
+      "Stav": "Elektroinštalácia obnovená podľa noriem CE"
+    },
+    "o2": {
+      "Materiál": "Pozlátené drevo, patinovaný bronz",
+      "Rozmery": "Svietniky · Výška 48 cm · Hodiny 32 cm",
+      "Pôvod": "Súkromná zbierka",
+      "Stav": "Po servise a funkčný"
+    }
+  },
+  "hu": {
+    "q1": {
+      "Anyag": "Olaj, vászon; aranyozott fa",
+      "Méretek": "94 × 76 cm",
+      "Származás": "Magángyűjtemény, Lecce",
+      "Állapot": "Restaurált és dublírozott"
+    },
+    "q2": {
+      "Anyag": "Olaj, nyárfa tábla",
+      "Méretek": "68 × 52 cm",
+      "Származás": "Terra d’Otranto",
+      "Állapot": "Kiváló megőrzöttség"
+    },
+    "m1": {
+      "Anyag": "Dió-, olíva- és juharfa intarzia",
+      "Méretek": "126 × 60 × 94 cm",
+      "Származás": "Nemesi palota, Lecce",
+      "Állapot": "Teljes restaurálás"
+    },
+    "m2": {
+      "Anyag": "Aranyozott hársfa, carrarai márvány",
+      "Méretek": "118 × 46 × 88 cm",
+      "Származás": "Apuliai gyűjtemény",
+      "Állapot": "Kiváló"
+    },
+    "s1": {
+      "Anyag": "Leccei mészkő",
+      "Méretek": "42 × 28 × 64 cm",
+      "Származás": "Történelmi kolostorkerengő, Salento",
+      "Állapot": "Bazalt talapzaton"
+    },
+    "s2": {
+      "Anyag": "Carrarai szobrászmárvány",
+      "Méretek": "36 × 24 × 58 cm",
+      "Származás": "Magángyűjtemény, Apulia",
+      "Állapot": "Ép és stabil"
+    },
+    "o1": {
+      "Anyag": "Borostyánszínű muranói üveg, sárgaréz",
+      "Méretek": "Ø 28 × Magasság 44 cm",
+      "Származás": "Velence",
+      "Állapot": "CE-szabványok szerint újrahuzalozva"
+    },
+    "o2": {
+      "Anyag": "Aranyozott fa, patinázott bronz",
+      "Méretek": "Gyertyatartók · Magasság 48 cm · Óra 32 cm",
+      "Származás": "Magángyűjtemény",
+      "Állapot": "Karbantartott és működő"
+    }
+  },
+  "bg": {
+    "q1": {
+      "Материал": "Маслени бои върху платно, позлатено дърво",
+      "Размери": "94 × 76 cm",
+      "Произход": "Частна колекция, Лече",
+      "Състояние": "Реставрирано и дублирано"
+    },
+    "q2": {
+      "Материал": "Маслени бои върху тополова дъска",
+      "Размери": "68 × 52 cm",
+      "Произход": "Terra d’Otranto",
+      "Състояние": "Отлично запазено"
+    },
+    "m1": {
+      "Материал": "Интарзия от орех, маслина и клен",
+      "Размери": "126 × 60 × 94 cm",
+      "Произход": "Благороднически дворец, Лече",
+      "Състояние": "Пълна реставрация"
+    },
+    "m2": {
+      "Материал": "Позлатена липа, карарски мрамор",
+      "Размери": "118 × 46 × 88 cm",
+      "Произход": "Колекция от Пулия",
+      "Състояние": "Отлично"
+    },
+    "s1": {
+      "Материал": "Варовик от Лече",
+      "Размери": "42 × 28 × 64 cm",
+      "Произход": "Исторически манастир, Саленто",
+      "Състояние": "Върху базалтова основа"
+    },
+    "s2": {
+      "Материал": "Карарски скулптурен мрамор",
+      "Размери": "36 × 24 × 58 cm",
+      "Произход": "Частна колекция, Пулия",
+      "Състояние": "Цяло и стабилно"
+    },
+    "o1": {
+      "Материал": "Кехлибарено стъкло Мурано, месинг",
+      "Размери": "Ø 28 × Височина 44 cm",
+      "Произход": "Венеция",
+      "Състояние": "Ново окабеляване по стандартите CE"
+    },
+    "o2": {
+      "Материал": "Позлатено дърво, патиниран бронз",
+      "Размери": "Свещници · Височина 48 cm · Часовник 32 cm",
+      "Произход": "Частна колекция",
+      "Състояние": "Обслужено и работещо"
+    }
+  },
+  "hr": {
+    "q1": {
+      "Materijal": "Ulje na platnu, pozlaćeno drvo",
+      "Dimenzije": "94 × 76 cm",
+      "Podrijetlo": "Privatna zbirka, Lecce",
+      "Stanje": "Restaurirano i podlijepljeno novim platnom"
+    },
+    "q2": {
+      "Materijal": "Ulje na topolovoj dasci",
+      "Dimenzije": "68 × 52 cm",
+      "Podrijetlo": "Terra d’Otranto",
+      "Stanje": "Izvrsno očuvano"
+    },
+    "m1": {
+      "Materijal": "Intarzija od oraha, masline i javora",
+      "Dimenzije": "126 × 60 × 94 cm",
+      "Podrijetlo": "Plemićka palača, Lecce",
+      "Stanje": "Potpuna restauracija"
+    },
+    "m2": {
+      "Materijal": "Pozlaćeno lipovo drvo, carrarski mramor",
+      "Dimenzije": "118 × 46 × 88 cm",
+      "Podrijetlo": "Zbirka iz Apulije",
+      "Stanje": "Izvrsno"
+    },
+    "s1": {
+      "Materijal": "Vapnenac iz Leccea",
+      "Dimenzije": "42 × 28 × 64 cm",
+      "Podrijetlo": "Povijesni samostanski klaustar, Salento",
+      "Stanje": "Na bazaltnom postolju"
+    },
+    "s2": {
+      "Materijal": "Carrarski kiparski mramor",
+      "Dimenzije": "36 × 24 × 58 cm",
+      "Podrijetlo": "Privatna zbirka, Apulija",
+      "Stanje": "Netaknuto i stabilno"
+    },
+    "o1": {
+      "Materijal": "Jantarno staklo Murano, mjed",
+      "Dimenzije": "Ø 28 × Visina 44 cm",
+      "Podrijetlo": "Venecija",
+      "Stanje": "Nove električne instalacije prema CE normama"
+    },
+    "o2": {
+      "Materijal": "Pozlaćeno drvo, patinirana bronca",
+      "Dimenzije": "Svijećnjaci · Visina 48 cm · Sat 32 cm",
+      "Podrijetlo": "Privatna zbirka",
+      "Stanje": "Servisirano i ispravno"
+    }
+  },
+  "sl": {
+    "q1": {
+      "Material": "Olje na platnu, pozlačen les",
+      "Mere": "94 × 76 cm",
+      "Izvor": "Zasebna zbirka, Lecce",
+      "Stanje": "Restavrirano in podloženo z novim platnom"
+    },
+    "q2": {
+      "Material": "Olje na topolovi plošči",
+      "Mere": "68 × 52 cm",
+      "Izvor": "Terra d’Otranto",
+      "Stanje": "Odlično ohranjeno"
+    },
+    "m1": {
+      "Material": "Intarzija iz oreha, oljke in javorja",
+      "Mere": "126 × 60 × 94 cm",
+      "Izvor": "Plemiška palača, Lecce",
+      "Stanje": "Popolno restavriranje"
+    },
+    "m2": {
+      "Material": "Pozlačen lipov les, carrarski marmor",
+      "Mere": "118 × 46 × 88 cm",
+      "Izvor": "Apulijska zbirka",
+      "Stanje": "Odlično"
+    },
+    "s1": {
+      "Material": "Apnenec iz Lecceja",
+      "Mere": "42 × 28 × 64 cm",
+      "Izvor": "Zgodovinski samostanski križni hodnik, Salento",
+      "Stanje": "Na bazaltnem podstavku"
+    },
+    "s2": {
+      "Material": "Carrarski kiparski marmor",
+      "Mere": "36 × 24 × 58 cm",
+      "Izvor": "Zasebna zbirka, Apulija",
+      "Stanje": "Nepoškodovano in stabilno"
+    },
+    "o1": {
+      "Material": "Jantarno steklo Murano, medenina",
+      "Mere": "Ø 28 × Višina 44 cm",
+      "Izvor": "Benetke",
+      "Stanje": "Obnovljena napeljava po standardih CE"
+    },
+    "o2": {
+      "Material": "Pozlačen les, patiniran bron",
+      "Mere": "Svečniki · Višina 48 cm · Ura 32 cm",
+      "Izvor": "Zasebna zbirka",
+      "Stanje": "Servisirano in delujoče"
+    }
+  },
+  "et": {
+    "q1": {
+      "Materjal": "Õli lõuendil, kullatud puit",
+      "Mõõtmed": "94 × 76 cm",
+      "Päritolu": "Erakogu, Lecce",
+      "Seisukord": "Restaureeritud ja dubleeritud"
+    },
+    "q2": {
+      "Materjal": "Õli paplipaneelil",
+      "Mõõtmed": "68 × 52 cm",
+      "Päritolu": "Terra d’Otranto",
+      "Seisukord": "Suurepäraselt säilinud"
+    },
+    "m1": {
+      "Materjal": "Pähkli-, oliivi- ja vahtrapuidust intarsia",
+      "Mõõtmed": "126 × 60 × 94 cm",
+      "Päritolu": "Aadlipalee, Lecce",
+      "Seisukord": "Täielikult restaureeritud"
+    },
+    "m2": {
+      "Materjal": "Kullatud pärnapuit, Carrara marmor",
+      "Mõõtmed": "118 × 46 × 88 cm",
+      "Päritolu": "Apuulia kogu",
+      "Seisukord": "Suurepärane"
+    },
+    "s1": {
+      "Materjal": "Lecce lubjakivi",
+      "Mõõtmed": "42 × 28 × 64 cm",
+      "Päritolu": "Ajalooline kloostrikäik, Salento",
+      "Seisukord": "Basaltalusel"
+    },
+    "s2": {
+      "Materjal": "Carrara skulptuurimarmor",
+      "Mõõtmed": "36 × 24 × 58 cm",
+      "Päritolu": "Erakogu, Apuulia",
+      "Seisukord": "Terve ja stabiilne"
+    },
+    "o1": {
+      "Materjal": "Merevaigukarva Murano klaas, messing",
+      "Mõõtmed": "Ø 28 × Kõrgus 44 cm",
+      "Päritolu": "Veneetsia",
+      "Seisukord": "Juhtmestik uuendatud CE standardite kohaselt"
+    },
+    "o2": {
+      "Materjal": "Kullatud puit, patineeritud pronks",
+      "Mõõtmed": "Küünlajalad · Kõrgus 48 cm · Kell 32 cm",
+      "Päritolu": "Erakogu",
+      "Seisukord": "Hooldatud ja töökorras"
+    }
+  },
+  "lv": {
+    "q1": {
+      "Materiāls": "Eļļa uz audekla, zeltīts koks",
+      "Izmēri": "94 × 76 cm",
+      "Izcelsme": "Privāta kolekcija, Leče",
+      "Stāvoklis": "Restaurēts un dublēts"
+    },
+    "q2": {
+      "Materiāls": "Eļļa uz papeles koka paneļa",
+      "Izmēri": "68 × 52 cm",
+      "Izcelsme": "Terra d’Otranto",
+      "Stāvoklis": "Lieliski saglabāts"
+    },
+    "m1": {
+      "Materiāls": "Valriekstkoka, olīvkoka un kļavas intarsija",
+      "Izmēri": "126 × 60 × 94 cm",
+      "Izcelsme": "Dižciltīgo pils, Leče",
+      "Stāvoklis": "Pilnīga restaurācija"
+    },
+    "m2": {
+      "Materiāls": "Zeltīts liepas koks, Karāras marmors",
+      "Izmēri": "118 × 46 × 88 cm",
+      "Izcelsme": "Apūlijas kolekcija",
+      "Stāvoklis": "Lielisks"
+    },
+    "s1": {
+      "Materiāls": "Lečes kaļķakmens",
+      "Izmēri": "42 × 28 × 64 cm",
+      "Izcelsme": "Vēsturiska klostera galerija, Salento",
+      "Stāvoklis": "Uz bazalta pamatnes"
+    },
+    "s2": {
+      "Materiāls": "Karāras tēlniecības marmors",
+      "Izmēri": "36 × 24 × 58 cm",
+      "Izcelsme": "Privāta kolekcija, Apūlija",
+      "Stāvoklis": "Neskarts un stabils"
+    },
+    "o1": {
+      "Materiāls": "Dzintarkrāsas Murano stikls, misiņš",
+      "Izmēri": "Ø 28 × Augstums 44 cm",
+      "Izcelsme": "Venēcija",
+      "Stāvoklis": "Elektroinstalācija atjaunota atbilstoši CE standartiem"
+    },
+    "o2": {
+      "Materiāls": "Zeltīts koks, patinēta bronza",
+      "Izmēri": "Svečturi · Augstums 48 cm · Pulkstenis 32 cm",
+      "Izcelsme": "Privāta kolekcija",
+      "Stāvoklis": "Apkopts un darba kārtībā"
+    }
+  },
+  "lt": {
+    "q1": {
+      "Medžiaga": "Aliejus ant drobės, paauksuota mediena",
+      "Matmenys": "94 × 76 cm",
+      "Kilmė": "Privati kolekcija, Lečė",
+      "Būklė": "Restauruota ir dubliuota"
+    },
+    "q2": {
+      "Medžiaga": "Aliejus ant tuopos lentos",
+      "Matmenys": "68 × 52 cm",
+      "Kilmė": "Terra d’Otranto",
+      "Būklė": "Puikiai išlikęs"
+    },
+    "m1": {
+      "Medžiaga": "Riešutmedžio, alyvmedžio ir klevo intarsija",
+      "Matmenys": "126 × 60 × 94 cm",
+      "Kilmė": "Bajorų rūmai, Lečė",
+      "Būklė": "Visiška restauracija"
+    },
+    "m2": {
+      "Medžiaga": "Paauksuota liepos mediena, Kararos marmuras",
+      "Matmenys": "118 × 46 × 88 cm",
+      "Kilmė": "Apulijos kolekcija",
+      "Būklė": "Puiki"
+    },
+    "s1": {
+      "Medžiaga": "Lečės kalkakmenis",
+      "Matmenys": "42 × 28 × 64 cm",
+      "Kilmė": "Istorinė vienuolyno galerija, Salento",
+      "Būklė": "Ant bazalto pagrindo"
+    },
+    "s2": {
+      "Medžiaga": "Kararos skulptūrinis marmuras",
+      "Matmenys": "36 × 24 × 58 cm",
+      "Kilmė": "Privati kolekcija, Apulija",
+      "Būklė": "Nepažeistas ir stabilus"
+    },
+    "o1": {
+      "Medžiaga": "Gintaro spalvos Murano stiklas, žalvaris",
+      "Matmenys": "Ø 28 × Aukštis 44 cm",
+      "Kilmė": "Venecija",
+      "Būklė": "Elektros instaliacija atnaujinta pagal CE standartus"
+    },
+    "o2": {
+      "Medžiaga": "Paauksuota mediena, patinuota bronza",
+      "Matmenys": "Žvakidės · Aukštis 48 cm · Laikrodis 32 cm",
+      "Kilmė": "Privati kolekcija",
+      "Būklė": "Aptarnauta ir veikia"
+    }
+  },
+  "mt": {
+    "q1": {
+      "Materjal": "Żejt fuq tila, injam indurat",
+      "Dimensjonijiet": "94 × 76 cm",
+      "Provenjenza": "Kollezzjoni privata, Lecce",
+      "Kundizzjoni": "Restawrata u msaħħa b’tila oħra"
+    },
+    "q2": {
+      "Materjal": "Żejt fuq panew tal-luq",
+      "Dimensjonijiet": "68 × 52 cm",
+      "Provenjenza": "Terra d’Otranto",
+      "Kundizzjoni": "Preservazzjoni eċċellenti"
+    },
+    "m1": {
+      "Materjal": "Intarsjar tal-ġewż, taż-żebbuġ u tal-aġġru",
+      "Dimensjonijiet": "126 × 60 × 94 cm",
+      "Provenjenza": "Palazz nobbli, Lecce",
+      "Kundizzjoni": "Restawr sħiħ"
+    },
+    "m2": {
+      "Materjal": "Injam indurat tat-tilju, irħam ta’ Carrara",
+      "Dimensjonijiet": "118 × 46 × 88 cm",
+      "Provenjenza": "Kollezzjoni mill-Puglia",
+      "Kundizzjoni": "Eċċellenti"
+    },
+    "s1": {
+      "Materjal": "Ġebla tal-franka ta’ Lecce",
+      "Dimensjonijiet": "42 × 28 × 64 cm",
+      "Provenjenza": "Kjostru storiku, Salento",
+      "Kundizzjoni": "Fuq bażi tal-bażalt"
+    },
+    "s2": {
+      "Materjal": "Irħam ta’ Carrara għall-iskultura",
+      "Dimensjonijiet": "36 × 24 × 58 cm",
+      "Provenjenza": "Kollezzjoni privata, Puglia",
+      "Kundizzjoni": "Intatt u stabbli"
+    },
+    "o1": {
+      "Materjal": "Ħġieġ Murano lewn l-ambra, ram isfar",
+      "Dimensjonijiet": "Ø 28 × Għoli 44 cm",
+      "Provenjenza": "Venezja",
+      "Kundizzjoni": "Wajers elettriċi mġedda skont l-istandards CE"
+    },
+    "o2": {
+      "Materjal": "Injam indurat, bronż bil-patina",
+      "Dimensjonijiet": "Gandlieri · Għoli 48 cm · Arloġġ 32 cm",
+      "Provenjenza": "Kollezzjoni privata",
+      "Kundizzjoni": "Servisjat u jaħdem"
+    }
+  },
+  "ga": {
+    "q1": {
+      "Ábhar": "Ola ar chanbhás, adhmad óraithe",
+      "Toisí": "94 × 76 cm",
+      "Bunús": "Bailiúchán príobháideach, Lecce",
+      "Bail": "Athchóirithe agus líneáilte"
+    },
+    "q2": {
+      "Ábhar": "Ola ar phainéal poibleoige",
+      "Toisí": "68 × 52 cm",
+      "Bunús": "Terra d’Otranto",
+      "Bail": "Caomhnaithe go han-mhaith"
+    },
+    "m1": {
+      "Ábhar": "Ionleagan gallchnó, olóige agus mailpe",
+      "Toisí": "126 × 60 × 94 cm",
+      "Bunús": "Pálás uasal, Lecce",
+      "Bail": "Athchóiriú iomlán"
+    },
+    "m2": {
+      "Ábhar": "Adhmad teile óraithe, marmar Carrara",
+      "Toisí": "118 × 46 × 88 cm",
+      "Bunús": "Bailiúchán ó Apulia",
+      "Bail": "Ar fheabhas"
+    },
+    "s1": {
+      "Ábhar": "Aolchloch Lecce",
+      "Toisí": "42 × 28 × 64 cm",
+      "Bunús": "Clabhstra stairiúil, Salento",
+      "Bail": "Ar bhonn basalt"
+    },
+    "s2": {
+      "Ábhar": "Marmar dealbhóireachta Carrara",
+      "Toisí": "36 × 24 × 58 cm",
+      "Bunús": "Bailiúchán príobháideach, Apulia",
+      "Bail": "Slán agus cobhsaí"
+    },
+    "o1": {
+      "Ábhar": "Gloine ómra Murano, práis",
+      "Toisí": "Ø 28 × Airde 44 cm",
+      "Bunús": "An Veinéis",
+      "Bail": "Athshreangaithe de réir chaighdeáin CE"
+    },
+    "o2": {
+      "Ábhar": "Adhmad óraithe, cré-umha le patina",
+      "Toisí": "Coinnleoirí · Airde 48 cm · Clog 32 cm",
+      "Bunús": "Bailiúchán príobháideach",
+      "Bail": "Seirbhísithe agus ag obair"
+    }
+  },
+  "tr": {
+    "q1": {
+      "Malzeme": "Tuval üzerine yağlıboya, yaldızlı ahşap",
+      "Boyutlar": "94 × 76 cm",
+      "Köken": "Özel koleksiyon, Lecce",
+      "Durum": "Restore edilmiş ve astarlanmış"
+    },
+    "q2": {
+      "Malzeme": "Kavak panel üzerine yağlıboya",
+      "Boyutlar": "68 × 52 cm",
+      "Köken": "Terra d’Otranto",
+      "Durum": "Mükemmel korunmuş"
+    },
+    "m1": {
+      "Malzeme": "Ceviz, zeytin ve akçaağaç kakma",
+      "Boyutlar": "126 × 60 × 94 cm",
+      "Köken": "Soylu saray, Lecce",
+      "Durum": "Tam restorasyon"
+    },
+    "m2": {
+      "Malzeme": "Yaldızlı ıhlamur ağacı, Carrara mermeri",
+      "Boyutlar": "118 × 46 × 88 cm",
+      "Köken": "Puglia koleksiyonu",
+      "Durum": "Mükemmel"
+    },
+    "s1": {
+      "Malzeme": "Lecce kireçtaşı",
+      "Boyutlar": "42 × 28 × 64 cm",
+      "Köken": "Tarihi manastır avlusu, Salento",
+      "Durum": "Bazalt kaide üzerinde"
+    },
+    "s2": {
+      "Malzeme": "Carrara heykel mermeri",
+      "Boyutlar": "36 × 24 × 58 cm",
+      "Köken": "Özel koleksiyon, Puglia",
+      "Durum": "Sağlam ve dengeli"
+    },
+    "o1": {
+      "Malzeme": "Kehribar Murano camı, pirinç",
+      "Boyutlar": "Ø 28 × Yükseklik 44 cm",
+      "Köken": "Venedik",
+      "Durum": "CE standartlarına uygun yeni kablolama"
+    },
+    "o2": {
+      "Malzeme": "Yaldızlı ahşap, patinalı bronz",
+      "Boyutlar": "Şamdanlar · Yükseklik 48 cm · Saat 32 cm",
+      "Köken": "Özel koleksiyon",
+      "Durum": "Bakımı yapılmış ve çalışır durumda"
+    }
+  },
+  "ru": {
+    "q1": {
+      "Материал": "Холст, масло; позолоченное дерево",
+      "Размеры": "94 × 76 cm",
+      "Происхождение": "Частная коллекция, Лечче",
+      "Состояние": "Отреставрировано и дублировано"
+    },
+    "q2": {
+      "Материал": "Масло на тополиной доске",
+      "Размеры": "68 × 52 cm",
+      "Происхождение": "Terra d’Otranto",
+      "Состояние": "Отличная сохранность"
+    },
+    "m1": {
+      "Материал": "Инкрустация орехом, оливой и клёном",
+      "Размеры": "126 × 60 × 94 cm",
+      "Происхождение": "Дворянский палаццо, Лечче",
+      "Состояние": "Полная реставрация"
+    },
+    "m2": {
+      "Материал": "Позолоченная липа, каррарский мрамор",
+      "Размеры": "118 × 46 × 88 cm",
+      "Происхождение": "Коллекция из Апулии",
+      "Состояние": "Отличное"
+    },
+    "s1": {
+      "Материал": "Известняк Лечче",
+      "Размеры": "42 × 28 × 64 cm",
+      "Происхождение": "Исторический монастырский двор, Саленто",
+      "Состояние": "На базальтовом постаменте"
+    },
+    "s2": {
+      "Материал": "Каррарский скульптурный мрамор",
+      "Размеры": "36 × 24 × 58 cm",
+      "Происхождение": "Частная коллекция, Апулия",
+      "Состояние": "Целое и устойчивое"
+    },
+    "o1": {
+      "Материал": "Янтарное муранское стекло, латунь",
+      "Размеры": "Ø 28 × Высота 44 cm",
+      "Происхождение": "Венеция",
+      "Состояние": "Проводка заменена по стандартам CE"
+    },
+    "o2": {
+      "Материал": "Позолоченное дерево, патинированная бронза",
+      "Размеры": "Подсвечники · Высота 48 cm · Часы 32 cm",
+      "Происхождение": "Частная коллекция",
+      "Состояние": "Обслужено и в рабочем состоянии"
+    }
+  },
+  "uk": {
+    "q1": {
+      "Матеріал": "Олія на полотні, позолочене дерево",
+      "Розміри": "94 × 76 cm",
+      "Походження": "Приватна колекція, Лечче",
+      "Стан": "Відреставровано та дубльовано"
+    },
+    "q2": {
+      "Матеріал": "Олія на тополевій дошці",
+      "Розміри": "68 × 52 cm",
+      "Походження": "Terra d’Otranto",
+      "Стан": "Відмінна збереженість"
+    },
+    "m1": {
+      "Матеріал": "Інкрустація горіхом, оливою і кленом",
+      "Розміри": "126 × 60 × 94 cm",
+      "Походження": "Шляхетний палац, Лечче",
+      "Стан": "Повна реставрація"
+    },
+    "m2": {
+      "Матеріал": "Позолочена липа, каррарський мармур",
+      "Розміри": "118 × 46 × 88 cm",
+      "Походження": "Колекція з Апулії",
+      "Стан": "Відмінний"
+    },
+    "s1": {
+      "Матеріал": "Вапняк Лечче",
+      "Розміри": "42 × 28 × 64 cm",
+      "Походження": "Історичний монастирський двір, Саленто",
+      "Стан": "На базальтовому постаменті"
+    },
+    "s2": {
+      "Матеріал": "Каррарський скульптурний мармур",
+      "Розміри": "36 × 24 × 58 cm",
+      "Походження": "Приватна колекція, Апулія",
+      "Стан": "Ціле й стійке"
+    },
+    "o1": {
+      "Матеріал": "Бурштинове муранське скло, латунь",
+      "Розміри": "Ø 28 × Висота 44 cm",
+      "Походження": "Венеція",
+      "Стан": "Проводку оновлено за стандартами CE"
+    },
+    "o2": {
+      "Матеріал": "Позолочене дерево, патинована бронза",
+      "Розміри": "Свічники · Висота 48 cm · Годинник 32 cm",
+      "Походження": "Приватна колекція",
+      "Стан": "Обслужено, у робочому стані"
+    }
+  },
+  "zh": {
+    "q1": {
+      "材质": "布面油画、镀金木材",
+      "尺寸": "94 × 76 cm",
+      "来源": "莱切私人收藏",
+      "状况": "已修复并加衬"
+    },
+    "q2": {
+      "材质": "杨木板油画",
+      "尺寸": "68 × 52 cm",
+      "来源": "Terra d’Otranto",
+      "状况": "保存极佳"
+    },
+    "m1": {
+      "材质": "胡桃木、橄榄木与枫木镶嵌",
+      "尺寸": "126 × 60 × 94 cm",
+      "来源": "莱切贵族宅邸",
+      "状况": "全面修复"
+    },
+    "m2": {
+      "材质": "镀金椴木、卡拉拉大理石",
+      "尺寸": "118 × 46 × 88 cm",
+      "来源": "普利亚收藏",
+      "状况": "极佳"
+    },
+    "s1": {
+      "材质": "莱切石灰岩",
+      "尺寸": "42 × 28 × 64 cm",
+      "来源": "萨伦托历史回廊",
+      "状况": "置于玄武岩底座"
+    },
+    "s2": {
+      "材质": "卡拉拉雕塑大理石",
+      "尺寸": "36 × 24 × 58 cm",
+      "来源": "普利亚私人收藏",
+      "状况": "完整且稳定"
+    },
+    "o1": {
+      "材质": "琥珀色穆拉诺玻璃、黄铜",
+      "尺寸": "Ø 28 × 高度 44 cm",
+      "来源": "威尼斯",
+      "状况": "已按 CE 标准重新布线"
+    },
+    "o2": {
+      "材质": "镀金木材、带古铜色包浆的青铜",
+      "尺寸": "烛台 · 高度 48 cm · 时钟 32 cm",
+      "来源": "私人收藏",
+      "状况": "已保养，可正常使用"
+    }
+  },
+  "ja": {
+    "q1": {
+      "素材": "キャンバスに油彩、金箔仕上げの木材",
+      "寸法": "94 × 76 cm",
+      "来歴": "レッチェの個人コレクション",
+      "状態": "修復済み・裏打ち補強済み"
+    },
+    "q2": {
+      "素材": "ポプラ板に油彩",
+      "寸法": "68 × 52 cm",
+      "来歴": "Terra d’Otranto",
+      "状態": "保存状態極めて良好"
+    },
+    "m1": {
+      "素材": "ウォールナット・オリーブ・メープルの象嵌",
+      "寸法": "126 × 60 × 94 cm",
+      "来歴": "レッチェの貴族邸宅",
+      "状態": "全面修復済み"
+    },
+    "m2": {
+      "素材": "金箔仕上げのリンデン材、カッラーラ大理石",
+      "寸法": "118 × 46 × 88 cm",
+      "来歴": "プーリアのコレクション",
+      "状態": "極めて良好"
+    },
+    "s1": {
+      "素材": "レッチェ石灰岩",
+      "寸法": "42 × 28 × 64 cm",
+      "来歴": "サレントの歴史的回廊",
+      "状態": "玄武岩の台座付き"
+    },
+    "s2": {
+      "素材": "カッラーラ産彫刻用大理石",
+      "寸法": "36 × 24 × 58 cm",
+      "来歴": "プーリアの個人コレクション",
+      "状態": "無傷で安定"
+    },
+    "o1": {
+      "素材": "琥珀色のムラーノガラス、真鍮",
+      "寸法": "Ø 28 × 高さ 44 cm",
+      "来歴": "ヴェネツィア",
+      "状態": "CE規格に適合する再配線済み"
+    },
+    "o2": {
+      "素材": "金箔仕上げの木材、パティナ付き青銅",
+      "寸法": "燭台 · 高さ 48 cm · 時計 32 cm",
+      "来歴": "個人コレクション",
+      "状態": "点検整備済み・動作良好"
+    }
+  },
+  "ko": {
+    "q1": {
+      "재료": "캔버스 유화, 금박 목재",
+      "크기": "94 × 76 cm",
+      "출처": "레체 개인 소장품",
+      "상태": "복원 및 뒷면 보강 완료"
+    },
+    "q2": {
+      "재료": "포플러 패널 유화",
+      "크기": "68 × 52 cm",
+      "출처": "Terra d’Otranto",
+      "상태": "보존 상태 매우 우수"
+    },
+    "m1": {
+      "재료": "호두나무, 올리브나무, 단풍나무 상감",
+      "크기": "126 × 60 × 94 cm",
+      "출처": "레체 귀족 저택",
+      "상태": "전체 복원 완료"
+    },
+    "m2": {
+      "재료": "금박 피나무, 카라라 대리석",
+      "크기": "118 × 46 × 88 cm",
+      "출처": "풀리아 소장품",
+      "상태": "매우 우수"
+    },
+    "s1": {
+      "재료": "레체 석회암",
+      "크기": "42 × 28 × 64 cm",
+      "출처": "살렌토 역사적 수도원 회랑",
+      "상태": "현무암 받침대 위"
+    },
+    "s2": {
+      "재료": "카라라 조각용 대리석",
+      "크기": "36 × 24 × 58 cm",
+      "출처": "풀리아 개인 소장품",
+      "상태": "온전하고 안정됨"
+    },
+    "o1": {
+      "재료": "호박색 무라노 유리, 황동",
+      "크기": "Ø 28 × 높이 44 cm",
+      "출처": "베네치아",
+      "상태": "CE 표준에 따라 배선 교체"
+    },
+    "o2": {
+      "재료": "금박 목재, 파티나 처리 청동",
+      "크기": "촛대 · 높이 48 cm · 시계 32 cm",
+      "출처": "개인 소장품",
+      "상태": "정비 완료 및 정상 작동"
+    }
+  },
+  "ar": {
+    "q1": {
+      "المادة": "ألوان زيتية على قماش، خشب مذهّب",
+      "الأبعاد": "94 × 76 cm",
+      "المنشأ": "مجموعة خاصة، ليتشي",
+      "الحالة": "مرممة ومدعمة بقماش خلفي"
+    },
+    "q2": {
+      "المادة": "ألوان زيتية على لوح حور",
+      "الأبعاد": "68 × 52 cm",
+      "المنشأ": "Terra d’Otranto",
+      "الحالة": "حفظ ممتاز"
+    },
+    "m1": {
+      "المادة": "تطعيم من خشب الجوز والزيتون والقيقب",
+      "الأبعاد": "126 × 60 × 94 cm",
+      "المنشأ": "قصر أرستقراطي، ليتشي",
+      "الحالة": "ترميم كامل"
+    },
+    "m2": {
+      "المادة": "خشب زيزفون مذهّب، رخام كارارا",
+      "الأبعاد": "118 × 46 × 88 cm",
+      "المنشأ": "مجموعة من بوليا",
+      "الحالة": "ممتازة"
+    },
+    "s1": {
+      "المادة": "حجر ليتشي الجيري",
+      "الأبعاد": "42 × 28 × 64 cm",
+      "المنشأ": "رواق دير تاريخي، سالينتو",
+      "الحالة": "على قاعدة من البازلت"
+    },
+    "s2": {
+      "المادة": "رخام كارارا للنحت",
+      "الأبعاد": "36 × 24 × 58 cm",
+      "المنشأ": "مجموعة خاصة، بوليا",
+      "الحالة": "سليمة ومستقرة"
+    },
+    "o1": {
+      "المادة": "زجاج مورانو كهرماني، نحاس أصفر",
+      "الأبعاد": "Ø 28 × الارتفاع 44 cm",
+      "المنشأ": "البندقية",
+      "الحالة": "تم تجديد الأسلاك وفق معايير CE"
+    },
+    "o2": {
+      "المادة": "خشب مذهّب، برونز معتّق",
+      "الأبعاد": "الشمعدانات · الارتفاع 48 cm · الساعة 32 cm",
+      "المنشأ": "مجموعة خاصة",
+      "الحالة": "تمت صيانتها وتعمل بشكل سليم"
+    }
+  },
+  "he": {
+    "q1": {
+      "חומר": "שמן על בד, עץ מוזהב",
+      "מידות": "94 × 76 cm",
+      "מקור": "אוסף פרטי, לצ׳ה",
+      "מצב": "משוחזר ומחוזק בבד נוסף"
+    },
+    "q2": {
+      "חומר": "שמן על לוח צפצפה",
+      "מידות": "68 × 52 cm",
+      "מקור": "Terra d’Otranto",
+      "מצב": "שימור מעולה"
+    },
+    "m1": {
+      "חומר": "שיבוצי עץ אגוז, זית ומייפל",
+      "מידות": "126 × 60 × 94 cm",
+      "מקור": "ארמון אצולה, לצ׳ה",
+      "מצב": "שחזור מלא"
+    },
+    "m2": {
+      "חומר": "עץ טיליה מוזהב, שיש קרארה",
+      "מידות": "118 × 46 × 88 cm",
+      "מקור": "אוסף מאפוליה",
+      "מצב": "מעולה"
+    },
+    "s1": {
+      "חומר": "אבן גיר מלצ׳ה",
+      "מידות": "42 × 28 × 64 cm",
+      "מקור": "אכסדרת מנזר היסטורית, סלנטו",
+      "מצב": "על בסיס בזלת"
+    },
+    "s2": {
+      "חומר": "שיש קרארה לפיסול",
+      "מידות": "36 × 24 × 58 cm",
+      "מקור": "אוסף פרטי, אפוליה",
+      "מצב": "שלם ויציב"
+    },
+    "o1": {
+      "חומר": "זכוכית מוראנו בגוון ענבר, פליז",
+      "מידות": "Ø 28 × גובה 44 cm",
+      "מקור": "ונציה",
+      "מצב": "חיווט חודש בהתאם לתקני CE"
+    },
+    "o2": {
+      "חומר": "עץ מוזהב, ברונזה עם פטינה",
+      "מידות": "פמוטים · גובה 48 cm · שעון 32 cm",
+      "מקור": "אוסף פרטי",
+      "מצב": "טופל ופועל"
+    }
+  },
+  "fa": {
+    "q1": {
+      "جنس": "رنگ روغن روی بوم، چوب طلاکاری‌شده",
+      "ابعاد": "94 × 76 cm",
+      "منشأ": "مجموعه خصوصی، لچه",
+      "وضعیت": "مرمت و آسترگذاری شده"
+    },
+    "q2": {
+      "جنس": "رنگ روغن روی تخته صنوبر",
+      "ابعاد": "68 × 52 cm",
+      "منشأ": "Terra d’Otranto",
+      "وضعیت": "حفظ‌شدگی عالی"
+    },
+    "m1": {
+      "جنس": "معرق چوب گردو، زیتون و افرا",
+      "ابعاد": "126 × 60 × 94 cm",
+      "منشأ": "کاخ اشرافی، لچه",
+      "وضعیت": "مرمت کامل"
+    },
+    "m2": {
+      "جنس": "چوب نمدار طلاکاری‌شده، مرمر کارارا",
+      "ابعاد": "118 × 46 × 88 cm",
+      "منشأ": "مجموعه‌ای از پولیا",
+      "وضعیت": "عالی"
+    },
+    "s1": {
+      "جنس": "سنگ آهک لچه",
+      "ابعاد": "42 × 28 × 64 cm",
+      "منشأ": "رواق صومعه تاریخی، سالنتو",
+      "وضعیت": "روی پایه بازالت"
+    },
+    "s2": {
+      "جنس": "مرمر مجسمه‌سازی کارارا",
+      "ابعاد": "36 × 24 × 58 cm",
+      "منشأ": "مجموعه خصوصی، پولیا",
+      "وضعیت": "سالم و پایدار"
+    },
+    "o1": {
+      "جنس": "شیشه کهربایی مورانو، برنج",
+      "ابعاد": "Ø 28 × ارتفاع 44 cm",
+      "منشأ": "ونیز",
+      "وضعیت": "سیم‌کشی طبق استانداردهای CE نوسازی شده"
+    },
+    "o2": {
+      "جنس": "چوب طلاکاری‌شده، برنز پتینه‌دار",
+      "ابعاد": "شمعدان‌ها · ارتفاع 48 cm · ساعت 32 cm",
+      "منشأ": "مجموعه خصوصی",
+      "وضعیت": "سرویس‌شده و در حال کار"
+    }
+  },
+  "ur": {
+    "q1": {
+      "مواد": "کینوس پر روغنی مصوری، سونے کی تہہ والا لکڑی",
+      "ابعاد": "94 × 76 cm",
+      "اصل": "نجی مجموعہ، لیچے",
+      "حالت": "بحال شدہ اور پشت پر کپڑے سے مضبوط کردہ"
+    },
+    "q2": {
+      "مواد": "چنار کے تختے پر روغنی مصوری",
+      "ابعاد": "68 × 52 cm",
+      "اصل": "Terra d’Otranto",
+      "حالت": "بہترین حفاظت"
+    },
+    "m1": {
+      "مواد": "اخروٹ، زیتون اور میپل کی جڑائی",
+      "ابعاد": "126 × 60 × 94 cm",
+      "اصل": "اشرافیہ کا محل، لیچے",
+      "حالت": "مکمل بحالی"
+    },
+    "m2": {
+      "مواد": "سونے کی تہہ والی لنڈن کی لکڑی، کارارا سنگ مرمر",
+      "ابعاد": "118 × 46 × 88 cm",
+      "اصل": "پولیا کا مجموعہ",
+      "حالت": "بہترین"
+    },
+    "s1": {
+      "مواد": "لیچے کا چونے کا پتھر",
+      "ابعاد": "42 × 28 × 64 cm",
+      "اصل": "تاریخی خانقاہی راہداری، سالینٹو",
+      "حالت": "بیسالٹ کی بنیاد پر"
+    },
+    "s2": {
+      "مواد": "مجسمہ سازی کا کارارا سنگ مرمر",
+      "ابعاد": "36 × 24 × 58 cm",
+      "اصل": "نجی مجموعہ، پولیا",
+      "حالت": "سالم اور مستحکم"
+    },
+    "o1": {
+      "مواد": "عنبری مورانو شیشہ، پیتل",
+      "ابعاد": "Ø 28 × اونچائی 44 cm",
+      "اصل": "وینس",
+      "حالت": "CE معیار کے مطابق نئی برقی تاریں"
+    },
+    "o2": {
+      "مواد": "سونے کی تہہ والی لکڑی، قدرتی پٹینا والا کانسی",
+      "ابعاد": "شمعدان · اونچائی 48 cm · گھڑی 32 cm",
+      "اصل": "نجی مجموعہ",
+      "حالت": "سروس شدہ اور فعال"
+    }
+  },
+  "hi": {
+    "q1": {
+      "सामग्री": "कैनवास पर तेलचित्र, स्वर्णमंडित लकड़ी",
+      "आयाम": "94 × 76 cm",
+      "उद्गम": "निजी संग्रह, लेच्चे",
+      "स्थिति": "पुनर्स्थापित और पीछे अतिरिक्त कैनवास से सुदृढ़"
+    },
+    "q2": {
+      "सामग्री": "पॉपलर पैनल पर तेलचित्र",
+      "आयाम": "68 × 52 cm",
+      "उद्गम": "Terra d’Otranto",
+      "स्थिति": "उत्कृष्ट संरक्षण"
+    },
+    "m1": {
+      "सामग्री": "अखरोट, जैतून और मेपल की जड़ाई",
+      "आयाम": "126 × 60 × 94 cm",
+      "उद्गम": "कुलीन महल, लेच्चे",
+      "स्थिति": "पूर्ण पुनर्स्थापन"
+    },
+    "m2": {
+      "सामग्री": "स्वर्णमंडित लिंडन लकड़ी, कारारा संगमरमर",
+      "आयाम": "118 × 46 × 88 cm",
+      "उद्गम": "पुलिया का संग्रह",
+      "स्थिति": "उत्कृष्ट"
+    },
+    "s1": {
+      "सामग्री": "लेच्चे का चूना पत्थर",
+      "आयाम": "42 × 28 × 64 cm",
+      "उद्गम": "ऐतिहासिक मठ का गलियारा, सालेंतो",
+      "स्थिति": "बेसाल्ट के आधार पर"
+    },
+    "s2": {
+      "सामग्री": "कारारा का मूर्तिकला संगमरमर",
+      "आयाम": "36 × 24 × 58 cm",
+      "उद्गम": "निजी संग्रह, पुलिया",
+      "स्थिति": "अखंड और स्थिर"
+    },
+    "o1": {
+      "सामग्री": "एम्बर मुरानो काँच, पीतल",
+      "आयाम": "Ø 28 × ऊँचाई 44 cm",
+      "उद्गम": "वेनिस",
+      "स्थिति": "CE मानकों के अनुसार नई वायरिंग"
+    },
+    "o2": {
+      "सामग्री": "स्वर्णमंडित लकड़ी, पटिना युक्त कांसा",
+      "आयाम": "मोमबत्तीदान · ऊँचाई 48 cm · घड़ी 32 cm",
+      "उद्गम": "निजी संग्रह",
+      "स्थिति": "सर्विस किया गया और कार्यरत"
+    }
+  },
+  "bn": {
+    "q1": {
+      "উপাদান": "ক্যানভাসে তেলরং, সোনার প্রলেপযুক্ত কাঠ",
+      "মাত্রা": "94 × 76 cm",
+      "উৎস": "ব্যক্তিগত সংগ্রহ, লেচ্চে",
+      "অবস্থা": "পুনরুদ্ধার এবং পেছনে অতিরিক্ত ক্যানভাস দিয়ে শক্তিশালী করা হয়েছে"
+    },
+    "q2": {
+      "উপাদান": "পপলার কাঠের প্যানেলে তেলরং",
+      "মাত্রা": "68 × 52 cm",
+      "উৎস": "Terra d’Otranto",
+      "অবস্থা": "চমৎকার সংরক্ষণ"
+    },
+    "m1": {
+      "উপাদান": "আখরোট, জলপাই ও ম্যাপল কাঠের ইনলে",
+      "মাত্রা": "126 × 60 × 94 cm",
+      "উৎস": "অভিজাত প্রাসাদ, লেচ্চে",
+      "অবস্থা": "সম্পূর্ণ পুনরুদ্ধার"
+    },
+    "m2": {
+      "উপাদান": "সোনার প্রলেপযুক্ত লিন্ডেন কাঠ, কারারা মার্বেল",
+      "মাত্রা": "118 × 46 × 88 cm",
+      "উৎস": "পুলিয়ার সংগ্রহ",
+      "অবস্থা": "চমৎকার"
+    },
+    "s1": {
+      "উপাদান": "লেচ্চের চুনাপাথর",
+      "মাত্রা": "42 × 28 × 64 cm",
+      "উৎস": "ঐতিহাসিক মঠের বারান্দা, সালেন্তো",
+      "অবস্থা": "ব্যাসল্টের বেদিতে"
+    },
+    "s2": {
+      "উপাদান": "কারারার ভাস্কর্য মার্বেল",
+      "মাত্রা": "36 × 24 × 58 cm",
+      "উৎস": "ব্যক্তিগত সংগ্রহ, পুলিয়া",
+      "অবস্থা": "অক্ষত ও স্থিতিশীল"
+    },
+    "o1": {
+      "উপাদান": "অ্যাম্বার মুরানো কাচ, পিতল",
+      "মাত্রা": "Ø 28 × উচ্চতা 44 cm",
+      "উৎস": "ভেনিস",
+      "অবস্থা": "CE মান অনুযায়ী নতুন বৈদ্যুতিক তার"
+    },
+    "o2": {
+      "উপাদান": "সোনার প্রলেপযুক্ত কাঠ, প্যাটিনাযুক্ত ব্রোঞ্জ",
+      "মাত্রা": "মোমদান · উচ্চতা 48 cm · ঘড়ি 32 cm",
+      "উৎস": "ব্যক্তিগত সংগ্রহ",
+      "অবস্থা": "সার্ভিস করা ও সচল"
+    }
+  },
+  "th": {
+    "q1": {
+      "วัสดุ": "สีน้ำมันบนผ้าใบ ไม้ปิดทอง",
+      "ขนาด": "94 × 76 cm",
+      "แหล่งที่มา": "คอลเลกชันส่วนตัว เลชเช",
+      "สภาพ": "ผ่านการบูรณะและเสริมผ้าใบด้านหลัง"
+    },
+    "q2": {
+      "วัสดุ": "สีน้ำมันบนแผ่นไม้ป็อปลาร์",
+      "ขนาด": "68 × 52 cm",
+      "แหล่งที่มา": "Terra d’Otranto",
+      "สภาพ": "รักษาสภาพได้ดีเยี่ยม"
+    },
+    "m1": {
+      "วัสดุ": "งานฝังไม้วอลนัท มะกอก และเมเปิล",
+      "ขนาด": "126 × 60 × 94 cm",
+      "แหล่งที่มา": "คฤหาสน์ขุนนาง เลชเช",
+      "สภาพ": "บูรณะเต็มรูปแบบ"
+    },
+    "m2": {
+      "วัสดุ": "ไม้ลินเดนปิดทอง หินอ่อนคาร์รารา",
+      "ขนาด": "118 × 46 × 88 cm",
+      "แหล่งที่มา": "คอลเลกชันจากปูลยา",
+      "สภาพ": "ดีเยี่ยม"
+    },
+    "s1": {
+      "วัสดุ": "หินปูนเลชเช",
+      "ขนาด": "42 × 28 × 64 cm",
+      "แหล่งที่มา": "ระเบียงอารามประวัติศาสตร์ ซาเลนโต",
+      "สภาพ": "บนฐานหินบะซอลต์"
+    },
+    "s2": {
+      "วัสดุ": "หินอ่อนคาร์ราราสำหรับงานประติมากรรม",
+      "ขนาด": "36 × 24 × 58 cm",
+      "แหล่งที่มา": "คอลเลกชันส่วนตัว ปูลยา",
+      "สภาพ": "สมบูรณ์และมั่นคง"
+    },
+    "o1": {
+      "วัสดุ": "แก้วมูราโนสีอำพัน ทองเหลือง",
+      "ขนาด": "Ø 28 × ความสูง 44 cm",
+      "แหล่งที่มา": "เวนิส",
+      "สภาพ": "เดินสายไฟใหม่ตามมาตรฐาน CE"
+    },
+    "o2": {
+      "วัสดุ": "ไม้ปิดทอง สำริดที่มีผิวพาทินา",
+      "ขนาด": "เชิงเทียน · ความสูง 48 cm · นาฬิกา 32 cm",
+      "แหล่งที่มา": "คอลเลกชันส่วนตัว",
+      "สภาพ": "บำรุงรักษาและใช้งานได้"
+    }
+  },
+  "vi": {
+    "q1": {
+      "Chất liệu": "Sơn dầu trên vải, gỗ dát vàng",
+      "Kích thước": "94 × 76 cm",
+      "Nguồn gốc": "Bộ sưu tập tư nhân, Lecce",
+      "Tình trạng": "Đã phục chế và gia cố vải lót"
+    },
+    "q2": {
+      "Chất liệu": "Sơn dầu trên tấm gỗ dương",
+      "Kích thước": "68 × 52 cm",
+      "Nguồn gốc": "Terra d’Otranto",
+      "Tình trạng": "Bảo quản rất tốt"
+    },
+    "m1": {
+      "Chất liệu": "Khảm gỗ óc chó, ô liu và phong",
+      "Kích thước": "126 × 60 × 94 cm",
+      "Nguồn gốc": "Dinh thự quý tộc, Lecce",
+      "Tình trạng": "Phục chế toàn bộ"
+    },
+    "m2": {
+      "Chất liệu": "Gỗ đoạn dát vàng, đá cẩm thạch Carrara",
+      "Kích thước": "118 × 46 × 88 cm",
+      "Nguồn gốc": "Bộ sưu tập Puglia",
+      "Tình trạng": "Rất tốt"
+    },
+    "s1": {
+      "Chất liệu": "Đá vôi Lecce",
+      "Kích thước": "42 × 28 × 64 cm",
+      "Nguồn gốc": "Hành lang tu viện lịch sử, Salento",
+      "Tình trạng": "Trên bệ đá bazan"
+    },
+    "s2": {
+      "Chất liệu": "Đá cẩm thạch điêu khắc Carrara",
+      "Kích thước": "36 × 24 × 58 cm",
+      "Nguồn gốc": "Bộ sưu tập tư nhân, Puglia",
+      "Tình trạng": "Nguyên vẹn và ổn định"
+    },
+    "o1": {
+      "Chất liệu": "Thủy tinh Murano màu hổ phách, đồng thau",
+      "Kích thước": "Ø 28 × Chiều cao 44 cm",
+      "Nguồn gốc": "Venice",
+      "Tình trạng": "Đã thay dây điện theo tiêu chuẩn CE"
+    },
+    "o2": {
+      "Chất liệu": "Gỗ dát vàng, đồng có lớp patina",
+      "Kích thước": "Chân nến · Chiều cao 48 cm · Đồng hồ 32 cm",
+      "Nguồn gốc": "Bộ sưu tập tư nhân",
+      "Tình trạng": "Đã bảo dưỡng và hoạt động tốt"
+    }
+  },
+  "id": {
+    "q1": {
+      "Bahan": "Cat minyak pada kanvas, kayu berlapis emas",
+      "Dimensi": "94 × 76 cm",
+      "Asal-usul": "Koleksi pribadi, Lecce",
+      "Kondisi": "Direstorasi dan diberi pelapis kanvas belakang"
+    },
+    "q2": {
+      "Bahan": "Cat minyak pada panel poplar",
+      "Dimensi": "68 × 52 cm",
+      "Asal-usul": "Terra d’Otranto",
+      "Kondisi": "Terawat sangat baik"
+    },
+    "m1": {
+      "Bahan": "Tatah kayu walnut, zaitun, dan maple",
+      "Dimensi": "126 × 60 × 94 cm",
+      "Asal-usul": "Istana bangsawan, Lecce",
+      "Kondisi": "Restorasi menyeluruh"
+    },
+    "m2": {
+      "Bahan": "Kayu linden berlapis emas, marmer Carrara",
+      "Dimensi": "118 × 46 × 88 cm",
+      "Asal-usul": "Koleksi Apulia",
+      "Kondisi": "Sangat baik"
+    },
+    "s1": {
+      "Bahan": "Batu kapur Lecce",
+      "Dimensi": "42 × 28 × 64 cm",
+      "Asal-usul": "Selasar biara bersejarah, Salento",
+      "Kondisi": "Di atas alas basal"
+    },
+    "s2": {
+      "Bahan": "Marmer pahat Carrara",
+      "Dimensi": "36 × 24 × 58 cm",
+      "Asal-usul": "Koleksi pribadi, Apulia",
+      "Kondisi": "Utuh dan stabil"
+    },
+    "o1": {
+      "Bahan": "Kaca Murano warna amber, kuningan",
+      "Dimensi": "Ø 28 × Tinggi 44 cm",
+      "Asal-usul": "Venesia",
+      "Kondisi": "Kabel listrik diperbarui sesuai standar CE"
+    },
+    "o2": {
+      "Bahan": "Kayu berlapis emas, perunggu berpatina",
+      "Dimensi": "Tempat lilin · Tinggi 48 cm · Jam 32 cm",
+      "Asal-usul": "Koleksi pribadi",
+      "Kondisi": "Telah diservis dan berfungsi"
+    }
+  }
+};
