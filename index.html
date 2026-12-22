@@ -3349,7 +3349,7 @@ if (langSel) {
     const hallWords = {it:'Sala',en:'Hall',fr:'Salle',de:'Saal',es:'Sala',pt:'Sala',nl:'Zaal',pl:'Sala',ro:'Sala',el:'Αίθουσα',sv:'Sal',da:'Sal',fi:'Sali',no:'Sal',cs:'Sál',sk:'Sála',hu:'Terem',bg:'Зала',hr:'Dvorana',sl:'Dvorana',et:'Saal',lv:'Zāle',lt:'Salė',mt:'Sala',ga:'Halla',tr:'Salon',ru:'Зал',uk:'Зал',zh:'展厅',ja:'展室',ko:'전시실',ar:'صالة',he:'אולם',fa:'تالار',ur:'ہال',hi:'कक्ष',bn:'কক্ষ',th:'ห้อง',vi:'Phòng',id:'Ruang'};
     const hw = hallWords[code] || hallWords.en;
     const rom = ['I','II','III','IV'];
-    $('#gallery-choice-grid .g-choice small').forEach((el,i) => { el.textContent = hw + ' ' + rom[i]; });
+    $$('#gallery-choice-grid .g-choice small').forEach((el,i) => { el.textContent = hw + ' ' + rom[i]; });
     ['quadri','mobili','statue','oggetti'].forEach((cat, idx) => {
       CATEGORIES[cat].label = `${hw} ${rom[idx]} · ${t.cats[cat]}`;
     });
