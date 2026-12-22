@@ -1,6 +1,6 @@
 /* Additional interface copy and catalog-card translations for all supported locales.
- * Full product narratives and legal copy retain the existing locale
- * or an explicitly identified English fallback until editorial translations arrive.
+ * Full product narratives retain an explicitly identified English fallback
+ * for locales pending long-form editorial translation.
  */
 window.DERCOLE_UI_LABELS = {
   "it": {
@@ -6229,6 +6229,501 @@ window.DERCOLE_SPEC_LOCALES = {
       "Dimensi": "Tempat lilin · Tinggi 48 cm · Jam 32 cm",
       "Asal-usul": "Koleksi pribadi",
       "Kondisi": "Telah diservis dan berfungsi"
+    }
+  }
+};
+
+/* Translations of the existing legal templates. Business identifiers and
+ * substantive legal compliance require separate owner verification. */
+window.DERCOLE_LEGAL_LOCALES = {
+  "pt": {
+    "terms": {
+      "title": "Termos e condições de venda",
+      "html": "<h4>1. Objeto</h4><p>Estes termos regem as compras online e mediante reserva de obras de arte, mobili antigo, esculturas e objetos vintage oferecidos por D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, IVA IT 00000000000).</p><h4>2. Autenticidade e garantia</h4><p>Cada peça inclui um certificado de autenticidade e uma ficha de restauro conservativo. Os restauros realizados na oficina têm uma garantia de 24 meses.</p><h4>3. Envios e direito de desistência</h4><p>Os envios são efetuados em caixas de padrão museológico, com seguro. Nas compras à distância por consumidores da UE, aplica-se um direito de desistência de 14 dias após a entrega.</p>"
+    },
+    "privacy": {
+      "title": "Política de privacidade (RGPD)",
+      "html": "<h4>Responsável pelo tratamento</h4><p>D’Ercole Antichità &amp; Vintage — por Jonathan D’Ercole — Via di Leuca, 57, Lecce · info@dercoleantichita.it.</p><h4>Finalidade</h4><p>Os dados enviados através dos formulários de contacto, avaliação gratuita, registo de conta ou seleção são tratados exclusivamente para responder aos pedidos dos clientes e cumprir obrigações legais.</p><h4>Direitos do titular dos dados</h4><p>Pode solicitar o acesso, retificação ou apagamento dos seus dados a qualquer momento, ao abrigo do Regulamento (UE) 2016/679 (RGPD).</p>"
+    },
+    "cookies": {
+      "title": "Política de cookies",
+      "html": "<h4>Cookies técnicos</h4><p>Este sítio utiliza apenas armazenamento local técnico (localStorage) para recordar a língua selecionada, o carrinho de seleção e o estado da sessão de demonstração.</p><h4>Cookies de terceiros</h4><p>Não são ativados cookies publicitários intrusivos sem o seu consentimento explícito.</p>"
+    }
+  },
+  "nl": {
+    "terms": {
+      "title": "Verkoopvoorwaarden",
+      "html": "<h4>1. Onderwerp</h4><p>Deze voorwaarden regelen online aankopen en reserveringen van kunstwerken, antieke meubels, beelden en vintageobjecten aangeboden door D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, BTW IT 00000000000).</p><h4>2. Authenticiteit en garantie</h4><p>Elk stuk krijgt een echtheidscertificaat en een fiche van de conserverende restauratie. Restauraties in het atelier hebben een garantie van 24 maanden.</p><h4>3. Verzending en herroepingsrecht</h4><p>Zendingen worden in verzekerde museumkisten vervoerd. Voor aankopen op afstand door EU-consumenten geldt een herroepingsrecht van 14 dagen vanaf levering.</p>"
+    },
+    "privacy": {
+      "title": "Privacybeleid (AVG)",
+      "html": "<h4>Verwerkingsverantwoordelijke</h4><p>D’Ercole Antichità &amp; Vintage — door Jonathan D’Ercole — Via di Leuca, 57, Lecce · info@dercoleantichita.it.</p><h4>Doel</h4><p>Gegevens die via contact-, gratis taxatie-, accountregistratie- of selectieformulieren zijn verstrekt, worden uitsluitend verwerkt om verzoeken van klanten af te handelen en aan wettelijke verplichtingen te voldoen.</p><h4>Rechten van betrokkenen</h4><p>U kunt op elk moment inzage, rectificatie of verwijdering van uw gegevens verzoeken op grond van Verordening (EU) 2016/679 (AVG).</p>"
+    },
+    "cookies": {
+      "title": "Cookiebeleid",
+      "html": "<h4>Technische cookies</h4><p>Deze website gebruikt uitsluitend technische lokale opslag (localStorage) om uw geselecteerde taal, selectiewinkelwagen en demo-aanmeldstatus te onthouden.</p><h4>Cookies van derden</h4><p>Intrusieve advertentiecookies worden niet geactiveerd zonder uw uitdrukkelijke toestemming.</p>"
+    }
+  },
+  "pl": {
+    "terms": {
+      "title": "Warunki sprzedaży",
+      "html": "<h4>1. Przedmiot</h4><p>Niniejsze warunki regulują zakupy online oraz rezerwacje dzieł sztuki, mebli antycznych, rzeźb i przedmiotów vintage oferowanych przez D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, NIP/VAT IT 00000000000).</p><h4>2. Autentyczność i gwarancja</h4><p>Każdy przedmiot otrzymuje certyfikat autentyczności oraz dokumentację konserwatorską. Prace konserwatorskie wykonane w pracowni objęte są 24-miesięczną gwarancją.</p><h4>3. Wysyłka i prawo odstąpienia</h4><p>Przesyłki są transportowane w ubezpieczonych skrzyniach muzealnych. Konsumentom z UE przy zakupie na odległość przysługuje prawo odstąpienia od umowy w ciągu 14 dni od dostawy.</p>"
+    },
+    "privacy": {
+      "title": "Polityka prywatności (RODO)",
+      "html": "<h4>Administrator danych</h4><p>D’Ercole Antichità &amp; Vintage — Jonathan D’Ercole — Via di Leuca, 57, Lecce · info@dercoleantichita.it.</p><h4>Cel</h4><p>Dane przesłane za pośrednictwem formularzy kontaktu, bezpłatnej wyceny, rejestracji konta lub wyboru przedmiotów są przetwarzane wyłącznie w celu obsługi żądań klientów oraz obowiązków prawnych.</p><h4>Prawa osób, których dane dotyczą</h4><p>W każdej chwili możesz zażądać dostępu do danych, ich sprostowania lub usunięcia zgodnie z rozporządzeniem (UE) 2016/679 (RODO).</p>"
+    },
+    "cookies": {
+      "title": "Polityka plików cookie",
+      "html": "<h4>Techniczne pliki cookie</h4><p>Witryna używa wyłącznie technicznej pamięci lokalnej (localStorage), aby zapamiętać wybrany język, koszyk wyboru i stan logowania demonstracyjnego.</p><h4>Pliki cookie stron trzecich</h4><p>Inwazyjne reklamowe pliki cookie nie są aktywowane bez wyraźnej zgody użytkownika.</p>"
+    }
+  },
+  "ro": {
+    "terms": {
+      "title": "Termeni și condiții de vânzare",
+      "html": "<h4>1. Obiect</h4><p>Acești termeni reglementează achizițiile online și prin rezervare ale operelor de artă, mobilierului de epocă, sculpturilor și obiectelor vintage oferite de D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, TVA IT 00000000000).</p><h4>2. Autenticitate și garanție</h4><p>Fiecare piesă este însoțită de un certificat de autenticitate și o fișă de restaurare conservativă. Restaurările efectuate în atelier beneficiază de o garanție de 24 de luni.</p><h4>3. Livrare și drept de retragere</h4><p>Expedițiile sunt transportate în lăzi muzeale asigurate. Pentru achizițiile la distanță ale consumatorilor din UE se aplică un drept de retragere de 14 zile de la livrare.</p>"
+    },
+    "privacy": {
+      "title": "Politica de confidențialitate (RGPD)",
+      "html": "<h4>Operator de date</h4><p>D’Ercole Antichità &amp; Vintage — de Jonathan D’Ercole — Via di Leuca, 57, Lecce · info@dercoleantichita.it.</p><h4>Scop</h4><p>Datele transmise prin formularele de contact, evaluare gratuită, înregistrare a contului sau selecție sunt prelucrate exclusiv pentru a răspunde solicitărilor clienților și a îndeplini obligațiile legale.</p><h4>Drepturile persoanelor vizate</h4><p>Puteți solicita oricând accesul, rectificarea sau ștergerea datelor dumneavoastră conform Regulamentului (UE) 2016/679 (RGPD).</p>"
+    },
+    "cookies": {
+      "title": "Politica privind modulele cookie",
+      "html": "<h4>Module cookie tehnice</h4><p>Acest site folosește exclusiv stocare locală tehnică (localStorage) pentru a reține limba selectată, coșul de selecție și starea autentificării demonstrative.</p><h4>Module cookie ale terților</h4><p>Nu se activează module cookie publicitare intruzive fără consimțământul explicit.</p>"
+    }
+  },
+  "el": {
+    "terms": {
+      "title": "Όροι και προϋποθέσεις πώλησης",
+      "html": "<h4>1. Αντικείμενο</h4><p>Οι παρόντες όροι διέπουν τις ηλεκτρονικές αγορές και κρατήσεις έργων τέχνης, παλαιών επίπλων, γλυπτών και vintage αντικειμένων που προσφέρει η D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, ΑΦΜ IT 00000000000).</p><h4>2. Γνησιότητα και εγγύηση</h4><p>Κάθε αντικείμενο συνοδεύεται από πιστοποιητικό γνησιότητας και δελτίο συντήρησης. Οι εργασίες συντήρησης στο εργαστήριο καλύπτονται από εγγύηση 24 μηνών.</p><h4>3. Αποστολές και δικαίωμα υπαναχώρησης</h4><p>Οι αποστολές πραγματοποιούνται σε ασφαλισμένα κιβώτια μουσειακών προδιαγραφών. Για αγορές εξ αποστάσεως από καταναλωτές της ΕΕ ισχύει δικαίωμα υπαναχώρησης 14 ημερών από την παράδοση.</p>"
+    },
+    "privacy": {
+      "title": "Πολιτική απορρήτου (ΓΚΠΔ)",
+      "html": "<h4>Υπεύθυνος επεξεργασίας</h4><p>D’Ercole Antichità &amp; Vintage — Jonathan D’Ercole — Via di Leuca, 57, Lecce · info@dercoleantichita.it.</p><h4>Σκοπός</h4><p>Τα δεδομένα που υποβάλλονται μέσω εντύπων επικοινωνίας, δωρεάν εκτίμησης, εγγραφής λογαριασμού ή επιλογής υποβάλλονται σε επεξεργασία αποκλειστικά για την εξυπηρέτηση των αιτημάτων πελατών και την εκπλήρωση νόμιμων υποχρεώσεων.</p><h4>Δικαιώματα υποκειμένων δεδομένων</h4><p>Μπορείτε να ζητήσετε οποτεδήποτε πρόσβαση, διόρθωση ή διαγραφή των δεδομένων σας σύμφωνα με τον Κανονισμό (ΕΕ) 2016/679 (ΓΚΠΔ).</p>"
+    },
+    "cookies": {
+      "title": "Πολιτική cookies",
+      "html": "<h4>Τεχνικά cookies</h4><p>Ο ιστότοπος χρησιμοποιεί μόνο τεχνική τοπική αποθήκευση (localStorage) για την απομνημόνευση της επιλεγμένης γλώσσας, του καλαθιού επιλογής και της κατάστασης δοκιμαστικής σύνδεσης.</p><h4>Cookies τρίτων</h4><p>Δεν ενεργοποιούνται παρεμβατικά διαφημιστικά cookies χωρίς τη ρητή συγκατάθεσή σας.</p>"
+    }
+  },
+  "sv": {
+    "terms": {
+      "title": "Försäljningsvillkor",
+      "html": "<h4>1. Omfattning</h4><p>Dessa villkor reglerar köp online och genom reservation av konstverk, antika möbler, skulpturer och vintageföremål som erbjuds av D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, Momsnr IT 00000000000).</p><h4>2. Äkthet och garanti</h4><p>Varje föremål levereras med äkthetsintyg och ett dokument om konserverande restaurering. Restaureringar i verkstaden har 24 månaders garanti.</p><h4>3. Frakt och ångerrätt</h4><p>Försändelser transporteras i försäkrade museilådor. För distansköp av konsumenter inom EU gäller 14 dagars ångerrätt från leveransen.</p>"
+    },
+    "privacy": {
+      "title": "Integritetspolicy (GDPR)",
+      "html": "<h4>Personuppgiftsansvarig</h4><p>D’Ercole Antichità &amp; Vintage — av Jonathan D’Ercole — Via di Leuca, 57, Lecce · info@dercoleantichita.it.</p><h4>Ändamål</h4><p>Uppgifter som lämnas via kontakt-, gratisvärderings-, kontoregistrerings- eller urvalsformulär behandlas enbart för att hantera kundförfrågningar och rättsliga skyldigheter.</p><h4>Registrerades rättigheter</h4><p>Du kan när som helst begära tillgång till, rättelse eller radering av dina uppgifter enligt EU-förordning 2016/679 (GDPR).</p>"
+    },
+    "cookies": {
+      "title": "Cookiepolicy",
+      "html": "<h4>Tekniska cookies</h4><p>Webbplatsen använder endast teknisk lokal lagring (localStorage) för att komma ihåg valt språk, urvalskorg och status för demoinloggning.</p><h4>Tredjepartscookies</h4><p>Inga påträngande annonscookies aktiveras utan ditt uttryckliga samtycke.</p>"
+    }
+  },
+  "da": {
+    "terms": {
+      "title": "Salgsbetingelser",
+      "html": "<h4>1. Omfang</h4><p>Disse betingelser regulerer onlinekøb og reservationer af kunstværker, antikke møbler, skulpturer og vintagegenstande, som tilbydes af D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, CVR/Moms IT 00000000000).</p><h4>2. Ægthed og garanti</h4><p>Hver genstand leveres med et ægthedscertifikat og et dokument om konserverende restaurering. Restaureringer udført på værkstedet har 24 måneders garanti.</p><h4>3. Forsendelse og fortrydelsesret</h4><p>Forsendelser transporteres i forsikrede museumskasser. Ved fjernsalg til forbrugere i EU gælder en fortrydelsesret på 14 dage fra levering.</p>"
+    },
+    "privacy": {
+      "title": "Privatlivspolitik (GDPR)",
+      "html": "<h4>Dataansvarlig</h4><p>D’Ercole Antichità &amp; Vintage — af Jonathan D’Ercole — Via di Leuca, 57, Lecce · info@dercoleantichita.it.</p><h4>Formål</h4><p>Data indsendt via kontakt-, gratis vurderings-, kontoregistrerings- eller udvalgsformularer behandles udelukkende for at håndtere kundehenvendelser og opfylde retlige forpligtelser.</p><h4>Den registreredes rettigheder</h4><p>Du kan til enhver tid anmode om indsigt, berigtigelse eller sletning af dine oplysninger i henhold til EU-forordning 2016/679 (GDPR).</p>"
+    },
+    "cookies": {
+      "title": "Cookiepolitik",
+      "html": "<h4>Tekniske cookies</h4><p>Webstedet bruger kun teknisk lokal lagring (localStorage) til at huske valgt sprog, udvalgskurv og demologinstatus.</p><h4>Tredjepartscookies</h4><p>Der aktiveres ingen påtrængende reklamecookies uden dit udtrykkelige samtykke.</p>"
+    }
+  },
+  "fi": {
+    "terms": {
+      "title": "Myyntiehdot",
+      "html": "<h4>1. Soveltamisala</h4><p>Nämä ehdot koskevat D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, ALV IT 00000000000) tarjoamien taideteosten, antiikkihuonekalujen, veistosten ja vintage-esineiden verkko-ostoja ja varauksia.</p><h4>2. Aitous ja takuu</h4><p>Jokaisen esineen mukana toimitetaan aitoustodistus ja konservointirestauroinnin dokumentaatio. Verstaalla tehdyn restauroinnin takuu on 24 kuukautta.</p><h4>3. Toimitus ja peruuttamisoikeus</h4><p>Lähetykset kuljetetaan vakuutetuissa museotason laatikoissa. EU:n kuluttajien etäostoihin sovelletaan 14 päivän peruuttamisoikeutta toimituksesta alkaen.</p>"
+    },
+    "privacy": {
+      "title": "Tietosuojakäytäntö (GDPR)",
+      "html": "<h4>Rekisterinpitäjä</h4><p>D’Ercole Antichità &amp; Vintage — Jonathan D’Ercole — Via di Leuca, 57, Lecce · info@dercoleantichita.it.</p><h4>Tarkoitus</h4><p>Yhteydenotto-, maksuttoman arvioinnin, tilin rekisteröinnin tai valintalomakkeiden kautta lähetettyjä tietoja käsitellään vain asiakaspyyntöjen hoitamiseksi ja lakisääteisten velvoitteiden täyttämiseksi.</p><h4>Rekisteröidyn oikeudet</h4><p>Voit milloin tahansa pyytää pääsyä tietoihisi, niiden oikaisemista tai poistamista EU:n asetuksen 2016/679 (GDPR) mukaisesti.</p>"
+    },
+    "cookies": {
+      "title": "Evästekäytäntö",
+      "html": "<h4>Tekniset evästeet</h4><p>Sivusto käyttää vain teknistä paikallista tallennustilaa (localStorage) valitun kielen, valintakorin ja demokirjautumisen tilan muistamiseen.</p><h4>Kolmannen osapuolen evästeet</h4><p>Tunkeilevia mainosevästeitä ei aktivoida ilman nimenomaista suostumustasi.</p>"
+    }
+  },
+  "no": {
+    "terms": {
+      "title": "Salgsvilkår",
+      "html": "<h4>1. Omfang</h4><p>Disse vilkårene regulerer nettkjøp og reservasjoner av kunstverk, antikke møbler, skulpturer og vintagegjenstander som tilbys av D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, MVA IT 00000000000).</p><h4>2. Ekthet og garanti</h4><p>Hver gjenstand leveres med ekthetssertifikat og dokumentasjon av konserverende restaurering. Restaureringer utført i verkstedet har 24 måneders garanti.</p><h4>3. Forsendelse og angrerett</h4><p>Forsendelser transporteres i forsikrede museumskasser. Ved fjernsalg til forbrukere i EU gjelder 14 dagers angrerett fra levering.</p>"
+    },
+    "privacy": {
+      "title": "Personvernerklæring (GDPR)",
+      "html": "<h4>Behandlingsansvarlig</h4><p>D’Ercole Antichità &amp; Vintage — av Jonathan D’Ercole — Via di Leuca, 57, Lecce · info@dercoleantichita.it.</p><h4>Formål</h4><p>Opplysninger levert gjennom kontakt-, gratis verdivurderings-, kontoregistrerings- eller utvalgsskjemaer behandles utelukkende for å håndtere kundehenvendelser og rettslige forpliktelser.</p><h4>Den registrertes rettigheter</h4><p>Du kan når som helst be om innsyn, retting eller sletting av dataene dine i henhold til EU-forordning 2016/679 (GDPR).</p>"
+    },
+    "cookies": {
+      "title": "Retningslinjer for informasjonskapsler",
+      "html": "<h4>Tekniske informasjonskapsler</h4><p>Nettstedet bruker kun teknisk lokal lagring (localStorage) for å huske valgt språk, utvalgskurv og demoinnloggingsstatus.</p><h4>Tredjeparts informasjonskapsler</h4><p>Ingen påtrengende reklamekapsler aktiveres uten ditt uttrykkelige samtykke.</p>"
+    }
+  },
+  "cs": {
+    "terms": {
+      "title": "Obchodní podmínky",
+      "html": "<h4>1. Předmět</h4><p>Tyto podmínky upravují online nákupy a rezervace uměleckých děl, starožitného nábytku, soch a vintage předmětů nabízených společností D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, DIČ IT 00000000000).</p><h4>2. Pravost a záruka</h4><p>Každý předmět je dodáván s certifikátem pravosti a dokumentací konzervačního restaurování. Na restaurování v dílně platí 24měsíční záruka.</p><h4>3. Doprava a právo na odstoupení</h4><p>Zásilky se přepravují v pojištěných bednách muzejní kvality. U nákupů na dálku spotřebitelů v EU platí právo odstoupit do 14 dnů od dodání.</p>"
+    },
+    "privacy": {
+      "title": "Zásady ochrany osobních údajů (GDPR)",
+      "html": "<h4>Správce údajů</h4><p>D’Ercole Antichità &amp; Vintage — Jonathan D’Ercole — Via di Leuca, 57, Lecce · info@dercoleantichita.it.</p><h4>Účel</h4><p>Údaje poskytnuté prostřednictvím formulářů pro kontakt, bezplatné ocenění, registraci účtu nebo výběr jsou zpracovávány výhradně za účelem vyřízení požadavků zákazníků a plnění zákonných povinností.</p><h4>Práva subjektů údajů</h4><p>V souladu s nařízením EU 2016/679 (GDPR) můžete kdykoli požádat o přístup ke svým údajům, jejich opravu nebo výmaz.</p>"
+    },
+    "cookies": {
+      "title": "Zásady používání cookies",
+      "html": "<h4>Technické cookies</h4><p>Tento web používá pouze technické místní úložiště (localStorage) k zapamatování zvoleného jazyka, košíku výběru a stavu ukázkového přihlášení.</p><h4>Cookies třetích stran</h4><p>Bez vašeho výslovného souhlasu nejsou aktivovány žádné invazivní reklamní cookies.</p>"
+    }
+  },
+  "sk": {
+    "terms": {
+      "title": "Podmienky predaja",
+      "html": "<h4>1. Predmet</h4><p>Tieto podmienky upravujú online nákupy a rezervácie umeleckých diel, starožitného nábytku, sôch a vintage predmetov ponúkaných spoločnosťou D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, IČ DPH IT 00000000000).</p><h4>2. Pravosť a záruka</h4><p>Každý predmet je dodávaný s certifikátom pravosti a dokumentáciou konzervačného reštaurovania. Na reštaurovanie v dielni sa vzťahuje 24-mesačná záruka.</p><h4>3. Doprava a právo na odstúpenie</h4><p>Zásielky sa prepravujú v poistených debnách múzejnej kvality. Pri nákupoch na diaľku spotrebiteľov v EÚ platí právo na odstúpenie do 14 dní od dodania.</p>"
+    },
+    "privacy": {
+      "title": "Zásady ochrany osobných údajov (GDPR)",
+      "html": "<h4>Prevádzkovateľ</h4><p>D’Ercole Antichità &amp; Vintage — Jonathan D’Ercole — Via di Leuca, 57, Lecce · info@dercoleantichita.it.</p><h4>Účel</h4><p>Údaje poskytnuté prostredníctvom formulárov pre kontakt, bezplatné ocenenie, registráciu účtu alebo výber sa spracúvajú len na vybavenie požiadaviek zákazníkov a splnenie zákonných povinností.</p><h4>Práva dotknutých osôb</h4><p>V súlade s nariadením EÚ 2016/679 (GDPR) môžete kedykoľvek požiadať o prístup k údajom, ich opravu alebo vymazanie.</p>"
+    },
+    "cookies": {
+      "title": "Zásady používania súborov cookie",
+      "html": "<h4>Technické súbory cookie</h4><p>Táto webová stránka používa iba technické lokálne úložisko (localStorage) na zapamätanie zvoleného jazyka, košíka výberu a stavu ukážkového prihlásenia.</p><h4>Súbory cookie tretích strán</h4><p>Bez vášho výslovného súhlasu sa neaktivujú žiadne invazívne reklamné súbory cookie.</p>"
+    }
+  },
+  "hu": {
+    "terms": {
+      "title": "Értékesítési feltételek",
+      "html": "<h4>1. Tárgy</h4><p>E feltételek szabályozzák a következő szolgáltató által kínált műtárgyak, antik bútorok, szobrok és vintage tárgyak online vásárlását és foglalását: D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, Adószám IT 00000000000).</p><h4>2. Eredetiség és garancia</h4><p>Minden darabhoz eredetiségigazolás és konzerváló restaurálási adatlap tartozik. A műhelyben végzett restaurálásokra 24 hónapos garancia érvényes.</p><h4>3. Szállítás és elállási jog</h4><p>A küldeményeket biztosított múzeumi szállítóládákban szállítjuk. Az uniós fogyasztók távvásárlásai esetén a kézbesítéstől számított 14 napos elállási jog érvényes.</p>"
+    },
+    "privacy": {
+      "title": "Adatvédelmi tájékoztató (GDPR)",
+      "html": "<h4>Adatkezelő</h4><p>D’Ercole Antichità &amp; Vintage — Jonathan D’Ercole — Via di Leuca, 57, Lecce · info@dercoleantichita.it.</p><h4>Cél</h4><p>A kapcsolati, ingyenes értékbecslési, fiókregisztrációs vagy kiválasztási űrlapokon megadott adatokat kizárólag az ügyfélkérelmek kezelése és a jogi kötelezettségek teljesítése céljából kezeljük.</p><h4>Az érintettek jogai</h4><p>Az EU 2016/679 rendelete (GDPR) alapján bármikor kérheti adataihoz való hozzáférést, azok helyesbítését vagy törlését.</p>"
+    },
+    "cookies": {
+      "title": "Sütiszabályzat",
+      "html": "<h4>Technikai sütik</h4><p>A webhely csak technikai helyi tárolást (localStorage) használ a kiválasztott nyelv, a kiválasztási kosár és a demóbejelentkezési állapot megjegyzésére.</p><h4>Harmadik féltől származó sütik</h4><p>Kifejezett hozzájárulás nélkül nem aktiválunk tolakodó reklámsütiket.</p>"
+    }
+  },
+  "bg": {
+    "terms": {
+      "title": "Условия за продажба",
+      "html": "<h4>1. Предмет</h4><p>Настоящите условия уреждат онлайн покупките и резервациите на произведения на изкуството, антикварни мебели, скулптури и винтидж предмети, предлагани от D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, ДДС IT 00000000000).</p><h4>2. Автентичност и гаранция</h4><p>Всеки предмет е придружен от сертификат за автентичност и документ за консервационна реставрация. Реставрациите в ателието имат 24-месечна гаранция.</p><h4>3. Доставка и право на отказ</h4><p>Пратките се превозват в застраховани музейни каси. При дистанционни покупки от потребители в ЕС се прилага 14-дневно право на отказ от датата на доставка.</p>"
+    },
+    "privacy": {
+      "title": "Политика за поверителност (ОРЗД)",
+      "html": "<h4>Администратор на данни</h4><p>D’Ercole Antichità &amp; Vintage — Джонатан Д’Ерколе — Via di Leuca, 57, Lecce · info@dercoleantichita.it.</p><h4>Цел</h4><p>Данните, предоставени чрез формуляри за контакт, безплатна оценка, регистрация на акаунт или избор, се обработват единствено за обслужване на клиентските заявки и изпълнение на законови задължения.</p><h4>Права на субектите на данни</h4><p>Можете по всяко време да поискате достъп, коригиране или изтриване на данните си съгласно Регламент (ЕС) 2016/679 (ОРЗД).</p>"
+    },
+    "cookies": {
+      "title": "Политика за бисквитките",
+      "html": "<h4>Технически бисквитки</h4><p>Този сайт използва само техническо локално съхранение (localStorage), за да запаметява избрания език, кошницата с избрани предмети и състоянието на демонстрационното влизане.</p><h4>Бисквитки на трети страни</h4><p>Никакви натрапчиви рекламни бисквитки не се активират без изричното ви съгласие.</p>"
+    }
+  },
+  "hr": {
+    "terms": {
+      "title": "Uvjeti prodaje",
+      "html": "<h4>1. Predmet</h4><p>Ovim uvjetima uređuju se internetske kupnje i rezervacije umjetničkih djela, antiknog namještaja, skulptura i vintage predmeta koje nudi D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, PDV IT 00000000000).</p><h4>2. Autentičnost i jamstvo</h4><p>Svaki predmet dolazi s potvrdom o autentičnosti i dokumentacijom konzervatorske restauracije. Restauracije u radionici imaju 24-mjesečno jamstvo.</p><h4>3. Dostava i pravo na jednostrani raskid</h4><p>Pošiljke se prevoze u osiguranim muzejskim sanducima. Za kupnju na daljinu od strane potrošača u EU primjenjuje se pravo na raskid ugovora u roku od 14 dana od dostave.</p>"
+    },
+    "privacy": {
+      "title": "Pravila privatnosti (GDPR)",
+      "html": "<h4>Voditelj obrade podataka</h4><p>D’Ercole Antichità &amp; Vintage — Jonathan D’Ercole — Via di Leuca, 57, Lecce · info@dercoleantichita.it.</p><h4>Svrha</h4><p>Podaci poslani putem obrazaca za kontakt, besplatnu procjenu, registraciju računa ili odabir obrađuju se isključivo radi obrade zahtjeva kupaca i ispunjavanja zakonskih obveza.</p><h4>Prava ispitanika</h4><p>U svakom trenutku možete zatražiti pristup, ispravak ili brisanje svojih podataka u skladu s Uredbom (EU) 2016/679 (GDPR).</p>"
+    },
+    "cookies": {
+      "title": "Pravila o kolačićima",
+      "html": "<h4>Tehnički kolačići</h4><p>Ova web-stranica koristi samo tehničku lokalnu pohranu (localStorage) za pamćenje odabranog jezika, košarice odabira i statusa demonstracijske prijave.</p><h4>Kolačići trećih strana</h4><p>Nametljivi oglašivački kolačići ne aktiviraju se bez vašeg izričitog pristanka.</p>"
+    }
+  },
+  "sl": {
+    "terms": {
+      "title": "Splošni pogoji prodaje",
+      "html": "<h4>1. Predmet</h4><p>Ti pogoji urejajo spletne nakupe in rezervacije umetniških del, starinskega pohištva, kipov in vintage predmetov, ki jih ponuja D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, DDV IT 00000000000).</p><h4>2. Pristnost in garancija</h4><p>Vsak predmet ima potrdilo o pristnosti in dokumentacijo o konservatorskem restavriranju. Za restavriranje v delavnici velja 24-mesečna garancija.</p><h4>3. Dostava in pravica do odstopa</h4><p>Pošiljke se prevažajo v zavarovanih muzejskih zabojih. Za nakupe na daljavo s strani potrošnikov v EU velja pravica do odstopa v 14 dneh od dostave.</p>"
+    },
+    "privacy": {
+      "title": "Politika zasebnosti (GDPR)",
+      "html": "<h4>Upravljavec podatkov</h4><p>D’Ercole Antichità &amp; Vintage — Jonathan D’Ercole — Via di Leuca, 57, Lecce · info@dercoleantichita.it.</p><h4>Namen</h4><p>Podatki, posredovani prek obrazcev za stik, brezplačno cenitev, registracijo računa ali izbor, se obdelujejo izključno za obravnavanje zahtev strank in izpolnjevanje pravnih obveznosti.</p><h4>Pravice posameznikov</h4><p>V skladu z Uredbo (EU) 2016/679 (GDPR) lahko kadar koli zahtevate dostop do svojih podatkov, njihov popravek ali izbris.</p>"
+    },
+    "cookies": {
+      "title": "Politika piškotkov",
+      "html": "<h4>Tehnični piškotki</h4><p>To spletno mesto uporablja samo tehnično lokalno shrambo (localStorage) za pomnjenje izbranega jezika, košarice izbranih predmetov in stanja predstavitvene prijave.</p><h4>Piškotki tretjih oseb</h4><p>Brez vašega izrecnega soglasja se vsiljivi oglaševalski piškotki ne aktivirajo.</p>"
+    }
+  },
+  "et": {
+    "terms": {
+      "title": "Müügitingimused",
+      "html": "<h4>1. Ese</h4><p>Need tingimused reguleerivad ettevõtja D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, KMKR IT 00000000000) pakutavate kunstiteoste, antiikmööbli, skulptuuride ja vintage-esemete veebipõhiseid oste ning broneeringuid.</p><h4>2. Autentsus ja garantii</h4><p>Iga esemega kaasneb autentsussertifikaat ja konserveeriva restaureerimise dokumentatsioon. Töökojas tehtud restaureerimisel on 24-kuuline garantii.</p><h4>3. Tarne ja taganemisõigus</h4><p>Saadetisi transporditakse kindlustatud muuseumikastides. ELi tarbijate kauglepingute alusel tehtud ostude puhul kehtib 14-päevane taganemisõigus alates tarnimisest.</p>"
+    },
+    "privacy": {
+      "title": "Privaatsuspoliitika (GDPR)",
+      "html": "<h4>Vastutav töötleja</h4><p>D’Ercole Antichità &amp; Vintage — Jonathan D’Ercole — Via di Leuca, 57, Lecce · info@dercoleantichita.it.</p><h4>Eesmärk</h4><p>Kontakti-, tasuta hindamise, konto registreerimise või valikuvormide kaudu esitatud andmeid töödeldakse üksnes kliendipäringute käsitlemiseks ja seadusest tulenevate kohustuste täitmiseks.</p><h4>Andmesubjekti õigused</h4><p>Vastavalt ELi määrusele 2016/679 (GDPR) võite igal ajal taotleda juurdepääsu oma andmetele, nende parandamist või kustutamist.</p>"
+    },
+    "cookies": {
+      "title": "Küpsiste poliitika",
+      "html": "<h4>Tehnilised küpsised</h4><p>Veebisait kasutab üksnes tehnilist kohalikku salvestusruumi (localStorage), et meeles pidada valitud keelt, valikukorvi ja demo sisselogimise olekut.</p><h4>Kolmandate osapoolte küpsised</h4><p>Pealetükkivaid reklaamiküpsiseid ei aktiveerita ilma teie selgesõnalise nõusolekuta.</p>"
+    }
+  },
+  "lv": {
+    "terms": {
+      "title": "Pārdošanas noteikumi",
+      "html": "<h4>1. Priekšmets</h4><p>Šie noteikumi regulē tiešsaistes pirkumus un rezervācijas attiecībā uz mākslas darbiem, antīkām mēbelēm, skulptūrām un vintāžas priekšmetiem, ko piedāvā D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, PVN IT 00000000000).</p><h4>2. Autentiskums un garantija</h4><p>Katram priekšmetam pievienots autentiskuma sertifikāts un konservējošās restaurācijas apraksts. Darbnīcā veiktiem restaurācijas darbiem ir 24 mēnešu garantija.</p><h4>3. Piegāde un atteikuma tiesības</h4><p>Sūtījumi tiek pārvadāti apdrošinātās muzeju standarta kastēs. ES patērētāju distances pirkumiem piemēro 14 dienu atteikuma tiesības no piegādes dienas.</p>"
+    },
+    "privacy": {
+      "title": "Privātuma politika (VDAR)",
+      "html": "<h4>Datu pārzinis</h4><p>D’Ercole Antichità &amp; Vintage — Jonathan D’Ercole — Via di Leuca, 57, Lecce · info@dercoleantichita.it.</p><h4>Mērķis</h4><p>Dati, kas iesniegti kontaktu, bezmaksas novērtējuma, konta reģistrācijas vai izvēles veidlapās, tiek apstrādāti tikai klientu pieprasījumu apstrādei un juridisko pienākumu izpildei.</p><h4>Datu subjektu tiesības</h4><p>Jūs jebkurā laikā varat pieprasīt piekļuvi saviem datiem, to labošanu vai dzēšanu saskaņā ar ES Regulu 2016/679 (VDAR).</p>"
+    },
+    "cookies": {
+      "title": "Sīkdatņu politika",
+      "html": "<h4>Tehniskās sīkdatnes</h4><p>Vietne izmanto tikai tehnisko lokālo krātuvi (localStorage), lai atcerētos izvēlēto valodu, izvēles grozu un demonstrācijas pieteikšanās statusu.</p><h4>Trešo personu sīkdatnes</h4><p>Uzbāzīgas reklāmas sīkdatnes netiek aktivizētas bez jūsu nepārprotamas piekrišanas.</p>"
+    }
+  },
+  "lt": {
+    "terms": {
+      "title": "Pardavimo sąlygos",
+      "html": "<h4>1. Dalykas</h4><p>Šios sąlygos reglamentuoja D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, PVM IT 00000000000) siūlomų meno kūrinių, antikvarinių baldų, skulptūrų ir vintažinių daiktų pirkimą internetu bei rezervavimą.</p><h4>2. Autentiškumas ir garantija</h4><p>Kiekvienas daiktas pateikiamas su autentiškumo sertifikatu ir konservuojamojo restauravimo dokumentu. Dirbtuvėse atliktam restauravimui taikoma 24 mėnesių garantija.</p><h4>3. Pristatymas ir atsisakymo teisė</h4><p>Siuntos gabenamos apdraustose muziejinėse dėžėse. ES vartotojams perkant nuotoliniu būdu taikoma 14 dienų atsisakymo teisė nuo pristatymo.</p>"
+    },
+    "privacy": {
+      "title": "Privatumo politika (BDAR)",
+      "html": "<h4>Duomenų valdytojas</h4><p>D’Ercole Antichità &amp; Vintage — Jonathan D’Ercole — Via di Leuca, 57, Lecce · info@dercoleantichita.it.</p><h4>Tikslas</h4><p>Per kontaktų, nemokamo vertinimo, paskyros registracijos ar pasirinkimo formas pateikti duomenys tvarkomi tik klientų prašymams nagrinėti ir teisinėms prievolėms vykdyti.</p><h4>Duomenų subjektų teisės</h4><p>Pagal ES reglamentą 2016/679 (BDAR) bet kuriuo metu galite prašyti susipažinti su savo duomenimis, juos ištaisyti arba ištrinti.</p>"
+    },
+    "cookies": {
+      "title": "Slapukų politika",
+      "html": "<h4>Techniniai slapukai</h4><p>Ši svetainė naudoja tik techninę vietinę saugyklą (localStorage), kad įsimintų pasirinktą kalbą, pasirinkimo krepšelį ir demonstracinio prisijungimo būseną.</p><h4>Trečiųjų šalių slapukai</h4><p>Be jūsų aiškaus sutikimo jokie įkyrūs reklaminiai slapukai neaktyvinami.</p>"
+    }
+  },
+  "mt": {
+    "terms": {
+      "title": "Termini u kundizzjonijiet tal-bejgħ",
+      "html": "<h4>1. Suġġett</h4><p>Dawn it-termini jirregolaw ix-xiri onlajn u r-riżervazzjonijiet ta’ opri tal-arti, għamara antika, skulturi u oġġetti vintage offruti minn D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, VAT IT 00000000000).</p><h4>2. Awtentiċità u garanzija</h4><p>Kull biċċa tiġi b’ċertifikat ta’ awtentiċità u dokument ta’ restawr konservattiv. Ir-restawr li jsir fil-ħanut għandu garanzija ta’ 24 xahar.</p><h4>3. Kunsinna u dritt ta’ rtirar</h4><p>Il-kunsinni jivvjaġġaw f’kaxxi ta’ standard mużewali assigurati. Għax-xiri mill-bogħod mill-konsumaturi tal-UE japplika dritt ta’ rtirar ta’ 14-il jum mill-kunsinna.</p>"
+    },
+    "privacy": {
+      "title": "Politika ta’ privatezza (GDPR)",
+      "html": "<h4>Kontrollur tad-dejta</h4><p>D’Ercole Antichità &amp; Vintage — Jonathan D’Ercole — Via di Leuca, 57, Lecce · info@dercoleantichita.it.</p><h4>Għan</h4><p>Id-dejta sottomessa permezz ta’ formoli ta’ kuntatt, valutazzjoni b’xejn, reġistrazzjoni ta’ kont jew għażla tiġi pproċessata biss biex jiġu ttrattati t-talbiet tal-klijenti u jitwettqu l-obbligi legali.</p><h4>Drittijiet tas-suġġetti tad-dejta</h4><p>Tista’ titlob aċċess, rettifika jew tħassir tad-dejta tiegħek f’kull ħin skont ir-Regolament (UE) 2016/679 (GDPR).</p>"
+    },
+    "cookies": {
+      "title": "Politika dwar il-cookies",
+      "html": "<h4>Cookies tekniċi</h4><p>Dan is-sit juża biss ħażna lokali teknika (localStorage) biex jiftakar il-lingwa magħżula, il-basket tal-għażla u l-istatus tad-dħul dimostrattiv.</p><h4>Cookies ta’ partijiet terzi</h4><p>L-ebda cookies ta’ reklamar intrużivi ma jiġu attivati mingħajr il-kunsens espliċitu tiegħek.</p>"
+    }
+  },
+  "ga": {
+    "terms": {
+      "title": "Téarmaí agus coinníollacha díola",
+      "html": "<h4>1. Ábhar</h4><p>Rialaíonn na téarmaí seo ceannacháin ar líne agus áirithintí ar shaothair ealaíne, troscán seanda, dealbha agus earraí seanré a thairgeann D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, CBL IT 00000000000).</p><h4>2. Barántúlacht agus ráthaíocht</h4><p>Tagann deimhniú barántúlachta agus bileog athchóirithe chaomhnaithe le gach píosa. Tá ráthaíocht 24 mí ar athchóiriú a dhéantar sa cheardlann.</p><h4>3. Loingseoireacht agus ceart aistarraingthe</h4><p>Iompraítear lastais i gcliathbhoscaí muirmhúsaeim faoi árachas. Tá ceart aistarraingthe 14 lá ón seachadadh i bhfeidhm ar cheannacháin chian-díola ag tomhaltóirí san AE.</p>"
+    },
+    "privacy": {
+      "title": "Polasaí príobháideachais (RGCS)",
+      "html": "<h4>Rialaitheoir sonraí</h4><p>D’Ercole Antichità &amp; Vintage — Jonathan D’Ercole — Via di Leuca, 57, Lecce · info@dercoleantichita.it.</p><h4>Cuspóir</h4><p>Ní phróiseáiltear sonraí a chuirtear isteach trí fhoirmeacha teagmhála, luachála saor in aisce, clárúcháin cuntais nó roghnúcháin ach amháin chun iarratais custaiméirí agus oibleagáidí dlíthiúla a láimhseáil.</p><h4>Cearta na n-ábhar sonraí</h4><p>Is féidir leat rochtain, ceartú nó scriosadh do shonraí a iarraidh tráth ar bith faoi Rialachán (AE) 2016/679 (RGCS).</p>"
+    },
+    "cookies": {
+      "title": "Polasaí fianán",
+      "html": "<h4>Fianáin theicniúla</h4><p>Ní úsáideann an suíomh seo ach stóráil áitiúil theicniúil (localStorage) chun do rogha teanga, do chiseán roghnúcháin agus stádas logála isteach taispeána a mheabhrú.</p><h4>Fianáin tríú páirtí</h4><p>Ní ghníomhaítear fianáin fhógraíochta ionsáiteacha gan do thoiliú sainráite.</p>"
+    }
+  },
+  "tr": {
+    "terms": {
+      "title": "Satış hüküm ve koşulları",
+      "html": "<h4>1. Konu</h4><p>Bu koşullar, D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, KDV IT 00000000000) tarafından sunulan sanat eserleri, antika mobilyalar, heykeller ve vintage objelerin çevrimiçi ve rezervasyonlu satın alımlarını düzenler.</p><h4>2. Özgünlük ve garanti</h4><p>Her parçayla birlikte özgünlük sertifikası ve koruyucu restorasyon belgesi verilir. Atölyede gerçekleştirilen restorasyonlar 24 ay garantilidir.</p><h4>3. Gönderim ve cayma hakkı</h4><p>Gönderiler sigortalı müze kasalarında taşınır. AB tüketicilerinin mesafeli alımlarında teslimattan itibaren 14 günlük cayma hakkı geçerlidir.</p>"
+    },
+    "privacy": {
+      "title": "Gizlilik politikası (GDPR)",
+      "html": "<h4>Veri sorumlusu</h4><p>D’Ercole Antichità &amp; Vintage — Jonathan D’Ercole — Via di Leuca, 57, Lecce · info@dercoleantichita.it.</p><h4>Amaç</h4><p>İletişim, ücretsiz değerleme, hesap kaydı veya seçim formları üzerinden iletilen veriler yalnızca müşteri taleplerini ve yasal yükümlülükleri karşılamak amacıyla işlenir.</p><h4>İlgili kişilerin hakları</h4><p>AB 2016/679 sayılı Tüzüğü (GDPR) uyarınca verilerinize erişim, verilerin düzeltilmesi veya silinmesini her zaman talep edebilirsiniz.</p>"
+    },
+    "cookies": {
+      "title": "Çerez politikası",
+      "html": "<h4>Teknik çerezler</h4><p>Bu web sitesi, seçtiğiniz dili, seçim sepetini ve demo oturum durumunu hatırlamak için yalnızca teknik yerel depolama (localStorage) kullanır.</p><h4>Üçüncü taraf çerezleri</h4><p>Açık rızanız olmadan müdahaleci reklam çerezleri etkinleştirilmez.</p>"
+    }
+  },
+  "ru": {
+    "terms": {
+      "title": "Условия продажи",
+      "html": "<h4>1. Предмет</h4><p>Настоящие условия регулируют онлайн-покупки и бронирование произведений искусства, антикварной мебели, скульптур и винтажных предметов, предлагаемых D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, НДС IT 00000000000).</p><h4>2. Подлинность и гарантия</h4><p>Каждый предмет сопровождается сертификатом подлинности и документом о консервационной реставрации. На реставрацию, выполненную в мастерской, действует гарантия 24 месяца.</p><h4>3. Доставка и право на отказ</h4><p>Отправления перевозятся в застрахованных музейных ящиках. При дистанционных покупках потребителей из ЕС действует 14-дневное право на отказ с момента доставки.</p>"
+    },
+    "privacy": {
+      "title": "Политика конфиденциальности (GDPR)",
+      "html": "<h4>Контролёр данных</h4><p>D’Ercole Antichità &amp; Vintage — Джонатан Д’Эрколе — Via di Leuca, 57, Lecce · info@dercoleantichita.it.</p><h4>Цель</h4><p>Данные, предоставленные через формы связи, бесплатной оценки, регистрации учётной записи или выбора, обрабатываются исключительно для обработки запросов клиентов и исполнения юридических обязательств.</p><h4>Права субъектов данных</h4><p>Вы можете в любое время запросить доступ к своим данным, их исправление или удаление согласно Регламенту ЕС 2016/679 (GDPR).</p>"
+    },
+    "cookies": {
+      "title": "Политика использования файлов cookie",
+      "html": "<h4>Технические файлы cookie</h4><p>Этот сайт использует только техническое локальное хранилище (localStorage) для запоминания выбранного языка, корзины выбранных предметов и статуса демонстрационного входа.</p><h4>Файлы cookie третьих сторон</h4><p>Назойливые рекламные файлы cookie не активируются без вашего явного согласия.</p>"
+    }
+  },
+  "uk": {
+    "terms": {
+      "title": "Умови продажу",
+      "html": "<h4>1. Предмет</h4><p>Ці умови регулюють онлайн-покупки та резервування творів мистецтва, антикварних меблів, скульптур і вінтажних предметів, які пропонує D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, ПДВ IT 00000000000).</p><h4>2. Автентичність і гарантія</h4><p>Кожен предмет супроводжується сертифікатом автентичності та документом про консерваційну реставрацію. На реставрацію, виконану в майстерні, надається гарантія 24 місяці.</p><h4>3. Доставка та право на відмову</h4><p>Відправлення перевозяться в застрахованих музейних ящиках. Для дистанційних покупок споживачів ЄС діє право на відмову протягом 14 днів від доставки.</p>"
+    },
+    "privacy": {
+      "title": "Політика конфіденційності (GDPR)",
+      "html": "<h4>Контролер даних</h4><p>D’Ercole Antichità &amp; Vintage — Джонатан Д’Ерколе — Via di Leuca, 57, Lecce · info@dercoleantichita.it.</p><h4>Мета</h4><p>Дані, надані через форми контакту, безкоштовного оцінювання, реєстрації облікового запису або вибору, обробляються виключно для опрацювання запитів клієнтів та виконання юридичних зобов’язань.</p><h4>Права суб’єктів даних</h4><p>Відповідно до Регламенту ЄС 2016/679 (GDPR) ви можете будь-коли вимагати доступу до своїх даних, їх виправлення або видалення.</p>"
+    },
+    "cookies": {
+      "title": "Політика щодо файлів cookie",
+      "html": "<h4>Технічні файли cookie</h4><p>Цей сайт використовує лише технічне локальне сховище (localStorage), щоб запам’ятати вибрану мову, кошик обраних предметів і стан демонстраційного входу.</p><h4>Файли cookie третіх сторін</h4><p>Нав’язливі рекламні файли cookie не активуються без вашої явної згоди.</p>"
+    }
+  },
+  "zh": {
+    "terms": {
+      "title": "销售条款与条件",
+      "html": "<h4>1. 适用范围</h4><p>本条款适用于 D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, 税号 IT 00000000000) 提供的艺术品、古董家具、雕塑及复古物件的在线购买和预订购买。</p><h4>2. 真品认证与保修</h4><p>每件物品均附真品证书和保护性修复记录。工坊进行的修复享有24个月保修。</p><h4>3. 运输与撤回权</h4><p>货物通过投保的博物馆级木箱运输。欧盟消费者进行远程购买时，自交付之日起享有14天撤回权。</p>"
+    },
+    "privacy": {
+      "title": "隐私政策（GDPR）",
+      "html": "<h4>数据控制者</h4><p>D’Ercole Antichità &amp; Vintage — Jonathan D’Ercole — Via di Leuca, 57, Lecce · info@dercoleantichita.it.</p><h4>处理目的</h4><p>通过联系、免费估价、账户注册或选购表单提交的数据，仅用于处理客户请求和履行法律义务。</p><h4>数据主体权利</h4><p>根据欧盟第2016/679号条例（GDPR），您可以随时要求访问、更正或删除您的数据。</p>"
+    },
+    "cookies": {
+      "title": "Cookie政策",
+      "html": "<h4>技术性Cookie</h4><p>本网站仅使用技术性本地存储（localStorage）来记住您选择的语言、选购清单和演示登录状态。</p><h4>第三方Cookie</h4><p>未经您明确同意，不会启用侵入式广告Cookie。</p>"
+    }
+  },
+  "ja": {
+    "terms": {
+      "title": "販売利用規約",
+      "html": "<h4>1. 対象</h4><p>本規約は、D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, VAT IT 00000000000) が提供する美術品、アンティーク家具、彫刻、ヴィンテージ品のオンライン購入および予約購入に適用されます。</p><h4>2. 真正性・保証</h4><p>各商品には真正性証明書と保存修復の記録が付属します。工房で行われた修復には24か月の保証が付きます。</p><h4>3. 配送と撤回権</h4><p>作品は保険付きの美術館仕様木箱で配送されます。EUの消費者による通信販売の購入には、引渡しから14日間の撤回権が適用されます。</p>"
+    },
+    "privacy": {
+      "title": "プライバシーポリシー（GDPR）",
+      "html": "<h4>データ管理者</h4><p>D’Ercole Antichità &amp; Vintage — Jonathan D’Ercole — Via di Leuca, 57, Lecce · info@dercoleantichita.it.</p><h4>目的</h4><p>お問い合わせ、無料査定、アカウント登録、選択リストのフォームから送信されたデータは、お客様のご要望への対応と法的義務の履行のためにのみ処理されます。</p><h4>データ主体の権利</h4><p>EU規則2016/679（GDPR）に基づき、いつでもご自身のデータへのアクセス、訂正、削除を請求できます。</p>"
+    },
+    "cookies": {
+      "title": "Cookieポリシー",
+      "html": "<h4>技術的Cookie</h4><p>本ウェブサイトは、選択言語、選択カート、デモログイン状態を記憶するために技術的ローカルストレージ（localStorage）のみを使用します。</p><h4>第三者Cookie</h4><p>お客様の明示的な同意なしに侵入的な広告Cookieを有効にすることはありません。</p>"
+    }
+  },
+  "ko": {
+    "terms": {
+      "title": "판매 약관",
+      "html": "<h4>1. 적용 대상</h4><p>본 약관은 D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, VAT IT 00000000000)에서 제공하는 미술품, 앤티크 가구, 조각품 및 빈티지 물품의 온라인 구매와 예약 구매에 적용됩니다.</p><h4>2. 진품 인증 및 보증</h4><p>모든 작품에는 진품 증명서와 보존 복원 기록이 제공됩니다. 공방에서 진행한 복원에는 24개월 보증이 적용됩니다.</p><h4>3. 배송 및 철회권</h4><p>배송 물품은 보험이 적용된 박물관 규격 상자에 담겨 운송됩니다. EU 소비자의 원격 구매에는 배송일로부터 14일간의 철회권이 적용됩니다.</p>"
+    },
+    "privacy": {
+      "title": "개인정보 처리방침(GDPR)",
+      "html": "<h4>데이터 관리자</h4><p>D’Ercole Antichità &amp; Vintage — Jonathan D’Ercole — Via di Leuca, 57, Lecce · info@dercoleantichita.it.</p><h4>목적</h4><p>문의, 무료 감정, 계정 등록 또는 선택 양식을 통해 제출한 데이터는 고객 요청의 처리와 법적 의무 이행을 위해서만 처리됩니다.</p><h4>정보 주체의 권리</h4><p>EU 규정 2016/679(GDPR)에 따라 언제든지 데이터의 열람, 정정 또는 삭제를 요청할 수 있습니다.</p>"
+    },
+    "cookies": {
+      "title": "쿠키 정책",
+      "html": "<h4>기술적 쿠키</h4><p>이 웹사이트는 선택한 언어, 선택 장바구니 및 데모 로그인 상태를 기억하기 위해 기술적 로컬 저장소(localStorage)만 사용합니다.</p><h4>제3자 쿠키</h4><p>명시적 동의 없이 침해적인 광고 쿠키를 활성화하지 않습니다.</p>"
+    }
+  },
+  "ar": {
+    "terms": {
+      "title": "شروط وأحكام البيع",
+      "html": "<h4>1. النطاق</h4><p>تنظم هذه الشروط عمليات الشراء عبر الإنترنت والشراء بالحجز للأعمال الفنية والأثاث العتيق والمنحوتات والقطع الفينتاج التي تقدمها D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, ضريبة IT 00000000000).</p><h4>2. الأصالة والضمان</h4><p>تأتي كل قطعة مع شهادة أصالة ووثيقة ترميم تحفظي. تحمل الترميمات المنجزة في الورشة ضماناً لمدة 24 شهراً.</p><h4>3. الشحن وحق العدول</h4><p>تنقل الشحنات في صناديق متحفية مؤمن عليها. بالنسبة للمشتريات عن بعد التي يقوم بها مستهلكو الاتحاد الأوروبي، يسري حق العدول لمدة 14 يوماً من التسليم.</p>"
+    },
+    "privacy": {
+      "title": "سياسة الخصوصية (GDPR)",
+      "html": "<h4>المتحكم في البيانات</h4><p>D’Ercole Antichità &amp; Vintage — Jonathan D’Ercole — Via di Leuca, 57, Lecce · info@dercoleantichita.it.</p><h4>الغرض</h4><p>تُعالج البيانات المقدمة عبر نماذج الاتصال والتقييم المجاني وتسجيل الحساب أو الاختيار حصراً لتلبية طلبات العملاء والالتزامات القانونية.</p><h4>حقوق أصحاب البيانات</h4><p>يحق لك طلب الوصول إلى بياناتك أو تصحيحها أو محوها في أي وقت بموجب لائحة الاتحاد الأوروبي 2016/679 (GDPR).</p>"
+    },
+    "cookies": {
+      "title": "سياسة ملفات تعريف الارتباط",
+      "html": "<h4>ملفات تعريف الارتباط التقنية</h4><p>يستخدم هذا الموقع التخزين المحلي التقني فقط (localStorage) لتذكر اللغة المحددة وسلة الاختيارات وحالة تسجيل الدخول التجريبي.</p><h4>ملفات تعريف الارتباط الخاصة بأطراف ثالثة</h4><p>لا تُفعّل ملفات تعريف الارتباط الإعلانية المتطفلة دون موافقتك الصريحة.</p>"
+    }
+  },
+  "he": {
+    "terms": {
+      "title": "תנאי מכירה",
+      "html": "<h4>1. נושא</h4><p>תנאים אלה חלים על רכישות מקוונות ורכישות בהזמנה מראש של יצירות אמנות, ריהוט עתיק, פסלים ופריטי וינטג׳ המוצעים על ידי D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, מע״מ IT 00000000000).</p><h4>2. אותנטיות ואחריות</h4><p>כל פריט מגיע עם תעודת אותנטיות וגיליון שימור ושחזור. עבודות השחזור בסדנה מכוסות באחריות של 24 חודשים.</p><h4>3. משלוח וזכות ביטול</h4><p>משלוחים מועברים בארגזים בתקן מוזיאלי עם ביטוח. ברכישות מרחוק של צרכני האיחוד האירופי קיימת זכות ביטול של 14 יום ממועד המסירה.</p>"
+    },
+    "privacy": {
+      "title": "מדיניות פרטיות (GDPR)",
+      "html": "<h4>בקר הנתונים</h4><p>D’Ercole Antichità &amp; Vintage — Jonathan D’Ercole — Via di Leuca, 57, Lecce · info@dercoleantichita.it.</p><h4>מטרה</h4><p>נתונים שנמסרו באמצעות טופסי קשר, הערכת שווי חינם, רישום חשבון או בחירה מעובדים אך ורק לצורך טיפול בפניות לקוחות ומילוי חובות משפטיות.</p><h4>זכויות נושאי המידע</h4><p>ניתן לבקש גישה למידע, תיקונו או מחיקתו בכל עת לפי תקנה 2016/679 של האיחוד האירופי (GDPR).</p>"
+    },
+    "cookies": {
+      "title": "מדיניות עוגיות",
+      "html": "<h4>עוגיות טכניות</h4><p>אתר זה משתמש רק באחסון מקומי טכני (localStorage) כדי לזכור את השפה שנבחרה, סל הבחירה ומצב כניסת ההדגמה.</p><h4>עוגיות צד שלישי</h4><p>עוגיות פרסום פולשניות לא יופעלו ללא הסכמתך המפורשת.</p>"
+    }
+  },
+  "fa": {
+    "terms": {
+      "title": "شرایط و ضوابط فروش",
+      "html": "<h4>1. موضوع</h4><p>این شرایط بر خرید آنلاین و خرید از طریق رزرو آثار هنری، مبلمان عتیقه، مجسمه‌ها و اشیای وینتیج عرضه‌شده توسط D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, مالیات IT 00000000000) حاکم است.</p><h4>2. اصالت و ضمانت</h4><p>هر قطعه همراه با گواهی اصالت و برگه مرمت حفاظتی ارائه می‌شود. مرمت‌های انجام‌شده در کارگاه دارای ضمانت ۲۴ ماهه هستند.</p><h4>3. ارسال و حق انصراف</h4><p>محموله‌ها در جعبه‌های موزه‌ای بیمه‌شده حمل می‌شوند. برای خریدهای از راه دور مصرف‌کنندگان اتحادیه اروپا، حق انصراف ۱۴ روزه از زمان تحویل اعمال می‌شود.</p>"
+    },
+    "privacy": {
+      "title": "سیاست حریم خصوصی (GDPR)",
+      "html": "<h4>کنترل‌کننده داده</h4><p>D’Ercole Antichità &amp; Vintage — Jonathan D’Ercole — Via di Leuca, 57, Lecce · info@dercoleantichita.it.</p><h4>هدف</h4><p>داده‌های ارسال‌شده از طریق فرم‌های تماس، ارزیابی رایگان، ثبت حساب یا انتخاب، صرفاً برای رسیدگی به درخواست‌های مشتری و انجام تعهدات قانونی پردازش می‌شوند.</p><h4>حقوق اشخاص موضوع داده</h4><p>طبق مقررات اتحادیه اروپا 2016/679 (GDPR)، می‌توانید در هر زمان درخواست دسترسی، اصلاح یا حذف داده‌های خود را بدهید.</p>"
+    },
+    "cookies": {
+      "title": "سیاست کوکی",
+      "html": "<h4>کوکی‌های فنی</h4><p>این وب‌سایت فقط از ذخیره‌سازی محلی فنی (localStorage) برای به خاطر سپردن زبان انتخاب‌شده، سبد انتخاب و وضعیت ورود نمایشی استفاده می‌کند.</p><h4>کوکی‌های اشخاص ثالث</h4><p>بدون رضایت صریح شما هیچ کوکی تبلیغاتی مزاحمی فعال نمی‌شود.</p>"
+    }
+  },
+  "ur": {
+    "terms": {
+      "title": "فروخت کی شرائط و ضوابط",
+      "html": "<h4>1. موضوع</h4><p>یہ شرائط D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, ٹیکس IT 00000000000) کی طرف سے پیش کردہ فن پاروں، قدیم فرنیچر، مجسموں اور ونٹیج اشیاء کی آن لائن خریداری اور بکنگ والی خریداری پر لاگو ہوتی ہیں۔</p><h4>2. اصلیت اور وارنٹی</h4><p>ہر چیز کے ساتھ اصلیت کا سرٹیفکیٹ اور تحفظی بحالی کی دستاویز فراہم کی جاتی ہے۔ ورکشاپ میں کی گئی بحالی کی 24 ماہ کی وارنٹی ہے۔</p><h4>3. ترسیل اور دستبرداری کا حق</h4><p>اشیاء بیمہ شدہ عجائب گھر کے معیار کے صندوقوں میں منتقل ہوتی ہیں۔ یورپی یونین کے صارفین کی دور سے خریداری کے لیے ڈلیوری کے بعد 14 دن کا حقِ دستبرداری لاگو ہوتا ہے۔</p>"
+    },
+    "privacy": {
+      "title": "رازداری کی پالیسی (GDPR)",
+      "html": "<h4>ڈیٹا کنٹرولر</h4><p>D’Ercole Antichità &amp; Vintage — Jonathan D’Ercole — Via di Leuca, 57, Lecce · info@dercoleantichita.it.</p><h4>مقصد</h4><p>رابطے، مفت تخمینے، اکاؤنٹ رجسٹریشن یا انتخاب کے فارم کے ذریعے جمع کیا گیا ڈیٹا صرف صارفین کی درخواستیں نمٹانے اور قانونی ذمہ داریاں پوری کرنے کے لیے استعمال کیا جاتا ہے۔</p><h4>ڈیٹا سے متعلق افراد کے حقوق</h4><p>یورپی یونین کے ضابطہ 2016/679 (GDPR) کے تحت آپ کسی بھی وقت اپنے ڈیٹا تک رسائی، تصحیح یا مٹانے کی درخواست دے سکتے ہیں۔</p>"
+    },
+    "cookies": {
+      "title": "کوکی پالیسی",
+      "html": "<h4>تکنیکی کوکیز</h4><p>یہ ویب سائٹ آپ کی منتخب زبان، انتخابی ٹوکری اور نمائشی لاگ ان کی حالت یاد رکھنے کے لیے صرف تکنیکی مقامی ذخیرہ (localStorage) استعمال کرتی ہے۔</p><h4>تیسرے فریق کی کوکیز</h4><p>آپ کی واضح رضامندی کے بغیر دخل اندازی کرنے والی اشتہاری کوکیز فعال نہیں کی جاتیں۔</p>"
+    }
+  },
+  "hi": {
+    "terms": {
+      "title": "बिक्री के नियम और शर्तें",
+      "html": "<h4>1. विषय</h4><p>ये शर्तें D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, कर IT 00000000000) द्वारा प्रस्तुत कलाकृतियों, प्राचीन फर्नीचर, मूर्तियों और विंटेज वस्तुओं की ऑनलाइन और आरक्षित खरीद पर लागू होती हैं।</p><h4>2. प्रामाणिकता और वारंटी</h4><p>हर वस्तु के साथ प्रामाणिकता प्रमाणपत्र और संरक्षणात्मक पुनर्स्थापन का विवरण मिलता है। कार्यशाला में किए गए पुनर्स्थापन पर 24 महीने की वारंटी है।</p><h4>3. शिपिंग और वापसी का अधिकार</h4><p>वस्तुएँ बीमाकृत संग्रहालय-मानक बक्सों में भेजी जाती हैं। यूरोपीय संघ के उपभोक्ताओं की दूरस्थ खरीद पर डिलीवरी से 14 दिनों का अनुबंध से हटने का अधिकार लागू है।</p>"
+    },
+    "privacy": {
+      "title": "गोपनीयता नीति (GDPR)",
+      "html": "<h4>डेटा नियंत्रक</h4><p>D’Ercole Antichità &amp; Vintage — Jonathan D’Ercole — Via di Leuca, 57, Lecce · info@dercoleantichita.it.</p><h4>उद्देश्य</h4><p>संपर्क, मुफ़्त मूल्यांकन, खाता पंजीकरण या चयन फॉर्म द्वारा दिए गए डेटा का प्रसंस्करण केवल ग्राहकों के अनुरोधों को संभालने और कानूनी दायित्वों का पालन करने के लिए किया जाता है।</p><h4>डेटा विषयों के अधिकार</h4><p>यूरोपीय संघ विनियम 2016/679 (GDPR) के तहत आप किसी भी समय अपने डेटा तक पहुँच, सुधार या नष्ट करने का अनुरोध कर सकते हैं।</p>"
+    },
+    "cookies": {
+      "title": "कुकी नीति",
+      "html": "<h4>तकनीकी कुकीज़</h4><p>यह वेबसाइट आपकी चुनी हुई भाषा, चयन कार्ट और डेमो लॉगिन स्थिति याद रखने के लिए केवल तकनीकी स्थानीय संग्रहण (localStorage) का उपयोग करती है।</p><h4>तृतीय पक्ष कुकीज़</h4><p>आपकी स्पष्ट सहमति के बिना दखल देने वाली विज्ञापन कुकीज़ सक्रिय नहीं की जातीं।</p>"
+    }
+  },
+  "bn": {
+    "terms": {
+      "title": "বিক্রয়ের শর্তাবলি",
+      "html": "<h4>1. বিষয়</h4><p>এই শর্তাবলি D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, ভ্যাট IT 00000000000) কর্তৃক প্রদত্ত শিল্পকর্ম, প্রাচীন আসবাব, ভাস্কর্য ও ভিন্টেজ সামগ্রীর অনলাইন ও সংরক্ষণপূর্বক কেনাকাটা নিয়ন্ত্রণ করে।</p><h4>2. সত্যতা ও ওয়ারেন্টি</h4><p>প্রতিটি সামগ্রীর সঙ্গে সত্যতার সনদ এবং সংরক্ষণমূলক পুনরুদ্ধারের নথি থাকে। কর্মশালায় করা পুনরুদ্ধারে ২৪ মাসের ওয়ারেন্টি রয়েছে।</p><h4>3. পরিবহন ও প্রত্যাহারের অধিকার</h4><p>পণ্য বীমাকৃত জাদুঘর-মানের বাক্সে পরিবহন করা হয়। ইইউ ভোক্তাদের দূরবর্তী কেনাকাটায় সরবরাহের পর থেকে ১৪ দিনের চুক্তি প্রত্যাহারের অধিকার প্রযোজ্য।</p>"
+    },
+    "privacy": {
+      "title": "গোপনীয়তা নীতি (GDPR)",
+      "html": "<h4>ডেটা নিয়ন্ত্রক</h4><p>D’Ercole Antichità &amp; Vintage — Jonathan D’Ercole — Via di Leuca, 57, Lecce · info@dercoleantichita.it.</p><h4>উদ্দেশ্য</h4><p>যোগাযোগ, বিনামূল্যে মূল্যায়ন, অ্যাকাউন্ট নিবন্ধন বা নির্বাচন ফর্মের মাধ্যমে জমা দেওয়া তথ্য শুধুমাত্র গ্রাহকের অনুরোধ ও আইনি বাধ্যবাধকতা পূরণের জন্য প্রক্রিয়া করা হয়।</p><h4>ডেটার অধিকারী ব্যক্তিদের অধিকার</h4><p>ইউরোপীয় ইউনিয়নের প্রবিধান 2016/679 (GDPR) অনুসারে আপনি যেকোনো সময় আপনার তথ্য দেখার, সংশোধনের বা মুছে ফেলার অনুরোধ করতে পারেন।</p>"
+    },
+    "cookies": {
+      "title": "কুকি নীতি",
+      "html": "<h4>প্রযুক্তিগত কুকি</h4><p>এই ওয়েবসাইট আপনার নির্বাচিত ভাষা, নির্বাচনের ঝুড়ি এবং ডেমো লগইনের অবস্থা মনে রাখতে শুধু প্রযুক্তিগত স্থানীয় স্টোরেজ (localStorage) ব্যবহার করে।</p><h4>তৃতীয় পক্ষের কুকি</h4><p>আপনার স্পষ্ট সম্মতি ছাড়া কোনো অনধিকারপ্রবেশকারী বিজ্ঞাপন কুকি সক্রিয় করা হয় না।</p>"
+    }
+  },
+  "th": {
+    "terms": {
+      "title": "ข้อกำหนดและเงื่อนไขการขาย",
+      "html": "<h4>1. ขอบเขต</h4><p>ข้อกำหนดเหล่านี้ควบคุมการซื้อออนไลน์และการซื้อโดยการจองผลงานศิลปะ เฟอร์นิเจอร์โบราณ ประติมากรรม และสิ่งของวินเทจที่นำเสนอโดย D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, VAT IT 00000000000)</p><h4>2. ความแท้และการรับประกัน</h4><p>ทุกชิ้นมาพร้อมใบรับรองความแท้และเอกสารการบูรณะเชิงอนุรักษ์ การบูรณะในเวิร์กชอปรับประกัน 24 เดือน</p><h4>3. การจัดส่งและสิทธิในการถอนตัว</h4><p>สินค้าขนส่งในลังมาตรฐานพิพิธภัณฑ์ที่มีประกัน สำหรับการซื้อทางไกลโดยผู้บริโภคในสหภาพยุโรป มีสิทธิถอนตัวภายใน 14 วันนับจากการส่งมอบ</p>"
+    },
+    "privacy": {
+      "title": "นโยบายความเป็นส่วนตัว (GDPR)",
+      "html": "<h4>ผู้ควบคุมข้อมูล</h4><p>D’Ercole Antichità &amp; Vintage — Jonathan D’Ercole — Via di Leuca, 57, Lecce · info@dercoleantichita.it.</p><h4>วัตถุประสงค์</h4><p>ข้อมูลที่ส่งผ่านแบบฟอร์มติดต่อ ประเมินราคาฟรี ลงทะเบียนบัญชี หรือแบบฟอร์มเลือกสินค้า ถูกประมวลผลเพื่อจัดการคำขอของลูกค้าและปฏิบัติตามภาระผูกพันทางกฎหมายเท่านั้น</p><h4>สิทธิของเจ้าของข้อมูล</h4><p>คุณสามารถร้องขอการเข้าถึง แก้ไข หรือลบข้อมูลของคุณได้ทุกเมื่อตามข้อบังคับสหภาพยุโรป 2016/679 (GDPR)</p>"
+    },
+    "cookies": {
+      "title": "นโยบายคุกกี้",
+      "html": "<h4>คุกกี้ทางเทคนิค</h4><p>เว็บไซต์นี้ใช้เฉพาะการจัดเก็บข้อมูลในเครื่องทางเทคนิค (localStorage) เพื่อจดจำภาษาที่เลือก ตะกร้ารายการที่เลือก และสถานะการเข้าสู่ระบบแบบสาธิต</p><h4>คุกกี้ของบุคคลที่สาม</h4><p>จะไม่มีการเปิดใช้งานคุกกี้โฆษณาที่รบกวนโดยไม่ได้รับความยินยอมอย่างชัดแจ้งจากคุณ</p>"
+    }
+  },
+  "vi": {
+    "terms": {
+      "title": "Điều khoản và điều kiện bán hàng",
+      "html": "<h4>1. Đối tượng điều chỉnh</h4><p>Các điều khoản này điều chỉnh việc mua trực tuyến và mua theo hình thức đặt trước các tác phẩm nghệ thuật, nội thất cổ, tác phẩm điêu khắc và đồ vật vintage do D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, VAT IT 00000000000) cung cấp.</p><h4>2. Tính xác thực và bảo hành</h4><p>Mỗi món đồ đi kèm chứng nhận xác thực và hồ sơ phục chế bảo tồn. Công việc phục chế tại xưởng được bảo hành 24 tháng.</p><h4>3. Vận chuyển và quyền rút khỏi hợp đồng</h4><p>Hàng được vận chuyển trong thùng gỗ tiêu chuẩn bảo tàng có bảo hiểm. Đối với việc mua từ xa của người tiêu dùng EU, quyền rút khỏi hợp đồng có thời hạn 14 ngày kể từ khi giao hàng.</p>"
+    },
+    "privacy": {
+      "title": "Chính sách quyền riêng tư (GDPR)",
+      "html": "<h4>Bên kiểm soát dữ liệu</h4><p>D’Ercole Antichità &amp; Vintage — Jonathan D’Ercole — Via di Leuca, 57, Lecce · info@dercoleantichita.it.</p><h4>Mục đích</h4><p>Dữ liệu gửi qua biểu mẫu liên hệ, định giá miễn phí, đăng ký tài khoản hoặc lựa chọn chỉ được xử lý để giải quyết yêu cầu của khách hàng và thực hiện nghĩa vụ pháp lý.</p><h4>Quyền của chủ thể dữ liệu</h4><p>Bạn có thể yêu cầu truy cập, chỉnh sửa hoặc xóa dữ liệu của mình bất kỳ lúc nào theo Quy định EU 2016/679 (GDPR).</p>"
+    },
+    "cookies": {
+      "title": "Chính sách cookie",
+      "html": "<h4>Cookie kỹ thuật</h4><p>Trang web này chỉ sử dụng bộ nhớ cục bộ kỹ thuật (localStorage) để ghi nhớ ngôn ngữ đã chọn, giỏ lựa chọn và trạng thái đăng nhập thử nghiệm.</p><h4>Cookie của bên thứ ba</h4><p>Không kích hoạt cookie quảng cáo xâm phạm nếu chưa có sự đồng ý rõ ràng của bạn.</p>"
+    }
+  },
+  "id": {
+    "terms": {
+      "title": "Syarat dan ketentuan penjualan",
+      "html": "<h4>1. Ruang lingkup</h4><p>Ketentuan ini mengatur pembelian daring dan pembelian melalui pemesanan karya seni, furnitur antik, patung, dan benda vintage yang ditawarkan oleh D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, PPN IT 00000000000).</p><h4>2. Keaslian dan garansi</h4><p>Setiap benda dilengkapi sertifikat keaslian serta lembar dokumentasi restorasi konservatif. Restorasi yang dilakukan di bengkel bergaransi 24 bulan.</p><h4>3. Pengiriman dan hak pembatalan</h4><p>Kiriman diangkut dalam peti berstandar museum yang diasuransikan. Untuk pembelian jarak jauh oleh konsumen UE, berlaku hak pembatalan selama 14 hari sejak barang diterima.</p>"
+    },
+    "privacy": {
+      "title": "Kebijakan privasi (GDPR)",
+      "html": "<h4>Pengendali data</h4><p>D’Ercole Antichità &amp; Vintage — Jonathan D’Ercole — Via di Leuca, 57, Lecce · info@dercoleantichita.it.</p><h4>Tujuan</h4><p>Data yang dikirim melalui formulir kontak, penaksiran gratis, pendaftaran akun, atau pilihan diproses semata-mata untuk menangani permintaan pelanggan dan memenuhi kewajiban hukum.</p><h4>Hak subjek data</h4><p>Anda dapat meminta akses, pembetulan, atau penghapusan data Anda kapan saja berdasarkan Peraturan Uni Eropa 2016/679 (GDPR).</p>"
+    },
+    "cookies": {
+      "title": "Kebijakan kuki",
+      "html": "<h4>Kuki teknis</h4><p>Situs ini hanya menggunakan penyimpanan lokal teknis (localStorage) untuk mengingat bahasa yang dipilih, keranjang pilihan, dan status login demo.</p><h4>Kuki pihak ketiga</h4><p>Kuki iklan yang mengganggu tidak diaktifkan tanpa persetujuan tegas Anda.</p>"
     }
   }
 };
