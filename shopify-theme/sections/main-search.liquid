@@ -1,0 +1,24 @@
+<section class="page-width gallery">
+  <h1>{{ 'commerce.search' | t }}</h1>
+  <form action="{{ routes.search_url }}" method="get" role="search">
+    <label for="SearchQuery">{{ 'commerce.search' | t }}</label>
+    <input id="SearchQuery" name="q" value="{{ search.terms | escape }}" type="search" required>
+    <input type="hidden" name="type" value="product">
+    <button class="button" type="submit">{{ 'commerce.search' | t }}</button>
+  </form>
+  {% if search.performed %}
+    {% paginate search.results by 12 %}
+      <div class="artwork-grid">
+        {% for result in search.results %}
+          {% if result.object_type == 'product' %}{% render 'artwork-card', artwork: result, first_image: forloop.first %}{% endif %}
+        {% else %}
+          <p>{{ 'commerce.no_results' | t }}</p>
+        {% endfor %}
+      </div>
+      {% if paginate.pages > 1 %}{{ paginate | default_pagination }}{% endif %}
+    {% endpaginate %}
+  {% endif %}
+</section>
+{% schema %}
+{"name":"Product search","settings":[]}
+{% endschema %}

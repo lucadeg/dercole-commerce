@@ -1,0 +1,19 @@
+{% doc %}
+Renders a real Shopify product using server-rendered media and pricing.
+@param {product} artwork - Product to display
+@param {boolean} [first_image] - Eager-load the first visible card image
+{% enddoc %}
+<article class="artwork-card">
+  <a href="{{ artwork.url }}">
+    {% if artwork.featured_image %}
+      {% if first_image %}
+        {{ artwork.featured_image | image_url: width: 900 | image_tag: widths: '320, 480, 640, 900', sizes: '(min-width: 900px) 30vw, (min-width: 520px) 45vw, 100vw', loading: 'eager', fetchpriority: 'high' }}
+      {% else %}
+        {{ artwork.featured_image | image_url: width: 900 | image_tag: widths: '320, 480, 640, 900', sizes: '(min-width: 900px) 30vw, (min-width: 520px) 45vw, 100vw', loading: 'lazy' }}
+      {% endif %}
+    {% endif %}
+    <h3>{{ artwork.title | escape }}</h3>
+  </a>
+  <p>{{ artwork.price | money_with_currency }}</p>
+  {% unless artwork.available %}<p>{{ 'commerce.sold_out' | t }}</p>{% endunless %}
+</article>

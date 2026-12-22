@@ -1,0 +1,14 @@
+<section class="hero page-width">
+  <div class="hero-copy">
+    <p class="eyebrow">{{ 'commerce.tagline' | t }}</p>
+    <h1>{{ shop.name | escape }}</h1>
+    <p>{{ 'commerce.brand_description' | t }}</p>
+    <a class="button" href="{{ routes.all_products_collection_url }}">{{ 'commerce.galleries' | t }}</a>
+  </div>
+  {% if section.settings.image != blank %}
+    {{ section.settings.image | image_url: width: 1800 | image_tag: widths: '480, 720, 960, 1200, 1800', sizes: '(min-width: 900px) 57vw, 100vw', loading: 'eager', fetchpriority: 'high', class: 'hero-image' }}
+  {% endif %}
+</section>
+{% schema %}
+{"name":"Heritage hero","settings":[{"type":"image_picker","id":"image","label":"Workshop photograph"}],"presets":[{"name":"Heritage hero"}]}
+{% endschema %}

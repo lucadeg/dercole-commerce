@@ -1,0 +1,11 @@
+{
+  "sections": {
+    "section1": {
+      "type": "main-collection",
+      "settings": {}
+    }
+  },
+  "order": [
+    "section1"
+  ]
+}

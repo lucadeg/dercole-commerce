@@ -1,0 +1,17 @@
+<section class="page-width gallery">
+  <h1>{{ collection.title | escape }}</h1>
+  <div class="rte">{{ collection.description }}</div>
+  {% paginate collection.products by 12 %}
+    <div class="artwork-grid">
+      {% for artwork in collection.products %}
+        {% render 'artwork-card', artwork: artwork, first_image: forloop.first %}
+      {% else %}
+        <p>{{ 'commerce.no_results' | t }}</p>
+      {% endfor %}
+    </div>
+    {% if paginate.pages > 1 %}{{ paginate | default_pagination }}{% endif %}
+  {% endpaginate %}
+</section>
+{% schema %}
+{"name":"Collection","settings":[]}
+{% endschema %}

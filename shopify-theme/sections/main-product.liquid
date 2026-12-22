@@ -1,0 +1,42 @@
+<section class="page-width product">
+  <div class="product-images">
+    {% for media in product.media %}
+      {% if media.media_type == 'image' %}
+        {% if forloop.first %}
+          {{ media | image_url: width: 1500 | image_tag: widths: '480, 720, 960, 1200, 1500', sizes: '(min-width: 900px) 55vw, 100vw', loading: 'eager', fetchpriority: 'high' }}
+        {% else %}
+          {{ media | image_url: width: 1200 | image_tag: widths: '480, 720, 960, 1200', sizes: '(min-width: 900px) 55vw, 100vw', loading: 'lazy' }}
+        {% endif %}
+      {% else %}
+        {{ media | media_tag: image_size: '900x', controls: true }}
+      {% endif %}
+    {% endfor %}
+  </div>
+  <div class="product-info">
+    <h1>{{ product.title | escape }}</h1>
+    <p>{{ product.selected_or_first_available_variant.price | money_with_currency }}</p>
+    <div class="rte">{{ product.description }}</div>
+    {% form 'product', product %}
+      {% if product.available %}
+        {% if product.has_only_default_variant %}
+          <input type="hidden" name="id" value="{{ product.selected_or_first_available_variant.id }}">
+        {% else %}
+          <label for="Variant-{{ section.id }}">{{ product.options | join: ' / ' | escape }}</label>
+          <select name="id" id="Variant-{{ section.id }}">
+            {% for variant in product.variants %}
+              <option value="{{ variant.id }}"{% unless variant.available %} disabled{% endunless %}{% if variant == product.selected_or_first_available_variant %} selected{% endif %}>{{ variant.title | escape }} — {{ variant.price | money_with_currency }}{% unless variant.available %} — {{ 'commerce.sold_out' | t }}{% endunless %}</option>
+            {% endfor %}
+          </select>
+        {% endif %}
+        <label for="Quantity-{{ section.id }}">{{ 'commerce.quantity' | t }}</label>
+        <input id="Quantity-{{ section.id }}" type="number" name="quantity" min="1" value="1" required>
+        <button class="button" type="submit">{{ 'commerce.add' | t }}</button>
+      {% else %}
+        <p>{{ 'commerce.sold_out' | t }}</p>
+      {% endif %}
+    {% endform %}
+  </div>
+</section>
+{% schema %}
+{"name":"Artwork details","settings":[]}
+{% endschema %}

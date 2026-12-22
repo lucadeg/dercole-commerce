@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="{{ request.locale.iso_code }}" dir="{% assign language_code = request.locale.iso_code | split: '-' | first %}{% if language_code == 'ar' or language_code == 'he' or language_code == 'fa' or language_code == 'ur' %}rtl{% else %}ltr{% endif %}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page_title | escape }}{% unless page_title contains shop.name %} — {{ shop.name | escape }}{% endunless %}</title>
+  {% if page_description != blank %}<meta name="description" content="{{ page_description | escape }}">{% endif %}
+  <link rel="canonical" href="{{ canonical_url }}">
+  {{ 'dercole.css' | asset_url | stylesheet_tag }}
+  {{ content_for_header }}
+</head>
+<body>
+  <a class="skip" href="#MainContent">{{ 'commerce.skip' | t }}</a>
+  <header class="site-header page-width">
+    <a class="wordmark" href="{{ routes.root_url }}">{{ shop.name | escape }}</a>
+    <nav aria-label="{{ 'commerce.galleries' | t }}">
+      <a href="{{ routes.all_products_collection_url }}">{{ 'commerce.galleries' | t }}</a>
+      <a href="{{ routes.search_url }}">{{ 'commerce.search' | t }}</a>
+      {% if shop.customer_accounts_enabled %}<a href="{{ routes.account_url }}">{{ 'commerce.account' | t }}</a>{% endif %}
+      <a href="{{ routes.cart_url }}">{{ 'commerce.cart' | t }} ({{ cart.item_count }})</a>
+    </nav>
+    {% if localization.available_languages.size > 1 %}
+      {% form 'localization', id: 'LanguageForm' %}
+        <label for="LanguageSelect">{{ 'commerce.language' | t }}</label>
+        <select id="LanguageSelect" name="language_code">
+          {% for language in localization.available_languages %}
+            <option value="{{ language.iso_code }}" lang="{{ language.iso_code }}"{% if language.iso_code == localization.language.iso_code %} selected{% endif %}>{{ language.endonym_name | escape }}</option>
+          {% endfor %}
+        </select>
+        <button type="submit">{{ 'commerce.language' | t }}</button>
+      {% endform %}
+    {% endif %}
+  </header>
+  <main id="MainContent" tabindex="-1">{{ content_for_layout }}</main>
+  <footer class="site-footer page-width">
+    <p class="wordmark">{{ shop.name | escape }}</p>
+    <p>{{ 'commerce.brand_description' | t }}</p>
+    <nav aria-label="{{ 'commerce.shop' | t }}">
+      {% for policy in shop.policies %}
+        {% if policy != blank %}<a href="{{ policy.url }}">{{ policy.title | escape }}</a>{% endif %}
+      {% endfor %}
+    </nav>
+  </footer>
+</body>
+</html>

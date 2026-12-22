@@ -1,0 +1,11 @@
+{
+  "sections": {
+    "section1": {
+      "type": "main-404",
+      "settings": {}
+    }
+  },
+  "order": [
+    "section1"
+  ]
+}

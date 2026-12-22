@@ -1,0 +1,16 @@
+{
+  "sections": {
+    "section1": {
+      "type": "heritage-hero",
+      "settings": {}
+    },
+    "section2": {
+      "type": "featured-gallery",
+      "settings": {}
+    }
+  },
+  "order": [
+    "section1",
+    "section2"
+  ]
+}
