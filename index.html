@@ -1502,7 +1502,7 @@ a{color:inherit;text-decoration:none}
 
 <script src="assets/i18n-extra.js"></script>
 <script src="assets/i18n-40.js?v=11f9528377b1"></script>
-<script src="assets/i18n-ui.js?v=ad913aa916ef"></script>
+<script src="assets/i18n-ui.js?v=b0bad1cfdef0"></script>
 <script>
 /* =====================================================================
    BLOCCO CENTRALIZZATO ASSET (ASSET_URLS)
@@ -1751,7 +1751,8 @@ function getUiExtra(code){
     faq: forty.faq ? forty.faq.map(([q,a]) => ({q,a})) : base.faq,
     blogLang: forty.blog || local ? code : 'en',
     faqLang: forty.faq || local ? code : 'en',
-    legalLang: local ? code : 'en'
+    legal: window.DERCOLE_LEGAL_LOCALES?.[code] || base.legal,
+    legalLang: local || window.DERCOLE_LEGAL_LOCALES?.[code] ? code : 'en'
   };
 }
 function getItemLoc(item, code){
