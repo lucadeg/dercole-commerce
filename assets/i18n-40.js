@@ -279,6 +279,8 @@ window.DERCOLE_I18N_40 = {
     ]
   },
   pt: {
+    blog: [["Restauro","Dezoito demãos de goma-laca","Porque nenhum polimento sintético iguala a profundidade do polimento manual a goma-laca."],["Salento","A luz da pedra de Lecce","Como proteger e preservar a porosidade natural das esculturas do século XVII."],["Design","Murano dos anos 60 e século XVIII","Combinar candeeiros de vidro âmbar com nogueira antiga sem criar um ambiente de museu."]],
+    faq: [["Como funciona o envio internacional segurado?","Construímos caixas de madeira à medida, de padrão museológico, com seguro contra todos os riscos na Europa e no resto do mundo."],["Cada peça inclui certificado de autenticidade?","Sim, cada obra inclui a proveniência e o historial do restauro realizado em Lecce."],["Posso levantar pessoalmente na Via di Leuca, 57?","Claro: marcamos uma visita privada à oficina com Jonathan D’Ercole."],["Oferecem avaliações gratuitas?","Sim, envie fotografias pelo formulário de avaliação gratuita: respondemos no próprio dia."]],
     ciceroneRole: 'Jonathan D’Ercole · Guia do Ateliê',
     nameplate: 'Jonathan D’Ercole · Mestre Restaurador',
     cicerone: ['Bem-vindo à Via di Leuca 57. Role para atravessar a soleira.', 'Entre no nosso ateliê de família.', 'Aprendi este ofício desde criança ao lado do meu pai.', 'Diga qual galeria quer explorar primeiro: eu guio você.', 'Observe o craquelê, a luz caravaggesca e o douramento original.', 'Aqui vive o legado do meu pai: cada encaixe conta horas de ofício.', 'A pedra de Lecce guarda o sol do Salento: veja o cinzel.', 'Estes detalhes iluminam a sala e dialogam com móveis antigos.'],
@@ -297,6 +299,8 @@ window.DERCOLE_I18N_40 = {
     legalTerms: 'Termos e Condições', legalPrivacy: 'Política de Privacidade', legalCookies: 'Política de Cookies'
   },
   nl: {
+    blog: [["Restauratie","Achttien lagen schellak","Waarom geen synthetische polijstlaag de diepte van handmatig gepolitoerde schellak evenaart."],["Salento","Het licht van Lecce-kalksteen","Hoe de natuurlijke porositeit van 17e-eeuws beeldhouwwerk te beschermen en te bewaren."],["Design","Murano uit de jaren zestig en de 18e eeuw","Amberkleurige glazen lampen combineren met antiek notenhout zonder museumgevoel."]],
+    faq: [["Hoe werkt verzekerd internationaal transport?","Wij maken houten museumkisten op maat met een allriskverzekering voor Europa en wereldwijd."],["Heeft elk stuk een echtheidscertificaat?","Ja, bij elk kunstwerk horen de herkomst en een overzicht van de in Lecce uitgevoerde restauratie."],["Kan ik het persoonlijk ophalen aan Via di Leuca 57?","Natuurlijk, we regelen een privéafspraak in het atelier met Jonathan D’Ercole."],["Bieden jullie gratis taxaties aan?","Ja, stuur foto’s via het formulier voor gratis taxatie; we antwoorden dezelfde dag."]],
     ciceroneRole: 'Jonathan D’Ercole · Ateliergids',
     nameplate: 'Jonathan D’Ercole · Meesterrestaurator',
     cicerone: ['Welkom aan Via di Leuca 57. Scroll om binnen te treden.', 'Kom binnen in ons familieatelier.', 'Ik leerde dit vak als kind naast mijn vader.', 'Welke zaal wilt u eerst verkennen? Ik leid u rond.', 'Bekijk het craquelé, het caravaggistische licht en origineel bladgoud.', 'Hier leeft de erfenis van mijn vader voort.', 'De steen van Lecce vangt de zon van Salento.', 'Deze details verlichten de kamer met antiek meubilair.'],
@@ -315,6 +319,8 @@ window.DERCOLE_I18N_40 = {
     legalTerms: 'Algemene Voorwaarden', legalPrivacy: 'Privacybeleid', legalCookies: 'Cookiebeleid'
   },
   pl: {
+    blog: [["Konserwacja","Osiemnaście warstw szelaku","Dlaczego żadna syntetyczna politura nie dorównuje głębi ręcznie nakładanej politury szelakowej."],["Salento","Światło kamienia z Lecce","Jak chronić i zachować naturalną porowatość rzeźb z XVII wieku."],["Wzornictwo","Murano z lat 60. i XVIII wiek","Jak łączyć lampy z bursztynowego szkła z antycznym orzechem bez muzealnego charakteru."]],
+    faq: [["Jak działa ubezpieczona wysyłka międzynarodowa?","Wykonujemy drewniane skrzynie muzealne na zamówienie z ubezpieczeniem od wszystkich ryzyk w Europie i na całym świecie."],["Czy każda rzecz ma certyfikat autentyczności?","Tak, do każdego dzieła dołączamy informacje o pochodzeniu i przebiegu konserwacji wykonanej w Lecce."],["Czy mogę odebrać osobiście przy Via di Leuca 57?","Oczywiście: umówimy prywatne spotkanie w pracowni z Jonathanem D’Ercole."],["Czy oferujecie bezpłatne wyceny?","Tak, prześlij zdjęcia przez formularz bezpłatnej wyceny; odpowiadamy tego samego dnia."]],
     ciceroneRole: 'Jonathan D’Ercole · Przewodnik Pracowni',
     nameplate: 'Jonathan D’Ercole · Mistrz Konserwacji',
     cicerone: ['Witamy przy Via di Leuca 57. Przewiń, aby wejść.', 'Zapraszamy do naszej rodzinnej pracowni.', 'Uczyłem się tego fachu od dziecka przy ojcu.', 'Którą galerię chcesz zwiedzić jako pierwszą?', 'Zobacz krakelurę i oryginalne złocenia.', 'Tu czuć dziedzictwo mojego ojca.', 'Kamień Lecce zatrzymuje słońce Salento.', 'Te detale rozświetlają wnętrze.'],
@@ -331,6 +337,8 @@ window.DERCOLE_I18N_40 = {
     legalTerms: 'Regulamin', legalPrivacy: 'Polityka Prywatności', legalCookies: 'Polityka Cookies'
   },
   ro: {
+    blog: [["Restaurare","Optsprezece straturi de șelac","De ce niciun lac sintetic nu poate egala profunzimea lustruirii manuale cu șelac."],["Salento","Lumina pietrei de Lecce","Cum protejăm și păstrăm porozitatea naturală a sculpturilor din secolul al XVII-lea."],["Design","Murano din anii ’60 și secolul al XVIII-lea","Asocierea lămpilor din sticlă chihlimbar cu nucul de epocă, fără aspect de muzeu."]],
+    faq: [["Cum funcționează transportul internațional asigurat?","Construim lăzi muzeale din lemn la comandă, cu asigurare pentru toate riscurile în Europa și în întreaga lume."],["Fiecare piesă include un certificat de autenticitate?","Da, fiecare operă este însoțită de proveniență și istoricul restaurării efectuate în Lecce."],["Pot ridica personal de la Via di Leuca 57?","Desigur, stabilim o întâlnire privată în atelier cu Jonathan D’Ercole."],["Oferiți evaluări gratuite?","Da, trimiteți fotografii prin formularul de evaluare gratuită: răspundem în aceeași zi."]],
     ciceroneRole: 'Jonathan D’Ercole · Ghidul Atelierului',
     nameplate: 'Jonathan D’Ercole · Maestru Restaurator',
     cicerone: ['Bine ați venit la Via di Leuca 57. Derulați pentru a intra.', 'Intrați în atelierul nostru de familie.', 'Am învățat această meserie de copil lângă tatăl meu.', 'Ce galerie doriți să explorați prima?', 'Priviți craclurile și aurirea originală.', 'Aici trăiește moștenirea tatălui meu.', 'Piatra de Lecce păstrează soarele din Salento.', 'Aceste detalii luminează încăperea.'],
@@ -347,6 +355,8 @@ window.DERCOLE_I18N_40 = {
     legalTerms: 'Termeni și Condiții', legalPrivacy: 'Politica de Confidențialitate', legalCookies: 'Politica Cookie'
   },
   el: {
+    blog: [["Συντήρηση","Δεκαοκτώ στρώσεις γομαλάκας","Γιατί κανένα συνθετικό βερνίκι δεν φτάνει το βάθος του χειροποίητου γυαλίσματος με γομαλάκα."],["Σαλέντο","Το φως της πέτρας του Λέτσε","Πώς προστατεύουμε και διατηρούμε τη φυσική πορώδη υφή των γλυπτών του 17ου αιώνα."],["Σχεδιασμός","Μουράνο της δεκαετίας του ’60 και 18ος αιώνας","Συνδυασμός κεχριμπαρένιων γυάλινων φωτιστικών με παλαιό ξύλο καρυδιάς, χωρίς μουσειακή αίσθηση."]],
+    faq: [["Πώς γίνεται η ασφαλισμένη διεθνής αποστολή;","Κατασκευάζουμε ειδικά ξύλινα κιβώτια μουσειακών προδιαγραφών, με ασφάλιση κατά παντός κινδύνου στην Ευρώπη και παγκοσμίως."],["Κάθε έργο συνοδεύεται από πιστοποιητικό γνησιότητας;","Ναι, κάθε έργο συνοδεύεται από στοιχεία προέλευσης και το ιστορικό συντήρησης που έγινε στο Λέτσε."],["Μπορώ να παραλάβω προσωπικά από τη Via di Leuca 57;","Φυσικά, οργανώνουμε ιδιωτικό ραντεβού στο εργαστήριο με τον Jonathan D’Ercole."],["Προσφέρετε δωρεάν εκτιμήσεις;","Ναι, στείλτε φωτογραφίες μέσω της φόρμας δωρεάν εκτίμησης· απαντάμε την ίδια ημέρα."]],
     ciceroneRole: 'Jonathan D’Ercole · Ξεναγός Εργαστηρίου',
     nameplate: 'Jonathan D’Ercole · Αρχιτεχνίτης Συντήρησης',
     cicerone: ['Καλώς ήρθατε στη Via di Leuca 57. Κάντε κύλιση για είσοδο.', 'Περάστε στο οικογενειακό μας εργαστήριο.', 'Έμαθα αυτή την τέχνη από παιδί δίπλα στον πατέρα μου.', 'Ποια αίθουσα θέλετε να δείτε πρώτη;', 'Παρατηρήστε τις αυθεντικές επιχρυσώσεις.', 'Εδώ ζει η κληρονομιά του πατέρα μου.', 'Η πέτρα του Λέτσε κρατά τον ήλιο του Σαλέντο.', 'Αυτές οι λεπτομέρειες φωτίζουν τον χώρο.'],
@@ -363,6 +373,8 @@ window.DERCOLE_I18N_40 = {
     legalTerms: 'Όροι Χρήσης', legalPrivacy: 'Απόρρητο', legalCookies: 'Cookies'
   },
   sv: {
+    blog: [["Restaurering","Arton lager schellack","Varför ingen syntetisk polish kan mäta sig med djupet i handpolerad schellack."],["Salento","Ljuset i Lecce-kalkstenen","Hur man skyddar och bevarar den naturliga porositeten i 1600-talsskulpturer."],["Design","Murano från 1960-talet och 1700-talet","Kombinera bärnstensfärgade glaslampor med antikt valnötsträ utan museikänsla."]],
+    faq: [["Hur fungerar försäkrad internationell frakt?","Vi tillverkar måttanpassade museilådor i trä med allriskförsäkring inom Europa och världen över."],["Ingår äkthetsintyg för varje föremål?","Ja, varje verk har dokumenterad proveniens och en tidslinje för restaureringen i Lecce."],["Kan jag hämta personligen på Via di Leuca 57?","Självklart, vi ordnar ett privat möte i verkstaden med Jonathan D’Ercole."],["Erbjuder ni kostnadsfria värderingar?","Ja, skicka bilder via formuläret för kostnadsfri värdering; vi svarar samma dag."]],
     ciceroneRole: 'Jonathan D’Ercole · Verkstadsguide', nameplate: 'Jonathan D’Ercole · Mästerrestauratör',
     cicerone: ['Välkommen till Via di Leuca 57. Skrolla för att gå in.', 'Kliv in i vår familjeverkstad.', 'Jag lärde mig detta hantverk som barn vid min fars sida.', 'Vilket galleri vill du utforska först?', 'Se krackeleringen och originalförgyllningen.', 'Här lever min fars arv.', 'Lecce-stenen bevarar Salentos sol.', 'Dessa detaljer lyser upp rummet.'],
     woods: ['Mörk Valnöt', 'Salento Olivträ', 'Antikt Körsbär'], mat: 'Välkommen, skrolla in',
@@ -376,6 +388,8 @@ window.DERCOLE_I18N_40 = {
     legalTerms: 'Villkor', legalPrivacy: 'Integritetspolicy', legalCookies: 'Cookiepolicy'
   },
   da: {
+    blog: [["Restaurering","Atten lag shellak","Hvorfor ingen syntetisk polering kan måle sig med dybden i håndpoleret shellak."],["Salento","Lyset i Lecce-kalkstenen","Sådan beskyttes og bevares den naturlige porøsitet i skulpturer fra 1600-tallet."],["Design","Murano fra 1960’erne og 1700-tallet","Kombinér ravfarvede glaslamper med antikt valnøddetræ uden museumspræg."]],
+    faq: [["Hvordan fungerer forsikret international fragt?","Vi bygger skræddersyede museumskasser af træ med allriskforsikring i Europa og hele verden."],["Følger der et ægthedscertifikat med hvert stykke?","Ja, hvert værk ledsages af proveniens og en oversigt over restaureringen i Lecce."],["Kan jeg hente personligt på Via di Leuca 57?","Selvfølgelig, vi arrangerer en privat aftale i værkstedet med Jonathan D’Ercole."],["Tilbyder I gratis vurderinger?","Ja, send billeder via formularen til gratis vurdering; vi svarer samme dag."]],
     ciceroneRole: 'Jonathan D’Ercole · Værkstedsguide', nameplate: 'Jonathan D’Ercole · Mesterrestauratør',
     cicerone: ['Velkommen til Via di Leuca 57. Scroll for at træde ind.', 'Træd ind i vores familieværksted.', 'Jeg lærte dette håndværk som barn ved min fars side.', 'Hvilket galleri vil du udforske først?', 'Se krakeleringen og den originale forgyldning.', 'Her lever min fars arv.', 'Lecce-stenen holder på Salentos sol.', 'Disse detaljer oplyser rummet.'],
     woods: ['Mørk Valnød', 'Oliventræ', 'Antikt Kirsebær'], mat: 'Velkommen, scroll ind',
@@ -389,6 +403,8 @@ window.DERCOLE_I18N_40 = {
     legalTerms: 'Vilkår', legalPrivacy: 'Privatlivspolitik', legalCookies: 'Cookiepolitik'
   },
   fi: {
+    blog: [["Restaurointi","Kahdeksantoista sellakkakerrosta","Miksi mikään synteettinen kiillote ei yllä käsin kiillotetun sellakan syvyyteen."],["Salento","Leccen kalkkikiven valo","Kuinka suojella ja säilyttää 1600-luvun veistosten luonnollinen huokoisuus."],["Muotoilu","1960-luvun Murano ja 1700-luku","Meripihkanväristen lasivalaisimien yhdistäminen antiikkipähkinäpuuhun ilman museomaista vaikutelmaa."]],
+    faq: [["Miten vakuutettu kansainvälinen toimitus toimii?","Valmistamme mittojen mukaan puiset museotason kuljetuslaatikot täysriskivakuutuksella Eurooppaan ja kaikkialle maailmaan."],["Sisältyykö jokaiseen esineeseen aitoustodistus?","Kyllä, jokaiseen teokseen kuuluu alkuperähistoria ja kuvaus Leccessä tehdystä restauroinnista."],["Voinko noutaa henkilökohtaisesti osoitteesta Via di Leuca 57?","Toki, järjestämme yksityisen tapaamisen verstaalla Jonathan D’Ercolen kanssa."],["Tarjoatteko maksuttomia arviointeja?","Kyllä, lähetä valokuvia maksuttoman arvioinnin lomakkeella; vastaamme samana päivänä."]],
     ciceroneRole: 'Jonathan D’Ercole · Verstaan Opas', nameplate: 'Jonathan D’Ercole · Mestarientisöijä',
     cicerone: ['Tervetuloa osoitteeseen Via di Leuca 57. Vieritä sisään.', 'Astu perheverstaaseemme.', 'Opin tämän taidon lapsena isäni rinnalla.', 'Minkä salin haluat tutkia ensin?', 'Katso alkuperäisiä kultauksia.', 'Täällä elää isäni perintö.', 'Lecce-kivi säilyttää Salenton auringon.', 'Nämä yksityiskohdat valaisevat huoneen.'],
     woods: ['Tumma Pähkinä', 'Oliivipuu', 'Antiikkikirsikka'], mat: 'Tervetuloa, vieritä sisään',
@@ -402,6 +418,8 @@ window.DERCOLE_I18N_40 = {
     legalTerms: 'Käyttöehdot', legalPrivacy: 'Tietosuojaseloste', legalCookies: 'Evästekäytäntö'
   },
   no: {
+    blog: [["Restaurering","Atten lag skjellakk","Hvorfor ingen syntetisk polish kan måle seg med dybden i håndpolert skjellakk."],["Salento","Lyset i Lecce-kalksteinen","Hvordan beskytte og bevare den naturlige porøsiteten i skulpturer fra 1600-tallet."],["Design","Murano fra 1960-årene og 1700-tallet","Kombiner ravfargede glasslamper med antikt valnøttre uten museumspreg."]],
+    faq: [["Hvordan fungerer forsikret internasjonal frakt?","Vi lager spesialtilpassede museumskasser i tre med allriskforsikring både i Europa og verden over."],["Følger det et ekthetssertifikat med hvert verk?","Ja, hvert verk har dokumentert proveniens og en oversikt over restaureringen i Lecce."],["Kan jeg hente personlig i Via di Leuca 57?","Selvfølgelig, vi arrangerer en privat avtale i verkstedet med Jonathan D’Ercole."],["Tilbyr dere gratis verdivurdering?","Ja, send bilder via skjemaet for gratis verdivurdering; vi svarer samme dag."]],
     ciceroneRole: 'Jonathan D’Ercole · Verkstedsguide', nameplate: 'Jonathan D’Ercole · Mesterrestauratør',
     cicerone: ['Velkommen til Via di Leuca 57. Rull for å gå inn.', 'Kom inn i vårt familieverksted.', 'Jeg lærte dette håndverket som barn ved min fars side.', 'Hvilket galleri vil du utforske først?', 'Se krakeleringen og original forgylling.', 'Her lever min fars arv.', 'Lecce-steinen holder på Salentos sol.', 'Disse detaljene lyser opp rommet.'],
     woods: ['Mørk Valnøtt', 'Oliventre', 'Antikt Kirsebær'], mat: 'Velkommen, rull inn',
@@ -415,6 +433,8 @@ window.DERCOLE_I18N_40 = {
     legalTerms: 'Vilkår', legalPrivacy: 'Personvern', legalCookies: 'Cookies'
   },
   cs: {
+    blog: [["Restaurování","Osmnáct vrstev šelaku","Proč žádná syntetická politura nedosáhne hloubky ručně leštěného šelaku."],["Salento","Světlo lecceského vápence","Jak chránit a zachovat přirozenou pórovitost soch ze 17. století."],["Design","Murano 60. let a 18. století","Jak kombinovat jantarové skleněné lampy se starožitným ořechovým dřevem bez muzejního dojmu."]],
+    faq: [["Jak funguje pojištěná mezinárodní doprava?","Vyrábíme dřevěné přepravní bedny muzejní kvality na míru s pojištěním všech rizik v Evropě i po celém světě."],["Má každý předmět certifikát pravosti?","Ano, u každého díla je uveden původ a průběh restaurování v Lecce."],["Mohu si jej osobně vyzvednout na Via di Leuca 57?","Samozřejmě, domluvíme soukromou schůzku v dílně s Jonathanem D’Ercole."],["Nabízíte bezplatné ocenění?","Ano, pošlete fotografie formulářem pro bezplatné ocenění; odpovíme tentýž den."]],
     ciceroneRole: 'Jonathan D’Ercole · Průvodce Dílnou', nameplate: 'Jonathan D’Ercole · Mistr Restaurátor',
     cicerone: ['Vítejte na Via di Leuca 57. Posuňte pro vstup.', 'Vstupte do naší rodinné dílny.', 'Toto řemeslo jsem se učil od dětství po boku otce.', 'Kterou galerii chcete prozkoumat první?', 'Prohlédněte si původní zlacení.', 'Zde žije odkaz mého otce.', 'Kámen Lecce drží slunce Salenta.', 'Tyto detaily prozáří prostor.'],
     woods: ['Tmavý Ořech', 'Olivové Dřevo', 'Antická Třešeň'], mat: 'Vítejte, posuňte pro vstup',
@@ -428,6 +448,8 @@ window.DERCOLE_I18N_40 = {
     legalTerms: 'Podmínky', legalPrivacy: 'Soukromí', legalCookies: 'Cookies'
   },
   sk: {
+    blog: [["Reštaurovanie","Osemnásť vrstiev šelaku","Prečo žiadna syntetická politúra nedosiahne hĺbku ručne lešteného šelaku."],["Salento","Svetlo vápenca z Lecce","Ako chrániť a zachovať prirodzenú pórovitosť sôch zo 17. storočia."],["Dizajn","Murano zo 60. rokov a 18. storočie","Spojenie jantárových sklenených lámp so starožitným orechovým drevom bez múzejného dojmu."]],
+    faq: [["Ako funguje poistená medzinárodná doprava?","Vyrábame drevené prepravné debny na mieru v múzejnej kvalite s poistením všetkých rizík v Európe aj po celom svete."],["Má každý predmet certifikát pravosti?","Áno, každé dielo má zdokumentovaný pôvod a priebeh reštaurovania v Lecce."],["Môžem si ho osobne vyzdvihnúť na Via di Leuca 57?","Samozrejme, dohodneme súkromné stretnutie v dielni s Jonathanom D’Ercole."],["Ponúkate bezplatné ocenenie?","Áno, pošlite fotografie prostredníctvom formulára na bezplatné ocenenie; odpovieme v ten istý deň."]],
     ciceroneRole: 'Jonathan D’Ercole · Sprievodca Dielňou', nameplate: 'Jonathan D’Ercole · Majster Reštaurátor',
     cicerone: ['Vitajte na Via di Leuca 57. Posuňte pre vstup.', 'Vstúpte do našej rodinnej dielne.', 'Toto remeslo som sa učil od detstva pri otcovi.', 'Ktorú galériu chcete preskúmať prvú?', 'Pozrite si pôvodné zlátenie.', 'Tu žije odkaz môjho otca.', 'Kameň Lecce drží slnko Salenta.', 'Tieto detaily rozžiaria priestor.'],
     woods: ['Tmavý Orech', 'Olivové Drevo', 'Antická Čerešňa'], mat: 'Vitajte, posuňte pre vstup',
@@ -441,6 +463,8 @@ window.DERCOLE_I18N_40 = {
     legalTerms: 'Podmienky', legalPrivacy: 'Súkromie', legalCookies: 'Cookies'
   },
   hu: {
+    blog: [["Restaurálás","Tizennyolc réteg sellak","Miért nem érhet fel egyetlen szintetikus fényezőanyag sem a kézzel polírozott sellak mélységéhez."],["Salento","A leccei mészkő fénye","Hogyan óvjuk meg a 17. századi faragványok természetes porozitását."],["Dizájn","Murano az 1960-as évekből és a 18. század","Borostyánszínű üveglámpák párosítása antik diófával múzeumi hangulat nélkül."]],
+    faq: [["Hogyan működik a biztosított nemzetközi szállítás?","Méretre készített fa múzeumi szállítóládákat használunk, minden kockázatra kiterjedő biztosítással Európában és világszerte."],["Minden darabhoz jár eredetiségigazolás?","Igen, minden műhöz mellékeljük a származási adatokat és a Leccében végzett restaurálás időrendjét."],["Átvehetem személyesen a Via di Leuca 57. címen?","Természetesen, privát időpontot egyeztetünk a műhelyben Jonathan D’Ercole társaságában."],["Kínálnak ingyenes értékbecslést?","Igen, küldjön fényképeket az ingyenes értékbecslési űrlapon; még aznap válaszolunk."]],
     ciceroneRole: 'Jonathan D’Ercole · Műhelyvezető', nameplate: 'Jonathan D’Ercole · Restaurátormester',
     cicerone: ['Üdvözöljük a Via di Leuca 57 alatt. Görgessen a belépéshez.', 'Lépjen be családi műhelyünkbe.', 'Gyermekkorom óta édesapám mellett tanultam ezt a mesterséget.', 'Melyik galériát szeretné először felfedezni?', 'Nézze meg az eredeti aranyozást.', 'Itt él édesapám öröksége.', 'A leccei kő őrzi Salento napját.', 'Ezek a részletek ragyogtatják fel a teret.'],
     woods: ['Sötét Dió', 'Olajfa', 'Antik Cseresznye'], mat: 'Üdvözöljük, görgessen',
@@ -454,6 +478,8 @@ window.DERCOLE_I18N_40 = {
     legalTerms: 'ÁSZF', legalPrivacy: 'Adatvédelem', legalCookies: 'Sütik'
   },
   bg: {
+    blog: [["Реставрация","Осемнадесет слоя шеллак","Защо никое синтетично покритие не може да постигне дълбочината на ръчно полирания шеллак."],["Саленто","Светлината на камъка от Лече","Как да защитим и запазим естествената порьозност на скулптурите от XVII век."],["Дизайн","Мурано от 60-те години и XVIII век","Съчетаване на стъклени лампи в кехлибарен цвят с античен орех без музейно усещане."]],
+    faq: [["Как работи застрахованата международна доставка?","Изработваме дървени каси по музейни стандарти по мярка със застраховка срещу всички рискове в Европа и по света."],["Всяка творба има ли сертификат за автентичност?","Да, всяка творба е придружена от произход и хронология на реставрацията, извършена в Лече."],["Мога ли да взема лично от Via di Leuca 57?","Разбира се, ще организираме лична среща в ателието с Jonathan D’Ercole."],["Предлагате ли безплатни оценки?","Да, изпратете снимки чрез формуляра за безплатна оценка; отговаряме същия ден."]],
     ciceroneRole: 'Джонатан Д’Ерколе · Гид', nameplate: 'Джонатан Д’Ерколе · Майстор Реставратор',
     cicerone: ['Добре дошли на Via di Leuca 57. Превъртете за вход.', 'Влезте в нашето семейно ателие.', 'Научих този занаят от дете до баща си.', 'Коя зала искате да разгледате първа?', 'Разгледайте оригиналната позлата.', 'Тук живее наследството на баща ми.', 'Камъкът Лече пази слънцето на Саленто.', 'Тези детайли озаряват стаята.'],
     woods: ['Тъмен Орех', 'Маслиново Дърво', 'Старинна Череша'], mat: 'Добре дошли, превъртете',
@@ -467,6 +493,8 @@ window.DERCOLE_I18N_40 = {
     legalTerms: 'Условия', legalPrivacy: 'Поверителност', legalCookies: 'Бисквитки'
   },
   hr: {
+    blog: [["Restauracija","Osamnaest slojeva šelaka","Zašto nijedan sintetički premaz ne može postići dubinu ručno poliranog šelaka."],["Salento","Svjetlost kamena iz Leccea","Kako zaštititi i očuvati prirodnu poroznost skulptura iz 17. stoljeća."],["Dizajn","Murano iz 1960-ih i 18. stoljeće","Spajanje svjetiljki od jantarnog stakla s antičkim orahom bez muzejskog dojma."]],
+    faq: [["Kako funkcionira osigurana međunarodna dostava?","Izrađujemo drvene muzejske sanduke po mjeri s osiguranjem od svih rizika u Europi i diljem svijeta."],["Ima li svaki predmet potvrdu o autentičnosti?","Da, uz svako djelo prilažemo podatke o podrijetlu i tijek restauracije obavljene u Lecceu."],["Mogu li osobno preuzeti predmet na adresi Via di Leuca 57?","Naravno, dogovorit ćemo privatni termin u radionici s Jonathanom D’Ercoleom."],["Nudite li besplatne procjene?","Da, pošaljite fotografije putem obrasca za besplatnu procjenu; odgovaramo isti dan."]],
     ciceroneRole: 'Jonathan D’Ercole · Vodič', nameplate: 'Jonathan D’Ercole · Majstor Restaurator',
     cicerone: ['Dobrodošli na Via di Leuca 57. Skrolajte za ulaz.', 'Uđite u našu obiteljsku radionicu.', 'Ovaj sam zanat učio od djetinjstva uz oca.', 'Koju galeriju želite istražiti prvu?', 'Pogledajte izvornu pozlatu.', 'Ovdje živi nasljeđe mog oca.', 'Kamen Lecce čuva sunce Salenta.', 'Ovi detalji osvjetljavaju prostor.'],
     woods: ['Tamni Orah', 'Maslinovo Drvo', 'Antikna Trešnja'], mat: 'Dobrodošli, skrolajte',
@@ -480,6 +508,8 @@ window.DERCOLE_I18N_40 = {
     legalTerms: 'Uvjeti', legalPrivacy: 'Privatnost', legalCookies: 'Kolačići'
   },
   sl: {
+    blog: [["Restavriranje","Osemnajst plasti šelaka","Zakaj noben sintetični premaz ne doseže globine ročno poliranega šelaka."],["Salento","Svetloba kamna iz Lecceja","Kako zaščititi in ohraniti naravno poroznost kipov iz 17. stoletja."],["Oblikovanje","Murano iz šestdesetih let in 18. stoletje","Združevanje jantarnih steklenih svetilk s starinskim orehovim lesom brez muzejskega vtisa."]],
+    faq: [["Kako poteka zavarovana mednarodna dostava?","Izdelujemo lesene muzejske zaboje po meri z zavarovanjem vseh tveganj v Evropi in po vsem svetu."],["Ali ima vsak predmet potrdilo o pristnosti?","Da, vsako delo spremljata izvor in časovni pregled restavriranja v Lecceju."],["Ali lahko osebno prevzamem na Via di Leuca 57?","Seveda, dogovorimo se za zasebni obisk v delavnici z Jonathanom D’Ercolejem."],["Ali ponujate brezplačne cenitve?","Da, pošljite fotografije prek obrazca za brezplačno cenitev; odgovorimo še isti dan."]],
     ciceroneRole: 'Jonathan D’Ercole · Vodnik', nameplate: 'Jonathan D’Ercole · Mojster Restavrator',
     cicerone: ['Dobrodošli na Via di Leuca 57. Pomaknite za vstop.', 'Vstopite v našo družinsko delavnico.', 'Te obrti sem se učil že kot otrok ob očetu.', 'Katero galerijo želite raziskati prvo?', 'Oglejte si izvirno pozlato.', 'Tukaj živi dediščina mojega očeta.', 'Kamen Lecce hrani sonce Salenta.', 'Ti detajli osvetljujejo prostor.'],
     woods: ['Temni Oreh', 'Oljčni Les', 'Antična Češnja'], mat: 'Dobrodošli, pomaknite',
@@ -493,6 +523,8 @@ window.DERCOLE_I18N_40 = {
     legalTerms: 'Pogoji', legalPrivacy: 'Zasebnost', legalCookies: 'Piškotki'
   },
   et: {
+    blog: [["Restaureerimine","Kaheksateist šellakikihti","Miks ükski sünteetiline poleervahend ei saavuta käsitsi poleeritud šellaki sügavust."],["Salento","Lecce lubjakivi valgus","Kuidas kaitsta ja säilitada 17. sajandi skulptuuride loomulikku poorsust."],["Disain","1960. aastate Murano ja 18. sajand","Merevaigukarva klaaslampide ühendamine antiikse pähklipuuga ilma muuseumitundeta."]],
+    faq: [["Kuidas toimib kindlustatud rahvusvaheline transport?","Valmistame eritellimusel puidust muuseumikaste koos kõiki riske katva kindlustusega Euroopas ja kogu maailmas."],["Kas iga esemega kaasneb autentsussertifikaat?","Jah, iga teosega kaasnevad päritoluandmed ja Lecces tehtud restaureerimise ülevaade."],["Kas saan ise Via di Leuca 57 aadressile järele tulla?","Loomulikult, lepime kokku privaatse kohtumise Jonathan D’Ercolega töökojas."],["Kas pakute tasuta hindamist?","Jah, saatke fotod tasuta hindamise vormi kaudu; vastame samal päeval."]],
     ciceroneRole: 'Jonathan D’Ercole · Giid', nameplate: 'Jonathan D’Ercole · Meisterrestauraator',
     cicerone: ['Tere tulemast aadressile Via di Leuca 57. Keri sisenemiseks.', 'Astu meie peretöökotta.', 'Õppisin seda käsitööd lapsena isa kõrval.', 'Millist galeriid soovite esimesena näha?', 'Vaadake originaalset kuldamist.', 'Siin elab minu isa pärand.', 'Lecce kivi hoiab Salento päikest.', 'Need detailid valgustavad ruumi.'],
     woods: ['Tume Pähkel', 'Oliivipuu', 'Antiikkirss'], mat: 'Tere tulemast, keri sisse',
@@ -506,6 +538,8 @@ window.DERCOLE_I18N_40 = {
     legalTerms: 'Tingimused', legalPrivacy: 'Privaatsus', legalCookies: 'Küpsised'
   },
   lv: {
+    blog: [["Restaurācija","Astoņpadsmit šellakas kārtas","Kāpēc neviena sintētiska pulēšanas viela nespēj sasniegt ar rokām pulētas šellakas dziļumu."],["Salento","Lečes kaļķakmens gaisma","Kā aizsargāt un saglabāt 17. gadsimta kokgriezumu un skulptūru dabisko porainību."],["Dizains","60. gadu Murano un 18. gadsimts","Dzintarkrāsas stikla lampu apvienošana ar antīku valriekstkoku bez muzeja noskaņas."]],
+    faq: [["Kā notiek apdrošināta starptautiskā piegāde?","Izgatavojam pielāgotas koka kastes atbilstoši muzeju standartiem ar visu risku apdrošināšanu Eiropā un visā pasaulē."],["Vai katram priekšmetam ir autentiskuma sertifikāts?","Jā, katram mākslas darbam pievienoti izcelsmes dati un Lečē veiktās restaurācijas hronoloģija."],["Vai varu saņemt personīgi Via di Leuca 57?","Protams, sarunāsim privātu tikšanos darbnīcā ar Jonathan D’Ercole."],["Vai piedāvājat bezmaksas novērtēšanu?","Jā, nosūtiet fotogrāfijas, izmantojot bezmaksas novērtēšanas veidlapu; atbildēsim tajā pašā dienā."]],
     ciceroneRole: 'Jonathan D’Ercole · Gids', nameplate: 'Jonathan D’Ercole · Meistars Restaurators',
     cicerone: ['Laipni lūdzam Via di Leuca 57. Ritiniet, lai ieietu.', 'Ienāciet mūsu ģimenes darbnīcā.', 'Šo amatu iemācījos bērnībā pie tēva.', 'Kuru galeriju vēlaties apskatīt pirmo?', 'Apskatiet oriģinālo zeltījumu.', 'Šeit dzīvo mana tēva mantojums.', 'Lečes akmens glabā Salento sauli.', 'Šīs detaļas izgaismo telpu.'],
     woods: ['Tumšs Valrieksts', 'Olīvkoks', 'Antīks Ķirsis'], mat: 'Laipni lūdzam, ritiniet',
@@ -519,6 +553,8 @@ window.DERCOLE_I18N_40 = {
     legalTerms: 'Noteikumi', legalPrivacy: 'Privātums', legalCookies: 'Sīkdatnes'
   },
   lt: {
+    blog: [["Restauravimas","Aštuoniolika šelako sluoksnių","Kodėl jokia sintetinė poliravimo priemonė neprilygsta rankomis poliruoto šelako gilumui."],["Salento","Lečės kalkakmenio šviesa","Kaip apsaugoti ir išsaugoti natūralų XVII a. skulptūrų poringumą."],["Dizainas","Septintojo dešimtmečio Murano ir XVIII amžius","Gintaro spalvos stiklo šviestuvų derinimas su antikvarine riešutmedžio mediena be muziejaus įspūdžio."]],
+    faq: [["Kaip vyksta apdraustas tarptautinis pristatymas?","Gaminame individualias medines muziejines transportavimo dėžes su visų rizikų draudimu Europoje ir visame pasaulyje."],["Ar kiekvienas kūrinys turi autentiškumo sertifikatą?","Taip, kiekvienas kūrinys turi kilmės duomenis ir Lečėje atlikto restauravimo chronologiją."],["Ar galiu atsiimti asmeniškai adresu Via di Leuca 57?","Žinoma, susitarsime dėl privataus susitikimo dirbtuvėse su Jonathan D’Ercole."],["Ar siūlote nemokamą vertinimą?","Taip, atsiųskite nuotraukas naudodami nemokamo vertinimo formą; atsakysime tą pačią dieną."]],
     ciceroneRole: 'Jonathan D’Ercole · Gidas', nameplate: 'Jonathan D’Ercole · Meistras Restauratorius',
     cicerone: ['Sveiki atvykę į Via di Leuca 57. Slinkite, kad įeitumėte.', 'Užeikite į mūsų šeimos dirbtuves.', 'Šio amato mokiausi nuo vaikystės šalia tėvo.', 'Kurią galeriją norite aplankyti pirmiausia?', 'Pažvelkite į originalų auksavimą.', 'Čia gyvena mano tėvo palikimas.', 'Lečės akmuo saugo Salento saulę.', 'Šios detalės nušviečia kambarį.'],
     woods: ['Tamsus Riešutas', 'Alyvmedis', 'Antikinė Vyšnia'], mat: 'Sveiki, slinkite į vidų',
@@ -532,6 +568,8 @@ window.DERCOLE_I18N_40 = {
     legalTerms: 'Sąlygos', legalPrivacy: 'Privatumas', legalCookies: 'Slapukai'
   },
   mt: {
+    blog: [["Restawr","Tmintax-il saff ta’ xellak","Għaliex l-ebda lostru sintetiku ma jilħaq il-fond tax-xellak illustrat bl-idejn."],["Salento","Id-dawl tal-ġebla tal-franka ta’ Lecce","Kif tipproteġi u tippreserva l-porożità naturali tal-iskulturi tas-seklu sbatax."],["Disinn","Murano tas-snin sittin u s-seklu tmintax","Għaqqad lampi tal-ħġieġ lewn l-ambra ma’ injam antik tal-ġewż mingħajr atmosfera ta’ mużew."]],
+    faq: [["Kif taħdem it-trasport internazzjonali assigurat?","Nibnu kaxxi tal-injam apposta ta’ standard mużewali b’assigurazzjoni kontra kull riskju fl-Ewropa u madwar id-dinja."],["Kull biċċa tinkludi ċertifikat ta’ awtentiċità?","Iva, kull opra tinkludi l-provenjenza u l-kronoloġija tar-restawr li sar f’Lecce."],["Nista’ niġbor personalment minn Via di Leuca 57?","Żgur, nirranġaw appuntament privat fil-ħanut ma’ Jonathan D’Ercole."],["Toffru valutazzjonijiet b’xejn?","Iva, ibgħat ritratti permezz tal-formola tal-valutazzjoni b’xejn; inwieġbu fl-istess jum."]],
     ciceroneRole: 'Jonathan D’Ercole · Gwida', nameplate: 'Jonathan D’Ercole · Mastru Restawratur',
     cicerone: ['Merħba f’Via di Leuca 57. Skrollja biex tidħol.', 'Idħol fil-ħanut tal-familja tagħna.', 'Tgħallimt din is-sengħa minn ċkuniti ma’ missieri.', 'Liema gallerija trid tesplora l-ewwel?', 'Ara l-induratura oriġinali.', 'Hawn jgħix il-wirt ta’ missieri.', 'Il-ġebla ta’ Lecce żżomm ix-xemx ta’ Salento.', 'Dawn id-dettalji jdawwlu l-kamra.'],
     woods: ['Ġewż Skur', 'Injam taż-Żebbuġ', 'Ċirasa Antika'], mat: 'Merħba, skrollja biex tidħol',
@@ -545,6 +583,8 @@ window.DERCOLE_I18N_40 = {
     legalTerms: 'Termini', legalPrivacy: 'Privatezza', legalCookies: 'Cookies'
   },
   ga: {
+    blog: [["Athchóiriú","Ocht gcóta déag seileaic","Cén fáth nach bhfuil aon snas sintéiseach chomh domhain le seileaic a shnasadh de láimh."],["Salento","Solas aolchloiche Lecce","Conas póiriúlacht nádúrtha na snoíodóireachta ón 17ú haois a chosaint agus a chaomhnú."],["Dearadh","Murano na 1960idí agus an 18ú haois","Lampaí gloine ómra a chomhcheangal le hadhmad gallchnó seanda gan atmaisféar músaeim."]],
+    faq: [["Conas a oibríonn loingseoireacht idirnáisiúnta faoi árachas?","Déanaimid cliathbhoscaí adhmaid de chaighdeán músaeim ar ordú, faoi árachas uile-riosca san Eoraip agus ar fud an domhain."],["An bhfuil deimhniú barántúlachta le gach píosa?","Tá, bíonn bunús agus amlíne an athchóirithe a rinneadh in Lecce le gach saothar."],["An féidir liom é a bhailiú go pearsanta ag Via di Leuca 57?","Cinnte, socróimid coinne phríobháideach sa cheardlann le Jonathan D’Ercole."],["An dtugann sibh luachálacha saor in aisce?","Tugaimid, seol grianghraif tríd an bhfoirm luachála saor in aisce; freagraímid an lá céanna."]],
     ciceroneRole: 'Jonathan D’Ercole · Treoraí', nameplate: 'Jonathan D’Ercole · Máistir-Athchóiritheoir',
     cicerone: ['Fáilte go Via di Leuca 57. Scrollaigh chun teacht isteach.', 'Tar isteach inár gceardlann teaghlaigh.', 'D’fhoghlaim mé an cheird seo ó óige le m’athair.', 'Cén gailearaí ar mhaith leat a fheiceáil ar dtús?', 'Féach ar an óradh bunaidh.', 'Tá oidhreacht m’athar beo anseo.', 'Coinníonn cloch Lecce grian Salento.', 'Soilsíonn na mionsonraí seo an seomra.'],
     woods: ['Gallchnó Dorcha', 'Adhmad Olóige', 'Silín Ársa'], mat: 'Fáilte, scrollaigh isteach',
@@ -558,6 +598,8 @@ window.DERCOLE_I18N_40 = {
     legalTerms: 'Téarmaí', legalPrivacy: 'Príobháideacht', legalCookies: 'Fianáin'
   },
   tr: {
+    blog: [["Restorasyon","On sekiz kat gomalak","Hiçbir sentetik cilanın elle uygulanan geleneksel gomalak cilasının derinliğine neden ulaşamadığı."],["Salento","Lecce kireçtaşının ışığı","17. yüzyıl oymalarının doğal gözenekliliği nasıl korunur?"],["Tasarım","1960’ların Murano camı ve 18. yüzyıl","Kehribar renkli cam lambaları antika cevizle müze havası yaratmadan birleştirmek."]],
+    faq: [["Sigortalı uluslararası gönderim nasıl işliyor?","Avrupa ve dünya çapında tüm riskleri kapsayan sigortayla özel ölçülü ahşap müze kasaları üretiyoruz."],["Her parça özgünlük sertifikası içeriyor mu?","Evet, her sanat eserinde köken bilgisi ve Lecce’de tamamlanan restorasyonun kronolojisi bulunur."],["Via di Leuca 57’den şahsen teslim alabilir miyim?","Elbette, Jonathan D’Ercole ile atölyede özel bir randevu ayarlıyoruz."],["Ücretsiz değerleme sunuyor musunuz?","Evet, ücretsiz değerleme formundan fotoğrafları gönderin; aynı gün yanıt veriyoruz."]],
     ciceroneRole: 'Jonathan D’Ercole · Atölye Rehberi', nameplate: 'Jonathan D’Ercole · Usta Restoratör',
     cicerone: ['Via di Leuca 57’ye hoş geldiniz. İçeri girmek için kaydırın.', 'Aile atölyemize buyurun.', 'Bu zanaatı çocukluğumda babamın yanında öğrendim.', 'Önce hangi galeriyi gezmek istersiniz?', 'Orijinal altın varağı yakından inceleyin.', 'Burada babamın mirası yaşıyor.', 'Lecce taşı Salento güneşini taşır.', 'Bu detaylar odayı aydınlatır.'],
     woods: ['Koyu Ceviz', 'Salento Zeytini', 'Antika Kiraz'], mat: 'Hoş geldiniz, kaydırın',
@@ -571,6 +613,8 @@ window.DERCOLE_I18N_40 = {
     legalTerms: 'Koşullar', legalPrivacy: 'Gizlilik', legalCookies: 'Çerezler'
   },
   ru: {
+    blog: [["Реставрация","Восемнадцать слоёв шеллака","Почему ни одна синтетическая полировка не сравнится с глубиной шеллака, нанесённого вручную."],["Саленто","Свет известняка Лечче","Как защитить и сохранить естественную пористость резных изделий XVII века."],["Дизайн","Муранское стекло 1960-х и XVIII век","Как сочетать светильники из янтарного стекла с антикварным орехом без музейной атмосферы."]],
+    faq: [["Как осуществляется застрахованная международная доставка?","Мы изготавливаем деревянные ящики музейного качества по индивидуальным размерам со страхованием всех рисков в Европе и по всему миру."],["К каждому предмету прилагается сертификат подлинности?","Да, каждое произведение сопровождается сведениями о происхождении и хронологией реставрации в Лечче."],["Можно ли забрать лично по адресу Via di Leuca 57?","Конечно, мы организуем личную встречу в мастерской с Джонатаном Д’Эрколе."],["Предлагаете ли вы бесплатную оценку?","Да, отправьте фотографии через форму бесплатной оценки; мы ответим в тот же день."]],
     ciceroneRole: 'Джонатан Д’Эрколе · Гид', nameplate: 'Джонатан Д’Эрколе · Мастер-реставратор',
     cicerone: ['Добро пожаловать на Via di Leuca 57. Листайте, чтобы войти.', 'Войдите в нашу семейную мастерскую.', 'Я научился этому ремеслу в детстве рядом с отцом.', 'Какой зал вы хотите осмотреть первым?', 'Обратите внимание на оригинальную позолоту.', 'Здесь живёт наследие моего отца.', 'Камень Лечче хранит солнце Саленто.', 'Эти детали наполняют комнату светом.'],
     woods: ['Тёмный Орех', 'Оливковое Дерево', 'Старинная Вишня'], mat: 'Добро пожаловать, листайте',
@@ -584,6 +628,8 @@ window.DERCOLE_I18N_40 = {
     legalTerms: 'Условия', legalPrivacy: 'Конфиденциальность', legalCookies: 'Cookie'
   },
   uk: {
+    blog: [["Реставрація","Вісімнадцять шарів шелаку","Чому жодне синтетичне покриття не зрівняється з глибиною шелаку, відполірованого вручну."],["Саленто","Світло вапняку Лечче","Як захистити та зберегти природну пористість різьблених виробів XVII століття."],["Дизайн","Муранське скло 1960-х і XVIII століття","Як поєднати світильники з бурштинового скла зі старовинним горіхом без музейної атмосфери."]],
+    faq: [["Як працює застрахована міжнародна доставка?","Ми виготовляємо дерев’яні ящики музейного рівня на замовлення зі страхуванням від усіх ризиків у Європі та по всьому світу."],["Чи має кожна річ сертифікат автентичності?","Так, кожен твір супроводжується відомостями про походження та хронологією реставрації в Лечче."],["Чи можу я забрати особисто за адресою Via di Leuca 57?","Звісно, організуємо приватну зустріч у майстерні з Джонатаном Д’Ерколе."],["Чи пропонуєте безкоштовне оцінювання?","Так, надішліть фото через форму безкоштовного оцінювання; відповімо того ж дня."]],
     ciceroneRole: 'Джонатан Д’Ерколе · Гід', nameplate: 'Джонатан Д’Ерколе · Майстер-реставратор',
     cicerone: ['Ласкаво просимо на Via di Leuca 57. Гортайте, щоб увійти.', 'Заходьте до нашої сімейної майстерні.', 'Я навчився цього ремесла з дитинства поруч із батьком.', 'Який зал ви хочете відвідати першим?', 'Зверніть увагу на оригінальну позолоту.', 'Тут живе спадщина мого батька.', 'Камінь Лечче зберігає сонце Саленто.', 'Ці деталі освітлюють кімнату.'],
     woods: ['Темний Горіх', 'Оливкове Дерево', 'Старовинна Вишня'], mat: 'Ласкаво просимо, гортайте',
@@ -597,6 +643,8 @@ window.DERCOLE_I18N_40 = {
     legalTerms: 'Умови', legalPrivacy: 'Приватність', legalCookies: 'Cookie'
   },
   zh: {
+    blog: [["修复","十八层虫胶漆","为何任何合成抛光剂都无法媲美手工虫胶抛光的深邃质感。"],["萨伦托","莱切石灰岩的光泽","如何保护并保留十七世纪雕刻作品的天然孔隙。"],["设计","1960年代的穆拉诺玻璃与十八世纪","将琥珀色玻璃灯与古董胡桃木搭配，避免过于博物馆化的感觉。"]],
+    faq: [["国际运输如何投保？","我们为作品定制博物馆级木箱，并为欧洲及全球运输提供一切险。"],["每件作品都附有真品证书吗？","是的，每件艺术品都附有来源记录和在莱切完成的修复时间表。"],["我可以亲自到 Via di Leuca 57 取货吗？","当然，我们会为您安排与 Jonathan D’Ercole 在工坊的私人预约。"],["你们提供免费估价吗？","是的，请通过免费估价表单发送照片，我们将在当天回复。"]],
     ciceroneRole: '乔纳森 · 工坊向导', nameplate: '乔纳森 · 首席修复大师',
     cicerone: ['欢迎来到 Via di Leuca 57，向下滚动进入。', '请走进我们的家族修复工坊。', '我从小就在父亲身边学习这门手艺。', '您想先参观哪个展厅？我为您带路。', '请细看画作的冰裂纹与原装金箔。', '这里延续着父亲的匠心传承。', '莱切石留住了萨伦托的阳光。', '这些细节与古董家具相映成趣。'],
     woods: ['黑胡桃木', '萨伦托橄榄木', '古董樱桃木'], mat: '欢迎光临，向下滚动进入',
@@ -610,6 +658,8 @@ window.DERCOLE_I18N_40 = {
     legalTerms: '条款与条件', legalPrivacy: '隐私政策', legalCookies: 'Cookie 政策'
   },
   ja: {
+    blog: [["修復","18層のシェラック","合成研磨剤では、手作業によるシェラック磨きの深みを再現できない理由。"],["サレント","レッチェ石灰岩の光","17世紀の彫刻が持つ自然な多孔性を守り、保存する方法。"],["デザイン","1960年代のムラーノと18世紀","琥珀色のガラス照明とアンティークのウォールナットを、美術館のようにならずに組み合わせる。"]],
+    faq: [["海外への保険付き配送はどのように行われますか？","美術館仕様の木箱を特注し、欧州および世界各国へオールリスク保険付きで配送します。"],["すべての作品に真正性証明書が付属しますか？","はい、各作品には来歴と、レッチェで行われた修復の記録が付属します。"],["Via di Leuca 57で直接受け取れますか？","もちろんです。工房でJonathan D’Ercoleとの個別予約を手配いたします。"],["無料査定は行っていますか？","はい、無料査定フォームから写真をお送りください。当日中に返信します。"]],
     ciceroneRole: 'ジョナサン・工房ガイド', nameplate: 'ジョナサン・修復マスター',
     cicerone: ['Via di Leuca 57へようこそ。スクロールして入室してください。', '家族経営の修復工房へどうぞ。', '幼い頃から父のそばでこの技術を学びました。', '最初にどのギャラリーをご覧になりますか？', 'クラックやオリジナルの金箔をご覧ください。', 'ここには父の伝統が息づいています。', 'レッチェ石がサレントの太陽を宿しています。', 'これらの品々が空間を彩ります。'],
     woods: ['ウォールナット', 'オリーブウッド', 'アンティークチェリー'], mat: 'ようこそ、スクロールして入室',
@@ -623,6 +673,8 @@ window.DERCOLE_I18N_40 = {
     legalTerms: '利用規約', legalPrivacy: 'プライバシーポリシー', legalCookies: 'Cookieポリシー'
   },
   ko: {
+    blog: [["복원","셸락 18겹","어떤 합성 광택제도 손으로 문질러 완성한 셸락 광택의 깊이를 따라갈 수 없는 이유."],["살렌토","레체 석회암의 빛","17세기 조각의 자연스러운 다공성을 보호하고 보존하는 방법."],["디자인","1960년대 무라노와 18세기","박물관 같은 느낌 없이 호박색 유리 조명과 앤티크 호두나무를 조화시키는 법."]],
+    faq: [["보험이 적용되는 국제 배송은 어떻게 진행되나요?","유럽 및 전 세계 배송을 위해 박물관 규격의 맞춤형 목재 상자를 제작하고 전위험 보험을 적용합니다."],["모든 작품에 진품 증명서가 포함되나요?","네, 모든 작품에는 출처와 레체에서 진행한 복원 과정 기록이 포함됩니다."],["Via di Leuca 57에서 직접 수령할 수 있나요?","물론입니다. 공방에서 Jonathan D’Ercole과의 개인 예약을 준비해 드립니다."],["무료 감정을 제공하나요?","네, 무료 감정 양식을 통해 사진을 보내 주시면 당일 답변드립니다."]],
     ciceroneRole: '조나단 · 공방 가이드', nameplate: '조나단 · 복원 마스터',
     cicerone: ['Via di Leuca 57에 오신 것을 환영합니다. 스크롤하여 입장하세요.', '우리 가족 복원 공방에 들어오세요.', '어린 시절부터 아버지 곁에서 이 기술을 배웠습니다.', '어느 전시실부터 둘러보시겠습니까?', '크라켈뤼르와 오리지널 금박을 자세히 보세요.', '이곳에는 아버지의 유산이 살아 있습니다.', '레체석은 살렌토의 태양을 품고 있습니다.', '이 디테일들이 공간을 빛냅니다.'],
     woods: ['다크 월넛', '살렌토 올리브나무', '앤티크 체리'], mat: '환영합니다, 스크롤하여 입장',
@@ -636,6 +688,8 @@ window.DERCOLE_I18N_40 = {
     legalTerms: '이용약관', legalPrivacy: '개인정보처리방침', legalCookies: '쿠키 정책'
   },
   ar: {
+    blog: [["الترميم","ثماني عشرة طبقة من الشيلاك","لماذا لا يضاهي أي طلاء صناعي عمق التلميع اليدوي بالشيلاك."],["سالينتو","ضوء الحجر الجيري في ليتشي","كيفية حماية المسامية الطبيعية لمنحوتات القرن السابع عشر والحفاظ عليها."],["التصميم","مورانو في الستينيات والقرن الثامن عشر","تنسيق مصابيح الزجاج الكهرماني مع خشب الجوز العتيق دون إضفاء طابع متحفي."]],
+    faq: [["كيف يعمل الشحن الدولي المؤمن عليه؟","نصنع صناديق خشبية مخصصة بمواصفات المتاحف مع تأمين شامل لجميع المخاطر في أوروبا وحول العالم."],["هل تأتي كل قطعة مع شهادة أصالة؟","نعم، تتضمن كل قطعة فنية معلومات المنشأ وتسلسلاً زمنياً للترميم المنجز في ليتشي."],["هل يمكنني الاستلام شخصياً من Via di Leuca 57؟","بالطبع، نرتب موعداً خاصاً في الورشة مع جوناثان ديركولي."],["هل تقدمون تقييمات مجانية؟","نعم، أرسل الصور عبر نموذج التقييم المجاني وسنرد في اليوم نفسه."]],
     ciceroneRole: 'جوناثان دي إركولي · مرشد الورشة', nameplate: 'جوناثان دي إركولي · خبير الترميم',
     cicerone: ['مرحباً بكم في Via di Leuca 57. مرر للدخول.', 'تفضل بالدخول إلى ورشة عائلتنا.', 'تعلمت هذه الحرفة منذ طفولتي بجانب والدي.', 'أي صالة تود استكشافها أولاً؟ سأرشدك.', 'تأمل التشققات الأصلية والتذهيب العتيق.', 'هنا يعيش إرث والدي العريق.', 'حجر ليتشي يحتفظ بشمس سالينتو.', 'هذه التفاصيل تضيء المكان.'],
     woods: ['جوز داكن', 'زيتون سالينتو', 'كرز عتيق'], mat: 'مرحباً، مرر للدخول',
@@ -649,6 +703,8 @@ window.DERCOLE_I18N_40 = {
     legalTerms: 'الشروط والأحكام', legalPrivacy: 'سياسة الخصوصية', legalCookies: 'سياسة الكوكيز'
   },
   he: {
+    blog: [["שימור ושחזור","שמונה עשרה שכבות שלאק","מדוע שום חומר הברקה סינתטי אינו משתווה לעומק של שלאק המוברק ידנית."],["סלנטו","האור של אבן הגיר מלצ׳ה","כיצד להגן על הנקבוביות הטבעית של גילופי המאה ה־17 ולשמר אותה."],["עיצוב","מוראנו משנות השישים והמאה ה־18","שילוב מנורות זכוכית בגוון ענבר עם עץ אגוז עתיק בלי תחושה מוזיאלית."]],
+    faq: [["כיצד פועל משלוח בינלאומי מבוטח?","אנו בונים ארגזי עץ מותאמים בתקן מוזיאלי עם ביטוח כל הסיכונים באירופה ובכל העולם."],["האם כל פריט כולל תעודת אותנטיות?","כן, כל יצירה כוללת מידע על מקורה ותיעוד של תהליך השחזור שהושלם בלצ׳ה."],["האם אפשר לאסוף אישית מ־Via di Leuca 57?","בהחלט, נתאם פגישה פרטית בסדנה עם Jonathan D’Ercole."],["האם אתם מציעים הערכת שווי חינם?","כן, שלחו תמונות באמצעות טופס ההערכה החינמית ונשיב באותו יום."]],
     ciceroneRole: 'ג׳ונתן ד׳ארקולה · מדריך הסדנה', nameplate: 'ג׳ונתן ד׳ארקולה · אמן שחזור',
     cicerone: ['ברוכים הבאים ל-Via di Leuca 57. גללו לכניסה.', 'היכנסו לסדנה המשפחתית שלנו.', 'למדתי את המלאכה הזו מילדות לצד אבי.', 'איזו גלריה תרצו לחקור ראשונה?', 'התבוננו בהזהבה המקורית.', 'כאן חי המורשת של אבי.', 'אבן לצ׳ה שומרת את שמש סלנטו.', 'הפרטים הללו מאירים את החלל.'],
     woods: ['אגוז כהה', 'עץ זית סלנטו', 'דובדבן עתיק'], mat: 'ברוכים הבאים, גללו לכניסה',
@@ -662,6 +718,8 @@ window.DERCOLE_I18N_40 = {
     legalTerms: 'תנאי שימוש', legalPrivacy: 'פרטיות', legalCookies: 'עוגיות'
   },
   fa: {
+    blog: [["مرمت","هجده لایه شلاک","چرا هیچ جلای مصنوعی با عمق پرداخت دستی شلاک برابری نمی‌کند."],["سالنتو","نور سنگ آهک لچه","چگونگی حفاظت و حفظ تخلخل طبیعی حجاری‌های قرن هفدهم."],["طراحی","مورانو دهه ۱۹۶۰ و قرن هجدهم","ترکیب چراغ‌های شیشه‌ای کهربایی با چوب گردوی عتیقه بدون ایجاد فضای موزه‌ای."]],
+    faq: [["ارسال بین‌المللی بیمه‌شده چگونه انجام می‌شود؟","جعبه‌های چوبی سفارشی با استاندارد موزه و بیمه تمام‌خطر برای اروپا و سراسر جهان می‌سازیم."],["آیا هر قطعه گواهی اصالت دارد؟","بله، هر اثر دارای اطلاعات منشأ و گزارش زمانی مرمت انجام‌شده در لچه است."],["آیا می‌توانم شخصاً از Via di Leuca 57 تحویل بگیرم؟","البته، قرار ملاقات خصوصی در کارگاه با جاناتان دِرکوله تنظیم می‌کنیم."],["آیا ارزیابی رایگان ارائه می‌دهید؟","بله، عکس‌ها را از طریق فرم ارزیابی رایگان ارسال کنید؛ همان روز پاسخ می‌دهیم."]],
     ciceroneRole: 'جاناتان · راهنمای کارگاه', nameplate: 'جاناتان · استاد مرمت',
     cicerone: ['به Via di Leuca 57 خوش آمدید. برای ورود اسکرول کنید.', 'به کارگاه خانوادگی ما بیایید.', 'این هنر را از کودکی کنار پدرم آموختم.', 'کدام گالری را ابتدا می‌خواهید ببینید؟', 'ورق طلای اصلی را ببینید.', 'اینجا میراث پدرم زنده است.', 'سنگ لچه آفتاب سالنتو را نگه می‌دارد.', 'این جزئیات فضا را روشن می‌کنند.'],
     woods: ['گردوی تیره', 'چوب زیتون', 'گیلاس عتیقه'], mat: 'خوش آمدید، اسکرول کنید',
@@ -675,6 +733,8 @@ window.DERCOLE_I18N_40 = {
     legalTerms: 'شرایط', legalPrivacy: 'حریم خصوصی', legalCookies: 'کوکی'
   },
   ur: {
+    blog: [["بحالی","شیلیک کی اٹھارہ تہیں","کیوں کوئی مصنوعی پالش ہاتھ سے کی گئی شیلیک پالش کی گہرائی کا مقابلہ نہیں کر سکتی۔"],["سالینٹو","لیچے کے چونے کے پتھر کی روشنی","سترہویں صدی کے نقش و نگار کی قدرتی مسامیت کو کس طرح محفوظ رکھا جائے۔"],["ڈیزائن","انیس سو ساٹھ کی دہائی کا مورانو اور اٹھارہویں صدی","عجائب گھر کا تاثر دیے بغیر عنبری شیشے کے چراغوں کو قدیم اخروٹ کی لکڑی کے ساتھ ملانا۔"]],
+    faq: [["بیمہ شدہ بین الاقوامی ترسیل کیسے ہوتی ہے؟","ہم یورپ اور دنیا بھر کے لیے تمام خطرات کے بیمے کے ساتھ حسبِ ضرورت عجائب گھر کے معیار کے لکڑی کے صندوق بناتے ہیں۔"],["کیا ہر چیز کے ساتھ اصلیت کا سرٹیفکیٹ ہوتا ہے؟","جی ہاں، ہر فن پارے کے ساتھ اس کی اصل اور لیچے میں کی گئی بحالی کی زمانی تفصیل شامل ہوتی ہے۔"],["کیا میں Via di Leuca 57 سے خود وصول کر سکتا ہوں؟","ضرور، ہم ورکشاپ میں جوناتھن ڈی ارکولے کے ساتھ نجی ملاقات کا انتظام کریں گے۔"],["کیا آپ مفت تخمینہ فراہم کرتے ہیں؟","جی ہاں، مفت تخمینے کے فارم کے ذریعے تصاویر بھیجیں؛ ہم اسی دن جواب دیں گے۔"]],
     ciceroneRole: 'جوناتھن · ورکشاپ گائیڈ', nameplate: 'جوناتھن · ماہر مرمت',
     cicerone: ['Via di Leuca 57 میں خوش آمدید۔ داخل ہونے کے لیے اسکرول کریں۔', 'ہماری خاندانی ورکشاپ میں تشریف لائیں۔', 'میں نے یہ ہنر بچپن میں اپنے والد سے سیکھا۔', 'آپ کون سی گیلری پہلے دیکھنا چاہیں گے؟', 'اصل سونے کی پرت کا مشاہدہ کریں۔', 'یہاں میرے والد کی میراث زندہ ہے۔', 'لیچے پتھر سالینٹو کی دھوپ سنبھالے ہوئے ہے۔', 'یہ تفصیلات کمرے کو روشن کرتی ہیں۔'],
     woods: ['گہرا اخروٹ', 'زیتون کی لکڑی', 'قدیم چیری'], mat: 'خوش آمدید، اسکرول کریں',
@@ -688,6 +748,8 @@ window.DERCOLE_I18N_40 = {
     legalTerms: 'شرائط', legalPrivacy: 'رازداری', legalCookies: 'کوکیز'
   },
   hi: {
+    blog: [["पुनर्स्थापन","शैलैक की अठारह परतें","क्यों कोई कृत्रिम पॉलिश हाथ से की गई शैलैक पॉलिश की गहराई की बराबरी नहीं कर सकती।"],["सालेंतो","लेच्चे के चूना पत्थर की रोशनी","सत्रहवीं शताब्दी की नक्काशियों की प्राकृतिक सरंध्रता की रक्षा और संरक्षण कैसे करें।"],["डिज़ाइन","1960 के दशक का मुरानो और अठारहवीं शताब्दी","संग्रहालय जैसा अनुभव दिए बिना एम्बर रंग के काँच के लैम्पों को प्राचीन अखरोट की लकड़ी के साथ जोड़ना।"]],
+    faq: [["बीमाकृत अंतरराष्ट्रीय शिपिंग कैसे होती है?","हम यूरोप और दुनिया भर में सभी जोखिमों के बीमे के साथ संग्रहालय-मानक के विशेष लकड़ी के बक्से बनाते हैं।"],["क्या प्रत्येक वस्तु के साथ प्रामाणिकता प्रमाणपत्र मिलता है?","हाँ, हर कलाकृति के साथ उसका उद्गम और लेच्चे में किए गए पुनर्स्थापन का क्रमबद्ध विवरण मिलता है।"],["क्या मैं Via di Leuca 57 से स्वयं ले सकता हूँ?","बिल्कुल, हम कार्यशाला में जोनाथन डी’एरकोले के साथ निजी मुलाकात तय करते हैं।"],["क्या आप मुफ्त मूल्यांकन देते हैं?","हाँ, निःशुल्क मूल्यांकन फॉर्म के माध्यम से तस्वीरें भेजें; हम उसी दिन जवाब देंगे।"]],
     ciceroneRole: 'जोनाथन · कार्यशाला गाइड', nameplate: 'जोनाथन · मास्टर रिस्टोरर',
     cicerone: ['Via di Leuca 57 में आपका स्वागत है। प्रवेश करने के लिए स्क्रॉल करें।', 'हमारी पारिवारिक कार्यशाला में आइए।', 'मैंने बचपन से अपने पिता के साथ यह कला सीखी।', 'आप पहले कौन सी गैलरी देखना चाहेंगे?', 'मूल स्वर्ण पत्ती के काम को करीब से देखें।', 'यहाँ मेरे पिता की विरासत जीवित है।', 'लेच्चे पत्थर सालेन्टो की धूप को सहेजता है।', 'ये बारीकियाँ कमरे को निखारती हैं।'],
     woods: ['डार्क वॉलनट', 'सालेन्टो जैतून लकड़ी', 'एंटीक चेरी'], mat: 'स्वागत है, स्क्रॉल करें',
@@ -701,6 +763,8 @@ window.DERCOLE_I18N_40 = {
     legalTerms: 'नियम', legalPrivacy: 'गोपनीयता', legalCookies: 'कुकीज़'
   },
   bn: {
+    blog: [["পুনরুদ্ধার","শ্যালাকের আঠারোটি স্তর","কেন কোনো কৃত্রিম পালিশ হাত দিয়ে করা শ্যালাক পালিশের গভীরতার সমান হতে পারে না।"],["সালেন্তো","লেচ্চের চুনাপাথরের আলো","সপ্তদশ শতাব্দীর খোদাইয়ের প্রাকৃতিক ছিদ্রযুক্ত গঠন কীভাবে রক্ষা ও সংরক্ষণ করবেন।"],["নকশা","১৯৬০-এর দশকের মুরানো ও অষ্টাদশ শতাব্দী","জাদুঘরের মতো না দেখিয়ে অ্যাম্বার রঙের কাচের বাতির সঙ্গে প্রাচীন আখরোট কাঠের সমন্বয়।"]],
+    faq: [["বীমাকৃত আন্তর্জাতিক পরিবহন কীভাবে হয়?","ইউরোপ ও বিশ্বজুড়ে সকল ঝুঁকির বীমাসহ জাদুঘর-মানের মাপমতো কাঠের বাক্স তৈরি করি।"],["প্রতিটি শিল্পকর্মের সঙ্গে কি সত্যতার সনদ থাকে?","হ্যাঁ, প্রতিটি শিল্পকর্মের সঙ্গে উৎসের তথ্য ও লেচ্চেতে সম্পন্ন পুনরুদ্ধারের ধারাবাহিক বিবরণ থাকে।"],["আমি কি Via di Leuca 57 থেকে নিজে সংগ্রহ করতে পারি?","অবশ্যই, কর্মশালায় জোনাথন ডি-এরকোলের সঙ্গে ব্যক্তিগত সাক্ষাতের ব্যবস্থা করি।"],["আপনারা কি বিনামূল্যে মূল্যায়ন করেন?","হ্যাঁ, বিনামূল্যে মূল্যায়নের ফর্মে ছবি পাঠান; আমরা সেদিনই উত্তর দেব।"]],
     ciceroneRole: 'জনাথন · কর্মশালা গাইড', nameplate: 'জনাথন · মাস্টার রিস্টোরার',
     cicerone: ['Via di Leuca 57-এ স্বাগতম। প্রবেশ করতে স্ক্রল করুন।', 'আমাদের পারিবারিক কর্মশালায় আসুন।', 'ছোটবেলা থেকেই বাবার পাশে এই শিল্প শিখেছি।', 'আপনি কোন গ্যালারিটি প্রথমে দেখতে চান?', 'মূল সোনার পাতার কাজ দেখুন।', 'এখানে বাবার ঐতিহ্য বেঁচে আছে।', 'লেচ্চে পাথর সালেন্তোর রোদ ধরে রাখে।', 'এই বিবরণগুলো ঘরকে আলোকিত করে।'],
     woods: ['ডার্ক ওয়ালনাট', 'অলিভ কাঠ', 'অ্যান্টিক চেরি'], mat: 'স্বাগতম, স্ক্রল করুন',
@@ -714,6 +778,8 @@ window.DERCOLE_I18N_40 = {
     legalTerms: 'শর্তাবলী', legalPrivacy: 'গোপনীয়তা', legalCookies: 'কুকিজ'
   },
   th: {
+    blog: [["การบูรณะ","เชลแล็กสิบแปดชั้น","เหตุใดน้ำยาขัดเงาสังเคราะห์จึงไม่อาจเทียบความลุ่มลึกของการขัดเชลแล็กด้วยมือได้"],["ซาเลนโต","แสงของหินปูนเลชเช","วิธีปกป้องและรักษาความพรุนตามธรรมชาติของงานแกะสลักในศตวรรษที่ 17"],["การออกแบบ","แก้วมูราโนยุค 1960 และศตวรรษที่ 18","จับคู่โคมแก้วสีอำพันกับไม้วอลนัทโบราณโดยไม่ให้เหมือนพิพิธภัณฑ์"]],
+    faq: [["การจัดส่งระหว่างประเทศพร้อมประกันทำอย่างไร?","เราผลิตลังไม้สั่งทำมาตรฐานพิพิธภัณฑ์พร้อมประกันภัยทุกความเสี่ยงทั่วยุโรปและทั่วโลก"],["ทุกชิ้นมีใบรับรองความแท้หรือไม่?","ใช่ ทุกผลงานมีข้อมูลแหล่งที่มาและลำดับการบูรณะที่เสร็จสิ้นในเลชเช"],["สามารถไปรับเองที่ Via di Leuca 57 ได้หรือไม่?","ได้แน่นอน เรานัดหมายเป็นการส่วนตัวที่เวิร์กชอปกับ Jonathan D’Ercole"],["มีบริการประเมินราคาฟรีหรือไม่?","มี ส่งรูปภาพผ่านแบบฟอร์มประเมินราคาฟรี เราจะตอบกลับภายในวันเดียวกัน"]],
     ciceroneRole: 'โจนาธาน · ไกด์เวิร์กชอป', nameplate: 'โจนาธาน · ปรมาจารย์นักบูรณะ',
     cicerone: ['ยินดีต้อนรับสู่ Via di Leuca 57 เลื่อนลงเพื่อเข้าชม', 'เชิญเข้าสู่เวิร์กชอปของครอบครัวเรา', 'ผมเรียนรู้งานฝีมือนี้ข้างพ่อตั้งแต่เด็ก', 'คุณอยากสำรวจแกลเลอรีไหนก่อนครับ?', 'ชมทองคำเปลวดั้งเดิมอย่างใกล้ชิด', 'มรดกของพ่อยังมีชีวิตอยู่ที่นี่', 'หินเลชเชโอบอุ้มแสงอาทิตย์แห่งซาเลนโต', 'รายละเอียดเหล่านี้เติมแสงให้ห้อง'],
     woods: ['วอลนัทเข้ม', 'ไม้มะกอกซาเลนโต', 'เชอร์รีโบราณ'], mat: 'ยินดีต้อนรับ เลื่อนลง',
@@ -727,6 +793,8 @@ window.DERCOLE_I18N_40 = {
     legalTerms: 'เงื่อนไข', legalPrivacy: 'ความเป็นส่วนตัว', legalCookies: 'คุกกี้'
   },
   vi: {
+    blog: [["Phục chế","Mười tám lớp shellac","Vì sao không loại chất đánh bóng tổng hợp nào sánh được chiều sâu của lớp shellac đánh bóng thủ công."],["Salento","Ánh sáng của đá vôi Lecce","Cách bảo vệ và bảo tồn độ xốp tự nhiên của các tác phẩm chạm khắc thế kỷ XVII."],["Thiết kế","Murano thập niên 1960 và thế kỷ XVIII","Phối đèn thủy tinh màu hổ phách với gỗ óc chó cổ mà không tạo cảm giác như bảo tàng."]],
+    faq: [["Vận chuyển quốc tế có bảo hiểm diễn ra như thế nào?","Chúng tôi đóng thùng gỗ theo kích thước riêng, đạt chuẩn bảo tàng, với bảo hiểm mọi rủi ro tại châu Âu và trên toàn thế giới."],["Mỗi tác phẩm có chứng nhận xác thực không?","Có, mỗi tác phẩm đi kèm thông tin nguồn gốc và lịch trình phục chế đã hoàn thành tại Lecce."],["Tôi có thể đến nhận trực tiếp tại Via di Leuca 57 không?","Tất nhiên, chúng tôi sẽ sắp xếp cuộc hẹn riêng tại xưởng với Jonathan D’Ercole."],["Có dịch vụ định giá miễn phí không?","Có, hãy gửi ảnh qua biểu mẫu định giá miễn phí; chúng tôi trả lời trong ngày."]],
     ciceroneRole: 'Jonathan D’Ercole · Hướng dẫn viên', nameplate: 'Jonathan D’Ercole · Bậc thầy phục chế',
     cicerone: ['Chào mừng đến Via di Leuca 57. Cuộn để bước vào.', 'Mời vào xưởng phục chế gia đình chúng tôi.', 'Tôi học nghề này từ nhỏ bên cạnh cha mình.', 'Bạn muốn khám phá phòng trưng bày nào trước?', 'Quan sát lớp dát vàng nguyên bản.', 'Di sản của cha tôi vẫn sống mãi tại đây.', 'Đá Lecce lưu giữ ánh nắng Salento.', 'Những chi tiết này làm bừng sáng căn phòng.'],
     woods: ['Gỗ Óc Chó Đậm', 'Gỗ Ô Liu Salento', 'Gỗ Anh Đào Cổ'], mat: 'Chào mừng, cuộn để vào',
@@ -740,6 +808,8 @@ window.DERCOLE_I18N_40 = {
     legalTerms: 'Điều khoản', legalPrivacy: 'Bảo mật', legalCookies: 'Cookie'
   },
   id: {
+    blog: [["Restorasi","Delapan belas lapis shellac","Mengapa tidak ada pemoles sintetis yang mampu menandingi kedalaman polesan shellac dengan tangan."],["Salento","Cahaya batu kapur Lecce","Cara melindungi dan mempertahankan porositas alami ukiran abad ke-17."],["Desain","Murano tahun 1960-an dan abad ke-18","Memadukan lampu kaca warna amber dengan kayu walnut antik tanpa kesan seperti museum."]],
+    faq: [["Bagaimana cara kerja pengiriman internasional berasuransi?","Kami membuat peti kayu khusus berstandar museum dengan asuransi semua risiko di Eropa dan seluruh dunia."],["Apakah setiap barang disertai sertifikat keaslian?","Ya, setiap karya dilengkapi riwayat asal dan kronologi restorasi yang diselesaikan di Lecce."],["Bisakah saya mengambil langsung di Via di Leuca 57?","Tentu, kami mengatur janji pribadi di bengkel bersama Jonathan D’Ercole."],["Apakah Anda menawarkan penaksiran gratis?","Ya, kirim foto melalui formulir penaksiran gratis; kami akan membalas pada hari yang sama."]],
     ciceroneRole: 'Jonathan D’Ercole · Pemandu Bengkel', nameplate: 'Jonathan D’Ercole · Master Restorasi',
     cicerone: ['Selamat datang di Via di Leuca 57. Gulir untuk masuk.', 'Silakan masuk ke bengkel keluarga kami.', 'Saya belajar keahlian ini sejak kecil bersama ayah.', 'Galeri mana yang ingin Anda jelajahi dulu?', 'Lihat daun emas asli dari dekat.', 'Warisan ayah saya hidup di sini.', 'Batu Lecce menyimpan cahaya matahari Salento.', 'Detail ini menghidupkan ruangan.'],
     woods: ['Walnut Gelap', 'Kayu Zaitun Salento', 'Ceri Antik'], mat: 'Selamat datang, gulir masuk',
