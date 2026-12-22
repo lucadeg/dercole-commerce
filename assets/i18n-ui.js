@@ -6727,3 +6727,1198 @@ window.DERCOLE_LEGAL_LOCALES = {
     }
   }
 };
+
+/* Localized product stories and video teasers. Full restoration walkthroughs
+ * and annotated scripts remain explicitly tagged in their fallback language. */
+window.DERCOLE_STORY_LOCALES = {
+  "pt": {
+    "q1": {
+      "story": "De uma propriedade privada no campo do Salento, esta tela irradia um drama intimista: o cobre envelhecido e os figos emergem de um fundo umber escuro através de velaturas originais notavelmente preservadas.",
+      "videoTeaser": "«Observe o brilho do cobre: vou mostrar-lhe o craquelado autêntico do século XVII.»"
+    },
+    "q2": {
+      "story": "Pintado ao ar livre na costa do Adriático, capta a hora dourada que transforma muros de pedra seca e torres de vigia sarracenas em arquitetura de âmbar quente.",
+      "videoTeaser": "«Vou mostrar-lhe como nutrimos o painel de madeira original para evitar deformações.»"
+    },
+    "m1": {
+      "story": "Uma obra-prima da marcenaria do sul de Itália, proveniente de um palácio histórico de Lecce, onde a nogueira italiana dialoga com painéis de raiz de oliveira do Salento.",
+      "videoTeaser": "«Dezoito demãos de goma-laca aplicadas à mão: deixe-me mostrar-lhe o interior das gavetas.»"
+    },
+    "m2": {
+      "story": "Concebida para a entrada de uma casa senhorial, combina a leveza da madeira esculpida à mão com a presença solene do mármore estatuário de Carrara original.",
+      "videoTeaser": "«A douradura nunca deve brilhar como nova: veja como harmonizamos o ouro.»"
+    },
+    "s1": {
+      "story": "Conserva as delicadas marcas de cinzel dos mestres canteiros que esculpiram as imortais fachadas barrocas de Lecce.",
+      "videoTeaser": "«A pedra de Lecce respira: explico-lhe por que nunca deve ser selada.»"
+    },
+    "s2": {
+      "story": "Inspirado na estatuária romana antonina, une o rigor das proporções a um olhar suave e contemplativo.",
+      "videoTeaser": "«Repare na delicadeza do pescoço e nas pregas do drapeado esculpidas à mão.»"
+    },
+    "o1": {
+      "story": "Emite uma luz quente cor de mel; sistema elétrico atualizado segundo as normas CE, com cabo de seda entrançada castanha de estilo da época.",
+      "videoTeaser": "«As antiguidades e o vintage combinam naturalmente quando a luz é quente.»"
+    },
+    "o2": {
+      "story": "Um conjunto de colecionador ideal para enquadrar uma lareira ou consola com ricos contrastes de ouro antigo e bronze escuro.",
+      "videoTeaser": "«Ouça o tique-taque do relógio revisto e admire o brilho do ouro antigo.»"
+    }
+  },
+  "nl": {
+    "q1": {
+      "story": "Afkomstig van een privélandgoed op het platteland van Salento straalt dit doek een intiem drama uit: verweerd koper en vijgen komen uit een donkere ombergrond tevoorschijn dankzij opvallend goed bewaarde originele glacislagen.",
+      "videoTeaser": "“Kijk naar de glans op het koper: ik laat u het authentieke 17e-eeuwse craquelé zien.”"
+    },
+    "q2": {
+      "story": "En plein air geschilderd langs de Adriatische kust, met het gouden uur dat droogstenen muren en Saraceense wachttorens in warme amberkleurige architectuur verandert.",
+      "videoTeaser": "“Ik laat u zien hoe we het originele houten paneel voedden om kromtrekken te voorkomen.”"
+    },
+    "m1": {
+      "story": "Een meesterwerk van Zuid-Italiaanse meubelmakerij uit een historisch palazzo in Lecce, waarin Italiaans notenhout samengaat met Salentijns olijfwortelfineer.",
+      "videoTeaser": "“Achttien met de hand aangebrachte schellaklagen: laat mij u de binnenkant van de laden tonen.”"
+    },
+    "m2": {
+      "story": "Ontworpen voor de entree van een herenhuis, waar de lichtheid van handgesneden hout samengaat met de statige aanwezigheid van origineel Carrara-beeldhouwmarmer.",
+      "videoTeaser": "“Vergulding mag nooit glanzen als nieuw: zo harmoniseren wij het goud.”"
+    },
+    "s1": {
+      "story": "Draagt nog de fijne beitelsporen van de meestersteenhouwers die de tijdloze barokke gevels van Lecce vervaardigden.",
+      "videoTeaser": "“Lecce-steen ademt: ik leg uit waarom deze nooit afgedicht mag worden.”"
+    },
+    "s2": {
+      "story": "Geïnspireerd op Romeinse Antonijnse beeldhouwkunst, verenigt het strakke proporties met een zachte, beschouwende blik.",
+      "videoTeaser": "“Let op de verfijnde hals en de met de hand gesneden plooien.”"
+    },
+    "o1": {
+      "story": "Geeft warm honingkleurig licht; de elektrische installatie is volledig aangepast aan CE-normen met een bruin gevlochten zijden snoer in periodestijl.",
+      "videoTeaser": "“Antiek en vintage gaan vanzelfsprekend samen bij warm licht.”"
+    },
+    "o2": {
+      "story": "Een verzamelaarsensemble dat ideaal is om een schouw of console te omlijsten met rijke contrasten van antiek goud en donker brons.",
+      "videoTeaser": "“Hoor het tikken van de nagekeken klok en bewonder de glans van het antieke goud.”"
+    }
+  },
+  "pl": {
+    "q1": {
+      "story": "Pochodzące z prywatnej posiadłości na wsi Salento płótno emanuje intymnym dramatyzmem: spatynowana miedź i figi wyłaniają się z ciemnego umbrowego tła dzięki doskonale zachowanym oryginalnym laserunkom.",
+      "videoTeaser": "„Spójrz na blask miedzi: pokażę autentyczną XVII-wieczną krakelurę.”"
+    },
+    "q2": {
+      "story": "Malowany w plenerze nad Adriatykiem obraz uchwycił złotą godzinę, gdy suche mury kamienne i saraceńskie wieże strażnicze przybierają ciepły bursztynowy odcień.",
+      "videoTeaser": "„Pokażę, jak odżywiliśmy oryginalne drewniane podłoże, aby zapobiec wypaczeniu.”"
+    },
+    "m1": {
+      "story": "Arcydzieło południowowłoskiego stolarstwa artystycznego z zabytkowego pałacu w Lecce, gdzie włoski orzech współgra z czeczotą oliwną z Salento.",
+      "videoTeaser": "„Osiemnaście ręcznie nakładanych warstw szelaku: zajrzyjmy do szuflad.”"
+    },
+    "m2": {
+      "story": "Zaprojektowana do holu reprezentacyjnej rezydencji, łączy lekkość ręcznie rzeźbionego drewna z dostojną obecnością oryginalnego marmuru rzeźbiarskiego z Carrary.",
+      "videoTeaser": "„Złocenie nie powinno błyszczeć jak nowe: oto jak harmonizujemy złoto.”"
+    },
+    "s1": {
+      "story": "Zachował delikatne ślady dłut mistrzów kamieniarskich, którzy wyrzeźbili nieśmiertelne barokowe fasady Lecce.",
+      "videoTeaser": "„Kamień z Lecce oddycha: wyjaśnię, dlaczego nie wolno go uszczelniać.”"
+    },
+    "s2": {
+      "story": "Inspirowany rzymskim rzeźbiarstwem epoki Antoninów łączy rygor proporcji z łagodnym, refleksyjnym spojrzeniem.",
+      "videoTeaser": "„Zwróć uwagę na subtelność szyi i ręcznie rzeźbione fałdy draperii.”"
+    },
+    "o1": {
+      "story": "Daje ciepłe miodowe światło; wyposażenie elektryczne w pełni zmodernizowane zgodnie z normami CE, z brązowym plecionym jedwabnym przewodem w stylu epoki.",
+      "videoTeaser": "„Antyki i vintage harmonijnie łączą się w ciepłym świetle.”"
+    },
+    "o2": {
+      "story": "Kolekcjonerski zestaw idealnie dopełnia kominek lub konsolę bogatymi kontrastami antycznego złota i ciemnego brązu.",
+      "videoTeaser": "„Posłuchaj tykania zegara po serwisie i podziwiaj blask antycznego złota.”"
+    }
+  },
+  "ro": {
+    "q1": {
+      "story": "Provenită dintr-un domeniu privat din zona rurală Salento, această pânză emană un dramatism intim: cuprul îmbătrânit și smochinele răsar dintr-un fond brun-umbră întunecat prin glasiurile originale remarcabil păstrate.",
+      "videoTeaser": "„Priviți strălucirea cuprului: vă voi arăta craclurile autentice din secolul al XVII-lea.”"
+    },
+    "q2": {
+      "story": "Pictat în aer liber pe coasta Adriaticii, surprinde ora de aur care transformă zidurile de piatră uscată și turnurile de veghe sarazine în arhitectură de chihlimbar cald.",
+      "videoTeaser": "„Vă voi arăta cum am hrănit panoul original din lemn pentru a preveni deformarea.”"
+    },
+    "m1": {
+      "story": "O capodoperă a mobilierului din sudul Italiei, dintr-un palat istoric din Lecce, în care nucul italian dialoghează cu furnirul de rădăcină de măslin din Salento.",
+      "videoTeaser": "„Optsprezece straturi de șelac lustruite manual: vă arăt interiorul sertarelor.”"
+    },
+    "m2": {
+      "story": "Concepută pentru holul de intrare al unei reședințe nobiliare, combină delicatețea lemnului sculptat manual cu prezența solemnă a marmurei statuare originale de Carrara.",
+      "videoTeaser": "„Aurirea nu ar trebui să strălucească precum cea nouă: iată cum armonizăm aurul.”"
+    },
+    "s1": {
+      "story": "Păstrează urmele delicate de daltă ale meșterilor pietrari care au sculptat fațadele baroce nemuritoare ale orașului Lecce.",
+      "videoTeaser": "„Piatra de Lecce respiră: vă explic de ce nu trebuie niciodată sigilată.”"
+    },
+    "s2": {
+      "story": "Inspirat de statuara romană din epoca Antoninilor, îmbină rigoarea proporțiilor cu o privire blândă și contemplativă.",
+      "videoTeaser": "„Observați delicatețea gâtului și faldurile drapate sculptate manual.”"
+    },
+    "o1": {
+      "story": "Proiectează o lumină caldă, ca mierea; instalație electrică complet actualizată conform standardelor CE, cu cablu brun împletit din mătase, în stilul epocii.",
+      "videoTeaser": "„Antichitățile și obiectele vintage se îmbină firesc atunci când lumina este caldă.”"
+    },
+    "o2": {
+      "story": "Un ansamblu de colecție ideal pentru a încadra un șemineu sau o consolă, cu contraste bogate de aur vechi și bronz întunecat.",
+      "videoTeaser": "„Ascultați ticăitul ceasului revizuit și admirați strălucirea aurului vechi.”"
+    }
+  },
+  "el": {
+    "q1": {
+      "story": "Προερχόμενος από ιδιωτικό κτήμα στην ύπαιθρο του Σαλέντο, αυτός ο καμβάς αποπνέει οικείο δράμα: ο παλαιωμένος χαλκός και τα σύκα αναδύονται από σκούρο φόντο όμπρας μέσα από εξαιρετικά διατηρημένα αυθεντικά γλασαρίσματα.",
+      "videoTeaser": "«Κοιτάξτε τη λάμψη του χαλκού: θα σας δείξω τις αυθεντικές ρωγμές του 17ου αιώνα.»"
+    },
+    "q2": {
+      "story": "Ζωγραφισμένο στην ύπαιθρο της ακτής της Αδριατικής, αποτυπώνει τη χρυσή ώρα που μεταμορφώνει ξερολιθιές και σαρακηνούς πύργους παρατήρησης σε ζεστή κεχριμπαρένια αρχιτεκτονική.",
+      "videoTeaser": "«Θα σας δείξω πώς θρέψαμε το αυθεντικό ξύλινο πάνελ για να αποτρέψουμε τη στρέβλωση.»"
+    },
+    "m1": {
+      "story": "Αριστούργημα νοτιοϊταλικής επιπλοποιίας από ιστορικό παλάτι του Λέτσε, όπου η ιταλική καρυδιά συνομιλεί με ένθετα από ρίζα ελιάς του Σαλέντο.",
+      "videoTeaser": "«Δεκαοκτώ στρώσεις γομαλάκας γυαλισμένες στο χέρι: ας σας δείξω το εσωτερικό των συρταριών.»"
+    },
+    "m2": {
+      "story": "Σχεδιασμένη για την είσοδο αρχοντικού, συνδυάζει την ελαφρότητα του χειροποίητα σκαλισμένου ξύλου με την επιβλητική παρουσία του αυθεντικού γλυπτικού μαρμάρου Καράρα.",
+      "videoTeaser": "«Η επιχρύσωση δεν πρέπει να λάμπει σαν καινούργια: δείτε πώς εναρμονίζουμε τον χρυσό.»"
+    },
+    "s1": {
+      "story": "Διατηρεί τα λεπτά σημάδια του σκαρπέλου των τεχνιτών που σκάλισαν τις αθάνατες μπαρόκ προσόψεις του Λέτσε.",
+      "videoTeaser": "«Η πέτρα του Λέτσε αναπνέει: θα εξηγήσω γιατί δεν πρέπει ποτέ να σφραγίζεται.»"
+    },
+    "s2": {
+      "story": "Εμπνευσμένο από τη ρωμαϊκή γλυπτική της εποχής των Αντωνίνων, συνδυάζει αυστηρές αναλογίες με ήρεμο, στοχαστικό βλέμμα.",
+      "videoTeaser": "«Παρατηρήστε τη λεπτότητα του λαιμού και τις χειροποίητα σκαλισμένες πτυχές του ενδύματος.»"
+    },
+    "o1": {
+      "story": "Εκπέμπει θερμή μελένια λάμψη· το ηλεκτρικό σύστημα έχει ανανεωθεί πλήρως σύμφωνα με τα πρότυπα CE, με καφέ πλεκτό μεταξωτό καλώδιο εποχής.",
+      "videoTeaser": "«Οι αντίκες και τα vintage δένουν φυσικά όταν το φως είναι ζεστό.»"
+    },
+    "o2": {
+      "story": "Συλλεκτικό σύνολο ιδανικό για τζάκι ή κονσόλα με πλούσια αντίθεση μεταξύ παλαιού χρυσού και σκούρου μπρούντζου.",
+      "videoTeaser": "«Ακούστε τον χτύπο του συντηρημένου ρολογιού και θαυμάστε τη λάμψη του παλαιού χρυσού.»"
+    }
+  },
+  "sv": {
+    "q1": {
+      "story": "Från ett privat gods på Salentos landsbygd utstrålar duken intim dramatik: åldrad koppar och fikon framträder ur en mörk umbrabotten genom anmärkningsvärt välbevarade ursprungliga lasyrer.",
+      "videoTeaser": "”Se glansen på kopparn: jag visar den autentiska krackeleringen från 1600-talet.”"
+    },
+    "q2": {
+      "story": "Målad utomhus längs Adriatiska kusten och fångar den gyllene timmen då kallmurar och saracenska vakttorn förvandlas till varmt bärnstensfärgad arkitektur.",
+      "videoTeaser": "”Jag visar hur vi närde den ursprungliga träpannån för att förhindra skevhet.”"
+    },
+    "m1": {
+      "story": "Ett mästerverk av syditalienskt möbelsnickeri från ett historiskt palats i Lecce, där italiensk valnöt samspelar med rotfaner av Salentos olivträ.",
+      "videoTeaser": "”Arton lager handpolerad schellack: låt mig visa insidan av lådorna.”"
+    },
+    "m2": {
+      "story": "Utformad för entrén till ett ståndsmässigt hem, förenar den lättheten hos handsnidat trä med den högtidliga närvaron av ursprunglig Carrara-statuärmarmor.",
+      "videoTeaser": "”Förgyllning ska aldrig glänsa som ny: så harmoniserar vi guldet.”"
+    },
+    "s1": {
+      "story": "Bär ännu de fina mejselspåren efter stenhuggarmästarna som skulpterade Lecces odödliga barockfasader.",
+      "videoTeaser": "”Lecce-stenen andas: jag förklarar varför den aldrig får förseglas.”"
+    },
+    "s2": {
+      "story": "Inspirerad av romersk antoninsk statykonst, förenar den strikta proportioner med en mild, betraktande blick.",
+      "videoTeaser": "”Lägg märke till halsens förfining och de handskurna draperivecken.”"
+    },
+    "o1": {
+      "story": "Kastar ett varmt honungsfärgat ljus; elsystemet är helt uppdaterat enligt CE-standarder med brun flätad sidensladd i tidstypisk stil.",
+      "videoTeaser": "”Antikt och vintage smälter naturligt samman när ljuset är varmt.”"
+    },
+    "o2": {
+      "story": "Ett samlarensemble som passar utmärkt runt en öppen spis eller konsol med rika kontraster av antikt guld och mörk brons.",
+      "videoTeaser": "”Hör den servade klockans tickande och beundra det antika guldets glans.”"
+    }
+  },
+  "da": {
+    "q1": {
+      "story": "Fra en privat ejendom på Salentos land stråler lærredet af intim dramatik: ældet kobber og figner træder frem af en mørk umbrabaggrund gennem bemærkelsesværdigt velbevarede originale lasurer.",
+      "videoTeaser": "»Se gløden på kobberet: jeg viser dig den autentiske krakelering fra 1600-tallet.«"
+    },
+    "q2": {
+      "story": "Malet i det fri langs Adriaterhavskysten, hvor den gyldne time forvandler stengærder og saracenske vagttårne til varm ravfarvet arkitektur.",
+      "videoTeaser": "»Jeg viser dig, hvordan vi har næret det originale træpanel for at forhindre, at det slår sig.«"
+    },
+    "m1": {
+      "story": "Et mesterværk af syditaliensk møbelsnedkerkunst fra et historisk palads i Lecce, hvor italiensk valnød spiller sammen med rodmaser af Salentos oliventræ.",
+      "videoTeaser": "»Atten lag håndpoleret shellak: lad mig vise dig skuffernes indre.«"
+    },
+    "m2": {
+      "story": "Udformet til entréhallen i et herskabeligt hjem, forener den letheden i håndskåret træ med det originale Carrara-statuemarmors højtidelige nærvær.",
+      "videoTeaser": "»Forgyldning bør aldrig skinne som ny: sådan harmoniserer vi guldet.«"
+    },
+    "s1": {
+      "story": "Bærer stadig de fine mejselspor fra de stenhuggermestre, der skabte Lecces udødelige barokfacader.",
+      "videoTeaser": "»Lecce-stenen ånder: jeg forklarer, hvorfor den aldrig må forsegles.«"
+    },
+    "s2": {
+      "story": "Inspireret af romersk statuarisk kunst fra antoninernes tid, forener den stramme proportioner med et mildt, eftertænksomt blik.",
+      "videoTeaser": "»Bemærk halsens fine form og de håndskårne folder i draperiet.«"
+    },
+    "o1": {
+      "story": "Kaster et varmt honningfarvet lys; elsystemet er fuldt opdateret efter CE-standarder med en tidstypisk brun flettet silkesnor.",
+      "videoTeaser": "»Antik og vintage mødes naturligt, når lyset er varmt.«"
+    },
+    "o2": {
+      "story": "Et samlersæt ideelt til at indramme en pejs eller konsol med fyldige kontraster mellem antikt guld og mørk bronze.",
+      "videoTeaser": "»Hør det servicerede urs tikken, og beundr glansen af det antikke guld.«"
+    }
+  },
+  "fi": {
+    "q1": {
+      "story": "Salenton maaseudun yksityiskartanosta peräisin oleva maalaus huokuu intiimiä dramatiikkaa: patinoitunut kupari ja viikunat nousevat tummasta umbrapohjasta poikkeuksellisen hyvin säilyneiden alkuperäisten lasuurien läpi.",
+      "videoTeaser": "”Katso kuparin hehkua: näytän aidon 1600-luvun krakeloitumisen.”"
+    },
+    "q2": {
+      "story": "Maalattu ulkoilmassa Adrianmeren rannikolla; vangitsee kultaisen hetken, joka muuttaa kuivakivimuurit ja saraseenien vartiotornit lämpimäksi meripihkanväriseksi arkkitehtuuriksi.",
+      "videoTeaser": "”Näytän, miten ravitsimme alkuperäistä puupaneelia estääksemme sen vääntymisen.”"
+    },
+    "m1": {
+      "story": "Eteläitalialaisen puusepäntaidon mestariteos historiallisesta Leccen palatsista, jossa italialainen pähkinäpuu ja Salenton oliivipuun juuriviilu kohtaavat.",
+      "videoTeaser": "”Kahdeksantoista käsin kiillotettua sellakkakerrosta: näytän laatikoiden sisäpuolen.”"
+    },
+    "m2": {
+      "story": "Arvokodin eteishalliin suunniteltu pöytä yhdistää käsin veistetyn puun keveyden alkuperäisen Carraran veistosmarmorin arvokkuuteen.",
+      "videoTeaser": "”Kultauksen ei tule koskaan kiiltää kuin uutena: näin sovitamme kullan harmoniseksi.”"
+    },
+    "s1": {
+      "story": "Siinä näkyvät yhä niiden mestarikivenhakkaajien hienot taltanjäljet, jotka veistivät Leccen ikuiset barokkijulkisivut.",
+      "videoTeaser": "”Leccen kivi hengittää: kerron, miksi sitä ei saa koskaan sulkea.”"
+    },
+    "s2": {
+      "story": "Roomalaisen antoniaanisen veistotaiteen innoittama teos yhdistää mittasuhteiden tarkkuuden lempeään, mietiskelevään katseeseen.",
+      "videoTeaser": "”Huomaa kaulan hienostuneisuus ja käsin veistetyt laskokset.”"
+    },
+    "o1": {
+      "story": "Luo lämpimän hunajanvärisen hehkun; sähköjärjestelmä on täysin uusittu CE-standardien mukaan, ja johdossa on aikakaudelle tyypillinen ruskea punottu silkkipäällinen.",
+      "videoTeaser": "”Antiikki ja vintage yhdistyvät vaivatta lämpimässä valossa.”"
+    },
+    "o2": {
+      "story": "Keräilijän kokonaisuus, joka sopii takan tai konsolipöydän kehystämiseen antiikkikullan ja tumman pronssin rikkailla kontrasteilla.",
+      "videoTeaser": "”Kuuntele huolletun kellon tikitystä ja ihaile vanhan kullan hehkua.”"
+    }
+  },
+  "no": {
+    "q1": {
+      "story": "Fra en privat eiendom på Salentos landsbygd utstråler lerretet intim dramatikk: eldet kobber og fiken trer frem fra en mørk umbrabunn gjennom bemerkelsesverdig godt bevarte originale lasurer.",
+      "videoTeaser": "«Se gløden i kobberet: jeg viser deg autentisk krakelering fra 1600-tallet.»"
+    },
+    "q2": {
+      "story": "Malt utendørs langs Adriaterhavskysten fanger verket den gylne timen som forvandler tørrmurer og sarasenske vakttårn til varm ravfarget arkitektur.",
+      "videoTeaser": "«Jeg skal vise deg hvordan vi næret den originale treplaten for å hindre skjevhet.»"
+    },
+    "m1": {
+      "story": "Et mesterverk av søritaliensk møbelsnekring fra et historisk palass i Lecce, der italiensk valnøtt spiller sammen med rotfiner av Salentos oliventre.",
+      "videoTeaser": "«Atten lag håndpolert skjellakk: la meg vise deg innsiden av skuffene.»"
+    },
+    "m2": {
+      "story": "Utformet for inngangspartiet i et herskapshus, forener den lettheten i håndskåret tre med den opprinnelige Carrara-skulpturmarmorens staselige nærvær.",
+      "videoTeaser": "«Forgylling skal aldri skinne som ny: slik harmoniserer vi gullet.»"
+    },
+    "s1": {
+      "story": "Bærer fortsatt de fine meiselsporene etter steinhuggermestrene som formet Lecces udødelige barokkfasader.",
+      "videoTeaser": "«Lecce-steinen puster: jeg forklarer hvorfor den aldri må forsegles.»"
+    },
+    "s2": {
+      "story": "Inspirert av romersk skulpturkunst fra antoninertiden, forener den strenge proporsjoner med et mildt, ettertenksomt blikk.",
+      "videoTeaser": "«Legg merke til den fine halsen og de håndskårne draperifald.»"
+    },
+    "o1": {
+      "story": "Gir et varmt, honningfarget lys; det elektriske anlegget er fullt oppdatert etter CE-standarder med tidstypisk brun flettet silkekabel.",
+      "videoTeaser": "«Antikk og vintage smelter naturlig sammen når lyset er varmt.»"
+    },
+    "o2": {
+      "story": "Et samlerensemble ideelt til å ramme inn en peis eller konsoll med rike kontraster mellom antikt gull og mørk bronse.",
+      "videoTeaser": "«Hør den vedlikeholdte klokkens tikking, og beundre glansen fra det antikke gullet.»"
+    }
+  },
+  "cs": {
+    "q1": {
+      "story": "Plátno ze soukromého venkovského sídla v Salentu vyzařuje intimní dramatičnost: zašlá měď a fíky vystupují z tmavého umbrového pozadí díky pozoruhodně zachovaným původním lazurám.",
+      "videoTeaser": "„Pohlédněte na lesk mědi: ukážu vám autentickou krakeláž ze 17. století.“"
+    },
+    "q2": {
+      "story": "Namálený v plenéru podél jadranského pobřeží zachycuje zlatou hodinu, která proměňuje suché kamenné zídky a saracénské strážní věže v teplou jantarovou architekturu.",
+      "videoTeaser": "„Ukážu vám, jak jsme vyživili původní dřevěnou desku, aby se nedeformovala.“"
+    },
+    "m1": {
+      "story": "Mistrovské dílo jihoitalského truhlářství z historického paláce v Lecce, kde italský ořech ladí s kořenovou dýhou salentské olivy.",
+      "videoTeaser": "„Osmnáct ručně leštěných vrstev šelaku: dovolte mi ukázat vnitřek zásuvek.“"
+    },
+    "m2": {
+      "story": "Navržena pro vstupní halu honosného sídla spojuje lehkost ručně vyřezávaného dřeva s důstojnou přítomností původního carrarského sochařského mramoru.",
+      "videoTeaser": "„Zlacení by se nikdy nemělo lesknout jako nové: takto zlato harmonizujeme.“"
+    },
+    "s1": {
+      "story": "Stále nese jemné stopy dláta mistrů kameníků, kteří vytesali nesmrtelné barokní fasády Lecce.",
+      "videoTeaser": "„Kámen z Lecce dýchá: vysvětlím, proč se nikdy nesmí uzavírat.“"
+    },
+    "s2": {
+      "story": "Inspirován římským sochařstvím z období Antoninů spojuje přísné proporce s jemným, přemýšlivým pohledem.",
+      "videoTeaser": "„Všimněte si jemnosti krku a ručně vyřezávaných záhybů drapérie.“"
+    },
+    "o1": {
+      "story": "Vydává teplé medové světlo; elektroinstalace je plně obnovena podle norem CE s dobovým hnědým opleteným hedvábným kabelem.",
+      "videoTeaser": "„Starožitnosti a vintage předměty spolu přirozeně ladí v teplém světle.“"
+    },
+    "o2": {
+      "story": "Sběratelský soubor ideální k orámování krbu nebo konzoly bohatými kontrasty starého zlata a tmavého bronzu.",
+      "videoTeaser": "„Poslechněte si tikání seřízených hodin a obdivujte lesk starého zlata.“"
+    }
+  },
+  "sk": {
+    "q1": {
+      "story": "Plátno zo súkromného vidieckeho sídla v Salente vyžaruje intímnu dramatickosť: zostarnutá meď a figy vystupujú z tmavého umbového pozadia cez pozoruhodne zachované pôvodné lazúry.",
+      "videoTeaser": "„Pozrite sa na lesk medi: ukážem vám autentickú krakeláž zo 17. storočia.“"
+    },
+    "q2": {
+      "story": "Namaľovaný v plenéri na pobreží Jadranu zachytáva zlatú hodinu, ktorá mení suché kamenné múry a saracénske strážne veže na architektúru teplej jantárovej farby.",
+      "videoTeaser": "„Ukážem vám, ako sme vyživili pôvodnú drevenú dosku, aby sa nedeformovala.“"
+    },
+    "m1": {
+      "story": "Majstrovské dielo juhotalianskeho stolárstva z historického paláca v Lecce, kde taliansky orech ladí s koreňovou dyhou olivy zo Salenta.",
+      "videoTeaser": "„Osemnásť ručne leštených vrstiev šelaku: ukážem vám vnútro zásuviek.“"
+    },
+    "m2": {
+      "story": "Navrhnutá pre vstupnú halu honosného domu spája ľahkosť ručne vyrezávaného dreva so slávnostnou prítomnosťou pôvodného carrarského sochárskeho mramoru.",
+      "videoTeaser": "„Zlátenie by nikdy nemalo žiariť ako nové: takto zlato harmonizujeme.“"
+    },
+    "s1": {
+      "story": "Stále nesie jemné stopy dláta kamenárskych majstrov, ktorí vytesali nesmrteľné barokové fasády Lecce.",
+      "videoTeaser": "„Kameň z Lecce dýcha: vysvetlím, prečo sa nikdy nesmie uzatvárať.“"
+    },
+    "s2": {
+      "story": "Inšpirovaný rímskym sochárstvom antonínovského obdobia spája presnosť proporcií s jemným, rozjímavým pohľadom.",
+      "videoTeaser": "„Všimnite si jemnosť krku a ručne vyrezané záhyby drapérie.“"
+    },
+    "o1": {
+      "story": "Vydáva teplé medové svetlo; elektroinštalácia je kompletne obnovená podľa noriem CE s dobovým hnedým opleteným hodvábnym káblom.",
+      "videoTeaser": "„Starožitnosti a vintage sa v teplom svetle prirodzene spájajú.“"
+    },
+    "o2": {
+      "story": "Zberateľský súbor ideálny na doplnenie krbu alebo konzoly bohatými kontrastmi starého zlata a tmavého bronzu.",
+      "videoTeaser": "„Vypočujte si tikanie servisovaných hodín a obdivujte lesk starého zlata.“"
+    }
+  },
+  "hu": {
+    "q1": {
+      "story": "A Salento vidéki magánbirtokáról származó vászon bensőséges drámát sugároz: az elöregedett réz és a fügék sötét umbra háttérből tűnnek elő a figyelemre méltóan megőrzött eredeti lazúrok révén.",
+      "videoTeaser": "„Nézze a réz ragyogását: megmutatom a valódi 17. századi repedéshálót.”"
+    },
+    "q2": {
+      "story": "Az Adriai-tenger partján, szabadban festett alkotás az aranyórát örökíti meg, amely a szárazon rakott kőfalakat és szaracén őrtornyokat meleg borostyánszínű építészetté változtatja.",
+      "videoTeaser": "„Megmutatom, hogyan tápláltuk az eredeti fatáblát a vetemedés elkerülése érdekében.”"
+    },
+    "m1": {
+      "story": "A dél-olasz bútorművesség remekműve egy történelmi leccei palotából, amelyben az olasz diófa a salentói olajfa gyökérfurnérjával találkozik.",
+      "videoTeaser": "„Tizennyolc réteg kézzel polírozott sellak: hadd mutassam meg a fiókok belsejét.”"
+    },
+    "m2": {
+      "story": "Egy előkelő otthon előcsarnokába tervezték: a kézzel faragott fa könnyedségét az eredeti carrarai szobrászmárvány méltósága egészíti ki.",
+      "videoTeaser": "„Az aranyozásnak soha nem szabad újként csillognia: így hangoljuk össze az aranyat.”"
+    },
+    "s1": {
+      "story": "Ma is őrzi azon kőfaragómesterek finom vésőnyomait, akik Lecce halhatatlan barokk homlokzatait faragták.",
+      "videoTeaser": "„A leccei kő lélegzik: elmagyarázom, miért nem szabad soha lezárni.”"
+    },
+    "s2": {
+      "story": "Az Antoninus-kori római szobrászat ihlette alkotás a szigorú arányokat szelíd, elmélyült tekintettel egyesíti.",
+      "videoTeaser": "„Figyelje meg a nyak finomságát és a kézzel faragott ruharedőket.”"
+    },
+    "o1": {
+      "story": "Meleg, mézszínű fényt áraszt; elektromos rendszere teljesen korszerűsített, CE-szabvány szerinti, korhű barna fonott selyemzsinórral.",
+      "videoTeaser": "„Az antik és a vintage természetesen összhangba kerül, ha meleg a fény.”"
+    },
+    "o2": {
+      "story": "Gyűjtői együttes, amely a régi arany és sötét bronz gazdag kontrasztjával ideális kandalló vagy konzolasztal keretezéséhez.",
+      "videoTeaser": "„Hallgassa meg a karbantartott óra ketyegését, és csodálja meg az antik arany ragyogását.”"
+    }
+  },
+  "bg": {
+    "q1": {
+      "story": "От частно имение в селските райони на Саленто, платното излъчва интимна драматичност: състарената мед и смокините се открояват върху тъмен умбров фон благодарение на забележително запазените оригинални лазури.",
+      "videoTeaser": "„Вижте сиянието на медта: ще ви покажа автентичния кракелюр от XVII век.“"
+    },
+    "q2": {
+      "story": "Рисувано на открито по адриатическото крайбрежие, улавя златния час, когато сухите каменни зидове и сарацинските наблюдателни кули се превръщат в топла кехлибарена архитектура.",
+      "videoTeaser": "„Ще ви покажа как подхранихме оригиналната дървена дъска, за да предотвратим изкривяване.“"
+    },
+    "m1": {
+      "story": "Шедьовър на южноиталианското мебелно изкуство от исторически дворец в Лече, където италианският орех общува с фурнир от маслинов корен от Саленто.",
+      "videoTeaser": "„Осемнадесет слоя ръчно полиран шеллак: нека ви покажа вътрешността на чекмеджетата.“"
+    },
+    "m2": {
+      "story": "Проектирана за входното фоайе на аристократичен дом, съчетава лекотата на ръчно резбованото дърво с достолепното присъствие на оригиналния скулптурен мрамор от Карара.",
+      "videoTeaser": "„Позлатата никога не бива да блести като нова: ето как хармонизираме златото.“"
+    },
+    "s1": {
+      "story": "Все още носи деликатните следи от длето на каменоделците, изваяли безсмъртните барокови фасади на Лече.",
+      "videoTeaser": "„Камъкът от Лече диша: ще обясня защо никога не бива да се запечатва.“"
+    },
+    "s2": {
+      "story": "Вдъхновен от римската скулптура от епохата на Антонините, съчетава строги пропорции с мек, съзерцателен поглед.",
+      "videoTeaser": "„Обърнете внимание на изяществото на шията и ръчно изсечените гънки на драперията.“"
+    },
+    "o1": {
+      "story": "Излъчва топла медена светлина; електрическата система е напълно обновена по стандартите CE с кафяв плетен копринен кабел в стила на епохата.",
+      "videoTeaser": "„Антиките и винтидж предметите се съчетават естествено, когато светлината е топла.“"
+    },
+    "o2": {
+      "story": "Колекционерски ансамбъл, идеален за рамкиране на камина или конзола с богати контрасти на старо злато и тъмен бронз.",
+      "videoTeaser": "„Чуйте тиктакането на обслужения часовник и се насладете на сиянието на старото злато.“"
+    }
+  },
+  "hr": {
+    "q1": {
+      "story": "S privatnog imanja u ruralnom Salentu, ovo platno odiše intimnom dramatičnošću: patinirani bakar i smokve izranjaju iz tamne umbra podloge kroz izvanredno očuvane originalne lazure.",
+      "videoTeaser": "„Pogledajte sjaj bakra: pokazat ću vam autentične krakelure iz 17. stoljeća.”"
+    },
+    "q2": {
+      "story": "Naslikano na otvorenom uz jadransku obalu, bilježi zlatni sat koji suhozide i saracenske stražarnice pretvara u toplu arhitekturu boje jantara.",
+      "videoTeaser": "„Pokazat ću vam kako smo nahranili izvornu drvenu ploču kako se ne bi iskrivila.”"
+    },
+    "m1": {
+      "story": "Remek-djelo južnotalijanskog stolarstva iz povijesne palače u Lecceu, gdje talijanski orah razgovara s furnirom korijena masline iz Salenta.",
+      "videoTeaser": "„Osamnaest slojeva ručno poliranog šelaka: dopustite da vam pokažem unutrašnjost ladica.”"
+    },
+    "m2": {
+      "story": "Osmišljena za predsoblje otmjenog doma, spaja lakoću ručno rezbarenog drveta s dostojanstvenom prisutnošću izvornog carrarskog kiparskog mramora.",
+      "videoTeaser": "„Pozlata nikada ne smije sjajiti kao nova: evo kako usklađujemo zlato.”"
+    },
+    "s1": {
+      "story": "Još nosi nježne tragove dlijeta majstora kamenoklesara koji su isklesali besmrtna barokna pročelja Leccea.",
+      "videoTeaser": "„Kamen iz Leccea diše: objasnit ću zašto ga nikada ne smijemo zatvoriti.”"
+    },
+    "s2": {
+      "story": "Nadahnut rimskim kiparstvom doba Antonina, spaja stroge proporcije s blagim, zamišljenim pogledom.",
+      "videoTeaser": "„Primijetite nježnost vrata i ručno isklesane nabore draperije.”"
+    },
+    "o1": {
+      "story": "Baca toplu svjetlost boje meda; električni sustav potpuno je obnovljen prema CE normama s pletenim smeđim svilenim kabelom u stilu razdoblja.",
+      "videoTeaser": "„Antikviteti i vintage prirodno se spajaju kad je svjetlost topla.”"
+    },
+    "o2": {
+      "story": "Kolekcionarski ansambl idealan za uokvirivanje kamina ili konzole bogatim kontrastima starog zlata i tamne bronce.",
+      "videoTeaser": "„Poslušajte otkucaje servisiranog sata i divite se sjaju starog zlata.”"
+    }
+  },
+  "sl": {
+    "q1": {
+      "story": "Platno z zasebnega podeželskega posestva v Salentu izžareva intimno dramatičnost: postaran baker in fige se iz temne umbraste podlage razkrivajo skozi izjemno ohranjene prvotne lazure.",
+      "videoTeaser": "»Poglejte sijaj bakra: pokazal vam bom pristno razpokanost iz 17. stoletja.«"
+    },
+    "q2": {
+      "story": "Naslikano na prostem ob jadranski obali, ujame zlato uro, ki suhe kamnite zidove in saracenske stražne stolpe spremeni v toplo jantarno arhitekturo.",
+      "videoTeaser": "»Pokazal vam bom, kako smo nahranili izvirno leseno ploščo, da preprečimo zvijanje.«"
+    },
+    "m1": {
+      "story": "Mojstrovina južnoitalijanskega umetniškega mizarstva iz zgodovinske palače v Lecceju, kjer italijanski oreh dopolnjuje koreninski furnir oljke iz Salenta.",
+      "videoTeaser": "»Osemnajst plasti ročno poliranega šelaka: pokažem vam notranjost predalov.«"
+    },
+    "m2": {
+      "story": "Zasnovana za vhodno vežo plemenitega doma združuje lahkotnost ročno izrezljanega lesa z dostojanstveno prisotnostjo izvirnega carrarskega kiparskega marmorja.",
+      "videoTeaser": "»Pozlata se nikoli ne sme svetiti kot nova: tako uskladimo zlato.«"
+    },
+    "s1": {
+      "story": "Še vedno nosi nežne sledi dleta kamnoseških mojstrov, ki so izklesali nesmrtna baročna pročelja Lecceja.",
+      "videoTeaser": "»Kamen iz Lecceja diha: pojasnil bom, zakaj ga nikoli ne smemo zatesniti.«"
+    },
+    "s2": {
+      "story": "Navdihnjen z rimsko kiparsko umetnostjo antoninskega obdobja združuje stroga razmerja z nežnim, premišljujočim pogledom.",
+      "videoTeaser": "»Opazujte nežnost vratu in ročno izklesane gube draperije.«"
+    },
+    "o1": {
+      "story": "Oddaja toplo medeno svetlobo; električni sistem je v celoti posodobljen po standardih CE z rjavo pleteno svileno vrvico v slogu obdobja.",
+      "videoTeaser": "»Starine in vintage predmeti se naravno prepletajo, ko je svetloba topla.«"
+    },
+    "o2": {
+      "story": "Zbirateljski komplet je idealen za uokvirjanje kamina ali konzole z bogatimi kontrasti starega zlata in temnega brona.",
+      "videoTeaser": "»Prisluhnite tiktakanju servisirane ure in občudujte sijaj starega zlata.«"
+    }
+  },
+  "et": {
+    "q1": {
+      "story": "Salento maapiirkonna eravaldusest pärit lõuend õhkab intiimset dramaatilisust: vananenud vask ja viigimarjad kerkivad tumedalt umbrapinnalt esile tänu erakordselt hästi säilinud algupärastele lasuuridele.",
+      "videoTeaser": "„Vaadake vase kuma: näitan teile ehtsat 17. sajandi krakleed.”"
+    },
+    "q2": {
+      "story": "Aadria mere rannikul vabas õhus maalitud teos tabab kuldset tundi, mis muudab kuivkivimüürid ja saratseenide vahitornid soojaks merevaigukarva arhitektuuriks.",
+      "videoTeaser": "„Näitan, kuidas toitsime algupärast puitpaneeli, et vältida kõverdumist.”"
+    },
+    "m1": {
+      "story": "Lõuna-Itaalia mööblitisleritöö meistriteos Lecce ajaloolisest paleest, kus Itaalia pähklipuit kohtub Salento oliivipuu juurespooniga.",
+      "videoTeaser": "„Kaheksateist käsitsi poleeritud šellakikihti: lubage näidata sahtlite sisemust.”"
+    },
+    "m2": {
+      "story": "Loodud häärberi esikusse, ühendab käsitsi nikerdatud puidu kerguse algupärase Carrara skulptuurimarmori väärikusega.",
+      "videoTeaser": "„Kuldamine ei tohiks kunagi läikida nagu uus: nii ühtlustame kulda.”"
+    },
+    "s1": {
+      "story": "Kannab endiselt peeneid peitlijälgi kiviraidurimeistritelt, kes kujundasid Lecce surematud barokkfassaadid.",
+      "videoTeaser": "„Lecce kivi hingab: selgitan, miks seda ei tohi kunagi sulgeda.”"
+    },
+    "s2": {
+      "story": "Rooma Antoniinide ajastu skulptuuridest inspireeritud, ühendades ranged proportsioonid rahuliku kaemusliku pilguga.",
+      "videoTeaser": "„Märkate kaela peenust ja käsitsi nikerdatud draperiivolte.”"
+    },
+    "o1": {
+      "story": "Heidab sooja meekarva valgust; elektrisüsteem on täielikult uuendatud CE standardite kohaselt ajastutruu pruuni punutud siidjuhtmega.",
+      "videoTeaser": "„Antiik ja vintage sobivad loomulikult, kui valgus on soe.”"
+    },
+    "o2": {
+      "story": "Kollektsionääri komplekt sobib kamina või konsooli raamimiseks vana kulla ja tumeda pronksi rikkalike kontrastidega.",
+      "videoTeaser": "„Kuulake hooldatud kella tiksumist ja imetlege vana kulla kuma.”"
+    }
+  },
+  "lv": {
+    "q1": {
+      "story": "No privāta lauku īpašuma Salento nākušais audekls izstaro intīmu dramatismu: novecojis varš un vīģes izceļas no tumša umbras fona caur izcili saglabātām oriģinālajām lazūrām.",
+      "videoTeaser": "„Paskatieties uz vara mirdzumu: parādīšu autentisko 17. gadsimta krakelūru.”"
+    },
+    "q2": {
+      "story": "Brīvā dabā gleznota Adrijas jūras piekrastē, glezna notver zelta stundu, kas sausos akmens mūrus un saracēņu sardzes torņus pārvērš siltā dzintara krāsas arhitektūrā.",
+      "videoTeaser": "„Parādīšu, kā mēs pabarojām oriģinālo koka paneli, lai novērstu tā deformāciju.”"
+    },
+    "m1": {
+      "story": "Dienviditālijas mēbeļu mākslas meistardarbs no vēsturiskas Lečes pils, kur itāļu valrieksts saspēlējas ar Salento olīvkoka sakņu finieri.",
+      "videoTeaser": "„Astoņpadsmit ar rokām pulētas šellakas kārtas: ļaujiet parādīt atvilktņu iekšpusi.”"
+    },
+    "m2": {
+      "story": "Radīta greznas mājas priekštelpai, tā apvieno ar rokām grebtas koksnes vieglumu ar oriģinālā Karāras tēlniecības marmora cēlo klātbūtni.",
+      "videoTeaser": "„Zeltījumam nekad nevajadzētu spīdēt kā jaunam: lūk, kā mēs saskaņojam zeltu.”"
+    },
+    "s1": {
+      "story": "Joprojām saglabā smalkās kalta pēdas no akmeņkaļiem, kuri izveidoja Lečes nemirstīgās baroka fasādes.",
+      "videoTeaser": "„Lečes akmens elpo: izskaidrošu, kāpēc to nekad nedrīkst noslēgt.”"
+    },
+    "s2": {
+      "story": "Antonīnu laikmeta romiešu tēlniecības iedvesmots darbs apvieno proporciju stingrību ar maigu, apcerīgu skatienu.",
+      "videoTeaser": "„Ievērojiet kakla smalkumu un ar rokām izgrebtās drapērijas krokas.”"
+    },
+    "o1": {
+      "story": "Izstaro siltu medus krāsas gaismu; elektrosistēma pilnībā atjaunota atbilstoši CE standartiem ar laikmetam raksturīgu brūnu pītu zīda vadu.",
+      "videoTeaser": "„Antīkais un vintāžas stils dabiski savienojas, kad gaisma ir silta.”"
+    },
+    "o2": {
+      "story": "Kolekcionāra komplekts, kas ideāli papildina kamīnu vai konsoli ar bagātīgu senā zelta un tumšās bronzas kontrastu.",
+      "videoTeaser": "„Paklausieties apkalpotā pulksteņa tikšķēšanu un apbrīnojiet senā zelta mirdzumu.”"
+    }
+  },
+  "lt": {
+    "q1": {
+      "story": "Iš privataus Salento kaimo dvaro kilusi drobė spinduliuoja intymia drama: sendintas varis ir figos išnyra iš tamsaus umbros fono per nepaprastai gerai išlikusias originalias lazūras.",
+      "videoTeaser": "„Pažvelkite į vario spindesį: parodysiu autentišką XVII amžiaus krakeliūrą.“"
+    },
+    "q2": {
+      "story": "Tapytas atvirame ore Adrijos pakrantėje kūrinys įamžina aukso valandą, kai sauso mūro sienos ir saracėnų sargybos bokštai virsta šilta gintaro spalvos architektūra.",
+      "videoTeaser": "„Parodysiu, kaip pamaitinome originalią medinę lentą, kad ji neišsikraipytų.“"
+    },
+    "m1": {
+      "story": "Pietų Italijos baldų meistrystės šedevras iš istorinių Lečės rūmų, kur itališkas riešutmedis dera su Salento alyvmedžio šaknų lukštu.",
+      "videoTeaser": "„Aštuoniolika rankomis poliruotų šelako sluoksnių: leiskite parodyti stalčių vidų.“"
+    },
+    "m2": {
+      "story": "Sukurta prašmatnios rezidencijos prieškambariui, jungia rankomis raižytos medienos lengvumą su iškilmingu originalaus Kararos skulptūrinio marmuro įspūdžiu.",
+      "videoTeaser": "„Auksavimas niekada neturi blizgėti kaip naujas: taip harmonizuojame auksą.“"
+    },
+    "s1": {
+      "story": "Dar išlikusios subtilios kaltų žymės meistrų, išraižiusių nemirtingus Lečės baroko fasadus.",
+      "videoTeaser": "„Lečės akmuo kvėpuoja: paaiškinsiu, kodėl jo negalima užsandarinti.“"
+    },
+    "s2": {
+      "story": "Įkvėptas Antoninų laikų romėnų skulptūros, sujungia proporcijų tikslumą su švelniu, susimąsčiusiu žvilgsniu.",
+      "videoTeaser": "„Atkreipkite dėmesį į kaklo subtilumą ir rankomis išraižytas draperijos klostes.“"
+    },
+    "o1": {
+      "story": "Skleidžia šiltą medaus spalvos šviesą; elektros sistema visiškai atnaujinta pagal CE standartus, su laikotarpio stiliaus rudu pintu šilkiniu laidu.",
+      "videoTeaser": "„Antikvaras ir vintažas natūraliai dera, kai šviesa šilta.“"
+    },
+    "o2": {
+      "story": "Kolekcinis ansamblis, idealiai tinkantis židiniui ar konsolei įrėminti sodriais seno aukso ir tamsios bronzos kontrastais.",
+      "videoTeaser": "„Išgirskite sutvarkyto laikrodžio tiksėjimą ir grožėkitės seno aukso spindesiu.“"
+    }
+  },
+  "mt": {
+    "q1": {
+      "story": "Minn proprjetà privata fil-kampanja tas-Salento, din it-tila xxerred dramm intimu: ram imqadded u tin joħorġu minn sfond kannella skur permezz ta’ velaturi oriġinali ppreservati b’mod notevoli.",
+      "videoTeaser": "“Ara d-dija tar-ram: nurik ix-xquq awtentiċi tas-seklu sbatax.”"
+    },
+    "q2": {
+      "story": "Impittra fil-beraħ mal-kosta Adrijatika, taqbad is-siegħa tad-deheb li tbiddel il-ħitan tas-sejjieħ u t-torrijiet tal-għassa Saraċeni f’arkitettura lewn l-ambra sħuna.",
+      "videoTeaser": "“Nuruk kif rawwimna l-panew tal-injam oriġinali biex ma jitgħawwiġx.”"
+    },
+    "m1": {
+      "story": "Kapulavur tal-mastrudaxxa tan-nofsinhar tal-Italja minn palazz storiku ta’ Lecce, fejn il-ġewż Taljan jiltaqa’ mal-fuljetta mill-għerq taż-żebbuġ tas-Salento.",
+      "videoTeaser": "“Tmintax-il saff ta’ xellak illustrat bl-idejn: ħallini nurik ġewwa l-kxaxen.”"
+    },
+    "m2": {
+      "story": "Iddisinjata għal daħla ta’ residenza nobbli, tgħaqqad il-ħeffa tal-injam minqux bl-idejn mal-preżenza solenni tal-irħam oriġinali ta’ Carrara għall-iskultura.",
+      "videoTeaser": "“L-induratura qatt ma għandha tleqq bħal ġdida: hekk narmonizzaw id-deheb.”"
+    },
+    "s1": {
+      "story": "Għadu jġorr il-marki delikati tal-iskarpell tal-imgħallmin tal-ġebel li skolpew il-faċċati barokki immortali ta’ Lecce.",
+      "videoTeaser": "“Il-ġebla ta’ Lecce tieħu n-nifs: nispjegalek għaliex qatt ma għandha tingħalaq.”"
+    },
+    "s2": {
+      "story": "Ispirat mill-iskultura Rumana tal-epoka Antonina, jgħaqqad ir-rigorożità tal-proporzjonijiet ma’ ħarsa ġentili u kontemplattiva.",
+      "videoTeaser": "“Innota d-delikatezza tal-għonq u t-tinjiet tad-drapp maħduma bl-idejn.”"
+    },
+    "o1": {
+      "story": "Jagħti dawl sħun lewn l-għasel; sistema elettrika aġġornata kompletament skont l-istandards CE b’korda tal-ħarir kannella mmaljata fl-istil taż-żmien.",
+      "videoTeaser": "“L-antikitajiet u l-vintage jitħalltu b’mod naturali meta d-dawl ikun sħun.”"
+    },
+    "o2": {
+      "story": "Sett ta’ kollezzjonist ideali biex isebbaħ fireplace jew konsola b’kuntrasti sinjuri ta’ deheb antik u bronż skur.",
+      "videoTeaser": "“Isma’ t-taħbit tal-arloġġ servisjat u ammira d-dija tad-deheb antik.”"
+    }
+  },
+  "ga": {
+    "q1": {
+      "story": "Ó eastát príobháideach faoin tuath in Salento, léiríonn an chanbhás seo drámaíocht dhlúth: tagann copar síondaite agus figí chun cinn ó chúlra dorcha ombra trí ghlónraí bunaidh atá caomhnaithe go hiontach.",
+      "videoTeaser": "“Féach ar lonradh an chopair: taispeánfaidh mé duit na scoilteanna barántúla ón 17ú haois.”"
+    },
+    "q2": {
+      "story": "Péinteáilte faoin aer ar chósta na hAidriadach, glacann sé an uair órga a athraíonn ballaí cloiche tirime agus túir faire Sharaicéineacha ina n-ailtireacht ómra the.",
+      "videoTeaser": "“Taispeánfaidh mé conas a chothaíomar an painéal adhmaid bunaidh chun a chosc ar lúbadh.”"
+    },
+    "m1": {
+      "story": "Sárshaothar ceardaíochta troscáin dheisceart na hIodáile ó phálás stairiúil in Lecce, ina dtagann gallchnó Iodálach le veinír fhréimhe olóige Salento.",
+      "videoTeaser": "“Ocht gcóta déag de sheileaic shnasaithe de láimh: lig dom taobh istigh na dtarraiceán a thaispeáint duit.”"
+    },
+    "m2": {
+      "story": "Deartha do halla iontrála tí uasail, comhcheanglaíonn sé éadroime an adhmaid shnoite de láimh le maorgacht mharmar dealbhóireachta bunaidh Carrara.",
+      "videoTeaser": "“Níor cheart d’óradh lonrú amhail is dá mba nua é: seo mar a thugaimid an t-ór le chéile.”"
+    },
+    "s1": {
+      "story": "Tá lorg mín siséal na máistrí snoíodóireachta cloiche air go fóill, a chruthaigh aghaidheanna Bharócacha buana Lecce.",
+      "videoTeaser": "“Análaíonn cloch Lecce: míneoidh mé cén fáth nár cheart í a shéalú riamh.”"
+    },
+    "s2": {
+      "story": "Spreagtha ag dealbhóireacht Rómhánach ré na nAntóineach, cuireann sé cruinneas comhréire le hamharc mín machnamhach.",
+      "videoTeaser": "“Tabhair faoi deara míne an mhuiníl agus fillteacha an éadaigh a snoíodh de láimh.”"
+    },
+    "o1": {
+      "story": "Caitheann sé solas te ar dhath na meala; rinneadh an córas leictreach a nuashonrú go hiomlán faoi chaighdeáin CE le corda síoda donn braidithe i stíl na linne.",
+      "videoTeaser": "“Tagann seandachtaí agus earraí seanré le chéile go nádúrtha nuair a bhíonn an solas te.”"
+    },
+    "o2": {
+      "story": "Tacar bailitheora atá oiriúnach chun teallach nó consól a chumadh le codarsnachtaí saibhre d’ór seanda agus cré-umha dorcha.",
+      "videoTeaser": "“Éist le tic an chloig a seirbhísíodh agus féach ar lonradh an óir sheanda.”"
+    }
+  },
+  "tr": {
+    "q1": {
+      "story": "Salento kırsalındaki özel bir mülkten gelen bu tuval içten bir dramatizm yayar: eskimiş bakır ve incirler, olağanüstü korunmuş özgün sır katmanlarıyla koyu umbra zemininden belirir.",
+      "videoTeaser": "“Bakırın parıltısına bakın: size 17. yüzyılın özgün çatlaklarını göstereceğim.”"
+    },
+    "q2": {
+      "story": "Adriyatik kıyısında açık havada resmedilen eser, kuru taş duvarları ve Sarazen gözetleme kulelerini sıcak kehribar rengi mimariye dönüştüren altın saati yakalar.",
+      "videoTeaser": "“Eğilmeyi önlemek için özgün ahşap paneli nasıl beslediğimizi göstereceğim.”"
+    },
+    "m1": {
+      "story": "Lecce’deki tarihi bir palazzodan gelen Güney İtalya mobilya ustalığının başyapıtı; İtalyan cevizi, Salento zeytin kökü kaplamalarıyla uyum içindedir.",
+      "videoTeaser": "“Elle cilalanmış on sekiz kat gomalak: size çekmecelerin içini göstereyim.”"
+    },
+    "m2": {
+      "story": "Görkemli bir evin giriş holü için tasarlanan eser, elle yontulmuş ahşabın hafifliğiyle özgün Carrara heykel mermerinin ağırbaşlı varlığını birleştirir.",
+      "videoTeaser": "“Yaldız hiçbir zaman yeni gibi parlamamalı: altını işte böyle uyumlulaştırıyoruz.”"
+    },
+    "s1": {
+      "story": "Lecce’nin ölümsüz Barok cephelerini yontan taş ustalarının zarif keski izlerini hâlâ taşır.",
+      "videoTeaser": "“Lecce taşı nefes alır: neden hiçbir zaman kapatılmaması gerektiğini açıklayacağım.”"
+    },
+    "s2": {
+      "story": "Antoninus dönemi Roma heykelciliğinden esinlenerek oransal titizliği yumuşak ve düşünceli bir bakışla birleştirir.",
+      "videoTeaser": "“Boynun zarafetine ve elle oyulmuş kumaş kıvrımlarına dikkat edin.”"
+    },
+    "o1": {
+      "story": "Sıcak bal rengi bir ışık yayar; elektrik sistemi, döneme uygun kahverengi örgülü ipek kabloyla CE standartlarına göre tamamen yenilenmiştir.",
+      "videoTeaser": "“Işık sıcak olduğunda antika ile vintage doğal biçimde birleşir.”"
+    },
+    "o2": {
+      "story": "Antik altın ve koyu bronzun zengin karşıtlığıyla şömine veya konsol çerçevelemek için ideal koleksiyonluk takım.",
+      "videoTeaser": "“Bakımı yapılmış saatin tik takını duyun ve antik altının parıltısına hayran kalın.”"
+    }
+  },
+  "ru": {
+    "q1": {
+      "story": "Холст из частного поместья в сельской местности Саленто излучает камерный драматизм: состаренная медь и инжир проступают из тёмного умбрового фона сквозь замечательно сохранившиеся оригинальные лессировки.",
+      "videoTeaser": "«Посмотрите на сияние меди: я покажу вам подлинный кракелюр XVII века»."
+    },
+    "q2": {
+      "story": "Написанная на пленэре на побережье Адриатики картина запечатлела золотой час, превращающий стены сухой кладки и сарацинские сторожевые башни в тёплую янтарную архитектуру.",
+      "videoTeaser": "«Я покажу, как мы пропитали оригинальную деревянную панель, чтобы предотвратить коробление»."
+    },
+    "m1": {
+      "story": "Шедевр южноитальянского краснодеревного искусства из исторического палаццо Лечче, где итальянский орех сочетается со шпоном корня оливы из Саленто.",
+      "videoTeaser": "«Восемнадцать слоёв шеллака, отполированного вручную: позвольте показать внутренность ящиков»."
+    },
+    "m2": {
+      "story": "Создана для входного зала величественного дома, соединяет лёгкость ручной резьбы по дереву с торжественным присутствием подлинного каррарского скульптурного мрамора.",
+      "videoTeaser": "«Позолота никогда не должна блестеть как новая: вот как мы гармонизируем золото»."
+    },
+    "s1": {
+      "story": "Сохраняет тонкие следы резца мастеров-каменотёсов, высекших бессмертные барочные фасады Лечче.",
+      "videoTeaser": "«Камень Лечче дышит: я объясню, почему его нельзя запечатывать»."
+    },
+    "s2": {
+      "story": "Вдохновлённый римской скульптурой эпохи Антонинов, сочетает строгость пропорций с мягким созерцательным взглядом.",
+      "videoTeaser": "«Обратите внимание на изящество шеи и вручную вырезанные складки драпировки»."
+    },
+    "o1": {
+      "story": "Излучает тёплое медовое свечение; электрическая система полностью приведена к стандартам CE, с коричневым плетёным шёлковым проводом в стиле эпохи.",
+      "videoTeaser": "«Антиквариат и винтаж естественно сочетаются при тёплом освещении»."
+    },
+    "o2": {
+      "story": "Коллекционный ансамбль, идеально обрамляющий камин или консоль богатыми контрастами старинного золота и тёмной бронзы.",
+      "videoTeaser": "«Послушайте тиканье обслуженных часов и полюбуйтесь сиянием старинного золота»."
+    }
+  },
+  "uk": {
+    "q1": {
+      "story": "Полотно з приватного маєтку в сільській місцевості Саленто випромінює камерний драматизм: зістарена мідь та інжир проступають із темного умбрового тла крізь напрочуд добре збережені оригінальні лесування.",
+      "videoTeaser": "«Подивіться на сяйво міді: покажу вам автентичний кракелюр XVII століття»."
+    },
+    "q2": {
+      "story": "Написана на пленері вздовж узбережжя Адріатики картина вловлює золоту годину, що перетворює сухі кам’яні мури та сарацинські вартові вежі на теплу бурштинову архітектуру.",
+      "videoTeaser": "«Покажу, як ми наситили оригінальну дерев’яну панель, щоб запобігти викривленню»."
+    },
+    "m1": {
+      "story": "Шедевр південноіталійського меблярства з історичного палацу Лечче, де італійський горіх поєднується зі шпоном кореня оливи із Саленто.",
+      "videoTeaser": "«Вісімнадцять шарів вручну відполірованого шелаку: дозвольте показати нутрощі шухляд»."
+    },
+    "m2": {
+      "story": "Створена для передпокою величної оселі, поєднує легкість вирізьбленого вручну дерева з урочистою присутністю оригінального каррарського скульптурного мармуру.",
+      "videoTeaser": "«Позолота ніколи не має блищати як нова: ось як ми гармонізуємо золото»."
+    },
+    "s1": {
+      "story": "Зберігає тонкі сліди різця майстрів-каменярів, які вирізьбили безсмертні барокові фасади Лечче.",
+      "videoTeaser": "«Камінь Лечче дихає: поясню, чому його не можна герметизувати»."
+    },
+    "s2": {
+      "story": "Натхненний римською скульптурою доби Антонінів, поєднує строгість пропорцій із м’яким, споглядальним поглядом.",
+      "videoTeaser": "«Зверніть увагу на вишуканість шиї й вручну вирізьблені складки драпірування»."
+    },
+    "o1": {
+      "story": "Випромінює тепле медове сяйво; електросистему повністю оновлено за стандартами CE з коричневим плетеним шовковим кабелем у стилі епохи.",
+      "videoTeaser": "«Антикваріат і вінтаж природно поєднуються у теплому світлі»."
+    },
+    "o2": {
+      "story": "Колекційний ансамбль, ідеальний для обрамлення каміна чи консолі багатими контрастами старовинного золота й темної бронзи.",
+      "videoTeaser": "«Послухайте цокання обслуженого годинника й помилуйтеся сяйвом старовинного золота»."
+    }
+  },
+  "zh": {
+    "q1": {
+      "story": "这幅画来自萨伦托乡村的一处私人庄园，散发着亲密而富戏剧性的气息：历经岁月的铜器和无花果透过保存完好的原始罩染层，从深赭色背景中浮现。",
+      "videoTeaser": "“看看铜器上的光泽：我会展示真实的十七世纪龟裂纹。”"
+    },
+    "q2": {
+      "story": "这幅画在亚得里亚海沿岸写生创作，捕捉了黄金时刻，将干砌石墙和撒拉逊瞭望塔化为温暖的琥珀色建筑。",
+      "videoTeaser": "“我会展示我们如何滋养原始木板以避免变形。”"
+    },
+    "m1": {
+      "story": "来自莱切历史宅邸的南意大利细木工艺杰作，意大利胡桃木与萨伦托橄榄木根瘤饰面相互呼应。",
+      "videoTeaser": "“十八层手工虫胶抛光：让我带您看看抽屉内部。”"
+    },
+    "m2": {
+      "story": "为庄严宅邸的入口大厅设计，将手工雕刻木材的轻盈与原始卡拉拉雕塑大理石的庄重感融为一体。",
+      "videoTeaser": "“镀金不应像新的一样闪亮：这就是我们协调金色的方式。”"
+    },
+    "s1": {
+      "story": "仍保留雕琢莱切不朽巴洛克立面的石雕大师精细的凿刻痕迹。",
+      "videoTeaser": "“莱切石会呼吸：我将解释为什么绝不能将其密封。”"
+    },
+    "s2": {
+      "story": "灵感来自古罗马安敦尼王朝的雕塑，将严谨的比例与温和沉思的目光相融合。",
+      "videoTeaser": "“请留意颈部的细腻质感和手工雕刻的衣褶。”"
+    },
+    "o1": {
+      "story": "散发温暖的蜂蜜色光芒；电气系统已按 CE 标准全面更新，配有符合时代风格的棕色编织丝质电线。",
+      "videoTeaser": "“温暖的光线让古董与复古物件自然融合。”"
+    },
+    "o2": {
+      "story": "这一收藏组合以古金与深色青铜的丰富对比，为壁炉或玄关桌增添框景。",
+      "videoTeaser": "“听听保养过的时钟滴答声，欣赏古金的光泽。”"
+    }
+  },
+  "ja": {
+    "q1": {
+      "story": "サレントの田園地帯の個人邸宅に由来するこの絵画は、親密なドラマを感じさせます。驚くほど保存の良いオリジナルのグレーズを通して、風化した銅器とイチジクが暗いアンバー色の地から浮かび上がります。",
+      "videoTeaser": "「銅器の輝きをご覧ください。本物の17世紀のひび割れをお見せします。」"
+    },
+    "q2": {
+      "story": "アドリア海沿岸で屋外制作された絵画。乾式石積みの壁とサラセン人の見張り塔を温かな琥珀色に染めるゴールデンアワーを捉えています。",
+      "videoTeaser": "「反りを防ぐため、オリジナルの木製パネルにどのように栄養を与えたかお見せします。」"
+    },
+    "m1": {
+      "story": "歴史あるレッチェの邸宅から伝わる南イタリア家具木工の傑作。国産ウォールナットとサレント産オリーブの根瘤材の象嵌が響き合います。",
+      "videoTeaser": "「18層の手磨きシェラックです。引き出しの内側をご覧ください。」"
+    },
+    "m2": {
+      "story": "格式ある邸宅の玄関ホール用に設計され、手彫り木材の軽やかさとオリジナルのカッラーラ彫刻用大理石の荘厳さを融合させています。",
+      "videoTeaser": "「金箔は新品のように輝くべきではありません。金色を調和させる方法をご覧ください。」"
+    },
+    "s1": {
+      "story": "レッチェの不朽のバロック建築のファサードを彫った石工たちの繊細なのみ跡が今も残っています。",
+      "videoTeaser": "「レッチェ石は呼吸します。なぜ決して密封してはならないか説明しましょう。」"
+    },
+    "s2": {
+      "story": "アントニヌス朝時代のローマ彫刻に着想を得て、厳格なプロポーションと穏やかで思索的なまなざしを併せ持ちます。",
+      "videoTeaser": "「首の繊細さと手彫りの衣のひだに注目してください。」"
+    },
+    "o1": {
+      "story": "温かな蜂蜜色の光を放ちます。電気系統はCE規格に適合するよう全面更新され、当時の様式に合わせた茶色の編み絹コードを備えています。",
+      "videoTeaser": "「温かい光のもとでアンティークとヴィンテージは自然に調和します。」"
+    },
+    "o2": {
+      "story": "古金色と暗い青銅の豊かな対比で暖炉やコンソールを彩るのに最適なコレクター向けのセット。",
+      "videoTeaser": "「整備済みの時計の音を聞き、古い金箔の輝きをご覧ください。」"
+    }
+  },
+  "ko": {
+    "q1": {
+      "story": "살렌토 시골의 개인 영지에서 전해진 이 캔버스는 내밀한 극적 분위기를 풍깁니다. 놀라울 만큼 잘 보존된 원래의 글레이즈를 통해 세월이 묻은 구리와 무화과가 짙은 엄버색 배경에서 드러납니다.",
+      "videoTeaser": "“구리의 빛을 보세요. 17세기의 진짜 크라켈뤼르를 보여 드리겠습니다.”"
+    },
+    "q2": {
+      "story": "아드리아해 연안에서 야외 제작된 그림으로, 마른 돌담과 사라센 감시탑을 따뜻한 호박색 건축물로 물들이는 황금빛 순간을 담았습니다.",
+      "videoTeaser": "“뒤틀림을 막기 위해 원래의 목재 패널을 어떻게 보양했는지 보여 드리겠습니다.”"
+    },
+    "m1": {
+      "story": "레체의 역사적인 궁전에서 온 이탈리아 남부 목공예의 걸작으로, 이탈리아산 호두나무와 살렌토 올리브나무 뿌리 혹 무늬 베니어가 어우러집니다.",
+      "videoTeaser": "“손으로 광택을 낸 셸락 18겹입니다. 서랍 안쪽을 보여 드리죠.”"
+    },
+    "m2": {
+      "story": "귀족 저택의 현관 홀을 위해 설계되었으며, 손으로 조각한 나무의 가벼움과 정품 카라라 조각용 대리석의 엄숙한 존재감을 결합했습니다.",
+      "videoTeaser": "“금박은 새것처럼 빛나서는 안 됩니다. 이렇게 금을 조화시킵니다.”"
+    },
+    "s1": {
+      "story": "레체의 불멸의 바로크 건축물 정면을 조각한 석공 장인들의 섬세한 끌 자국이 여전히 남아 있습니다.",
+      "videoTeaser": "“레체석은 숨을 쉽니다. 왜 절대로 밀봉해서는 안 되는지 설명하겠습니다.”"
+    },
+    "s2": {
+      "story": "안토니누스 시대 로마 조각의 영감을 받아 엄격한 비례와 온화하고 사색적인 시선을 결합했습니다.",
+      "videoTeaser": "“목의 섬세함과 손으로 조각한 옷 주름을 살펴보세요.”"
+    },
+    "o1": {
+      "story": "따뜻한 꿀빛을 발하며, 전기 시스템은 CE 표준에 맞춰 완전히 갱신되고 당시 스타일의 갈색 편조 실크 코드가 적용되었습니다.",
+      "videoTeaser": "“따뜻한 빛 아래서는 앤티크와 빈티지가 자연스럽게 어우러집니다.”"
+    },
+    "o2": {
+      "story": "앤티크 금빛과 짙은 청동의 풍부한 대비로 벽난로나 콘솔을 꾸미기에 이상적인 수집용 세트입니다.",
+      "videoTeaser": "“정비한 시계의 똑딱거림을 듣고 앤티크 금빛의 광채를 감상해 보세요.”"
+    }
+  },
+  "ar": {
+    "q1": {
+      "story": "تنبعث من هذه اللوحة القادمة من ضيعة خاصة في ريف سالينتو دراما حميمة، إذ يبرز النحاس المعتّق والتين من خلفية بنية داكنة عبر طبقات تزجيج أصلية محفوظة على نحو رائع.",
+      "videoTeaser": "«انظر إلى بريق النحاس: سأريك التشققات الأصيلة من القرن السابع عشر.»"
+    },
+    "q2": {
+      "story": "رُسمت في الهواء الطلق على طول ساحل الأدرياتيك، وتلتقط الساعة الذهبية التي تحول جدران الحجارة الجافة وأبراج المراقبة السراسينية إلى عمارة كهرمانية دافئة.",
+      "videoTeaser": "«سأريك كيف غذّينا اللوح الخشبي الأصلي لمنع التواءه.»"
+    },
+    "m1": {
+      "story": "تحفة من فن صناعة الأثاث بجنوب إيطاليا آتية من قصر تاريخي في ليتشي، حيث ينسجم خشب الجوز الإيطالي مع تطعيمات جذور الزيتون من سالينتو.",
+      "videoTeaser": "«ثماني عشرة طبقة من الشيلاك المصقول يدوياً: دعني أريك داخل الأدراج.»"
+    },
+    "m2": {
+      "story": "صُممت لردهة مدخل منزل فخم، وتجمع خفة الخشب المنحوت يدوياً مع الحضور المهيب لرخام كارارا الأصلي المخصص للنحت.",
+      "videoTeaser": "«لا ينبغي أبداً أن يلمع التذهيب كأنه جديد: هذه طريقتنا في تنسيق الذهب.»"
+    },
+    "s1": {
+      "story": "لا يزال يحمل آثار الإزميل الدقيقة لحرفيي الحجر الذين نحتوا واجهات ليتشي الباروكية الخالدة.",
+      "videoTeaser": "«حجر ليتشي يتنفس: سأشرح لماذا يجب ألا يُغلق مسامه أبداً.»"
+    },
+    "s2": {
+      "story": "مستوحى من التماثيل الرومانية في عهد الأنطونيين، يجمع بين دقة النسب ونظرة رقيقة متأملة.",
+      "videoTeaser": "«لاحظ رقة العنق وثنيات الثوب المنحوتة يدوياً.»"
+    },
+    "o1": {
+      "story": "يبعث توهجاً دافئاً بلون العسل؛ حُدّث النظام الكهربائي بالكامل وفق معايير CE مع سلك حريري بني مجدول بأسلوب تلك الحقبة.",
+      "videoTeaser": "«تتناغم التحف والقطع الفينتاج بسهولة عندما يكون الضوء دافئاً.»"
+    },
+    "o2": {
+      "story": "مجموعة لهواة الاقتناء مثالية لتأطير مدفأة أو طاولة كونسول بتباين غني بين الذهب العتيق والبرونز الداكن.",
+      "videoTeaser": "«استمع إلى دقات الساعة بعد صيانتها وتأمل توهج الذهب العتيق.»"
+    }
+  },
+  "he": {
+    "q1": {
+      "story": "הבד שמקורו באחוזה פרטית באזור הכפרי של סלנטו מקרין דרמה אינטימית: נחושת שהתיישנה ותאנים מגיחות מרקע אומברה כהה דרך שכבות זיגוג מקוריות שנשמרו להפליא.",
+      "videoTeaser": "״הביטו בזוהר הנחושת: אראה לכם את הסדקים האותנטיים מן המאה ה־17.״"
+    },
+    "q2": {
+      "story": "הציור, שנוצר באוויר הפתוח לאורך החוף האדריאטי, לוכד את שעת הזהב ההופכת קירות אבן יבשה ומגדלי שמירה סרצניים לאדריכלות בגוון ענבר חם.",
+      "videoTeaser": "״אראה לכם כיצד הזנו את לוח העץ המקורי כדי למנוע עיוות.״"
+    },
+    "m1": {
+      "story": "יצירת מופת של נגרות דרום־איטלקית מארמון היסטורי בלצ׳ה, שבה עץ אגוז איטלקי משתלב עם פורניר שורשי זית מסלנטו.",
+      "videoTeaser": "״שמונה עשרה שכבות שלאק שהוברקו ביד: הרשו לי להראות לכם את פנים המגירות.״"
+    },
+    "m2": {
+      "story": "עוצבה למבואת בית אחוזה, ומשלבת את קלילות העץ המגולף ביד עם נוכחותו המרשימה של שיש קרארה מקורי לפיסול.",
+      "videoTeaser": "״הזהבה לעולם אינה צריכה לנצוץ כחדשה: כך אנו יוצרים הרמוניה בזהב.״"
+    },
+    "s1": {
+      "story": "עדיין ניכרים בו סימני האזמל העדינים של סתתי האבן שיצרו את חזיתות הבארוק הנצחיות של לצ׳ה.",
+      "videoTeaser": "״אבן לצ׳ה נושמת: אסביר מדוע אסור לאטום אותה לעולם.״"
+    },
+    "s2": {
+      "story": "בהשראת הפיסול הרומי מתקופת האנטונינים, משלב דיוק בפרופורציות עם מבט עדין ומהורהר.",
+      "videoTeaser": "״שימו לב לעידון הצוואר ולקפלי הבד המגולפים ביד.״"
+    },
+    "o1": {
+      "story": "מפיץ אור חם בגוון דבש; מערכת החשמל עודכנה במלואה לפי תקני CE עם כבל משי חום קלוע בסגנון התקופה.",
+      "videoTeaser": "״עתיקות ווינטג׳ משתלבים בקלות כאשר האור חם.״"
+    },
+    "o2": {
+      "story": "מכלול לאספנים, אידיאלי למסגור אח או שולחן קונסולה בניגוד עשיר בין זהב עתיק לברונזה כהה.",
+      "videoTeaser": "״הקשיבו לתקתוק השעון לאחר הטיפול והתפעלו מזוהר הזהב העתיק.״"
+    }
+  },
+  "fa": {
+    "q1": {
+      "story": "این تابلو، از ملکی خصوصی در روستاهای سالنتو، درامی صمیمی دارد: مس کهنه و انجیرها از زمینه‌ای تیره به‌رنگ آمبر، از میان لعاب‌های اصلی به‌طرز چشمگیری حفظ‌شده، بیرون می‌آیند.",
+      "videoTeaser": "«درخشش مس را ببینید؛ ترک‌های اصیل قرن هفدهم را به شما نشان می‌دهم.»"
+    },
+    "q2": {
+      "story": "این اثر در هوای آزاد در امتداد ساحل آدریاتیک نقاشی شده و ساعت طلایی را ثبت می‌کند که دیوارهای سنگ‌چین خشک و برج‌های دیده‌بانی ساراسن را به معماری گرم کهربایی تبدیل می‌کند.",
+      "videoTeaser": "«نشان می‌دهم چگونه تخته چوبی اصلی را تغذیه کردیم تا تاب برندارد.»"
+    },
+    "m1": {
+      "story": "شاهکاری از هنر مبلمان‌سازی جنوب ایتالیا، از کاخی تاریخی در لچه، که در آن چوب گردوی ایتالیایی با روکش ریشه زیتون سالنتو هماهنگ شده است.",
+      "videoTeaser": "«هجده لایه شلاک پرداخت‌شده با دست؛ اجازه دهید داخل کشوها را نشان دهم.»"
+    },
+    "m2": {
+      "story": "برای سرسرای ورودی اقامتگاهی باشکوه طراحی شده و سبکی چوب کنده‌کاری‌شده با دست را با حضور باوقار مرمر مجسمه‌سازی اصیل کارارا تلفیق می‌کند.",
+      "videoTeaser": "«طلاکاری هرگز نباید مانند نو بدرخشد؛ این‌گونه طلا را هماهنگ می‌کنیم.»"
+    },
+    "s1": {
+      "story": "هنوز آثار ظریف قلم سنگ‌تراشان ماهری را بر خود دارد که نماهای باروک جاودانه لچه را تراشیده‌اند.",
+      "videoTeaser": "«سنگ لچه نفس می‌کشد؛ توضیح خواهم داد چرا هرگز نباید منافذ آن را بست.»"
+    },
+    "s2": {
+      "story": "با الهام از مجسمه‌سازی روم عصر آنتونین، دقت تناسبات را با نگاهی آرام و متفکرانه درمی‌آمیزد.",
+      "videoTeaser": "«به ظرافت گردن و چین‌های دست‌تراش پارچه توجه کنید.»"
+    },
+    "o1": {
+      "story": "نوری گرم به‌رنگ عسل می‌تاباند؛ سامانه برق به‌طور کامل مطابق استانداردهای CE با سیم ابریشمی بافته قهوه‌ای به سبک همان دوره نوسازی شده است.",
+      "videoTeaser": "«عتیقه و وینتیج وقتی نور گرم باشد به‌آسانی با هم هماهنگ می‌شوند.»"
+    },
+    "o2": {
+      "story": "مجموعه‌ای کلکسیونی، مناسب برای قاب‌گرفتن شومینه یا کنسول با تضادهای غنی طلای عتیقه و برنز تیره.",
+      "videoTeaser": "«به تیک‌تاک ساعت سرویس‌شده گوش دهید و درخشش طلای کهن را تماشا کنید.»"
+    }
+  },
+  "ur": {
+    "q1": {
+      "story": "سالینٹو کے دیہی علاقے کی ایک نجی جاگیر سے آنے والا یہ کینوس گہری اور قریب تر ڈرامائیت پیش کرتا ہے: پرانا تانبا اور انجیر گہرے بھورے پس منظر سے غیر معمولی طور پر محفوظ اصل شفاف تہوں کے ذریعے ابھرتے ہیں۔",
+      "videoTeaser": "«تانبے کی چمک دیکھیں؛ میں آپ کو سترہویں صدی کی اصلی قدرتی دراڑیں دکھاؤں گا۔»"
+    },
+    "q2": {
+      "story": "بحیرہ ایڈریاٹک کے ساحل پر کھلی فضا میں بنائی گئی یہ تصویر سنہری لمحے کو قید کرتی ہے جو خشک پتھریلی دیواروں اور ساراسینی نگہبانی کے برجوں کو گرم عنبری فنِ تعمیر میں بدل دیتا ہے۔",
+      "videoTeaser": "«میں دکھاؤں گا کہ اصل لکڑی کے تختے کو ٹیڑھا ہونے سے بچانے کے لیے ہم نے کیسے غذائیت فراہم کی۔»"
+    },
+    "m1": {
+      "story": "لیچے کے ایک تاریخی محل سے جنوبی اطالوی فرنیچر سازی کا شاہکار، جہاں اطالوی اخروٹ کی لکڑی سالینٹو کے زیتون کی جڑ کے وینیر سے ہم آہنگ ہے۔",
+      "videoTeaser": "«ہاتھ سے پالش کی گئی شیلیک کی اٹھارہ تہیں؛ آئیے آپ کو درازوں کا اندر دکھاؤں۔»"
+    },
+    "m2": {
+      "story": "ایک شاہانہ گھر کی داخلی راہداری کے لیے تیار کی گئی یہ چیز ہاتھ سے تراشی گئی لکڑی کی ہلکی نفاست کو اصلی کارارا مجسمہ سازی کے سنگ مرمر کے وقار سے جوڑتی ہے۔",
+      "videoTeaser": "«سونے کی پرت کبھی نئی جیسی نہیں چمکنی چاہیے؛ دیکھیے ہم اسے کیسے ہم آہنگ کرتے ہیں۔»"
+    },
+    "s1": {
+      "story": "اب بھی ان سنگ تراشوں کی باریک چھینی کے نشان رکھتا ہے جنہوں نے لیچے کے لازوال باروک اگواڑے تراشے تھے۔",
+      "videoTeaser": "«لیچے کا پتھر سانس لیتا ہے؛ میں بتاؤں گا کہ اسے کبھی سیل کیوں نہیں کرنا چاہیے۔»"
+    },
+    "s2": {
+      "story": "رومی انٹونائن دور کے مجسموں سے متاثر، یہ نپی تلی تناسب کو نرم اور غور و فکر والی نگاہ سے ملاتا ہے۔",
+      "videoTeaser": "«گردن کی نفاست اور ہاتھ سے تراشی ہوئی لباس کی تہوں کو دیکھیں۔»"
+    },
+    "o1": {
+      "story": "شہد جیسی گرم روشنی بکھیرتا ہے؛ برقی نظام CE معیار کے مطابق مکمل طور پر اپ ڈیٹ کیا گیا ہے اور اس دور کے انداز کی بھوری بٹی ہوئی ریشمی تار لگی ہے۔",
+      "videoTeaser": "«گرم روشنی میں نوادر اور ونٹیج اشیاء آسانی سے ہم آہنگ ہو جاتے ہیں۔»"
+    },
+    "o2": {
+      "story": "ایک کلکٹر کا مجموعہ جو قدیم سونے اور گہرے کانسی کے بھرپور تضاد سے آتش دان یا کنسول کی سجاوٹ کے لیے مثالی ہے۔",
+      "videoTeaser": "«سروس شدہ گھڑی کی ٹک ٹک سنیں اور قدیم سونے کی چمک کا لطف اٹھائیں۔»"
+    }
+  },
+  "hi": {
+    "q1": {
+      "story": "सालेंतो के ग्रामीण क्षेत्र के एक निजी एस्टेट से आया यह कैनवास अंतरंग नाटकीयता बिखेरता है: पुराना तांबा और अंजीर गहरे अम्बर-भूरे धरातल से असाधारण रूप से संरक्षित मूल ग्लेज़ परतों के माध्यम से उभरते हैं।",
+      "videoTeaser": "“तांबे पर चमक देखिए: मैं आपको सत्रहवीं शताब्दी की असली दरारें दिखाऊँगा।”"
+    },
+    "q2": {
+      "story": "एड्रियाटिक तट पर खुले में चित्रित यह रचना सुनहरे समय को पकड़ती है, जब सूखी पत्थर की दीवारें और सारासेन प्रहरी मीनारें गर्म एम्बर रंग की स्थापत्य कला बन जाती हैं।",
+      "videoTeaser": "“मैं दिखाऊँगा कि मूल लकड़ी के पैनल को टेढ़ा होने से बचाने के लिए हमने उसे कैसे पोषित किया।”"
+    },
+    "m1": {
+      "story": "लेच्चे के ऐतिहासिक महल से दक्षिणी इतालवी फर्नीचर कला की उत्कृष्ट कृति, जिसमें इतालवी अखरोट की लकड़ी सालेंतो की जैतून-जड़ की वनियर से मेल खाती है।",
+      "videoTeaser": "“हाथ से पॉलिश की गई शैलैक की अठारह परतें: आइए दराज़ों के भीतर देखें।”"
+    },
+    "m2": {
+      "story": "एक भव्य घर के प्रवेश कक्ष के लिए डिज़ाइन की गई यह वस्तु हाथ से तराशी गई लकड़ी की हल्की सुंदरता को मूल कारारा मूर्तिकला संगमरमर की गरिमा से जोड़ती है।",
+      "videoTeaser": "“स्वर्णमंडन को नया जैसा नहीं चमकना चाहिए: देखिए हम सोने को कैसे सामंजस्यपूर्ण बनाते हैं।”"
+    },
+    "s1": {
+      "story": "आज भी उन शिल्पकारों की छेनी के महीन निशान सँजोए हुए है जिन्होंने लेच्चे के अमर बारोक अग्रभाग तराशे थे।",
+      "videoTeaser": "“लेच्चे का पत्थर साँस लेता है: मैं समझाऊँगा कि इसे कभी सील क्यों नहीं करना चाहिए।”"
+    },
+    "s2": {
+      "story": "रोमन एंटोनाइन काल की मूर्तिकला से प्रेरित यह रचना अनुपात की सटीकता और शांत चिंतनशील दृष्टि को जोड़ती है।",
+      "videoTeaser": "“गर्दन की कोमलता और हाथ से तराशी गई वस्त्र की सलवटों को देखिए।”"
+    },
+    "o1": {
+      "story": "शहद जैसी गर्म रोशनी फैलाती है; बिजली की प्रणाली CE मानकों के अनुसार पूरी तरह अद्यतन है, जिसमें उस काल की शैली की भूरी बुनी रेशमी तार लगी है।",
+      "videoTeaser": "“गर्म रोशनी में प्राचीन और विंटेज वस्तुएँ स्वाभाविक रूप से मेल खाती हैं।”"
+    },
+    "o2": {
+      "story": "प्राचीन सोने और गहरे कांसे के समृद्ध विरोधाभास से चिमनी या कंसोल मेज़ को सजाने के लिए आदर्श संग्रहणीय सेट।",
+      "videoTeaser": "“सर्विस की गई घड़ी की टिक-टिक सुनें और पुराने सोने की चमक निहारें।”"
+    }
+  },
+  "bn": {
+    "q1": {
+      "story": "সালেন্তোর গ্রামীণ এলাকার একটি ব্যক্তিগত জমিদারি থেকে আসা এই ক্যানভাসে অন্তরঙ্গ নাটকীয়তা ফুটে ওঠে: কালচে আম্বার পটভূমি থেকে অত্যন্ত ভালোভাবে সংরক্ষিত মূল স্বচ্ছ রঙের স্তরের মধ্য দিয়ে পুরোনো তামা ও ডুমুর ফুটে উঠেছে।",
+      "videoTeaser": "“তামার দীপ্তি দেখুন: সপ্তদশ শতাব্দীর আসল ফাটলের জাল দেখাব।”"
+    },
+    "q2": {
+      "story": "আদ্রিয়াটিক উপকূলে খোলা আকাশের নিচে আঁকা এই চিত্র স্বর্ণালি মুহূর্তটি ধরে রাখে, যা শুকনো পাথরের দেয়াল ও সারাসেন প্রহরা মিনারকে উষ্ণ অ্যাম্বার রঙের স্থাপত্যে পরিণত করে।",
+      "videoTeaser": "“বেঁকে যাওয়া ঠেকাতে মূল কাঠের প্যানেলটিকে কীভাবে পুষ্ট করেছি তা দেখাব।”"
+    },
+    "m1": {
+      "story": "লেচ্চের একটি ঐতিহাসিক প্রাসাদ থেকে দক্ষিণ ইতালীয় আসবাব নির্মাণের এক অনন্য নিদর্শন, যেখানে ইতালীয় আখরোট কাঠের সঙ্গে সালেন্তোর জলপাই গাছের শিকড়ের ভিনিয়ার মিলেছে।",
+      "videoTeaser": "“হাতে পালিশ করা শ্যালাকের আঠারোটি স্তর: আসুন ড্রয়ারের ভেতরটা দেখাই।”"
+    },
+    "m2": {
+      "story": "একটি অভিজাত বাড়ির প্রবেশকক্ষের জন্য নকশা করা এই আসবাব হাতে খোদাই করা কাঠের হালকাভাবের সঙ্গে আসল কারারার ভাস্কর্য মার্বেলের গাম্ভীর্য মেলায়।",
+      "videoTeaser": "“সোনার প্রলেপ কখনো নতুনের মতো ঝলমল করা উচিত নয়: দেখুন কীভাবে আমরা সোনার সামঞ্জস্য করি।”"
+    },
+    "s1": {
+      "story": "লেচ্চের অমর বারোক স্থাপত্যের সম্মুখভাগ যাঁরা খোদাই করেছিলেন সেই পাথরশিল্পীদের সূক্ষ্ম ছেনির দাগ এখনো বহন করে।",
+      "videoTeaser": "“লেচ্চের পাথর শ্বাস নেয়: কেন কখনো এর ছিদ্র বন্ধ করা উচিত নয় তা ব্যাখ্যা করব।”"
+    },
+    "s2": {
+      "story": "রোমান আন্তোনাইন যুগের ভাস্কর্য থেকে অনুপ্রাণিত, নিখুঁত অনুপাতের সঙ্গে কোমল চিন্তাশীল দৃষ্টি মিলেছে।",
+      "videoTeaser": "“ঘাড়ের কোমলতা ও হাতে খোদাই করা পোশাকের ভাঁজ লক্ষ্য করুন।”"
+    },
+    "o1": {
+      "story": "মধুর মতো উষ্ণ আলো ছড়ায়; বৈদ্যুতিক ব্যবস্থা CE মান অনুযায়ী সম্পূর্ণ নবায়ন করা হয়েছে, সঙ্গে রয়েছে সেই যুগের শৈলীতে বাদামি বিনুনি করা রেশমের তার।",
+      "videoTeaser": "“উষ্ণ আলোতে প্রাচীন ও ভিন্টেজ সামগ্রী স্বাভাবিকভাবেই মিলে যায়।”"
+    },
+    "o2": {
+      "story": "প্রাচীন সোনা ও গাঢ় ব্রোঞ্জের সমৃদ্ধ বৈপরীত্যে অগ্নিকুণ্ড বা কনসোল সাজানোর জন্য আদর্শ সংগ্রাহকের সেট।",
+      "videoTeaser": "“সার্ভিস করা ঘড়ির টিকটিক শব্দ শুনুন, আর পুরোনো সোনার দীপ্তি উপভোগ করুন।”"
+    }
+  },
+  "th": {
+    "q1": {
+      "story": "ภาพผ้าใบจากคฤหาสน์ส่วนตัวในชนบทซาเลนโตถ่ายทอดความเข้มข้นอย่างใกล้ชิด ทองแดงเก่าและผลมะเดื่อปรากฏขึ้นจากพื้นสีอัมเบอร์เข้มผ่านชั้นเคลือบสีดั้งเดิมที่คงสภาพได้อย่างน่าทึ่ง",
+      "videoTeaser": "“ชมแสงสะท้อนบนทองแดง ผมจะแสดงรอยแตกลายดั้งเดิมจากศตวรรษที่ 17 ให้ดู”"
+    },
+    "q2": {
+      "story": "ภาพวาดกลางแจ้งริมชายฝั่งทะเลเอเดรียติกจับภาพช่วงเวลาทองที่เปลี่ยนกำแพงหินเรียงแห้งและหอเฝ้าระวังของชาวซาราเซ็นให้เป็นสถาปัตยกรรมสีอำพันอบอุ่น",
+      "videoTeaser": "“ผมจะแสดงว่าเราบำรุงแผ่นไม้ดั้งเดิมอย่างไรเพื่อป้องกันการโก่งงอ”"
+    },
+    "m1": {
+      "story": "ผลงานชิ้นเอกแห่งงานเฟอร์นิเจอร์ไม้ทางใต้ของอิตาลีจากคฤหาสน์ประวัติศาสตร์ในเลชเช ซึ่งไม้วอลนัทอิตาลีผสานกับวีเนียร์ปุ่มรากไม้มะกอกซาเลนโต",
+      "videoTeaser": "“เชลแล็กขัดด้วยมือสิบแปดชั้น ให้ผมพาชมด้านในลิ้นชัก”"
+    },
+    "m2": {
+      "story": "ออกแบบสำหรับโถงทางเข้าของคฤหาสน์ ผสานความเบาบางของไม้แกะสลักด้วยมือกับความสง่างามของหินอ่อนคาร์ราราดั้งเดิมสำหรับงานประติมากรรม",
+      "videoTeaser": "“งานปิดทองไม่ควรแวววาวเหมือนใหม่ นี่คือวิธีที่เราปรับสีทองให้กลมกลืน”"
+    },
+    "s1": {
+      "story": "ยังคงมีรอยสิ่วอันละเอียดอ่อนของช่างหินผู้แกะสลักด้านหน้าอาคารบาโรกอันเป็นอมตะของเลชเช",
+      "videoTeaser": "“หินเลชเชหายใจได้ ผมจะอธิบายว่าทำไมจึงไม่ควรปิดผนึก”"
+    },
+    "s2": {
+      "story": "ได้รับแรงบันดาลใจจากประติมากรรมโรมันสมัยราชวงศ์อันโตนีน ผสานสัดส่วนอันเที่ยงตรงเข้ากับสายตาอ่อนโยนและครุ่นคิด",
+      "videoTeaser": "“สังเกตความละเอียดอ่อนของลำคอและรอยพับของผ้าที่แกะสลักด้วยมือ”"
+    },
+    "o1": {
+      "story": "เปล่งแสงสีอำพันน้ำผึ้งอันอบอุ่น ระบบไฟฟ้าปรับปรุงใหม่ทั้งหมดตามมาตรฐาน CE พร้อมสายไหมถักสีน้ำตาลในรูปแบบยุคสมัยนั้น",
+      "videoTeaser": "“ของโบราณและวินเทจกลมกลืนกันได้ง่ายเมื่อแสงอบอุ่น”"
+    },
+    "o2": {
+      "story": "ชุดสะสมเหมาะสำหรับตกแต่งบริเวณเตาผิงหรือโต๊ะคอนโซล ด้วยความตัดกันของทองโบราณและสำริดเข้ม",
+      "videoTeaser": "“ฟังเสียงนาฬิกาที่ผ่านการบำรุงรักษา และชมประกายของทองโบราณ”"
+    }
+  },
+  "vi": {
+    "q1": {
+      "story": "Xuất thân từ một điền trang tư nhân ở vùng nông thôn Salento, bức tranh tỏa ra vẻ kịch tính thân mật: đồng nhuốm màu thời gian và quả sung hiện lên từ nền nâu umber tối qua những lớp màu trong nguyên bản được bảo tồn đáng kinh ngạc.",
+      "videoTeaser": "“Hãy nhìn ánh sáng trên đồng: tôi sẽ cho bạn xem những vết rạn nguyên bản của thế kỷ XVII.”"
+    },
+    "q2": {
+      "story": "Được vẽ ngoài trời dọc bờ biển Adriatic, tác phẩm ghi lại giờ vàng biến những bức tường đá xếp khô và tháp canh Saracen thành kiến trúc màu hổ phách ấm áp.",
+      "videoTeaser": "“Tôi sẽ chỉ cách chúng tôi dưỡng tấm gỗ nguyên bản để tránh cong vênh.”"
+    },
+    "m1": {
+      "story": "Kiệt tác nghề mộc miền nam Italy từ một dinh thự lịch sử ở Lecce, nơi gỗ óc chó Italy hòa quyện với veneer nu gốc ô liu vùng Salento.",
+      "videoTeaser": "“Mười tám lớp shellac đánh bóng thủ công: hãy để tôi cho bạn xem bên trong ngăn kéo.”"
+    },
+    "m2": {
+      "story": "Được thiết kế cho sảnh vào của một dinh thự sang trọng, kết hợp sự nhẹ nhàng của gỗ chạm khắc thủ công với vẻ trang nghiêm của đá cẩm thạch điêu khắc Carrara nguyên bản.",
+      "videoTeaser": "“Lớp dát vàng không bao giờ nên sáng như mới: đây là cách chúng tôi làm vàng hài hòa.”"
+    },
+    "s1": {
+      "story": "Vẫn còn những dấu đục tinh tế của các nghệ nhân đá đã chạm khắc những mặt tiền Baroque bất hủ của Lecce.",
+      "videoTeaser": "“Đá Lecce biết thở: tôi sẽ giải thích vì sao không bao giờ được bịt kín.”"
+    },
+    "s2": {
+      "story": "Lấy cảm hứng từ điêu khắc La Mã thời Antoninus, kết hợp tỷ lệ nghiêm ngặt với ánh nhìn dịu dàng, trầm tư.",
+      "videoTeaser": "“Hãy chú ý vẻ thanh tú của cổ và các nếp vải được điêu khắc bằng tay.”"
+    },
+    "o1": {
+      "story": "Tỏa ánh sáng màu mật ong ấm áp; hệ thống điện được cập nhật hoàn toàn theo tiêu chuẩn CE với dây lụa nâu bện theo phong cách thời kỳ đó.",
+      "videoTeaser": "“Đồ cổ và đồ vintage hòa quyện dễ dàng khi ánh sáng ấm.”"
+    },
+    "o2": {
+      "story": "Bộ sưu tập lý tưởng để trang trí lò sưởi hoặc bàn console với độ tương phản phong phú của vàng cổ và đồng sẫm.",
+      "videoTeaser": "“Hãy nghe tiếng tích tắc của chiếc đồng hồ đã được bảo dưỡng và chiêm ngưỡng ánh vàng cổ.”"
+    }
+  },
+  "id": {
+    "q1": {
+      "story": "Berasal dari perkebunan pribadi di pedesaan Salento, kanvas ini memancarkan drama yang intim: tembaga yang menua dan buah ara muncul dari latar umber gelap melalui lapisan glasir asli yang terawat dengan menakjubkan.",
+      "videoTeaser": "“Lihat kilau tembaga itu: saya akan menunjukkan retakan autentik abad ke-17.”"
+    },
+    "q2": {
+      "story": "Dilukis di udara terbuka di pesisir Adriatik, karya ini menangkap jam keemasan yang mengubah dinding batu kering dan menara pengawas Sarasen menjadi arsitektur warna amber yang hangat.",
+      "videoTeaser": "“Saya akan menunjukkan cara kami merawat panel kayu asli agar tidak melengkung.”"
+    },
+    "m1": {
+      "story": "Mahakarya pertukangan furnitur Italia selatan dari istana bersejarah di Lecce, tempat kayu walnut Italia berpadu dengan veneer akar zaitun Salento.",
+      "videoTeaser": "“Delapan belas lapis shellac yang dipoles dengan tangan: izinkan saya menunjukkan bagian dalam laci.”"
+    },
+    "m2": {
+      "story": "Dirancang untuk aula masuk rumah megah, memadukan ringan kayu ukir tangan dengan kehadiran agung marmer patung Carrara asli.",
+      "videoTeaser": "“Lapisan emas tidak seharusnya berkilau seperti baru: beginilah cara kami menyelaraskan emas.”"
+    },
+    "s1": {
+      "story": "Masih menyimpan bekas pahat halus para pemahat batu yang mengukir fasad Barok abadi Lecce.",
+      "videoTeaser": "“Batu Lecce bernapas: saya akan menjelaskan mengapa batu ini tidak boleh ditutup rapat.”"
+    },
+    "s2": {
+      "story": "Terinspirasi patung Romawi era Antoninus, memadukan ketepatan proporsi dengan tatapan lembut dan kontemplatif.",
+      "videoTeaser": "“Perhatikan kehalusan leher dan lipatan kain yang diukir dengan tangan.”"
+    },
+    "o1": {
+      "story": "Memancarkan cahaya hangat warna madu; sistem kelistrikan telah sepenuhnya diperbarui sesuai standar CE dengan kabel sutra kepang cokelat bergaya era tersebut.",
+      "videoTeaser": "“Antik dan vintage berpadu alami ketika cahaya terasa hangat.”"
+    },
+    "o2": {
+      "story": "Ansambel kolektor yang ideal untuk membingkai perapian atau meja konsol dengan kontras kaya antara emas antik dan perunggu gelap.",
+      "videoTeaser": "“Dengarkan detak jam yang telah diservis dan kagumi kilau emas antik.”"
+    }
+  }
+};
