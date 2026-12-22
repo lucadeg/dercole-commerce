@@ -1502,7 +1502,7 @@ a{color:inherit;text-decoration:none}
 
 <script src="assets/i18n-extra.js"></script>
 <script src="assets/i18n-40.js?v=11f9528377b1"></script>
-<script src="assets/i18n-ui.js?v=b0bad1cfdef0"></script>
+<script src="assets/i18n-ui.js?v=47a08f90fc7d"></script>
 <script>
 /* =====================================================================
    BLOCCO CENTRALIZZATO ASSET (ASSET_URLS)
@@ -1765,7 +1765,8 @@ function getItemLoc(item, code){
   const card = window.DERCOLE_CARD_LOCALES[code]?.[item.id];
   const specs = window.DERCOLE_SPEC_LOCALES?.[code]?.[item.id];
   const detailLang = catEx[code] ? code : 'en';
-  return { ...item, ...tr, ...card, ...(specs ? { specs } : {}), detailLang, specLang: specs ? code : detailLang };
+  const narrative = window.DERCOLE_STORY_LOCALES?.[code]?.[item.id];
+  return { ...item, ...tr, ...card, ...(specs ? { specs } : {}), ...narrative, detailLang, specLang: specs ? code : detailLang, storyLang: narrative ? code : detailLang };
 }
 function getActiveLangMeta(code){
   const c = code || window.__currentLang || 'it';
@@ -2124,7 +2125,8 @@ function openProduct(id){
   $('#prod-title').textContent = item.title;
   $('#prod-price').textContent = formatLocalPrice(raw.priceNum, code);
   $('#prod-story').textContent = item.story;
-  ['#prod-story','#prod-timeline','#jv-teaser','#jv-script'].forEach(sel => { $(sel).lang = item.detailLang || code; });
+  ['#prod-timeline','#jv-script'].forEach(sel => { $(sel).lang = item.detailLang || code; });
+  ['#prod-story','#jv-teaser'].forEach(sel => { $(sel).lang = item.storyLang || item.detailLang || code; });
   $('#prod-specs').lang = item.specLang || item.detailLang || code;
   $('#prod-specs').innerHTML = Object.entries(item.specs).map(([k,v]) => `<div class="spec-item"><small>${k}</small><span>${v}</span></div>`).join('');
   $('#prod-timeline').innerHTML = item.timeline.map(([t,d]) => `<div class="tl-step"><i></i><div><strong>${t}</strong><span>${d}</span></div></div>`).join('');
