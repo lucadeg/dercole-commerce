@@ -7,9 +7,9 @@ const fs = require("node:fs");
 const path = require("node:path");
 const read = file => fs.readFileSync(path.join(__dirname, "..", file), "utf8");
 
-function audit({html, forty, ui, extra}, assert) {
+function audit({html, forty, ui, extra, restoration}, assert) {
   const window = {};
-  for (const source of [extra, forty, ui]) new Function('window', source)(window);
+  for (const source of [extra, forty, ui, restoration]) new Function('window', source)(window);
   const section = (start, end) => {
     const i = html.indexOf(start), j = html.indexOf(end, i);
     assert(i !== -1 && j > i, 'Expected source section: ' + start);
@@ -36,7 +36,7 @@ function audit({html, forty, ui, extra}, assert) {
     supplemental + ';return applySupplementalLabels;')(
       window, doc, () => [], code => window.DERCOLE_UI_LABELS[code], getters.getModalCopy
     );
-  let locales = 0, products = 0, supplementalChecks = 0, legalDocuments = 0, narratives = 0;
+  let locales = 0, products = 0, supplementalChecks = 0, legalDocuments = 0, narratives = 0, scripts = 0, timelineSteps = 0;
   const nonempty = s => typeof s === 'string' && s.trim().length > 0;
   for (const [code, , direction] of LANGS_40) {
     const t = I18N_MAP[code], l = window.DERCOLE_I18N_40[code];
@@ -64,13 +64,21 @@ function audit({html, forty, ui, extra}, assert) {
       assert([item.title,item.epoch,item.short].every(nonempty), 'Incomplete catalog card: ' + code + '/' + raw.id);
       assert((item.storyLang || item.detailLang || code) === code && [item.story,item.videoTeaser].every(nonempty), 'Unexpected story or teaser fallback: ' + code + '/' + raw.id);
       narratives += 2;
+      assert((item.restorationLang || item.detailLang || code) === code, 'Unexpected restoration fallback: ' + code + '/' + raw.id);
+      assert(nonempty(item.videoScript) && item.timeline.length === 4 && item.timeline.every(row => row.length === 2 && row.every(nonempty)), 'Incomplete restoration content: ' + code + '/' + raw.id);
+      if (!['it','en','fr','de','es'].includes(code)) {
+        assert(item.videoScript !== getters.getItemLoc(raw,'en').videoScript, 'English video fallback: ' + code + '/' + raw.id);
+        assert(item.timeline.every((row,i)=>row.join('|')!==getters.getItemLoc(raw,'en').timeline[i].join('|')), 'English timeline fallback: ' + code + '/' + raw.id);
+      }
+      scripts++;
+      timelineSteps += item.timeline.length;
       products++;
     }
     locales++;
   }
   assert(/\.wood-beams-stage\s*\{[^}]*\btop:23\.8%/.test(html), 'Wood sample resting anchor regression');
-  return {locales, products, supplementalChecks, legalDocuments, narratives, rtl:4};
+  return {locales, products, supplementalChecks, legalDocuments, narratives, scripts, timelineSteps, rtl:4};
 }
 
-const result = audit({html: read("index.html"), forty: read("assets/i18n-40.js"), ui: read("assets/i18n-ui.js"), extra: read("assets/i18n-extra.js")}, assert);
+const result = audit({html: read("index.html"), forty: read("assets/i18n-40.js"), ui: read("assets/i18n-ui.js"), extra: read("assets/i18n-extra.js"), restoration: read("assets/i18n-restoration.js")}, assert);
 console.log(JSON.stringify(result));

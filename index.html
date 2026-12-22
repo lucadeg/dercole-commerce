@@ -1501,10 +1501,11 @@ a{color:inherit;text-decoration:none}
 </div>
 
 <script src="assets/commerce-config.js"></script>
-<script src="assets/commerce-locales.js"></script>
+<script src="assets/commerce-locales.js?v=9132b96b34a9-2"></script>
 <script src="assets/i18n-extra.js"></script>
 <script src="assets/i18n-40.js?v=11f9528377b1"></script>
 <script src="assets/i18n-ui.js?v=47a08f90fc7d"></script>
+<script src="assets/i18n-restoration.js?v=c7e6e7f8d936"></script>
 <script>
 /* =====================================================================
    BLOCCO CENTRALIZZATO ASSET (ASSET_URLS)
@@ -1768,7 +1769,8 @@ function getItemLoc(item, code){
   const specs = window.DERCOLE_SPEC_LOCALES?.[code]?.[item.id];
   const detailLang = catEx[code] ? code : 'en';
   const narrative = window.DERCOLE_STORY_LOCALES?.[code]?.[item.id];
-  return { ...item, ...tr, ...card, ...(specs ? { specs } : {}), ...narrative, detailLang, specLang: specs ? code : detailLang, storyLang: narrative ? code : detailLang };
+  const restoration = window.DERCOLE_RESTORATION_LOCALES?.[code]?.[item.id];
+  return { ...item, ...tr, ...card, ...(specs ? { specs } : {}), ...narrative, ...restoration, detailLang, specLang: specs ? code : detailLang, storyLang: narrative ? code : detailLang, restorationLang: restoration ? code : detailLang };
 }
 function getActiveLangMeta(code){
   const c = code || window.__currentLang || 'it';
@@ -1777,8 +1779,8 @@ function getActiveLangMeta(code){
 function formatLocalPrice(priceNum, code){
   try {
     const meta = getActiveLangMeta(code);
-    const fmt = new Intl.NumberFormat(meta[0], { style:'currency', currency: meta[4], maximumFractionDigits:0 });
-    return fmt.format(Math.round(priceNum * meta[3]));
+    const fmt = new Intl.NumberFormat(meta[0], { style:'currency', currency: 'EUR', maximumFractionDigits:0 });
+    return fmt.format(priceNum);
   } catch {
     return '€ ' + priceNum.toLocaleString('it-IT');
   }
@@ -2127,7 +2129,7 @@ function openProduct(id){
   $('#prod-title').textContent = item.title;
   $('#prod-price').textContent = formatLocalPrice(raw.priceNum, code);
   $('#prod-story').textContent = item.story;
-  ['#prod-timeline','#jv-script'].forEach(sel => { $(sel).lang = item.detailLang || code; });
+  ['#prod-timeline','#jv-script'].forEach(sel => { $(sel).lang = item.restorationLang || item.detailLang || code; });
   ['#prod-story','#jv-teaser'].forEach(sel => { $(sel).lang = item.storyLang || item.detailLang || code; });
   $('#prod-specs').lang = item.specLang || item.detailLang || code;
   $('#prod-specs').innerHTML = Object.entries(item.specs).map(([k,v]) => `<div class="spec-item"><small>${k}</small><span>${v}</span></div>`).join('');

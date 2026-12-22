@@ -159,10 +159,10 @@ export function translate(langCode: string, key: keyof typeof IT): string {
 }
 
 export function formatPrice(eurAmount: number, lang: LangMeta): string {
-  const val = Math.round(eurAmount * lang.rate);
-  return new Intl.NumberFormat(lang.code === 'it' ? 'it-IT' : 'en-US', {
+  const val = eurAmount;
+  return new Intl.NumberFormat(lang.code, {
     style: 'currency',
-    currency: lang.currency,
+    currency: 'EUR',
     maximumFractionDigits: 0
   }).format(val);
 }

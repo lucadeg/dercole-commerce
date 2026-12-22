@@ -127,7 +127,7 @@ export function App() {
     return line.item.priceEur * line.qty * mult;
   };
   const subtotalEur = cart.reduce((s, l) => s + calcLineTotal(l), 0);
-  const shippingEur = inStorePickup || subtotalEur === 0 ? 0 : 120;
+
 
   const jumpToCatalog = (cat: CategoryId | 'all') => {
     setCategory(cat);

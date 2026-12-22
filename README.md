@@ -9,6 +9,10 @@ Esperienza museale immersiva ed e-commerce enterprise per **Dâ€™Ercole AntichitÃ
 
 ---
 
+## Current release boundary
+
+The exhibition localization resolver now covers 40 locales, all eight artwork cards, specifications, stories, video scripts and restoration timelines. The new `shopify-theme/` supplies a native Liquid storefront with 40 UI locales; real products, translated merchant content, Markets, payments and fulfillment remain Shopify configuration responsibilities. The `medusa-backend/` candidate and `checkout.html` / `account.html` are dedicated to real Medusa Store API operations; their public configuration defaults to reservation mode. **No live Medusa deployment, real order, or live Shopify theme activation is claimed.** See [commerce integration and activation gates](docs/commerce-integration.md). Existing marketing/demo descriptions below are legacy UI inventory, not production acceptance evidence. The React app is not yet fully localized to the same depth as the exhibition.
+
 ## Architettura & Gestione SKU
 - **Esperienza Pubblica (`index.html`)**: pubblicata direttamente su GitHub Pages. Nessun pannello amministrativo o gestione SKU esposta nella Home Page pubblica.
 - **Gestione & Caricamento SKU (Shopify Admin)**: la creazione, modifica, inventario e varianti SKU risiedono esclusivamente nell'**area amministratore di Shopify**, connessa tramite il client GraphQL [shopify.ts](ecommerce-app/src/lib/shopify.ts).
