@@ -1,7 +1,7 @@
 "use strict";
 // Run from the repository with: node tests/locale-coverage.cjs
 // Checks actual locale data and resolver behavior. Browser rendering and editorial
-// review of long-form product narratives/legal copy are separate acceptance gates.
+// review of long-form product narratives and legal compliance are separate acceptance gates.
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const path = require("node:path");
@@ -36,7 +36,7 @@ function audit({html, forty, ui, extra}, assert) {
     supplemental + ';return applySupplementalLabels;')(
       window, doc, () => [], code => window.DERCOLE_UI_LABELS[code], getters.getModalCopy
     );
-  let locales = 0, products = 0, supplementalChecks = 0;
+  let locales = 0, products = 0, supplementalChecks = 0, legalDocuments = 0;
   const nonempty = s => typeof s === 'string' && s.trim().length > 0;
   for (const [code, , direction] of LANGS_40) {
     const t = I18N_MAP[code], l = window.DERCOLE_I18N_40[code];
@@ -46,6 +46,11 @@ function audit({html, forty, ui, extra}, assert) {
     assert(ux.blogLang === code && ux.faqLang === code, 'Unexpected editorial fallback: ' + code);
     assert(ux.blog.length === 3 && ux.blog.every(b => [b.tag,b.title,b.desc].every(nonempty)), 'Incomplete journal: ' + code);
     assert(ux.faq.length === 4 && ux.faq.every(f => [f.q,f.a].every(nonempty)), 'Incomplete FAQ: ' + code);
+    assert(ux.legalLang === code && Object.keys(ux.legal || {}).length === 3, 'Unexpected legal fallback: ' + code);
+    for (const doc of Object.values(ux.legal)) {
+      assert(nonempty(doc.title) && nonempty(doc.html) && !/\{business\}|\{controller\}/.test(doc.html), 'Incomplete legal template: ' + code);
+      legalDocuments++;
+    }
     assert(window.DERCOLE_MODAL_COPY[code] === copy, 'Unexpected modal fallback: ' + code);
     assert(['contactQuote','msg','videoIntro','inquiry','reserve','session'].every(k => nonempty(copy[k])), 'Incomplete modal: ' + code);
     assert(copy.video.length === 3 && copy.video.every(v => v.length === 3 && v.every(nonempty)), 'Incomplete video copy: ' + code);
@@ -62,7 +67,7 @@ function audit({html, forty, ui, extra}, assert) {
     locales++;
   }
   assert(/\.wood-beams-stage\s*\{[^}]*\btop:23\.8%/.test(html), 'Wood sample resting anchor regression');
-  return {locales, products, supplementalChecks, rtl:4};
+  return {locales, products, supplementalChecks, legalDocuments, rtl:4};
 }
 
 const result = audit({html: read("index.html"), forty: read("assets/i18n-40.js"), ui: read("assets/i18n-ui.js"), extra: read("assets/i18n-extra.js")}, assert);
