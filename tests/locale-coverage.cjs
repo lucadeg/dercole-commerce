@@ -36,7 +36,7 @@ function audit({html, forty, ui, extra}, assert) {
     supplemental + ';return applySupplementalLabels;')(
       window, doc, () => [], code => window.DERCOLE_UI_LABELS[code], getters.getModalCopy
     );
-  let locales = 0, products = 0, supplementalChecks = 0, legalDocuments = 0;
+  let locales = 0, products = 0, supplementalChecks = 0, legalDocuments = 0, narratives = 0;
   const nonempty = s => typeof s === 'string' && s.trim().length > 0;
   for (const [code, , direction] of LANGS_40) {
     const t = I18N_MAP[code], l = window.DERCOLE_I18N_40[code];
@@ -62,12 +62,14 @@ function audit({html, forty, ui, extra}, assert) {
       assert((item.specLang || item.detailLang || code) === code, 'Unexpected specifications fallback: ' + code + '/' + raw.id);
       assert(Object.keys(item.specs).length === 4 && Object.values(item.specs).every(nonempty), 'Incomplete specifications: ' + code + '/' + raw.id);
       assert([item.title,item.epoch,item.short].every(nonempty), 'Incomplete catalog card: ' + code + '/' + raw.id);
+      assert((item.storyLang || item.detailLang || code) === code && [item.story,item.videoTeaser].every(nonempty), 'Unexpected story or teaser fallback: ' + code + '/' + raw.id);
+      narratives += 2;
       products++;
     }
     locales++;
   }
   assert(/\.wood-beams-stage\s*\{[^}]*\btop:23\.8%/.test(html), 'Wood sample resting anchor regression');
-  return {locales, products, supplementalChecks, legalDocuments, rtl:4};
+  return {locales, products, supplementalChecks, legalDocuments, narratives, rtl:4};
 }
 
 const result = audit({html: read("index.html"), forty: read("assets/i18n-40.js"), ui: read("assets/i18n-ui.js"), extra: read("assets/i18n-extra.js")}, assert);
