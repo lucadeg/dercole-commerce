@@ -1,0 +1,24 @@
+{
+  "name": "dercole-medusa-backend",
+  "private": true,
+  "version": "1.0.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "medusa develop",
+    "build": "medusa build",
+    "start": "medusa start",
+    "migrate": "medusa db:migrate"
+  },
+  "dependencies": {
+    "@medusajs/admin-sdk": "2.25.0",
+    "@medusajs/cli": "2.25.0",
+    "@medusajs/framework": "2.25.0",
+    "@medusajs/medusa": "2.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.3"
+  }
+}

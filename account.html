@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>D’Ercole Antichità — Account</title>
+  <link rel="stylesheet" href="assets/checkout.css">
+  <script src="assets/commerce-config.js"></script>
+  <script src="assets/commerce-locales.js"></script>
+  <script type="module" src="assets/account.mjs"></script>
+</head>
+<body>
+  <header><a class="brand" href="./">D’Ercole Antichità</a><a href="./" data-label="continue_shopping">Continue shopping</a></header>
+  <main>
+    <h1 data-label="account">Account</h1>
+    <p id="status" role="status" aria-live="polite"></p>
+    <form id="login" hidden>
+      <label><span data-label="email">Email</span><input name="email" type="email" autocomplete="username" required></label>
+      <label><span data-label="password">Password</span><input name="password" type="password" autocomplete="current-password" required></label>
+      <button type="submit" data-label="login">Sign in</button>
+    </form>
+    <section id="orders" hidden><h2 data-label="orders">Orders</h2><div id="order-list"></div><button id="logout" type="button" data-label="logout">Sign out</button></section>
+  </main>
+</body>
+</html>

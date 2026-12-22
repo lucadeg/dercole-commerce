@@ -5,6 +5,7 @@ import {
   ChevronDown, ArrowUp, X, Clock, CheckCircle2, Mail
 } from 'lucide-react';
 import { LANGUAGES, formatPrice, translate } from './i18n/languages';
+import { commerceLabel } from './i18n/commerce';
 import {
   BLOG_POSTS, CATALOG, CategoryId, FAQ_ITEMS, PRESS_LOGOS, ProductItem
 } from './data/catalog';
@@ -63,7 +64,7 @@ export function App() {
   const [cartNotes, setCartNotes] = useState('');
   const [inStorePickup, setInStorePickup] = useState(false);
   const [recentIds, setRecentIds] = useState<string[]>(['m1', 'q1']);
-  const [user, setUser] = useState<{ name: string; email: string } | null>(null);
+
   const [restockAlerts, setRestockAlerts] = useState<string[]>([]);
   const [toastMsg, setToastMsg] = useState('');
 
@@ -183,7 +184,7 @@ export function App() {
             ))}
           </select>
           <button type="button" className="icon-pill" onClick={() => setAccountOpen(true)}>
-            <User size={14} /> {user ? user.name : translate(lang.code, 'account')}
+            <User size={14} /> {translate(lang.code, 'account')}
           </button>
           <button type="button" className="icon-pill" onClick={() => setCartOpen(true)}>
             <ShoppingBag size={14} /> {translate(lang.code, 'cart')}
@@ -619,7 +620,7 @@ export function App() {
                     <small style={{ color: 'var(--dim)' }}>{line.swatch} · x{line.qty}</small>
                     <div style={{ color: 'var(--gold-bright)', fontSize: '13px' }}>{formatPrice(calcLineTotal(line), lang)}</div>
                   </div>
-                  <button type="button" aria-label="Rimuovi" onClick={() => setCart(prev => prev.filter((_, idx) => idx !== i))} style={{ color: 'var(--dim)' }}><X size={14} /></button>
+                  <button type="button" aria-label={commerceLabel(lang.code, "remove")} onClick={() => setCart(prev => prev.filter((_, idx) => idx !== i))} style={{ color: 'var(--dim)' }}><X size={14} /></button>
                 </div>
               ))}
             </div>
@@ -637,23 +638,36 @@ export function App() {
                 style={{ width: '100%' }}
               />
               <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '14px' }}>
-                <span>Spedizione</span><span>{shippingEur === 0 ? 'Gratis' : formatPrice(shippingEur, lang)}</span>
+                <span>{commerceLabel(lang.code, 'shipping')}</span><span>—</span>
               </div>
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline' }}>
-                <span>Totale</span>
+                <span>{commerceLabel(lang.code, 'subtotal')}</span>
                 <strong style={{ fontFamily: 'var(--serif)', fontSize: '26px', color: 'var(--gold-bright)' }}>
-                  {formatPrice(subtotalEur + shippingEur, lang)}
+                  {formatPrice(subtotalEur, lang)}
                 </strong>
               </div>
               <button
                 type="button"
                 className="btn-gold"
-                onClick={() => { setCartOpen(false); setCart([]); toast('Ordine demo inviato! Grazie da Jonathan D’Ercole.'); }}
+                onClick={() => {
+                  const destination = import.meta.env.VITE_MEDUSA_CHECKOUT_URL;
+                  if (!destination || !cart.length || cart.some(line => line.qty !== 1) || new Set(cart.map(line => line.item.id)).size !== cart.length) {
+                    toast(commerceLabel(lang.code, 'unavailable'));
+                    return;
+                  }
+                  try {
+                    const url = new URL(destination, window.location.href);
+                    if (url.protocol !== 'https:' || url.username || url.password) throw new Error('Invalid checkout URL');
+                    url.searchParams.set('items', cart.map(line => line.item.id).join(','));
+                    url.searchParams.set('lang', lang.code);
+                    window.location.assign(url.href);
+                  } catch { toast(commerceLabel(lang.code, 'unavailable')); }
+                }}
               >
-                {translate(lang.code, 'checkout')}
+                {commerceLabel(lang.code, 'checkout')}
               </button>
               <button type="button" className="btn-outline" onClick={() => { setAccountOpen(true); setCartOpen(false); }}>
-                {translate(lang.code, 'shopPay')}
+                {translate(lang.code, 'account')}
               </button>
             </div>
           </aside>
@@ -665,27 +679,17 @@ export function App() {
         <div className="overlay-bg" role="dialog" aria-modal="true" onClick={e => { if (e.target === e.currentTarget) setAccountOpen(false); }}>
           <div className="modal-box" style={{ maxWidth: '460px' }}>
             <button type="button" className="close-x" onClick={() => setAccountOpen(false)}><X size={16} /></button>
-            <h3 style={{ fontFamily: 'var(--serif)', fontSize: '30px', marginBottom: '10px' }}>Account Cliente</h3>
-            {user ? (
-              <div>
-                <p style={{ display: 'flex', alignItems: 'center', gap: '8px', color: 'var(--gold-bright)' }}>
-                  <CheckCircle2 size={18} /> Accesso effettuato come {user.name}
-                </p>
-                <p style={{ fontSize: '13px', color: 'var(--muted)', margin: '10px 0 18px' }}>{user.email}</p>
-                <button type="button" className="btn-outline" onClick={() => setUser(null)}>Esci</button>
-              </div>
-            ) : (
-              <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
-                <button type="button" className="btn-gold" onClick={() => { setUser({ name: 'Collezionista', email: 'cliente@dercoleantichita.it' }); toast('Accesso con Shop completato'); }}>
-                  {translate(lang.code, 'shopPay')}
-                </button>
-                <input className="search-input" placeholder="Email cliente" />
-                <input className="search-input" type="password" placeholder="Password" />
-                <button type="button" className="btn-outline" onClick={() => { setUser({ name: 'Cliente', email: 'demo@dercoleantichita.it' }); toast('Benvenuto nel tuo account'); }}>
-                  Accedi con Email
-                </button>
-              </div>
-            )}
+            <h3 style={{ fontFamily: 'var(--serif)', fontSize: '30px', marginBottom: '10px' }}>{translate(lang.code, 'account')}</h3>
+            <button type="button" className="btn-gold" onClick={() => {
+              const destination = import.meta.env.VITE_MEDUSA_ACCOUNT_URL;
+              if (!destination) { toast(commerceLabel(lang.code, 'unavailable')); return; }
+              try {
+                const url = new URL(destination, window.location.href);
+                if (url.protocol !== 'https:' || url.username || url.password) throw new Error('Invalid account URL');
+                url.searchParams.set('lang', lang.code);
+                window.location.assign(url.href);
+              } catch { toast(commerceLabel(lang.code, 'unavailable')); }
+            }}>{commerceLabel(lang.code, 'login')}</button>
           </div>
         </div>
       )}

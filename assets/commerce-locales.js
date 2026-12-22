@@ -36,7 +36,12 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "no_results": "Nessuna opera trovata.",
     "shipping": "Spedizioni assicurate",
     "contact": "Contatti e valutazioni gratuite",
-    "order": "Richiedi Prenotazione / Info"
+    "order": "Richiedi Prenotazione / Info",
+    "total": "Totale",
+    "orders": "Ordini",
+    "login": "Accedi",
+    "logout": "Esci",
+    "password": "Password"
   },
   "en": {
     "add": "Add to cart",
@@ -75,7 +80,12 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "no_results": "No artworks found.",
     "shipping": "Insured shipping",
     "contact": "Contact and free appraisals",
-    "order": "Request Reservation / Info"
+    "order": "Request Reservation / Info",
+    "total": "Total",
+    "orders": "Orders",
+    "login": "Sign in",
+    "logout": "Sign out",
+    "password": "Password"
   },
   "fr": {
     "add": "Ajouter au panier",
@@ -114,7 +124,12 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "no_results": "Aucune œuvre trouvée.",
     "shipping": "Livraison assurée",
     "contact": "Contact et estimations gratuites",
-    "order": "Demander Réservation / Infos"
+    "order": "Demander Réservation / Infos",
+    "total": "Total",
+    "orders": "Commandes",
+    "login": "Se connecter",
+    "logout": "Se déconnecter",
+    "password": "Mot de passe"
   },
   "de": {
     "add": "In den Warenkorb",
@@ -153,7 +168,12 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "no_results": "Keine Kunstwerke gefunden.",
     "shipping": "Versicherter Versand",
     "contact": "Kontakt und kostenlose Schätzung",
-    "order": "Reservierung / Info anfragen"
+    "order": "Reservierung / Info anfragen",
+    "total": "Gesamtsumme",
+    "orders": "Bestellungen",
+    "login": "Anmelden",
+    "logout": "Abmelden",
+    "password": "Passwort"
   },
   "es": {
     "add": "Añadir al carrito",
@@ -192,7 +212,12 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "no_results": "No se encontraron obras.",
     "shipping": "Envío asegurado",
     "contact": "Contacto y tasaciones gratuitas",
-    "order": "Solicitar Reserva / Info"
+    "order": "Solicitar Reserva / Info",
+    "total": "Total",
+    "orders": "Pedidos",
+    "login": "Iniciar sesión",
+    "logout": "Cerrar sesión",
+    "password": "Contraseña"
   },
   "pt": {
     "add": "Adicionar ao carrinho",
@@ -231,7 +256,12 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "no_results": "Nenhuma obra encontrada.",
     "shipping": "Envio segurado",
     "contact": "Contacto e avaliações gratuitas",
-    "order": "Solicitar Reserva"
+    "order": "Solicitar Reserva",
+    "total": "Total",
+    "orders": "Encomendas",
+    "login": "Entrar",
+    "logout": "Sair",
+    "password": "Palavra-passe"
   },
   "nl": {
     "add": "In winkelwagen",
@@ -270,7 +300,12 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "no_results": "Geen kunstwerken gevonden.",
     "shipping": "Verzekerde verzending",
     "contact": "Contact en gratis taxaties",
-    "order": "Reservering aanvragen"
+    "order": "Reservering aanvragen",
+    "total": "Totaal",
+    "orders": "Bestellingen",
+    "login": "Inloggen",
+    "logout": "Uitloggen",
+    "password": "Wachtwoord"
   },
   "pl": {
     "add": "Dodaj do koszyka",
@@ -309,7 +344,12 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "no_results": "Nie znaleziono dzieł.",
     "shipping": "Ubezpieczona wysyłka",
     "contact": "Kontakt i bezpłatna wycena",
-    "order": "Zapytaj o rezerwację"
+    "order": "Zapytaj o rezerwację",
+    "total": "Razem",
+    "orders": "Zamówienia",
+    "login": "Zaloguj się",
+    "logout": "Wyloguj się",
+    "password": "Hasło"
   },
   "ro": {
     "add": "Adaugă în coș",
@@ -348,7 +388,12 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "no_results": "Nu s-au găsit opere.",
     "shipping": "Livrare asigurată",
     "contact": "Contact și evaluări gratuite",
-    "order": "Solicită Rezervare"
+    "order": "Solicită Rezervare",
+    "total": "Total",
+    "orders": "Comenzi",
+    "login": "Autentificare",
+    "logout": "Deconectare",
+    "password": "Parolă"
   },
   "el": {
     "add": "Προσθήκη στο καλάθι",
@@ -387,7 +432,12 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "no_results": "Δεν βρέθηκαν έργα.",
     "shipping": "Ασφαλισμένη αποστολή",
     "contact": "Επικοινωνία και δωρεάν εκτίμηση",
-    "order": "Αίτημα Κράτησης"
+    "order": "Αίτημα Κράτησης",
+    "total": "Σύνολο",
+    "orders": "Παραγγελίες",
+    "login": "Σύνδεση",
+    "logout": "Αποσύνδεση",
+    "password": "Κωδικός πρόσβασης"
   },
   "sv": {
     "add": "Lägg i varukorgen",
@@ -426,7 +476,12 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "no_results": "Inga konstverk hittades.",
     "shipping": "Försäkrad frakt",
     "contact": "Kontakt och gratis värdering",
-    "order": "Begär reservation"
+    "order": "Begär reservation",
+    "total": "Totalt",
+    "orders": "Beställningar",
+    "login": "Logga in",
+    "logout": "Logga ut",
+    "password": "Lösenord"
   },
   "da": {
     "add": "Læg i kurv",
@@ -465,7 +520,12 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "no_results": "Ingen kunstværker fundet.",
     "shipping": "Forsikret fragt",
     "contact": "Kontakt og gratis vurdering",
-    "order": "Anmod om reservation"
+    "order": "Anmod om reservation",
+    "total": "I alt",
+    "orders": "Ordrer",
+    "login": "Log ind",
+    "logout": "Log ud",
+    "password": "Adgangskode"
   },
   "fi": {
     "add": "Lisää ostoskoriin",
@@ -504,7 +564,12 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "no_results": "Teoksia ei löytynyt.",
     "shipping": "Vakuutettu toimitus",
     "contact": "Yhteys ja ilmainen arvio",
-    "order": "Pyydä varaus"
+    "order": "Pyydä varaus",
+    "total": "Yhteensä",
+    "orders": "Tilaukset",
+    "login": "Kirjaudu",
+    "logout": "Kirjaudu ulos",
+    "password": "Salasana"
   },
   "no": {
     "add": "Legg i handlekurven",
@@ -543,7 +608,12 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "no_results": "Ingen kunstverk funnet.",
     "shipping": "Forsikret frakt",
     "contact": "Kontakt og gratis vurdering",
-    "order": "Be om reservasjon"
+    "order": "Be om reservasjon",
+    "total": "Totalt",
+    "orders": "Bestillinger",
+    "login": "Logg inn",
+    "logout": "Logg ut",
+    "password": "Passord"
   },
   "cs": {
     "add": "Přidat do košíku",
@@ -582,7 +652,12 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "no_results": "Nebyla nalezena žádná díla.",
     "shipping": "Pojištěná doprava",
     "contact": "Kontakt a bezplatné ocenění",
-    "order": "Požádat o rezervaci"
+    "order": "Požádat o rezervaci",
+    "total": "Celkem",
+    "orders": "Objednávky",
+    "login": "Přihlásit se",
+    "logout": "Odhlásit se",
+    "password": "Heslo"
   },
   "sk": {
     "add": "Pridať do košíka",
@@ -621,7 +696,12 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "no_results": "Nenašli sa žiadne diela.",
     "shipping": "Poistená doprava",
     "contact": "Kontakt a bezplatné ocenenie",
-    "order": "Požiadať o rezerváciu"
+    "order": "Požiadať o rezerváciu",
+    "total": "Spolu",
+    "orders": "Objednávky",
+    "login": "Prihlásiť sa",
+    "logout": "Odhlásiť sa",
+    "password": "Heslo"
   },
   "hu": {
     "add": "Kosárba teszem",
@@ -660,7 +740,12 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "no_results": "Nem található műtárgy.",
     "shipping": "Biztosított szállítás",
     "contact": "Kapcsolat és ingyenes értékbecslés",
-    "order": "Foglalás kérése"
+    "order": "Foglalás kérése",
+    "total": "Összesen",
+    "orders": "Megrendelések",
+    "login": "Bejelentkezés",
+    "logout": "Kijelentkezés",
+    "password": "Jelszó"
   },
   "bg": {
     "add": "Добави в количката",
@@ -699,7 +784,12 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "no_results": "Няма намерени произведения.",
     "shipping": "Застрахована доставка",
     "contact": "Контакт и безплатна оценка",
-    "order": "Заявка за резервация"
+    "order": "Заявка за резервация",
+    "total": "Общо",
+    "orders": "Поръчки",
+    "login": "Вход",
+    "logout": "Изход",
+    "password": "Парола"
   },
   "hr": {
     "add": "Dodaj u košaricu",
@@ -738,7 +828,12 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "no_results": "Nema pronađenih djela.",
     "shipping": "Osigurana dostava",
     "contact": "Kontakt i besplatna procjena",
-    "order": "Zatraži rezervaciju"
+    "order": "Zatraži rezervaciju",
+    "total": "Ukupno",
+    "orders": "Narudžbe",
+    "login": "Prijavi se",
+    "logout": "Odjavi se",
+    "password": "Lozinka"
   },
   "sl": {
     "add": "Dodaj v košarico",
@@ -777,7 +872,12 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "no_results": "Ni najdenih del.",
     "shipping": "Zavarovana dostava",
     "contact": "Stik in brezplačna cenitev",
-    "order": "Zahtevaj rezervacijo"
+    "order": "Zahtevaj rezervacijo",
+    "total": "Skupaj",
+    "orders": "Naročila",
+    "login": "Prijava",
+    "logout": "Odjava",
+    "password": "Geslo"
   },
   "et": {
     "add": "Lisa ostukorvi",
@@ -816,7 +916,12 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "no_results": "Teoseid ei leitud.",
     "shipping": "Kindlustatud tarne",
     "contact": "Kontakt ja tasuta hindamine",
-    "order": "Taotle broneeringut"
+    "order": "Taotle broneeringut",
+    "total": "Kokku",
+    "orders": "Tellimused",
+    "login": "Logi sisse",
+    "logout": "Logi välja",
+    "password": "Parool"
   },
   "lv": {
     "add": "Pievienot grozam",
@@ -855,7 +960,12 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "no_results": "Darbi nav atrasti.",
     "shipping": "Apdrošināta piegāde",
     "contact": "Kontakti un bezmaksas novērtējums",
-    "order": "Pieprasīt rezervāciju"
+    "order": "Pieprasīt rezervāciju",
+    "total": "Kopā",
+    "orders": "Pasūtījumi",
+    "login": "Pieteikties",
+    "logout": "Izrakstīties",
+    "password": "Parole"
   },
   "lt": {
     "add": "Įdėti į krepšelį",
@@ -894,7 +1004,12 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "no_results": "Kūrinių nerasta.",
     "shipping": "Apdraustas pristatymas",
     "contact": "Kontaktai ir nemokamas vertinimas",
-    "order": "Prašyti rezervacijos"
+    "order": "Prašyti rezervacijos",
+    "total": "Iš viso",
+    "orders": "Užsakymai",
+    "login": "Prisijungti",
+    "logout": "Atsijungti",
+    "password": "Slaptažodis"
   },
   "mt": {
     "add": "Żid mal-basket",
@@ -933,7 +1048,12 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "no_results": "Ma nstabet l-ebda opra.",
     "shipping": "Tbaħħir assigurat",
     "contact": "Kuntatt u valutazzjoni bla ħlas",
-    "order": "Itlob Riservazzjoni"
+    "order": "Itlob Riservazzjoni",
+    "total": "Total",
+    "orders": "Ordnijiet",
+    "login": "Idħol",
+    "logout": "Oħroġ",
+    "password": "Password"
   },
   "ga": {
     "add": "Cuir sa chiseán",
@@ -972,7 +1092,12 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "no_results": "Níor aimsíodh saothar.",
     "shipping": "Loingseoireacht árachaithe",
     "contact": "Teagmháil agus luacháil saor in aisce",
-    "order": "Iarr Áirithint"
+    "order": "Iarr Áirithint",
+    "total": "Iomlán",
+    "orders": "Orduithe",
+    "login": "Sínigh isteach",
+    "logout": "Sínigh amach",
+    "password": "Pasfhocal"
   },
   "tr": {
     "add": "Sepete ekle",
@@ -1011,7 +1136,12 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "no_results": "Eser bulunamadı.",
     "shipping": "Sigortalı kargo",
     "contact": "İletişim ve ücretsiz değerleme",
-    "order": "Rezervasyon / Bilgi"
+    "order": "Rezervasyon / Bilgi",
+    "total": "Toplam",
+    "orders": "Siparişler",
+    "login": "Giriş yap",
+    "logout": "Çıkış yap",
+    "password": "Şifre"
   },
   "ru": {
     "add": "В корзину",
@@ -1050,7 +1180,12 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "no_results": "Произведения не найдены.",
     "shipping": "Застрахованная доставка",
     "contact": "Контакты и бесплатная оценка",
-    "order": "Запросить бронь"
+    "order": "Запросить бронь",
+    "total": "Итого",
+    "orders": "Заказы",
+    "login": "Войти",
+    "logout": "Выйти",
+    "password": "Пароль"
   },
   "uk": {
     "add": "Додати до кошика",
@@ -1089,7 +1224,12 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "no_results": "Творів не знайдено.",
     "shipping": "Застрахована доставка",
     "contact": "Контакти та безкоштовна оцінка",
-    "order": "Запит бронювання"
+    "order": "Запит бронювання",
+    "total": "Разом",
+    "orders": "Замовлення",
+    "login": "Увійти",
+    "logout": "Вийти",
+    "password": "Пароль"
   },
   "zh": {
     "add": "加入购物车",
@@ -1128,7 +1268,12 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "no_results": "未找到艺术品。",
     "shipping": "保价运输",
     "contact": "联系我们及免费估价",
-    "order": "预约 / 咨询"
+    "order": "预约 / 咨询",
+    "total": "合计",
+    "orders": "订单",
+    "login": "登录",
+    "logout": "退出登录",
+    "password": "密码"
   },
   "ja": {
     "add": "カートに入れる",
@@ -1167,7 +1312,12 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "no_results": "作品が見つかりません。",
     "shipping": "保険付き配送",
     "contact": "お問い合わせ・無料査定",
-    "order": "予約・お問合せ"
+    "order": "予約・お問合せ",
+    "total": "合計",
+    "orders": "注文",
+    "login": "ログイン",
+    "logout": "ログアウト",
+    "password": "パスワード"
   },
   "ko": {
     "add": "장바구니에 담기",
@@ -1206,7 +1356,12 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "no_results": "작품을 찾을 수 없습니다.",
     "shipping": "보험 배송",
     "contact": "연락처 및 무료 감정",
-    "order": "예약 / 문의하기"
+    "order": "예약 / 문의하기",
+    "total": "합계",
+    "orders": "주문 내역",
+    "login": "로그인",
+    "logout": "로그아웃",
+    "password": "비밀번호"
   },
   "ar": {
     "add": "أضف إلى السلة",
@@ -1245,7 +1400,12 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "no_results": "لم يتم العثور على أعمال.",
     "shipping": "شحن مؤمن",
     "contact": "التواصل والتقييم المجاني",
-    "order": "طلب حجز / معلومات"
+    "order": "طلب حجز / معلومات",
+    "total": "الإجمالي",
+    "orders": "الطلبات",
+    "login": "تسجيل الدخول",
+    "logout": "تسجيل الخروج",
+    "password": "كلمة المرور"
   },
   "he": {
     "add": "הוספה לסל",
@@ -1284,7 +1444,12 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "no_results": "לא נמצאו יצירות.",
     "shipping": "משלוח מבוטח",
     "contact": "יצירת קשר והערכה חינם",
-    "order": "בקשת הזמנה / מידע"
+    "order": "בקשת הזמנה / מידע",
+    "total": "סה״כ",
+    "orders": "הזמנות",
+    "login": "התחברות",
+    "logout": "התנתקות",
+    "password": "סיסמה"
   },
   "fa": {
     "add": "افزودن به سبد",
@@ -1323,7 +1488,12 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "no_results": "اثری یافت نشد.",
     "shipping": "ارسال بیمه‌شده",
     "contact": "تماس و ارزیابی رایگان",
-    "order": "درخواست رزرو"
+    "order": "درخواست رزرو",
+    "total": "جمع کل",
+    "orders": "سفارش‌ها",
+    "login": "ورود",
+    "logout": "خروج",
+    "password": "رمز عبور"
   },
   "ur": {
     "add": "ٹوکری میں شامل کریں",
@@ -1362,7 +1532,12 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "no_results": "کوئی فن پارہ نہیں ملا۔",
     "shipping": "بیمہ شدہ شپنگ",
     "contact": "رابطہ اور مفت قدر پیمائی",
-    "order": "ریزرویشن کی درخواست"
+    "order": "ریزرویشن کی درخواست",
+    "total": "کل",
+    "orders": "آرڈرز",
+    "login": "سائن ان",
+    "logout": "سائن آؤٹ",
+    "password": "پاس ورڈ"
   },
   "hi": {
     "add": "कार्ट में जोड़ें",
@@ -1401,7 +1576,12 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "no_results": "कोई कलाकृति नहीं मिली।",
     "shipping": "बीमाकृत शिपिंग",
     "contact": "संपर्क और निःशुल्क मूल्यांकन",
-    "order": "आरक्षण का अनुरोध"
+    "order": "आरक्षण का अनुरोध",
+    "total": "कुल",
+    "orders": "ऑर्डर",
+    "login": "साइन इन",
+    "logout": "साइन आउट",
+    "password": "पासवर्ड"
   },
   "bn": {
     "add": "কার্টে যোগ করুন",
@@ -1440,7 +1620,12 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "no_results": "কোনো শিল্পকর্ম পাওয়া যায়নি।",
     "shipping": "বীমাকৃত শিপিং",
     "contact": "যোগাযোগ ও বিনামূল্যে মূল্যায়ন",
-    "order": "বুকিং অনুরোধ"
+    "order": "বুকিং অনুরোধ",
+    "total": "মোট",
+    "orders": "অর্ডার",
+    "login": "সাইন ইন",
+    "logout": "সাইন আউট",
+    "password": "পাসওয়ার্ড"
   },
   "th": {
     "add": "เพิ่มลงตะกร้า",
@@ -1479,7 +1664,12 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "no_results": "ไม่พบผลงาน",
     "shipping": "จัดส่งประกันภัย",
     "contact": "ติดต่อและประเมินราคาฟรี",
-    "order": "ขอจอง / สอบถาม"
+    "order": "ขอจอง / สอบถาม",
+    "total": "ยอดรวม",
+    "orders": "คำสั่งซื้อ",
+    "login": "เข้าสู่ระบบ",
+    "logout": "ออกจากระบบ",
+    "password": "รหัสผ่าน"
   },
   "vi": {
     "add": "Thêm vào giỏ hàng",
@@ -1518,7 +1708,12 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "no_results": "Không tìm thấy tác phẩm.",
     "shipping": "Vận chuyển bảo hiểm",
     "contact": "Liên hệ và định giá miễn phí",
-    "order": "Yêu cầu đặt giữ"
+    "order": "Yêu cầu đặt giữ",
+    "total": "Tổng cộng",
+    "orders": "Đơn hàng",
+    "login": "Đăng nhập",
+    "logout": "Đăng xuất",
+    "password": "Mật khẩu"
   },
   "id": {
     "add": "Tambahkan ke keranjang",
@@ -1557,7 +1752,11 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "no_results": "Tidak ada karya ditemukan.",
     "shipping": "Pengiriman berasuransi",
     "contact": "Kontak dan penilaian gratis",
-    "order": "Minta Reservasi"
+    "order": "Minta Reservasi",
+    "total": "Total",
+    "orders": "Pesanan",
+    "login": "Masuk",
+    "logout": "Keluar",
+    "password": "Kata sandi"
   }
 };
-

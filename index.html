@@ -1500,6 +1500,8 @@ a{color:inherit;text-decoration:none}
   </div>
 </div>
 
+<script src="assets/commerce-config.js"></script>
+<script src="assets/commerce-locales.js"></script>
 <script src="assets/i18n-extra.js"></script>
 <script src="assets/i18n-40.js?v=11f9528377b1"></script>
 <script src="assets/i18n-ui.js?v=47a08f90fc7d"></script>
@@ -2198,8 +2200,22 @@ $('#prod-inquire').addEventListener('click', () => {
 });
 $('#open-cart').addEventListener('click', () => { renderCart(); $('#cart-drawer').classList.add('open'); });
 $('#close-cart').addEventListener('click', () => $('#cart-drawer').classList.remove('open'));
-$('#cart-checkout').addEventListener('click', () => {
+$('#cart-checkout').addEventListener('click', async () => {
   if (!cart.length) { toast(getLabels().addFirst); return; }
+  const config = window.DERCOLE_COMMERCE_CONFIG;
+  if (config?.provider === 'medusa') {
+    const button = $('#cart-checkout');
+    button.disabled = true;
+    try {
+      const { validateConfig, checkoutUrl } = await import('./assets/medusa-store.mjs');
+      const medusa = validateConfig(config);
+      if (cart.some(item => !medusa.variants[item.id])) throw new Error('Unmapped artwork');
+      location.assign(checkoutUrl(cart.map(item => item.id), window.__currentLang || 'it'));
+    } catch {
+      toast(window.DERCOLE_COMMERCE_LOCALES[window.__currentLang || 'it'].unavailable);
+    } finally { button.disabled = false; }
+    return;
+  }
   const names = cart.map(x => `• ${getItemLoc(x, window.__currentLang).title} (${formatLocalPrice(x.priceNum)})`).join('\n');
   $('#cart-drawer').classList.remove('open');
   $('#cf-topic').value = 'gallery';
@@ -3237,7 +3253,8 @@ const I18N_MAP = {
     exTag:'▶ ג׳ונתן מסביר את היצירה'
   }
 };
-let currentUser = (() => { try { return JSON.parse(localStorage.getItem('dercole_user') || 'null'); } catch { return null; } })();
+let currentUser = null;
+try { localStorage.removeItem('dercole_user'); } catch {}
 const langSel = $('#lang-select');
 if (langSel) {
   langSel.innerHTML = LANGS_40.map(([c,n]) => `<option value="${c}">${n} (${c.toUpperCase()})</option>`).join('');
@@ -3302,7 +3319,7 @@ if (langSel) {
     if (fCols[1]) fCols[1].textContent = t.pRooms;
     if (fCols[2]) fCols[2].textContent = t.pContacts;
     setT('#cart-drawer .cart-head h3', t.cartTitle);
-    setT('#cart-checkout', t.cartBtn);
+    setT('#cart-checkout', window.DERCOLE_COMMERCE_CONFIG?.provider === 'medusa' ? window.DERCOLE_COMMERCE_LOCALES[code].checkout : t.cartBtn);
     setT('#cart-drawer .cart-total span', t.cartValue);
     setT('#prod-add', t.addCart);
     setT('#prod-inquire', t.askInfo);
@@ -3620,48 +3637,21 @@ function applySupplementalLabels(code, t, forty, ux, ec){
   document.title = 'D’Ercole — '+forty.brandSub+' · Jonathan D’Ercole';
 }
 
-/* ---------- AUTH (Registrazione, Login & Accedi con Shop) ---------- */
+/* ---------- AUTH (Customer account handoff) ---------- */
 function syncAuthUI(){
-  const logged = !!currentUser;
-  const li = $('#auth-logged-in'), fm = $('#auth-forms'), btn = $('#open-auth-btn');
-  if (li) li.style.display = logged ? 'block' : 'none';
-  if (fm) fm.style.display = logged ? 'none' : 'block';
-  if (logged && $('#auth-welcome')) $('#auth-welcome').textContent = `${currentUser.name} (${currentUser.email})`;
-  if (btn) {
-    const t = (typeof I18N_MAP !== 'undefined' && (I18N_MAP[window.__currentLang] || I18N_MAP.en)) || null;
-    btn.textContent = logged ? currentUser.name : (t ? t.account : 'Account');
-  }
+  const button = $('#open-auth-btn');
+  if (button) button.textContent = (I18N_MAP[window.__currentLang] || I18N_MAP.en).account;
 }
-$('#open-auth-btn')?.addEventListener('click', () => { syncAuthUI(); openModal('auth-modal'); });
-$$('[data-auth-tab]').forEach(tab => tab.addEventListener('click', () => {
-  const isLogin = tab.dataset.authTab === 'login';
-  $$('[data-auth-tab]').forEach(t => t.classList.toggle('active', t === tab));
-  $('#login-form').style.display = isLogin ? 'block' : 'none';
-  $('#register-form').style.display = isLogin ? 'none' : 'block';
-}));
-$('#login-form')?.addEventListener('submit', e => {
-  e.preventDefault();
-  const email = $('#lg-email').value;
-  currentUser = { name: email.split('@')[0], email };
-  try { localStorage.setItem('dercole_user', JSON.stringify(currentUser)); } catch {}
-  syncAuthUI(); closeModal('auth-modal'); toast(getLabels().loginDemo);
-});
-$('#register-form')?.addEventListener('submit', e => {
-  e.preventDefault();
-  currentUser = { name: $('#rg-name').value, email: $('#rg-email').value };
-  try { localStorage.setItem('dercole_user', JSON.stringify(currentUser)); } catch {}
-  syncAuthUI(); closeModal('auth-modal'); toast(getLabels().registerDemo);
-});
-$('#shop-pay-login')?.addEventListener('click', () => {
-  currentUser = { name: 'Shop User', email: 'shop@dercoleantichita.it' };
-  try { localStorage.setItem('dercole_user', JSON.stringify(currentUser)); } catch {}
-  syncAuthUI(); closeModal('auth-modal'); toast(getLabels().loginDemo);
-});
-$('#auth-logout')?.addEventListener('click', () => {
-  currentUser = null;
-  try { localStorage.removeItem('dercole_user'); } catch {}
-  syncAuthUI(); toast(getLabels().signedOut);
-});
+function openCustomerAccount(){
+  const code = window.__currentLang || 'it';
+  if (window.DERCOLE_COMMERCE_CONFIG?.provider === 'medusa') {
+    location.assign('./account.html?lang=' + encodeURIComponent(code));
+  } else { toast(window.DERCOLE_COMMERCE_LOCALES[code].retry); }
+}
+$('#open-auth-btn')?.addEventListener('click', openCustomerAccount);
+$('#login-form')?.addEventListener('submit', event => { event.preventDefault(); openCustomerAccount(); });
+$('#register-form')?.addEventListener('submit', event => { event.preventDefault(); openCustomerAccount(); });
+$('#shop-pay-login')?.addEventListener('click', openCustomerAccount);
 syncAuthUI();
 
 /* SKU & Inventory management is handled exclusively in Shopify Admin (connected via ecommerce-app/src/lib/shopify.ts) */

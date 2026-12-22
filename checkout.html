@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>D’Ercole Antichità — Checkout</title>
+  <link rel="stylesheet" href="assets/checkout.css">
+  <script src="assets/commerce-config.js"></script>
+  <script src="assets/commerce-locales.js"></script>
+  <script type="module" src="assets/checkout.mjs"></script>
+</head>
+<body>
+  <header><a class="brand" href="./">D’Ercole Antichità</a><a href="./" data-label="continue_shopping">Continue shopping</a></header>
+  <main>
+    <h1 data-label="checkout">Checkout</h1>
+    <p id="status" role="status" aria-live="polite"></p>
+    <div id="order" hidden role="status"></div>
+    <div class="checkout-grid" id="checkout-content" hidden>
+      <section aria-labelledby="cart-title">
+        <h2 id="cart-title" data-label="cart">Cart</h2>
+        <div id="cart-lines"></div>
+        <p id="cart-total"></p>
+      </section>
+      <section>
+        <form id="address-form">
+          <h2 data-label="address">Address</h2>
+          <label><span data-label="email">Email</span><input name="email" type="email" autocomplete="email" required></label>
+          <div class="two">
+            <label><span data-label="first">First name</span><input name="first_name" autocomplete="given-name" required></label>
+            <label><span data-label="last">Last name</span><input name="last_name" autocomplete="family-name" required></label>
+          </div>
+          <label><span data-label="address">Address</span><input name="address_1" autocomplete="street-address" required></label>
+          <div class="two">
+            <label><span data-label="city">City</span><input name="city" autocomplete="address-level2" required></label>
+            <label><span data-label="postal">Postal code</span><input name="postal_code" autocomplete="postal-code" required></label>
+          </div>
+          <label><span data-label="country">Country</span><select name="country_code" autocomplete="country" required></select></label>
+          <button type="submit" data-label="choose_shipping">Choose shipping</button>
+        </form>
+        <form id="shipping-form" hidden>
+          <h2 data-label="choose_shipping">Shipping</h2>
+          <label><span data-label="choose_shipping">Choose shipping</span><select id="shipping-options" required></select></label>
+          <button type="submit" data-label="checkout">Checkout</button>
+        </form>
+        <form id="payment-form" hidden>
+          <p data-label="manual">Manual payment (no online charge)</p>
+          <label class="confirm"><input type="checkbox" required><span data-label="manual">Manual payment (no online charge)</span></label>
+          <button type="submit" data-label="confirm_order">Place order</button>
+        </form>
+      </section>
+    </div>
+    <button id="retry" type="button" data-label="retry" hidden>Try again</button>
+  </main>
+</body>
+</html>
