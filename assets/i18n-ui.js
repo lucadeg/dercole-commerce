@@ -1,5 +1,5 @@
 /* Additional interface copy and catalog-card translations for all supported locales.
- * Full product narratives, legal copy, journal and FAQ retain the existing locale
+ * Full product narratives and legal copy retain the existing locale
  * or an explicitly identified English fallback until editorial translations arrive.
  */
 window.DERCOLE_UI_LABELS = {
@@ -3601,5 +3601,880 @@ window.DERCOLE_MODAL_COPY = {
     "inquiry": "Deseo información sobre:",
     "reserve": "Me gustaría reservar o recibir información sobre mi selección:",
     "session": "Inicio de sesión de demostración activo. Los datos del perfil se guardan solo en este navegador."
+  },
+  "pt": {
+    "contactQuote": "«Envie-me uma fotografia do seu móvel ou quadro: responderei pessoalmente com uma primeira avaliação e conselhos de restauro.»",
+    "msg": "Descreva a peça, as suas dimensões ou a época estimada…",
+    "videoIntro": "Jonathan descreve técnicas de restauro transmitidas de pai para filho. Os vídeos estarão disponíveis quando forem publicados.",
+    "video": [
+      [
+        "Marcenaria",
+        "Polimento manual a goma-laca",
+        "Dezenas de demãos aplicadas à mão, como o meu pai me ensinou, para revitalizar a nogueira maciça."
+      ],
+      [
+        "Pintura e ouro",
+        "Como reconhecer uma moldura autêntica",
+        "Com ampliação, examino o bolo arménio, o craquelado e as marcas do cinzel sob a folha de ouro."
+      ],
+      [
+        "Escultura",
+        "Conservação da pedra calcária de Lecce",
+        "Consolidação mineral que respeita a porosidade natural do calcário barroco do Salento."
+      ]
+    ],
+    "inquiry": "Gostaria de obter informações sobre:",
+    "reserve": "Gostaria de reservar ou receber informações sobre a minha seleção:",
+    "session": "Sessão de demonstração ativa. Os dados do perfil ficam guardados apenas neste navegador."
+  },
+  "nl": {
+    "contactQuote": "“Stuur mij een foto van uw meubel of schilderij: ik antwoord persoonlijk met een eerste taxatie en restauratieadvies.”",
+    "msg": "Vertel ons over het stuk, de afmetingen of de vermoedelijke periode…",
+    "videoIntro": "Jonathan beschrijft restauratietechnieken die van vader op zoon zijn doorgegeven. De video's zijn beschikbaar zodra ze zijn gepubliceerd.",
+    "video": [
+      [
+        "Meubelmakerij",
+        "Handmatige schellakpolitoer",
+        "Tientallen met de hand aangebrachte lagen, zoals mijn vader mij leerde, om massief notenhout weer tot leven te brengen."
+      ],
+      [
+        "Schilderijen en goud",
+        "Een authentieke lijst herkennen",
+        "Onder vergroting onderzoek ik de bolus, het craquelé en de beitelsporen onder het bladgoud."
+      ],
+      [
+        "Beeldhouwkunst",
+        "Conservering van Lecce-kalksteen",
+        "Minerale versteviging die de natuurlijke porositeit van de barokke kalksteen uit Salento respecteert."
+      ]
+    ],
+    "inquiry": "Ik wil graag informatie over:",
+    "reserve": "Ik wil mijn selectie reserveren of er informatie over ontvangen:",
+    "session": "Demo-aanmelding actief. Profielgegevens worden alleen in deze browser opgeslagen."
+  },
+  "pl": {
+    "contactQuote": "„Wyślij mi zdjęcie mebla lub obrazu: osobiście odpowiem ze wstępną wyceną i poradą konserwatorską.”",
+    "msg": "Opowiedz nam o przedmiocie, jego wymiarach lub przypuszczalnym wieku…",
+    "videoIntro": "Jonathan opisuje techniki konserwatorskie przekazywane z ojca na syna. Filmy będą dostępne po publikacji.",
+    "video": [
+      [
+        "Stolarstwo artystyczne",
+        "Ręczne politurowanie szelakiem",
+        "Dziesiątki ręcznie nakładanych warstw, jak uczył mnie ojciec, aby ożywić lite drewno orzechowe."
+      ],
+      [
+        "Obrazy i złoto",
+        "Jak rozpoznać autentyczną ramę",
+        "W powiększeniu badam podkład glinkowy, spękania i ślady dłuta pod płatkami złota."
+      ],
+      [
+        "Rzeźba",
+        "Konserwacja wapienia z Lecce",
+        "Mineralna konsolidacja z poszanowaniem naturalnej porowatości barokowego wapienia Salento."
+      ]
+    ],
+    "inquiry": "Chciałbym uzyskać informacje o:",
+    "reserve": "Chciałbym zarezerwować lub uzyskać informacje o moim wyborze:",
+    "session": "Aktywne logowanie demonstracyjne. Dane profilu są zapisane wyłącznie w tej przeglądarce."
+  },
+  "ro": {
+    "contactQuote": "„Trimiteți-mi o fotografie a mobilei sau tabloului dumneavoastră: vă voi răspunde personal cu o evaluare inițială și sfaturi de restaurare.”",
+    "msg": "Descrieți piesa, dimensiunile sau perioada estimată…",
+    "videoIntro": "Jonathan descrie tehnici de restaurare transmise din tată în fiu. Videoclipurile vor fi disponibile după publicare.",
+    "video": [
+      [
+        "Tâmplărie artistică",
+        "Lustruire manuală cu șelac",
+        "Zeci de straturi aplicate manual, așa cum m-a învățat tatăl meu, pentru a revitaliza nucul masiv."
+      ],
+      [
+        "Pictură și aur",
+        "Cum recunoaștem o ramă autentică",
+        "Sub lupă examinez bolusul, craclurile și urmele dălții de sub foița de aur."
+      ],
+      [
+        "Sculptură",
+        "Conservarea calcarului de Lecce",
+        "Consolidare minerală care respectă porozitatea naturală a calcarului baroc din Salento."
+      ]
+    ],
+    "inquiry": "Doresc informații despre:",
+    "reserve": "Doresc să rezerv sau să primesc informații despre selecția mea:",
+    "session": "Autentificare demonstrativă activă. Datele profilului sunt stocate numai în acest browser."
+  },
+  "el": {
+    "contactQuote": "«Στείλτε μου μια φωτογραφία του επίπλου ή του πίνακά σας: θα απαντήσω προσωπικά με μια πρώτη εκτίμηση και συμβουλές συντήρησης.»",
+    "msg": "Περιγράψτε το έργο, τις διαστάσεις του ή την πιθανή εποχή του…",
+    "videoIntro": "Ο Jonathan περιγράφει τεχνικές συντήρησης που μεταδίδονται από πατέρα σε γιο. Τα βίντεο θα είναι διαθέσιμα μετά τη δημοσίευσή τους.",
+    "video": [
+      [
+        "Επιπλοποιία",
+        "Χειροποίητο γυάλισμα με γομαλάκα",
+        "Δεκάδες στρώσεις απλωμένες στο χέρι, όπως μου έμαθε ο πατέρας μου, για να ζωντανέψει το μασίφ ξύλο καρυδιάς."
+      ],
+      [
+        "Ζωγραφική και χρυσός",
+        "Πώς να αναγνωρίσετε μια αυθεντική κορνίζα",
+        "Με μεγέθυνση εξετάζω το υπόστρωμα, τις ρωγμές και τα σημάδια του σκαρπέλου κάτω από τα φύλλα χρυσού."
+      ],
+      [
+        "Γλυπτική",
+        "Συντήρηση του ασβεστόλιθου του Λέτσε",
+        "Ορυκτή στερέωση που σέβεται τη φυσική πορώδη υφή του μπαρόκ ασβεστόλιθου του Σαλέντο."
+      ]
+    ],
+    "inquiry": "Θα ήθελα πληροφορίες για:",
+    "reserve": "Θα ήθελα να κάνω κράτηση ή να λάβω πληροφορίες για την επιλογή μου:",
+    "session": "Ενεργή δοκιμαστική σύνδεση. Τα δεδομένα προφίλ αποθηκεύονται μόνο σε αυτό το πρόγραμμα περιήγησης."
+  },
+  "sv": {
+    "contactQuote": "”Skicka mig ett foto av din möbel eller målning: jag svarar personligen med en första värdering och råd om restaurering.”",
+    "msg": "Berätta om föremålet, dess mått eller uppskattade tidsperiod…",
+    "videoIntro": "Jonathan beskriver restaureringstekniker som förts vidare från far till son. Videorna blir tillgängliga när de publiceras.",
+    "video": [
+      [
+        "Möbelsnickeri",
+        "Handpolering med schellack",
+        "Dussintals lager applicerade för hand, så som min far lärde mig, för att ge massivt valnötsträ nytt liv."
+      ],
+      [
+        "Målningar och guld",
+        "Hur man känner igen en autentisk ram",
+        "Under förstoring granskar jag bolus, krackelering och mejselspår under bladguldet."
+      ],
+      [
+        "Skulptur",
+        "Konservering av kalksten från Lecce",
+        "Mineralisk konsolidering som respekterar den naturliga porositeten i Salentos barocka kalksten."
+      ]
+    ],
+    "inquiry": "Jag vill ha information om:",
+    "reserve": "Jag vill reservera eller få information om mitt urval:",
+    "session": "Demoinloggning aktiv. Profildata sparas endast i den här webbläsaren."
+  },
+  "da": {
+    "contactQuote": "»Send mig et foto af dit møbel eller maleri: jeg svarer personligt med en indledende vurdering og råd om restaurering.«",
+    "msg": "Fortæl os om genstanden, dens mål eller anslåede periode…",
+    "videoIntro": "Jonathan beskriver restaureringsteknikker, der er gået i arv fra far til søn. Videoerne bliver tilgængelige, når de udgives.",
+    "video": [
+      [
+        "Møbelsnedkeri",
+        "Håndpolering med shellak",
+        "Snesevis af lag påført i hånden, som min far lærte mig, for at genoplive massivt valnøddetræ."
+      ],
+      [
+        "Malerier og guld",
+        "Sådan genkender du en autentisk ramme",
+        "Under forstørrelse undersøger jeg bolus, krakelering og mejselspor under bladguldet."
+      ],
+      [
+        "Skulptur",
+        "Bevaring af kalksten fra Lecce",
+        "Mineralsk konsolidering, der respekterer den naturlige porøsitet i Salentos barokke kalksten."
+      ]
+    ],
+    "inquiry": "Jeg vil gerne have oplysninger om:",
+    "reserve": "Jeg vil gerne reservere eller have oplysninger om mit udvalg:",
+    "session": "Demologin aktivt. Profildata gemmes kun i denne browser."
+  },
+  "fi": {
+    "contactQuote": "”Lähetä minulle kuva huonekalustasi tai maalauksestasi: vastaan henkilökohtaisesti alustavalla arviolla ja restaurointineuvoilla.”",
+    "msg": "Kerro esineestä, sen mitoista tai arvioidusta aikakaudesta…",
+    "videoIntro": "Jonathan kertoo isältä pojalle periytyneistä restaurointitekniikoista. Videot ovat katsottavissa julkaisun jälkeen.",
+    "video": [
+      [
+        "Puusepäntyö",
+        "Käsin tehty sellakkakiillotus",
+        "Kymmeniä käsin levitettyjä kerroksia, kuten isäni opetti, massiivisen pähkinäpuun elvyttämiseksi."
+      ],
+      [
+        "Maalaukset ja kulta",
+        "Näin tunnistat aidon kehyksen",
+        "Tutkin suurennettuna pohjustussavea, krakeloitumista ja taltan jälkiä lehtikullan alla."
+      ],
+      [
+        "Kuvanveisto",
+        "Leccen kalkkikiven konservointi",
+        "Mineraalinen lujittaminen, joka kunnioittaa Salenton barokkikalkkikiven luonnollista huokoisuutta."
+      ]
+    ],
+    "inquiry": "Haluaisin tietoa seuraavasta:",
+    "reserve": "Haluaisin varata valintani tai saada siitä tietoa:",
+    "session": "Demokirjautuminen aktiivinen. Profiilitiedot tallennetaan vain tähän selaimeen."
+  },
+  "no": {
+    "contactQuote": "«Send meg et bilde av møbelet eller maleriet ditt: jeg svarer personlig med en første vurdering og råd om restaurering.»",
+    "msg": "Fortell oss om gjenstanden, målene eller antatt tidsperiode…",
+    "videoIntro": "Jonathan beskriver restaureringsteknikker som har gått i arv fra far til sønn. Videoene blir tilgjengelige når de er publisert.",
+    "video": [
+      [
+        "Møbelsnekring",
+        "Håndpolering med skjellakk",
+        "Dusinvis av lag påført for hånd, slik faren min lærte meg, for å gi massivt valnøttre nytt liv."
+      ],
+      [
+        "Malerier og gull",
+        "Slik gjenkjenner du en autentisk ramme",
+        "Under forstørrelse undersøker jeg bolus, krakelering og meiselspor under bladgullet."
+      ],
+      [
+        "Skulptur",
+        "Konservering av kalkstein fra Lecce",
+        "Mineralsk konsolidering som respekterer den naturlige porøsiteten i Salentos barokke kalkstein."
+      ]
+    ],
+    "inquiry": "Jeg ønsker informasjon om:",
+    "reserve": "Jeg ønsker å reservere eller få informasjon om utvalget mitt:",
+    "session": "Demoinnlogging aktiv. Profildata lagres bare i denne nettleseren."
+  },
+  "cs": {
+    "contactQuote": "„Pošlete mi fotografii svého nábytku nebo obrazu: osobně vám odpovím s předběžným oceněním a radou ohledně restaurování.“",
+    "msg": "Popište předmět, jeho rozměry nebo odhadované období…",
+    "videoIntro": "Jonathan popisuje restaurátorské techniky předávané z otce na syna. Videa budou dostupná po zveřejnění.",
+    "video": [
+      [
+        "Truhlářství",
+        "Ruční leštění šelakem",
+        "Desítky ručně nanášených vrstev, jak mě učil otec, aby masivní ořechové dřevo znovu ožilo."
+      ],
+      [
+        "Malby a zlato",
+        "Jak poznat autentický rám",
+        "Pod zvětšením zkoumám bolus, krakeláž a stopy dláta pod plátkovým zlatem."
+      ],
+      [
+        "Sochařství",
+        "Konzervace vápence z Lecce",
+        "Minerální zpevnění respektující přirozenou pórovitost barokního vápence ze Salenta."
+      ]
+    ],
+    "inquiry": "Mám zájem o informace o:",
+    "reserve": "Chtěl bych rezervovat nebo získat informace o svém výběru:",
+    "session": "Aktivní ukázkové přihlášení. Údaje profilu jsou uloženy pouze v tomto prohlížeči."
+  },
+  "sk": {
+    "contactQuote": "„Pošlite mi fotografiu svojho nábytku alebo obrazu: osobne vám odpoviem s predbežným ocenením a radou o reštaurovaní.“",
+    "msg": "Opíšte predmet, jeho rozmery alebo odhadované obdobie…",
+    "videoIntro": "Jonathan opisuje reštaurátorské techniky odovzdávané z otca na syna. Videá budú dostupné po zverejnení.",
+    "video": [
+      [
+        "Umelecké stolárstvo",
+        "Ručné leštenie šelakom",
+        "Desiatky ručne nanášaných vrstiev, ako ma učil otec, aby masívne orechové drevo opäť ožilo."
+      ],
+      [
+        "Maľby a zlato",
+        "Ako rozpoznať autentický rám",
+        "Pod zväčšením skúmam bolus, krakeláž a stopy dláta pod plátkovým zlatom."
+      ],
+      [
+        "Sochárstvo",
+        "Konzervácia vápenca z Lecce",
+        "Minerálne spevnenie rešpektujúce prirodzenú pórovitosť barokového vápenca zo Salenta."
+      ]
+    ],
+    "inquiry": "Chcem získať informácie o:",
+    "reserve": "Chcem rezervovať alebo získať informácie o svojom výbere:",
+    "session": "Aktívne ukážkové prihlásenie. Údaje profilu sú uložené iba v tomto prehliadači."
+  },
+  "hu": {
+    "contactQuote": "„Küldjön fényképet bútoráról vagy festményéről: személyesen válaszolok előzetes értékbecsléssel és restaurálási tanácsokkal.”",
+    "msg": "Írja le a darabot, méreteit vagy becsült korát…",
+    "videoIntro": "Jonathan bemutatja az apáról fiúra szálló restaurálási technikákat. A videók közzétételük után lesznek elérhetők.",
+    "video": [
+      [
+        "Bútorasztalosság",
+        "Kézi sellakpolírozás",
+        "Kézzel felvitt rétegek tucatjai, ahogy apám tanította, hogy a tömör diófa új életre keljen."
+      ],
+      [
+        "Festmények és arany",
+        "Hogyan ismerjük fel az eredeti képkeretet?",
+        "Nagyítás alatt vizsgálom az agyagalapot, a repedéshálót és a véső nyomait az aranyfüst alatt."
+      ],
+      [
+        "Szobrászat",
+        "A leccei mészkő konzerválása",
+        "Ásványi megszilárdítás a salentói barokk mészkő természetes porozitásának megőrzésével."
+      ]
+    ],
+    "inquiry": "Információt szeretnék a következőről:",
+    "reserve": "Szeretném lefoglalni a kiválasztott darabokat, vagy információt kérni róluk:",
+    "session": "Demóbejelentkezés aktív. A profiladatok kizárólag ebben a böngészőben tárolódnak."
+  },
+  "bg": {
+    "contactQuote": "„Изпратете ми снимка на вашата мебел или картина: ще ви отговоря лично с предварителна оценка и съвет за реставрация.“",
+    "msg": "Разкажете ни за предмета, размерите или предполагаемия период…",
+    "videoIntro": "Джонатан описва техники за реставрация, предавани от баща на син. Видеата ще бъдат достъпни след публикуването им.",
+    "video": [
+      [
+        "Мебелно изкуство",
+        "Ръчно полиране с шеллак",
+        "Десетки ръчно нанесени слоеве, както ме учеше баща ми, за да съживим масивния орех."
+      ],
+      [
+        "Картини и злато",
+        "Как да разпознаем автентична рамка",
+        "Под увеличение изследвам болуса, кракелюра и следите от длето под златния варак."
+      ],
+      [
+        "Скулптура",
+        "Консервация на варовик от Лече",
+        "Минерално укрепване, което зачита естествената порьозност на бароковия варовик от Саленто."
+      ]
+    ],
+    "inquiry": "Желая информация относно:",
+    "reserve": "Желая да резервирам или да получа информация за моята селекция:",
+    "session": "Активно демонстрационно влизане. Данните на профила се съхраняват само в този браузър."
+  },
+  "hr": {
+    "contactQuote": "„Pošaljite mi fotografiju svojeg namještaja ili slike: osobno ću vam odgovoriti s početnom procjenom i savjetom o restauraciji.”",
+    "msg": "Opišite predmet, njegove dimenzije ili procijenjeno razdoblje…",
+    "videoIntro": "Jonathan opisuje restauratorske tehnike koje se prenose s oca na sina. Videozapisi će biti dostupni nakon objave.",
+    "video": [
+      [
+        "Umjetničko stolarstvo",
+        "Ručno poliranje šelakom",
+        "Deseci ručno nanesenih slojeva, kako me naučio otac, za oživljavanje masivnog oraha."
+      ],
+      [
+        "Slike i zlato",
+        "Kako prepoznati autentičan okvir",
+        "Pod povećanjem pregledavam bolus, krakelure i tragove dlijeta ispod zlatnih listića."
+      ],
+      [
+        "Kiparstvo",
+        "Konzervacija vapnenca iz Leccea",
+        "Mineralno učvršćivanje koje poštuje prirodnu poroznost baroknog vapnenca iz Salenta."
+      ]
+    ],
+    "inquiry": "Želim informacije o:",
+    "reserve": "Želim rezervirati ili primiti informacije o svom odabiru:",
+    "session": "Aktivna demonstracijska prijava. Podaci profila pohranjuju se samo u ovom pregledniku."
+  },
+  "sl": {
+    "contactQuote": "»Pošljite mi fotografijo svojega pohištva ali slike: osebno vam bom odgovoril s prvo cenitvijo in nasvetom za restavriranje.«",
+    "msg": "Opišite predmet, njegove mere ali ocenjeno obdobje…",
+    "videoIntro": "Jonathan opisuje restavratorske tehnike, ki se prenašajo z očeta na sina. Videoposnetki bodo na voljo po objavi.",
+    "video": [
+      [
+        "Umetniško mizarstvo",
+        "Ročno poliranje s šelakom",
+        "Na desetine ročno nanesenih slojev, kot me je učil oče, da oživim masivni oreh."
+      ],
+      [
+        "Slike in zlato",
+        "Kako prepoznati avtentičen okvir",
+        "Pod povečavo preučujem bolus, razpoke in sledi dleta pod zlatimi lističi."
+      ],
+      [
+        "Kiparstvo",
+        "Konserviranje apnenca iz Lecceja",
+        "Mineralno utrjevanje, ki spoštuje naravno poroznost baročnega apnenca iz Salenta."
+      ]
+    ],
+    "inquiry": "Želim informacije o:",
+    "reserve": "Želim rezervirati ali prejeti informacije o svojem izboru:",
+    "session": "Aktivna predstavitvena prijava. Podatki profila so shranjeni samo v tem brskalniku."
+  },
+  "et": {
+    "contactQuote": "„Saatke mulle foto oma mööbliesemest või maalist: vastan isiklikult esialgse hinnangu ja restaureerimisnõuga.”",
+    "msg": "Kirjeldage eset, selle mõõtmeid või arvatavat ajastut…",
+    "videoIntro": "Jonathan kirjeldab isalt pojale edasi antud restaureerimistehnikaid. Videod on saadaval pärast avaldamist.",
+    "video": [
+      [
+        "Mööblitisleritöö",
+        "Käsitsi šellakiga poleerimine",
+        "Kümned käsitsi kantud kihid, nagu isa mind õpetas, et elustada täispähklipuit."
+      ],
+      [
+        "Maalid ja kuld",
+        "Kuidas ära tunda autentset raami",
+        "Suurenduse all uurin bolust, krakleed ja peitlijälgi lehtkulla all."
+      ],
+      [
+        "Skulptuur",
+        "Lecce lubjakivi konserveerimine",
+        "Mineraalne tugevdamine, mis säilitab Salento barokse lubjakivi loomuliku poorsuse."
+      ]
+    ],
+    "inquiry": "Soovin teavet järgmise kohta:",
+    "reserve": "Soovin broneerida või saada teavet oma valiku kohta:",
+    "session": "Demoversiooni sisselogimine on aktiivne. Profiiliandmed salvestatakse ainult sellesse brauserisse."
+  },
+  "lv": {
+    "contactQuote": "„Atsūtiet man savas mēbeles vai gleznas fotoattēlu: es personīgi atbildēšu ar sākotnējo novērtējumu un restaurācijas padomu.”",
+    "msg": "Aprakstiet priekšmetu, tā izmērus vai aptuveno laikmetu…",
+    "videoIntro": "Džonatans stāsta par restaurācijas paņēmieniem, kas nodoti no tēva dēlam. Video būs pieejami pēc publicēšanas.",
+    "video": [
+      [
+        "Mēbeļu galdniecība",
+        "Roku darbs – pulēšana ar šellaku",
+        "Desmitiem ar rokām uzklātu kārtu, kā tēvs man mācīja, lai atdzīvinātu masīvu valriekstkoku."
+      ],
+      [
+        "Gleznas un zelts",
+        "Kā atpazīt autentisku rāmi",
+        "Palielinājumā pētot, aplūkoju bolusu, plaisas un kalta pēdas zem zelta lapiņām."
+      ],
+      [
+        "Tēlniecība",
+        "Lečes kaļķakmens konservācija",
+        "Minerāla nostiprināšana, saglabājot Salento baroka kaļķakmens dabisko porainību."
+      ]
+    ],
+    "inquiry": "Vēlos saņemt informāciju par:",
+    "reserve": "Vēlos rezervēt vai saņemt informāciju par savu izvēli:",
+    "session": "Aktīva demonstrācijas pieslēgšanās. Profila dati tiek glabāti tikai šajā pārlūkprogrammā."
+  },
+  "lt": {
+    "contactQuote": "„Atsiųskite man savo baldo ar paveikslo nuotrauką: asmeniškai atsakysiu pateikdamas pirminį įvertinimą ir restauravimo patarimą.“",
+    "msg": "Apibūdinkite daiktą, jo matmenis ar numanomą laikotarpį…",
+    "videoIntro": "Jonathan pasakoja apie restauravimo metodus, perduodamus iš tėvo sūnui. Vaizdo įrašai bus pasiekiami juos paskelbus.",
+    "video": [
+      [
+        "Baldų meistrystė",
+        "Rankinis poliravimas šelaku",
+        "Dešimtys rankomis dengtų sluoksnių, kaip mokė tėvas, kad atgytų vientisa riešutmedžio mediena."
+      ],
+      [
+        "Paveikslai ir auksas",
+        "Kaip atpažinti autentišką rėmą",
+        "Padidinus vaizdą apžiūriu molio pagrindą, įtrūkimus ir kalto žymes po aukso lapeliais."
+      ],
+      [
+        "Skulptūra",
+        "Lečės kalkakmenio konservavimas",
+        "Mineralinis sutvirtinimas, išsaugantis natūralų Salento barokinio kalkakmenio poringumą."
+      ]
+    ],
+    "inquiry": "Norėčiau informacijos apie:",
+    "reserve": "Norėčiau rezervuoti arba gauti informacijos apie savo pasirinkimą:",
+    "session": "Aktyvus demonstracinis prisijungimas. Profilio duomenys saugomi tik šioje naršyklėje."
+  },
+  "mt": {
+    "contactQuote": "“Ibgħatli ritratt tal-għamara jew tal-pittura tiegħek: inwieġbek personalment b’valutazzjoni inizjali u parir dwar ir-restawr.”",
+    "msg": "Għidilna dwar il-biċċa, id-dimensjonijiet jew il-perjodu stmat tagħha…",
+    "videoIntro": "Jonathan jiddeskrivi tekniki ta’ restawr li għaddew minn missier għal iben. Il-vidjows ikunu disponibbli meta jiġu ppubblikati.",
+    "video": [
+      [
+        "Mastrudaxxa tal-għamara",
+        "Illustrar tax-xellak bl-idejn",
+        "Għexieren ta’ saffi applikati bl-idejn, kif għallimni missieri, biex nagħti ħajja ġdida lill-injam solidu tal-ġewż."
+      ],
+      [
+        "Pitturi u deheb",
+        "Kif tagħraf gwarniċ awtentiku",
+        "Taħt ingrandiment neżamina s-saff tal-bolus, ix-xquq u l-marki tal-iskarpell taħt il-werqa tad-deheb."
+      ],
+      [
+        "Skultura",
+        "Konservazzjoni tal-ġebla tal-franka ta’ Lecce",
+        "Konsolidazzjoni minerali li tirrispetta l-porożità naturali tal-ġebla barokka tas-Salento."
+      ]
+    ],
+    "inquiry": "Nixtieq informazzjoni dwar:",
+    "reserve": "Nixtieq nirriżerva jew nirċievi informazzjoni dwar l-għażla tiegħi:",
+    "session": "Dħul dimostrattiv attiv. Id-dejta tal-profil tinħażen biss f’dan il-browser."
+  },
+  "ga": {
+    "contactQuote": "“Seol chugam grianghraf de do throscán nó do phictiúr: tabharfaidh mé freagra pearsanta le luacháil tosaigh agus comhairle athchóirithe.”",
+    "msg": "Inis dúinn faoin bpíosa, a thoisí nó a thréimhse mheasta…",
+    "videoIntro": "Déanann Jonathan cur síos ar theicnící athchóirithe a tugadh ó athair go mac. Beidh na físeáin ar fáil nuair a fhoilseofar iad.",
+    "video": [
+      [
+        "Ceardaíocht troscáin",
+        "Snasú seileaic de láimh",
+        "Na scórtha cóta curtha air de láimh, mar a mhúin m’athair dom, chun gallchnó soladach a athbheochan."
+      ],
+      [
+        "Pictiúir agus ór",
+        "Conas fráma barántúil a aithint",
+        "Faoi fhormhéadú scrúdaím an bolus, na scoilteanna agus lorg na siséil faoin duilleog óir."
+      ],
+      [
+        "Dealbhóireacht",
+        "Caomhnú aolchloiche Lecce",
+        "Daingniú mianrach a urramaíonn póiriúlacht nádúrtha aolchloiche Bharócach Salento."
+      ]
+    ],
+    "inquiry": "Ba mhaith liom eolas faoi:",
+    "reserve": "Ba mhaith liom mo rogha a chur in áirithe nó eolas a fháil fúithi:",
+    "session": "Logáil isteach taispeána gníomhach. Ní stóráiltear sonraí próifíle ach sa bhrabhsálaí seo."
+  },
+  "tr": {
+    "contactQuote": "“Mobilyanızın veya tablonuzun fotoğrafını bana gönderin: ilk değerleme ve restorasyon önerileriyle size bizzat yanıt vereceğim.”",
+    "msg": "Eseri, ölçülerini veya tahmini dönemini anlatın…",
+    "videoIntro": "Jonathan, babadan oğula aktarılan restorasyon tekniklerini anlatıyor. Videolar yayımlandığında erişilebilir olacak.",
+    "video": [
+      [
+        "Mobilya ustalığı",
+        "Elle gomalak cilalama",
+        "Masif ceviz ağacını canlandırmak için babamın öğrettiği gibi elle uygulanan onlarca kat."
+      ],
+      [
+        "Tablolar ve altın",
+        "Özgün bir çerçeve nasıl anlaşılır?",
+        "Büyüteç altında altın varak arkasındaki bolus tabakasını, çatlakları ve keski izlerini inceliyorum."
+      ],
+      [
+        "Heykel",
+        "Lecce kireçtaşının korunması",
+        "Salento Barok kireçtaşının doğal gözenekliliğine saygılı mineral sağlamlaştırma."
+      ]
+    ],
+    "inquiry": "Şu konuda bilgi almak istiyorum:",
+    "reserve": "Seçimimi rezerve etmek veya hakkında bilgi almak istiyorum:",
+    "session": "Demo oturumu açık. Profil verileri yalnızca bu tarayıcıda saklanır."
+  },
+  "ru": {
+    "contactQuote": "«Пришлите мне фото вашей мебели или картины: я лично отвечу, предоставив предварительную оценку и советы по реставрации».",
+    "msg": "Расскажите о предмете, его размерах или предполагаемой эпохе…",
+    "videoIntro": "Джонатан рассказывает о реставрационных техниках, передаваемых от отца к сыну. Видео будут доступны после публикации.",
+    "video": [
+      [
+        "Краснодеревное дело",
+        "Ручная полировка шеллаком",
+        "Десятки слоёв, нанесённых вручную, как учил меня отец, чтобы оживить массив ореха."
+      ],
+      [
+        "Картины и золото",
+        "Как распознать подлинную раму",
+        "Под увеличением я исследую болюс, кракелюр и следы резца под сусальным золотом."
+      ],
+      [
+        "Скульптура",
+        "Консервация известняка Лечче",
+        "Минеральное укрепление с сохранением естественной пористости барочного известняка Саленто."
+      ]
+    ],
+    "inquiry": "Хотелось бы получить информацию о:",
+    "reserve": "Хочу забронировать выбранные предметы или получить о них информацию:",
+    "session": "Демонстрационный вход активен. Данные профиля хранятся только в этом браузере."
+  },
+  "uk": {
+    "contactQuote": "«Надішліть мені фото ваших меблів або картини: я особисто відповім із попередньою оцінкою та порадою щодо реставрації».",
+    "msg": "Розкажіть про предмет, його розміри або ймовірну епоху…",
+    "videoIntro": "Джонатан розповідає про реставраційні методи, що передаються від батька до сина. Відео будуть доступні після публікації.",
+    "video": [
+      [
+        "Меблярство",
+        "Ручне полірування шелаком",
+        "Десятки шарів, нанесених вручну, як навчав мене батько, щоб оживити масив горіха."
+      ],
+      [
+        "Картини й золото",
+        "Як розпізнати автентичну раму",
+        "Під збільшенням досліджую болюс, кракелюр і сліди різця під сусальним золотом."
+      ],
+      [
+        "Скульптура",
+        "Консервація вапняку Лечче",
+        "Мінеральне зміцнення зі збереженням природної пористості барокового вапняку Саленто."
+      ]
+    ],
+    "inquiry": "Хотілося б отримати інформацію про:",
+    "reserve": "Хочу забронювати обрані предмети або отримати інформацію про них:",
+    "session": "Демонстраційний вхід активний. Дані профілю зберігаються лише в цьому браузері."
+  },
+  "zh": {
+    "contactQuote": "“请给我发送家具或画作的照片：我会亲自回复，提供初步估价和修复建议。”",
+    "msg": "请介绍作品、尺寸或推测年代……",
+    "videoIntro": "Jonathan 介绍代代相传的修复技艺。视频发布后即可观看。",
+    "video": [
+      [
+        "家具细木工艺",
+        "手工虫胶抛光",
+        "遵循父亲教给我的方法，手工涂刷数十层，使实心胡桃木重焕生机。"
+      ],
+      [
+        "绘画与金箔",
+        "如何识别真正的古董画框",
+        "在放大观察下，我检查金箔下的红土底层、裂纹和凿刻痕迹。"
+      ],
+      [
+        "雕塑",
+        "莱切石灰岩的保护",
+        "采用矿物加固方法，尊重萨伦托巴洛克石灰岩的天然孔隙。"
+      ]
+    ],
+    "inquiry": "我想了解以下作品的信息：",
+    "reserve": "我想预订所选作品或了解相关信息：",
+    "session": "演示登录已启用。个人资料仅保存在此浏览器中。"
+  },
+  "ja": {
+    "contactQuote": "「家具や絵画の写真をお送りください。私が直接、初期査定と修復のアドバイスをお返しします。」",
+    "msg": "作品の特徴、寸法、推定年代などをお知らせください…",
+    "videoIntro": "Jonathanが父から息子へ受け継がれてきた修復技術を紹介します。動画は公開後にご覧いただけます。",
+    "video": [
+      [
+        "家具木工",
+        "手作業によるシェラック磨き",
+        "父から教わったように何十層も手で塗り重ね、無垢のウォールナットをよみがえらせます。"
+      ],
+      [
+        "絵画と金箔",
+        "本物のアンティーク額縁を見分ける方法",
+        "拡大して金箔の下にあるボーロ、ひび割れ、のみの跡を調べます。"
+      ],
+      [
+        "彫刻",
+        "レッチェ石灰岩の保存",
+        "サレントのバロック石灰岩の自然な多孔性を尊重した鉱物による強化処理。"
+      ]
+    ],
+    "inquiry": "次の作品について詳細を知りたいです：",
+    "reserve": "選択した作品を予約するか、詳しい情報を希望します：",
+    "session": "デモログイン中です。プロフィール情報はこのブラウザ内にのみ保存されます。"
+  },
+  "ko": {
+    "contactQuote": "“가구나 그림의 사진을 보내 주세요. 제가 직접 초기 감정과 복원 조언을 담아 답변해 드리겠습니다.”",
+    "msg": "작품, 크기 또는 추정 시대에 대해 알려 주세요…",
+    "videoIntro": "Jonathan은 아버지에게서 아들로 전해진 복원 기술을 설명합니다. 동영상은 게시되면 시청할 수 있습니다.",
+    "video": [
+      [
+        "가구 목공예",
+        "손으로 문질러 하는 셸락 광택",
+        "아버지에게 배운 방법대로 수십 겹을 손으로 발라 원목 호두나무를 되살립니다."
+      ],
+      [
+        "회화와 금박",
+        "진품 액자를 알아보는 방법",
+        "확대해 금박 아래의 볼루스 바탕, 균열과 끌 자국을 살핍니다."
+      ],
+      [
+        "조각",
+        "레체 석회암의 보존",
+        "살렌토 바로크 석회암의 자연 다공성을 존중하는 광물질 강화 처리."
+      ]
+    ],
+    "inquiry": "다음 작품에 대해 정보를 받고 싶습니다:",
+    "reserve": "선택한 작품을 예약하거나 정보를 받고 싶습니다:",
+    "session": "데모 로그인 활성 상태입니다. 프로필 데이터는 이 브라우저에만 저장됩니다."
+  },
+  "ar": {
+    "contactQuote": "«أرسل لي صورة لأثاثك أو لوحتك، وسأرد عليك شخصياً بتقييم أولي ونصائح للترميم.»",
+    "msg": "أخبرنا عن القطعة أو أبعادها أو حقبتها المقدرة…",
+    "videoIntro": "يصف جوناثان تقنيات الترميم المتوارثة من الأب إلى الابن. ستتوفر المقاطع المصورة عند نشرها.",
+    "video": [
+      [
+        "صناعة الأثاث الخشبي",
+        "التلميع اليدوي بالشيلاك",
+        "عشرات الطبقات المطبقة يدوياً كما علمني والدي لإحياء خشب الجوز الصلب."
+      ],
+      [
+        "اللوحات والذهب",
+        "كيفية تمييز الإطار الأصيل",
+        "أفحص بالتكبير طبقة الطين التمهيدية والتشققات وآثار الإزميل تحت ورق الذهب."
+      ],
+      [
+        "النحت",
+        "صون الحجر الجيري في ليتشي",
+        "تقوية معدنية تحافظ على المسامية الطبيعية للحجر الجيري الباروكي في سالينتو."
+      ]
+    ],
+    "inquiry": "أرغب في الحصول على معلومات حول:",
+    "reserve": "أرغب في حجز اختياراتي أو تلقي معلومات عنها:",
+    "session": "تسجيل الدخول التجريبي نشط. لا تُخزن بيانات الملف الشخصي إلا في هذا المتصفح."
+  },
+  "he": {
+    "contactQuote": "״שלחו לי תמונה של הרהיט או הציור שלכם: אשיב אישית עם הערכה ראשונית ועצות לשחזור.״",
+    "msg": "ספרו לנו על הפריט, מידותיו או התקופה המשוערת שלו…",
+    "videoIntro": "ג׳ונתן מתאר טכניקות שימור שעברו מאב לבן. הסרטונים יהיו זמינים לאחר פרסומם.",
+    "video": [
+      [
+        "נגרות רהיטים",
+        "הברקה ידנית בשלאק",
+        "עשרות שכבות המיושמות ביד, כפי שלימד אותי אבי, כדי להחיות עץ אגוז מלא."
+      ],
+      [
+        "ציורים וזהב",
+        "כיצד לזהות מסגרת אותנטית",
+        "בהגדלה אני בוחן את שכבת הבולוס, הסדקים וסימני האזמל שמתחת לעלי הזהב."
+      ],
+      [
+        "פיסול",
+        "שימור אבן הגיר מלצ׳ה",
+        "חיזוק מינרלי המכבד את הנקבוביות הטבעית של אבן הגיר הבארוקית מסלנטו."
+      ]
+    ],
+    "inquiry": "אשמח לקבל מידע על:",
+    "reserve": "אשמח לשריין או לקבל מידע על הבחירה שלי:",
+    "session": "כניסת הדגמה פעילה. נתוני הפרופיל נשמרים בדפדפן זה בלבד."
+  },
+  "fa": {
+    "contactQuote": "«عکسی از مبلمان یا نقاشی خود برایم بفرستید؛ شخصاً با ارزیابی اولیه و توصیه‌های مرمت پاسخ می‌دهم.»",
+    "msg": "درباره اثر، ابعاد یا دوره تقریبی آن برایمان بنویسید…",
+    "videoIntro": "جاناتان روش‌های مرمتی را شرح می‌دهد که از پدر به پسر منتقل شده‌اند. ویدیوها پس از انتشار در دسترس خواهند بود.",
+    "video": [
+      [
+        "هنر ساخت مبلمان",
+        "پرداخت دستی شلاک",
+        "ده‌ها لایه که با دست و به روشی که پدرم آموخت اجرا می‌شوند تا چوب گردوی یکپارچه جان تازه بگیرد."
+      ],
+      [
+        "نقاشی و طلا",
+        "چگونگی تشخیص قاب اصیل",
+        "با بزرگنمایی، لایه بولوس، ترک‌ها و آثار قلم زیر ورق طلا را بررسی می‌کنم."
+      ],
+      [
+        "مجسمه‌سازی",
+        "حفاظت از سنگ آهک لچه",
+        "استحکام‌بخشی معدنی با احترام به تخلخل طبیعی سنگ آهک باروک سالنتو."
+      ]
+    ],
+    "inquiry": "مایلم درباره این موارد اطلاعات دریافت کنم:",
+    "reserve": "مایلم آثار انتخابی‌ام را رزرو کنم یا درباره آن‌ها اطلاعات بگیرم:",
+    "session": "ورود نمایشی فعال است. اطلاعات نمایه فقط در همین مرورگر ذخیره می‌شود."
+  },
+  "ur": {
+    "contactQuote": "«اپنے فرنیچر یا تصویر کی فوٹو مجھے بھیجیں: میں ابتدائی تخمینے اور بحالی کے مشورے کے ساتھ ذاتی طور پر جواب دوں گا۔»",
+    "msg": "اس چیز، اس کے ابعاد یا تخمینی دور کے بارے میں بتائیں…",
+    "videoIntro": "جوناتھن باپ سے بیٹے تک منتقل ہونے والی بحالی کی تکنیکیں بیان کرتے ہیں۔ ویڈیوز شائع ہونے پر دستیاب ہوں گی۔",
+    "video": [
+      [
+        "فرنیچر سازی",
+        "ہاتھ سے شیلیک پالش",
+        "میرے والد کے سکھائے طریقے کے مطابق ہاتھ سے لگائی گئی درجنوں تہیں، تاکہ ٹھوس اخروٹ کی لکڑی کو نئی زندگی ملے۔"
+      ],
+      [
+        "تصاویر اور سونا",
+        "اصلی فریم کی شناخت کیسے کریں",
+        "میں بڑھے ہوئے منظر میں سونے کی پرت کے نیچے بولس، قدرتی دراڑوں اور چھینی کے نشانوں کا معائنہ کرتا ہوں۔"
+      ],
+      [
+        "مجسمہ سازی",
+        "لیچے کے چونے کے پتھر کا تحفظ",
+        "معدنی مضبوطی جو سالینٹو کے باروک چونے کے پتھر کی قدرتی مسامیت کا احترام کرتی ہے۔"
+      ]
+    ],
+    "inquiry": "میں اس بارے میں معلومات چاہتا ہوں:",
+    "reserve": "میں اپنے منتخب فن پارے محفوظ کرنا یا ان کے بارے میں معلومات حاصل کرنا چاہتا ہوں:",
+    "session": "نمائشی سائن ان فعال ہے۔ پروفائل کا ڈیٹا صرف اسی براؤزر میں محفوظ ہوتا ہے۔"
+  },
+  "hi": {
+    "contactQuote": "“अपने फर्नीचर या चित्र की तस्वीर मुझे भेजें: मैं प्रारंभिक मूल्यांकन और पुनर्स्थापन के सुझावों के साथ व्यक्तिगत रूप से उत्तर दूँगा।”",
+    "msg": "वस्तु, उसके आकार या अनुमानित काल के बारे में बताएं…",
+    "videoIntro": "जोनाथन पिता से पुत्र तक पहुँची पुनर्स्थापन तकनीकों का वर्णन करते हैं। वीडियो प्रकाशित होने पर उपलब्ध होंगे।",
+    "video": [
+      [
+        "काष्ठ फर्नीचर निर्माण",
+        "हाथ से शैलैक पॉलिश",
+        "ठोस अखरोट की लकड़ी को पुनर्जीवित करने के लिए हाथ से लगाई गई दर्जनों परतें, जैसा मेरे पिता ने सिखाया।"
+      ],
+      [
+        "चित्रकारी और सोना",
+        "असली फ्रेम की पहचान कैसे करें",
+        "आवर्धन में मैं सोने की पत्ती के नीचे की बोलस परत, प्राकृतिक दरारों और छेनी के निशानों को देखता हूँ।"
+      ],
+      [
+        "मूर्तिकला",
+        "लेच्चे के चूना पत्थर का संरक्षण",
+        "खनिज सुदृढ़ीकरण जो सालेंतो के बारोक चूना पत्थर की प्राकृतिक सरंध्रता का सम्मान करता है।"
+      ]
+    ],
+    "inquiry": "मैं इसके बारे में जानकारी चाहता हूँ:",
+    "reserve": "मैं अपनी चुनी हुई वस्तुएँ आरक्षित करना या उनके बारे में जानकारी प्राप्त करना चाहता हूँ:",
+    "session": "डेमो लॉगिन सक्रिय है। प्रोफ़ाइल डेटा केवल इसी ब्राउज़र में संग्रहीत है।"
+  },
+  "bn": {
+    "contactQuote": "“আপনার আসবাব বা চিত্রের ছবি আমাকে পাঠান: প্রাথমিক মূল্যায়ন ও পুনরুদ্ধারের পরামর্শ দিয়ে আমি ব্যক্তিগতভাবে উত্তর দেব।”",
+    "msg": "বস্তুটি, তার মাপ বা আনুমানিক সময়কাল সম্পর্কে বলুন…",
+    "videoIntro": "জোনাথন বাবা থেকে ছেলের কাছে হস্তান্তরিত পুনরুদ্ধার কৌশল ব্যাখ্যা করেন। ভিডিও প্রকাশিত হলে দেখা যাবে।",
+    "video": [
+      [
+        "আসবাব নির্মাণ",
+        "হাত দিয়ে শ্যালাক পালিশ",
+        "ঠোস আখরোট কাঠকে পুনরুজ্জীবিত করতে বাবার শেখানো পদ্ধতিতে হাতে প্রয়োগ করা কয়েক ডজন স্তর।"
+      ],
+      [
+        "চিত্র ও সোনা",
+        "আসল ফ্রেম কীভাবে চিনবেন",
+        "বড় করে দেখে সোনার পাতার নিচের বোলাস স্তর, ফাটল ও ছেনির দাগ পরীক্ষা করি।"
+      ],
+      [
+        "ভাস্কর্য",
+        "লেচ্চের চুনাপাথর সংরক্ষণ",
+        "খনিজ দৃঢ়ীকরণ, যা সালেন্তোর বারোক চুনাপাথরের প্রাকৃতিক ছিদ্রযুক্ত গঠনকে সম্মান করে।"
+      ]
+    ],
+    "inquiry": "আমি এই বিষয়ে তথ্য চাই:",
+    "reserve": "আমি নির্বাচিত বস্তুগুলি সংরক্ষণ করতে বা সেগুলি সম্পর্কে তথ্য পেতে চাই:",
+    "session": "ডেমো সাইন-ইন সক্রিয়। প্রোফাইলের তথ্য শুধু এই ব্রাউজারেই সংরক্ষিত হয়।"
+  },
+  "th": {
+    "contactQuote": "“ส่งภาพเฟอร์นิเจอร์หรือภาพวาดของคุณมาให้ผม ผมจะตอบกลับด้วยตนเองพร้อมการประเมินเบื้องต้นและคำแนะนำเกี่ยวกับการบูรณะ”",
+    "msg": "บอกเราเกี่ยวกับชิ้นงาน ขนาด หรือยุคสมัยโดยประมาณ…",
+    "videoIntro": "โจนาธานอธิบายเทคนิคการบูรณะที่ถ่ายทอดจากพ่อสู่ลูก วิดีโอจะสามารถรับชมได้เมื่อเผยแพร่",
+    "video": [
+      [
+        "งานช่างเฟอร์นิเจอร์ไม้",
+        "การขัดเคลือบเชลแล็กด้วยมือ",
+        "เคลือบด้วยมือหลายสิบชั้นตามที่พ่อสอน เพื่อคืนชีวิตให้ไม้วอลนัทเนื้อแข็ง"
+      ],
+      [
+        "จิตรกรรมและทองคำ",
+        "วิธีสังเกตกรอบภาพของแท้",
+        "ผมใช้การขยายภาพตรวจดูชั้นดินรองทอง รอยแตกลายและรอยสิ่วใต้แผ่นทองคำเปลว"
+      ],
+      [
+        "ประติมากรรม",
+        "การอนุรักษ์หินปูนเลชเช",
+        "การเสริมความแข็งแรงด้วยแร่ธาตุที่รักษาความพรุนตามธรรมชาติของหินปูนบาโรกซาเลนโต"
+      ]
+    ],
+    "inquiry": "ฉันต้องการข้อมูลเกี่ยวกับ:",
+    "reserve": "ฉันต้องการจองหรือสอบถามข้อมูลเกี่ยวกับรายการที่เลือก:",
+    "session": "การเข้าสู่ระบบแบบสาธิตเปิดใช้งานอยู่ ข้อมูลโปรไฟล์จะถูกเก็บไว้ในเบราว์เซอร์นี้เท่านั้น"
+  },
+  "vi": {
+    "contactQuote": "“Hãy gửi cho tôi ảnh món đồ nội thất hoặc bức tranh của bạn: tôi sẽ trực tiếp trả lời với định giá sơ bộ và tư vấn phục chế.”",
+    "msg": "Hãy mô tả tác phẩm, kích thước hoặc niên đại ước tính…",
+    "videoIntro": "Jonathan giới thiệu các kỹ thuật phục chế được truyền từ cha sang con. Video sẽ có sẵn khi được công bố.",
+    "video": [
+      [
+        "Nghề mộc nội thất",
+        "Đánh bóng shellac thủ công",
+        "Hàng chục lớp được phủ bằng tay theo cách cha tôi dạy để hồi sinh gỗ óc chó nguyên khối."
+      ],
+      [
+        "Tranh và vàng",
+        "Cách nhận biết khung tranh đích thực",
+        "Dưới độ phóng đại, tôi kiểm tra lớp đất nền bolus, vết nứt và dấu đục dưới lá vàng."
+      ],
+      [
+        "Điêu khắc",
+        "Bảo tồn đá vôi Lecce",
+        "Gia cố khoáng chất tôn trọng độ xốp tự nhiên của đá vôi Baroque vùng Salento."
+      ]
+    ],
+    "inquiry": "Tôi muốn biết thông tin về:",
+    "reserve": "Tôi muốn đặt trước hoặc nhận thông tin về các tác phẩm đã chọn:",
+    "session": "Đăng nhập thử nghiệm đang hoạt động. Dữ liệu hồ sơ chỉ được lưu trong trình duyệt này."
+  },
+  "id": {
+    "contactQuote": "“Kirimkan foto furnitur atau lukisan Anda kepada saya: saya akan membalas secara pribadi dengan penaksiran awal dan saran restorasi.”",
+    "msg": "Ceritakan tentang benda, ukuran, atau perkiraan periodenya…",
+    "videoIntro": "Jonathan menjelaskan teknik restorasi yang diwariskan dari ayah kepada anak. Video akan tersedia setelah diterbitkan.",
+    "video": [
+      [
+        "Pertukangan furnitur",
+        "Pemolesan shellac dengan tangan",
+        "Puluhan lapisan diaplikasikan dengan tangan, sebagaimana diajarkan ayah saya, untuk menghidupkan kembali kayu walnut solid."
+      ],
+      [
+        "Lukisan dan emas",
+        "Cara mengenali bingkai autentik",
+        "Dengan pembesaran saya memeriksa lapisan bolus, retakan, dan bekas pahat di bawah daun emas."
+      ],
+      [
+        "Patung",
+        "Konservasi batu kapur Lecce",
+        "Konsolidasi mineral yang menghormati porositas alami batu kapur Barok Salento."
+      ]
+    ],
+    "inquiry": "Saya ingin mendapatkan informasi tentang:",
+    "reserve": "Saya ingin memesan atau memperoleh informasi tentang pilihan saya:",
+    "session": "Login demo aktif. Data profil hanya disimpan di peramban ini."
   }
 };
