@@ -1762,7 +1762,9 @@ function getItemLoc(item, code){
   const tr = dict && dict[item.id];
   if (!tr) return item;
   const card = window.DERCOLE_CARD_LOCALES[code]?.[item.id];
-  return { ...item, ...tr, ...card, detailLang: catEx[code] ? code : 'en' };
+  const specs = window.DERCOLE_SPEC_LOCALES?.[code]?.[item.id];
+  const detailLang = catEx[code] ? code : 'en';
+  return { ...item, ...tr, ...card, ...(specs ? { specs } : {}), detailLang, specLang: specs ? code : detailLang };
 }
 function getActiveLangMeta(code){
   const c = code || window.__currentLang || 'it';
@@ -2121,7 +2123,8 @@ function openProduct(id){
   $('#prod-title').textContent = item.title;
   $('#prod-price').textContent = formatLocalPrice(raw.priceNum, code);
   $('#prod-story').textContent = item.story;
-  ['#prod-story','#prod-specs','#prod-timeline','#jv-teaser','#jv-script'].forEach(sel => { $(sel).lang = item.detailLang || code; });
+  ['#prod-story','#prod-timeline','#jv-teaser','#jv-script'].forEach(sel => { $(sel).lang = item.detailLang || code; });
+  $('#prod-specs').lang = item.specLang || item.detailLang || code;
   $('#prod-specs').innerHTML = Object.entries(item.specs).map(([k,v]) => `<div class="spec-item"><small>${k}</small><span>${v}</span></div>`).join('');
   $('#prod-timeline').innerHTML = item.timeline.map(([t,d]) => `<div class="tl-step"><i></i><div><strong>${t}</strong><span>${d}</span></div></div>`).join('');
   if (ux) {
