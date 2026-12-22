@@ -1,0 +1,3605 @@
+/* Additional interface copy and catalog-card translations for all supported locales.
+ * Full product narratives, legal copy, journal and FAQ retain the existing locale
+ * or an explicitly identified English fallback until editorial translations arrive.
+ */
+window.DERCOLE_UI_LABELS = {
+  "it": {
+    "generation": "Generazione",
+    "handRestoration": "Restauro manuale",
+    "shellac": "Gommalacca",
+    "handPolish": "A tampone",
+    "pureGold": "Oro zecchino",
+    "antiqueGilding": "Doratura antica",
+    "lecceStone": "Pietra leccese",
+    "conservation": "Conservazione",
+    "close": "Chiudi",
+    "previous": "Opera precedente",
+    "next": "Opera successiva",
+    "remove": "Rimuovi",
+    "noResults": "Nessuna opera trovata.",
+    "backTop": "Torna all’inizio",
+    "cartEmpty": "La tua selezione è vuota.",
+    "cartHint": "Esplora le sale e aggiungi le opere che vuoi riservare.",
+    "timeline": "Timeline del restauro in bottega",
+    "details": "I dettagli che fanno la differenza",
+    "read": "Leggi la spiegazione",
+    "play": "Riproduci il video",
+    "login": "Accedi",
+    "register": "Registrati",
+    "password": "Password",
+    "name": "Nome e cognome",
+    "contact": "Email o telefono",
+    "subject": "Oggetto della richiesta",
+    "description": "Descrizione",
+    "send": "Invia richiesta a Jonathan",
+    "logout": "Esci",
+    "customerArea": "Area clienti e collezionisti",
+    "contactTitle": "Contatti e valutazioni gratuite",
+    "videoTitle": "Video del restauro",
+    "language": "Lingua",
+    "chooseLanguage": "Seleziona lingua",
+    "artworkInfo": "Informazioni sull’opera",
+    "restorationQuote": "Preventivo di restauro",
+    "appointment": "Appuntamento in bottega",
+    "accept": "Accetto",
+    "and": "e",
+    "minPassword": "Minimo 6 caratteri",
+    "photoAppraisal": "Valutazione fotografica in giornata",
+    "contactDemo": "Richiesta non inviata: modulo dimostrativo.",
+    "duplicate": "Opera già presente nella selezione",
+    "added": "Opera aggiunta alla selezione",
+    "addFirst": "Aggiungi prima un’opera alla selezione",
+    "loginDemo": "Accesso dimostrativo",
+    "registerDemo": "Registrazione dimostrativa",
+    "signedOut": "Disconnesso"
+  },
+  "en": {
+    "generation": "Generation",
+    "handRestoration": "Hand restoration",
+    "shellac": "Shellac",
+    "handPolish": "Hand-rubbed",
+    "pureGold": "Pure gold",
+    "antiqueGilding": "Antique gilding",
+    "lecceStone": "Lecce limestone",
+    "conservation": "Conservation",
+    "close": "Close",
+    "previous": "Previous artwork",
+    "next": "Next artwork",
+    "remove": "Remove",
+    "noResults": "No artworks found.",
+    "backTop": "Back to top",
+    "cartEmpty": "Your selection is empty.",
+    "cartHint": "Explore the halls and add the pieces you wish to reserve.",
+    "timeline": "Workshop restoration timeline",
+    "details": "The details that make the difference",
+    "read": "Read the explanation",
+    "play": "Play the video",
+    "login": "Sign in",
+    "register": "Register",
+    "password": "Password",
+    "name": "Full name",
+    "contact": "Email or phone",
+    "subject": "Subject of inquiry",
+    "description": "Description",
+    "send": "Send inquiry to Jonathan",
+    "logout": "Sign out",
+    "customerArea": "Customer and collector area",
+    "contactTitle": "Contact and free appraisals",
+    "videoTitle": "Restoration videos",
+    "language": "Language",
+    "chooseLanguage": "Select language",
+    "artworkInfo": "Artwork information",
+    "restorationQuote": "Restoration quote",
+    "appointment": "Workshop appointment",
+    "accept": "I accept",
+    "and": "and",
+    "minPassword": "At least 6 characters",
+    "photoAppraisal": "Same-day photo appraisal",
+    "contactDemo": "Inquiry not sent: demo form.",
+    "duplicate": "Artwork already in your selection",
+    "added": "Artwork added to your selection",
+    "addFirst": "Add an artwork to your selection first",
+    "loginDemo": "Demo sign-in",
+    "registerDemo": "Demo registration",
+    "signedOut": "Signed out"
+  },
+  "fr": {
+    "generation": "Génération",
+    "handRestoration": "Restauration manuelle",
+    "shellac": "Gomme-laque",
+    "handPolish": "Au tampon",
+    "pureGold": "Or pur",
+    "antiqueGilding": "Dorure ancienne",
+    "lecceStone": "Pierre de Lecce",
+    "conservation": "Conservation",
+    "close": "Fermer",
+    "previous": "Œuvre précédente",
+    "next": "Œuvre suivante",
+    "remove": "Retirer",
+    "noResults": "Aucune œuvre trouvée.",
+    "backTop": "Retour en haut",
+    "cartEmpty": "Votre sélection est vide.",
+    "cartHint": "Explorez les salles et ajoutez les pièces à réserver.",
+    "timeline": "Chronologie de la restauration en atelier",
+    "details": "Les détails qui font la différence",
+    "read": "Lire l’explication",
+    "play": "Lire la vidéo",
+    "login": "Se connecter",
+    "register": "S’inscrire",
+    "password": "Mot de passe",
+    "name": "Nom et prénom",
+    "contact": "E-mail ou téléphone",
+    "subject": "Objet de la demande",
+    "description": "Description",
+    "send": "Envoyer la demande à Jonathan",
+    "logout": "Se déconnecter",
+    "customerArea": "Espace clients et collectionneurs",
+    "contactTitle": "Contact et estimations gratuites",
+    "videoTitle": "Vidéos de restauration",
+    "language": "Langue",
+    "chooseLanguage": "Choisir la langue",
+    "artworkInfo": "Informations sur l’œuvre",
+    "restorationQuote": "Devis de restauration",
+    "appointment": "Rendez-vous à l’atelier",
+    "accept": "J’accepte",
+    "and": "et",
+    "minPassword": "6 caractères minimum",
+    "photoAppraisal": "Estimation sur photo dans la journée",
+    "contactDemo": "Demande non envoyée : formulaire de démonstration.",
+    "duplicate": "Œuvre déjà dans votre sélection",
+    "added": "Œuvre ajoutée à votre sélection",
+    "addFirst": "Ajoutez d’abord une œuvre à votre sélection",
+    "loginDemo": "Connexion de démonstration",
+    "registerDemo": "Inscription de démonstration",
+    "signedOut": "Déconnecté"
+  },
+  "de": {
+    "generation": "Generation",
+    "handRestoration": "Restaurierung von Hand",
+    "shellac": "Schellack",
+    "handPolish": "Handpolitur",
+    "pureGold": "Reines Gold",
+    "antiqueGilding": "Antike Vergoldung",
+    "lecceStone": "Lecce-Kalkstein",
+    "conservation": "Konservierung",
+    "close": "Schließen",
+    "previous": "Vorheriges Werk",
+    "next": "Nächstes Werk",
+    "remove": "Entfernen",
+    "noResults": "Keine Kunstwerke gefunden.",
+    "backTop": "Nach oben",
+    "cartEmpty": "Ihre Auswahl ist leer.",
+    "cartHint": "Erkunden Sie die Säle und fügen Sie gewünschte Stücke hinzu.",
+    "timeline": "Ablauf der Restaurierung in der Werkstatt",
+    "details": "Details, die den Unterschied machen",
+    "read": "Erklärung lesen",
+    "play": "Video abspielen",
+    "login": "Anmelden",
+    "register": "Registrieren",
+    "password": "Passwort",
+    "name": "Vor- und Nachname",
+    "contact": "E-Mail oder Telefon",
+    "subject": "Betreff der Anfrage",
+    "description": "Beschreibung",
+    "send": "Anfrage an Jonathan senden",
+    "logout": "Abmelden",
+    "customerArea": "Kunden- und Sammlerbereich",
+    "contactTitle": "Kontakt und kostenlose Schätzung",
+    "videoTitle": "Restaurierungsvideos",
+    "language": "Sprache",
+    "chooseLanguage": "Sprache wählen",
+    "artworkInfo": "Informationen zum Werk",
+    "restorationQuote": "Restaurierungsangebot",
+    "appointment": "Termin in der Werkstatt",
+    "accept": "Ich akzeptiere",
+    "and": "und",
+    "minPassword": "Mindestens 6 Zeichen",
+    "photoAppraisal": "Fotoschätzung am selben Tag",
+    "contactDemo": "Anfrage nicht gesendet: Demoformular.",
+    "duplicate": "Werk bereits in Ihrer Auswahl",
+    "added": "Werk zur Auswahl hinzugefügt",
+    "addFirst": "Fügen Sie zuerst ein Werk zur Auswahl hinzu",
+    "loginDemo": "Demo-Anmeldung",
+    "registerDemo": "Demo-Registrierung",
+    "signedOut": "Abgemeldet"
+  },
+  "es": {
+    "generation": "Generación",
+    "handRestoration": "Restauración manual",
+    "shellac": "Goma laca",
+    "handPolish": "A muñequilla",
+    "pureGold": "Oro puro",
+    "antiqueGilding": "Dorado antiguo",
+    "lecceStone": "Piedra de Lecce",
+    "conservation": "Conservación",
+    "close": "Cerrar",
+    "previous": "Obra anterior",
+    "next": "Obra siguiente",
+    "remove": "Eliminar",
+    "noResults": "No se encontraron obras.",
+    "backTop": "Volver arriba",
+    "cartEmpty": "Tu selección está vacía.",
+    "cartHint": "Explora las salas y añade las piezas que deseas reservar.",
+    "timeline": "Cronología de restauración en el taller",
+    "details": "Los detalles que marcan la diferencia",
+    "read": "Leer la explicación",
+    "play": "Reproducir el vídeo",
+    "login": "Iniciar sesión",
+    "register": "Registrarse",
+    "password": "Contraseña",
+    "name": "Nombre y apellidos",
+    "contact": "Correo o teléfono",
+    "subject": "Asunto de la consulta",
+    "description": "Descripción",
+    "send": "Enviar consulta a Jonathan",
+    "logout": "Cerrar sesión",
+    "customerArea": "Área de clientes y coleccionistas",
+    "contactTitle": "Contacto y tasaciones gratuitas",
+    "videoTitle": "Vídeos de restauración",
+    "language": "Idioma",
+    "chooseLanguage": "Seleccionar idioma",
+    "artworkInfo": "Información sobre la obra",
+    "restorationQuote": "Presupuesto de restauración",
+    "appointment": "Cita en el taller",
+    "accept": "Acepto",
+    "and": "y",
+    "minPassword": "Al menos 6 caracteres",
+    "photoAppraisal": "Tasación por foto en el día",
+    "contactDemo": "Consulta no enviada: formulario de demostración.",
+    "duplicate": "Obra ya incluida en tu selección",
+    "added": "Obra añadida a tu selección",
+    "addFirst": "Añade primero una obra a tu selección",
+    "loginDemo": "Acceso de demostración",
+    "registerDemo": "Registro de demostración",
+    "signedOut": "Sesión cerrada"
+  },
+  "pt": {
+    "generation": "Geração",
+    "handRestoration": "Restauro manual",
+    "shellac": "Goma-laca",
+    "handPolish": "À boneca",
+    "pureGold": "Ouro puro",
+    "antiqueGilding": "Douramento antigo",
+    "lecceStone": "Pedra de Lecce",
+    "conservation": "Conservação",
+    "close": "Fechar",
+    "previous": "Obra anterior",
+    "next": "Obra seguinte",
+    "remove": "Remover",
+    "noResults": "Nenhuma obra encontrada.",
+    "backTop": "Voltar ao topo",
+    "cartEmpty": "A sua seleção está vazia.",
+    "cartHint": "Explore as salas e adicione as peças que deseja reservar.",
+    "timeline": "Cronologia do restauro no ateliê",
+    "details": "Os detalhes que fazem a diferença",
+    "read": "Ler a explicação",
+    "play": "Reproduzir vídeo",
+    "login": "Entrar",
+    "register": "Registar",
+    "password": "Palavra-passe",
+    "name": "Nome completo",
+    "contact": "E-mail ou telefone",
+    "subject": "Assunto do pedido",
+    "description": "Descrição",
+    "send": "Enviar pedido a Jonathan",
+    "logout": "Sair",
+    "customerArea": "Área de clientes e colecionadores",
+    "contactTitle": "Contacto e avaliações gratuitas",
+    "videoTitle": "Vídeos de restauro",
+    "language": "Idioma",
+    "chooseLanguage": "Selecionar idioma",
+    "artworkInfo": "Informações sobre a obra",
+    "restorationQuote": "Orçamento de restauro",
+    "appointment": "Marcação no ateliê",
+    "accept": "Aceito",
+    "and": "e",
+    "minPassword": "Mínimo de 6 caracteres",
+    "photoAppraisal": "Avaliação por fotografia no mesmo dia",
+    "contactDemo": "Pedido não enviado: formulário de demonstração.",
+    "duplicate": "Obra já na sua seleção",
+    "added": "Obra adicionada à sua seleção",
+    "addFirst": "Adicione primeiro uma obra à seleção",
+    "loginDemo": "Acesso de demonstração",
+    "registerDemo": "Registo de demonstração",
+    "signedOut": "Sessão terminada"
+  },
+  "nl": {
+    "generation": "Generatie",
+    "handRestoration": "Handmatige restauratie",
+    "shellac": "Schellak",
+    "handPolish": "Handpolitoer",
+    "pureGold": "Zuiver goud",
+    "antiqueGilding": "Antieke vergulding",
+    "lecceStone": "Lecce-kalksteen",
+    "conservation": "Conservering",
+    "close": "Sluiten",
+    "previous": "Vorig kunstwerk",
+    "next": "Volgend kunstwerk",
+    "remove": "Verwijderen",
+    "noResults": "Geen kunstwerken gevonden.",
+    "backTop": "Naar boven",
+    "cartEmpty": "Uw selectie is leeg.",
+    "cartHint": "Verken de zalen en voeg gewenste stukken toe.",
+    "timeline": "Restauratietijdlijn in het atelier",
+    "details": "De details die het verschil maken",
+    "read": "Lees de uitleg",
+    "play": "Video afspelen",
+    "login": "Inloggen",
+    "register": "Registreren",
+    "password": "Wachtwoord",
+    "name": "Volledige naam",
+    "contact": "E-mail of telefoon",
+    "subject": "Onderwerp van verzoek",
+    "description": "Beschrijving",
+    "send": "Verzoek sturen aan Jonathan",
+    "logout": "Uitloggen",
+    "customerArea": "Klanten- en verzamelaarsruimte",
+    "contactTitle": "Contact en gratis taxaties",
+    "videoTitle": "Restauratievideo’s",
+    "language": "Taal",
+    "chooseLanguage": "Taal kiezen",
+    "artworkInfo": "Informatie over het kunstwerk",
+    "restorationQuote": "Restauratieofferte",
+    "appointment": "Afspraak in het atelier",
+    "accept": "Ik accepteer",
+    "and": "en",
+    "minPassword": "Minimaal 6 tekens",
+    "photoAppraisal": "Fototaxatie op dezelfde dag",
+    "contactDemo": "Verzoek niet verzonden: demoformulier.",
+    "duplicate": "Kunstwerk staat al in uw selectie",
+    "added": "Kunstwerk toegevoegd aan uw selectie",
+    "addFirst": "Voeg eerst een kunstwerk toe",
+    "loginDemo": "Demo-aanmelding",
+    "registerDemo": "Demoregistratie",
+    "signedOut": "Uitgelogd"
+  },
+  "pl": {
+    "generation": "Pokolenie",
+    "handRestoration": "Renowacja ręczna",
+    "shellac": "Szelak",
+    "handPolish": "Politurowanie ręczne",
+    "pureGold": "Czyste złoto",
+    "antiqueGilding": "Dawne złocenie",
+    "lecceStone": "Kamień z Lecce",
+    "conservation": "Konserwacja",
+    "close": "Zamknij",
+    "previous": "Poprzednie dzieło",
+    "next": "Następne dzieło",
+    "remove": "Usuń",
+    "noResults": "Nie znaleziono dzieł.",
+    "backTop": "Wróć na górę",
+    "cartEmpty": "Twój wybór jest pusty.",
+    "cartHint": "Odkryj sale i dodaj dzieła do rezerwacji.",
+    "timeline": "Przebieg renowacji w pracowni",
+    "details": "Detale, które robią różnicę",
+    "read": "Przeczytaj objaśnienie",
+    "play": "Odtwórz film",
+    "login": "Zaloguj się",
+    "register": "Zarejestruj się",
+    "password": "Hasło",
+    "name": "Imię i nazwisko",
+    "contact": "E-mail lub telefon",
+    "subject": "Temat zapytania",
+    "description": "Opis",
+    "send": "Wyślij zapytanie do Jonathana",
+    "logout": "Wyloguj się",
+    "customerArea": "Strefa klientów i kolekcjonerów",
+    "contactTitle": "Kontakt i bezpłatna wycena",
+    "videoTitle": "Filmy o renowacji",
+    "language": "Język",
+    "chooseLanguage": "Wybierz język",
+    "artworkInfo": "Informacje o dziele",
+    "restorationQuote": "Wycena renowacji",
+    "appointment": "Wizyta w pracowni",
+    "accept": "Akceptuję",
+    "and": "i",
+    "minPassword": "Co najmniej 6 znaków",
+    "photoAppraisal": "Wycena ze zdjęcia tego samego dnia",
+    "contactDemo": "Zapytanie niewysłane: formularz demonstracyjny.",
+    "duplicate": "Dzieło jest już w wyborze",
+    "added": "Dodano dzieło do wyboru",
+    "addFirst": "Najpierw dodaj dzieło do wyboru",
+    "loginDemo": "Logowanie demonstracyjne",
+    "registerDemo": "Rejestracja demonstracyjna",
+    "signedOut": "Wylogowano"
+  },
+  "ro": {
+    "generation": "Generație",
+    "handRestoration": "Restaurare manuală",
+    "shellac": "Șelac",
+    "handPolish": "Polișare manuală",
+    "pureGold": "Aur pur",
+    "antiqueGilding": "Aurire veche",
+    "lecceStone": "Piatră de Lecce",
+    "conservation": "Conservare",
+    "close": "Închide",
+    "previous": "Opera anterioară",
+    "next": "Opera următoare",
+    "remove": "Elimină",
+    "noResults": "Nu s-au găsit opere.",
+    "backTop": "Înapoi sus",
+    "cartEmpty": "Selecția ta este goală.",
+    "cartHint": "Explorează sălile și adaugă piesele de rezervat.",
+    "timeline": "Etapele restaurării în atelier",
+    "details": "Detaliile care fac diferența",
+    "read": "Citește explicația",
+    "play": "Redă videoclipul",
+    "login": "Autentificare",
+    "register": "Înregistrare",
+    "password": "Parolă",
+    "name": "Nume complet",
+    "contact": "E-mail sau telefon",
+    "subject": "Subiectul cererii",
+    "description": "Descriere",
+    "send": "Trimite cererea lui Jonathan",
+    "logout": "Deconectare",
+    "customerArea": "Zona clienților și colecționarilor",
+    "contactTitle": "Contact și evaluări gratuite",
+    "videoTitle": "Videoclipuri de restaurare",
+    "language": "Limbă",
+    "chooseLanguage": "Alege limba",
+    "artworkInfo": "Informații despre operă",
+    "restorationQuote": "Deviz de restaurare",
+    "appointment": "Programare în atelier",
+    "accept": "Accept",
+    "and": "și",
+    "minPassword": "Minimum 6 caractere",
+    "photoAppraisal": "Evaluare foto în aceeași zi",
+    "contactDemo": "Cerere netrimisă: formular demonstrativ.",
+    "duplicate": "Opera se află deja în selecție",
+    "added": "Operă adăugată în selecție",
+    "addFirst": "Adaugă mai întâi o operă",
+    "loginDemo": "Autentificare demonstrativă",
+    "registerDemo": "Înregistrare demonstrativă",
+    "signedOut": "Deconectat"
+  },
+  "el": {
+    "generation": "Γενιά",
+    "handRestoration": "Χειροποίητη αποκατάσταση",
+    "shellac": "Γομαλάκα",
+    "handPolish": "Με ταμπόν",
+    "pureGold": "Καθαρός χρυσός",
+    "antiqueGilding": "Παραδοσιακή επιχρύσωση",
+    "lecceStone": "Πέτρα Λέτσε",
+    "conservation": "Συντήρηση",
+    "close": "Κλείσιμο",
+    "previous": "Προηγούμενο έργο",
+    "next": "Επόμενο έργο",
+    "remove": "Αφαίρεση",
+    "noResults": "Δεν βρέθηκαν έργα.",
+    "backTop": "Επιστροφή στην κορυφή",
+    "cartEmpty": "Η επιλογή σας είναι κενή.",
+    "cartHint": "Εξερευνήστε τις αίθουσες και προσθέστε έργα για κράτηση.",
+    "timeline": "Στάδια αποκατάστασης στο εργαστήριο",
+    "details": "Οι λεπτομέρειες που κάνουν τη διαφορά",
+    "read": "Διαβάστε την εξήγηση",
+    "play": "Αναπαραγωγή βίντεο",
+    "login": "Σύνδεση",
+    "register": "Εγγραφή",
+    "password": "Κωδικός πρόσβασης",
+    "name": "Ονοματεπώνυμο",
+    "contact": "Email ή τηλέφωνο",
+    "subject": "Θέμα αιτήματος",
+    "description": "Περιγραφή",
+    "send": "Αποστολή αιτήματος στον Jonathan",
+    "logout": "Αποσύνδεση",
+    "customerArea": "Χώρος πελατών και συλλεκτών",
+    "contactTitle": "Επικοινωνία και δωρεάν εκτίμηση",
+    "videoTitle": "Βίντεο αποκατάστασης",
+    "language": "Γλώσσα",
+    "chooseLanguage": "Επιλογή γλώσσας",
+    "artworkInfo": "Πληροφορίες έργου",
+    "restorationQuote": "Προσφορά αποκατάστασης",
+    "appointment": "Ραντεβού στο εργαστήριο",
+    "accept": "Αποδέχομαι",
+    "and": "και",
+    "minPassword": "Τουλάχιστον 6 χαρακτήρες",
+    "photoAppraisal": "Εκτίμηση από φωτογραφία την ίδια μέρα",
+    "contactDemo": "Το αίτημα δεν εστάλη: δοκιμαστική φόρμα.",
+    "duplicate": "Το έργο είναι ήδη στην επιλογή σας",
+    "added": "Το έργο προστέθηκε στην επιλογή σας",
+    "addFirst": "Προσθέστε πρώτα ένα έργο",
+    "loginDemo": "Δοκιμαστική σύνδεση",
+    "registerDemo": "Δοκιμαστική εγγραφή",
+    "signedOut": "Αποσυνδεθήκατε"
+  },
+  "sv": {
+    "generation": "Generation",
+    "handRestoration": "Handrestaurering",
+    "shellac": "Schellack",
+    "handPolish": "Handpolering",
+    "pureGold": "Rent guld",
+    "antiqueGilding": "Antik förgyllning",
+    "lecceStone": "Lecce-kalksten",
+    "conservation": "Konservering",
+    "close": "Stäng",
+    "previous": "Föregående verk",
+    "next": "Nästa verk",
+    "remove": "Ta bort",
+    "noResults": "Inga konstverk hittades.",
+    "backTop": "Till toppen",
+    "cartEmpty": "Ditt urval är tomt.",
+    "cartHint": "Utforska salarna och lägg till verk att reservera.",
+    "timeline": "Restaureringens steg i verkstaden",
+    "details": "Detaljerna som gör skillnad",
+    "read": "Läs förklaringen",
+    "play": "Spela upp videon",
+    "login": "Logga in",
+    "register": "Registrera",
+    "password": "Lösenord",
+    "name": "Fullständigt namn",
+    "contact": "E-post eller telefon",
+    "subject": "Ärende",
+    "description": "Beskrivning",
+    "send": "Skicka förfrågan till Jonathan",
+    "logout": "Logga ut",
+    "customerArea": "Kund- och samlarområde",
+    "contactTitle": "Kontakt och gratis värdering",
+    "videoTitle": "Restaureringsvideor",
+    "language": "Språk",
+    "chooseLanguage": "Välj språk",
+    "artworkInfo": "Information om verket",
+    "restorationQuote": "Restaureringsoffert",
+    "appointment": "Besök i verkstaden",
+    "accept": "Jag godkänner",
+    "and": "och",
+    "minPassword": "Minst 6 tecken",
+    "photoAppraisal": "Fotovärdering samma dag",
+    "contactDemo": "Förfrågan inte skickad: demoformulär.",
+    "duplicate": "Verket finns redan i ditt urval",
+    "added": "Verket lades till i ditt urval",
+    "addFirst": "Lägg först till ett verk",
+    "loginDemo": "Demoinloggning",
+    "registerDemo": "Demoregistrering",
+    "signedOut": "Utloggad"
+  },
+  "da": {
+    "generation": "Generation",
+    "handRestoration": "Håndrestaurering",
+    "shellac": "Shellak",
+    "handPolish": "Håndpolering",
+    "pureGold": "Rent guld",
+    "antiqueGilding": "Antik forgyldning",
+    "lecceStone": "Lecce-kalksten",
+    "conservation": "Konservering",
+    "close": "Luk",
+    "previous": "Forrige værk",
+    "next": "Næste værk",
+    "remove": "Fjern",
+    "noResults": "Ingen kunstværker fundet.",
+    "backTop": "Til toppen",
+    "cartEmpty": "Dit udvalg er tomt.",
+    "cartHint": "Udforsk salene og tilføj værker til reservation.",
+    "timeline": "Restaureringens trin på værkstedet",
+    "details": "Detaljerne, der gør forskellen",
+    "read": "Læs forklaringen",
+    "play": "Afspil videoen",
+    "login": "Log ind",
+    "register": "Registrer",
+    "password": "Adgangskode",
+    "name": "Fulde navn",
+    "contact": "E-mail eller telefon",
+    "subject": "Emne for forespørgsel",
+    "description": "Beskrivelse",
+    "send": "Send forespørgsel til Jonathan",
+    "logout": "Log ud",
+    "customerArea": "Kunde- og samlerområde",
+    "contactTitle": "Kontakt og gratis vurdering",
+    "videoTitle": "Restaureringsvideoer",
+    "language": "Sprog",
+    "chooseLanguage": "Vælg sprog",
+    "artworkInfo": "Information om værket",
+    "restorationQuote": "Restaureringstilbud",
+    "appointment": "Aftale på værkstedet",
+    "accept": "Jeg accepterer",
+    "and": "og",
+    "minPassword": "Mindst 6 tegn",
+    "photoAppraisal": "Fotografisk vurdering samme dag",
+    "contactDemo": "Forespørgsel ikke sendt: demoformular.",
+    "duplicate": "Værket er allerede i dit udvalg",
+    "added": "Værk tilføjet dit udvalg",
+    "addFirst": "Tilføj først et værk",
+    "loginDemo": "Demologin",
+    "registerDemo": "Demoregistrering",
+    "signedOut": "Logget ud"
+  },
+  "fi": {
+    "generation": "Sukupolvi",
+    "handRestoration": "Käsin entisöinti",
+    "shellac": "Sellakka",
+    "handPolish": "Käsinkiillotus",
+    "pureGold": "Puhdas kulta",
+    "antiqueGilding": "Antiikkikultaus",
+    "lecceStone": "Leccen kalkkikivi",
+    "conservation": "Konservointi",
+    "close": "Sulje",
+    "previous": "Edellinen teos",
+    "next": "Seuraava teos",
+    "remove": "Poista",
+    "noResults": "Teoksia ei löytynyt.",
+    "backTop": "Takaisin ylös",
+    "cartEmpty": "Valintasi on tyhjä.",
+    "cartHint": "Tutustu saleihin ja lisää varattavat teokset.",
+    "timeline": "Entisöinnin vaiheet verstaalla",
+    "details": "Yksityiskohdat, jotka tekevät eron",
+    "read": "Lue selitys",
+    "play": "Toista video",
+    "login": "Kirjaudu",
+    "register": "Rekisteröidy",
+    "password": "Salasana",
+    "name": "Koko nimi",
+    "contact": "Sähköposti tai puhelin",
+    "subject": "Pyynnön aihe",
+    "description": "Kuvaus",
+    "send": "Lähetä pyyntö Jonathanille",
+    "logout": "Kirjaudu ulos",
+    "customerArea": "Asiakkaiden ja keräilijöiden alue",
+    "contactTitle": "Yhteys ja ilmainen arvio",
+    "videoTitle": "Entisöintivideot",
+    "language": "Kieli",
+    "chooseLanguage": "Valitse kieli",
+    "artworkInfo": "Teoksen tiedot",
+    "restorationQuote": "Entisöintitarjous",
+    "appointment": "Tapaaminen verstaalla",
+    "accept": "Hyväksyn",
+    "and": "ja",
+    "minPassword": "Vähintään 6 merkkiä",
+    "photoAppraisal": "Valokuva-arvio samana päivänä",
+    "contactDemo": "Pyyntöä ei lähetetty: demolomake.",
+    "duplicate": "Teos on jo valinnassasi",
+    "added": "Teos lisätty valintaan",
+    "addFirst": "Lisää ensin teos",
+    "loginDemo": "Demokirjautuminen",
+    "registerDemo": "Demorekisteröinti",
+    "signedOut": "Kirjauduttu ulos"
+  },
+  "no": {
+    "generation": "Generasjon",
+    "handRestoration": "Håndrestaurering",
+    "shellac": "Schellakk",
+    "handPolish": "Håndpolering",
+    "pureGold": "Rent gull",
+    "antiqueGilding": "Antikk forgylling",
+    "lecceStone": "Lecce-kalkstein",
+    "conservation": "Konservering",
+    "close": "Lukk",
+    "previous": "Forrige verk",
+    "next": "Neste verk",
+    "remove": "Fjern",
+    "noResults": "Ingen kunstverk funnet.",
+    "backTop": "Til toppen",
+    "cartEmpty": "Utvalget ditt er tomt.",
+    "cartHint": "Utforsk salene og legg til verk du vil reservere.",
+    "timeline": "Restaureringens trinn i verkstedet",
+    "details": "Detaljene som gjør forskjellen",
+    "read": "Les forklaringen",
+    "play": "Spill av videoen",
+    "login": "Logg inn",
+    "register": "Registrer",
+    "password": "Passord",
+    "name": "Fullt navn",
+    "contact": "E-post eller telefon",
+    "subject": "Emne for forespørsel",
+    "description": "Beskrivelse",
+    "send": "Send forespørsel til Jonathan",
+    "logout": "Logg ut",
+    "customerArea": "Kunde- og samlerområde",
+    "contactTitle": "Kontakt og gratis vurdering",
+    "videoTitle": "Restaureringsvideoer",
+    "language": "Språk",
+    "chooseLanguage": "Velg språk",
+    "artworkInfo": "Informasjon om verket",
+    "restorationQuote": "Restaureringstilbud",
+    "appointment": "Avtale i verkstedet",
+    "accept": "Jeg godtar",
+    "and": "og",
+    "minPassword": "Minst 6 tegn",
+    "photoAppraisal": "Fototaksering samme dag",
+    "contactDemo": "Forespørsel ikke sendt: demoskjema.",
+    "duplicate": "Verket er allerede i utvalget",
+    "added": "Verket lagt til i utvalget",
+    "addFirst": "Legg først til et verk",
+    "loginDemo": "Demoinnlogging",
+    "registerDemo": "Demoregistrering",
+    "signedOut": "Logget ut"
+  },
+  "cs": {
+    "generation": "Generace",
+    "handRestoration": "Ruční restaurování",
+    "shellac": "Šelak",
+    "handPolish": "Ruční politura",
+    "pureGold": "Ryzí zlato",
+    "antiqueGilding": "Staré zlacení",
+    "lecceStone": "Kámen z Lecce",
+    "conservation": "Konzervace",
+    "close": "Zavřít",
+    "previous": "Předchozí dílo",
+    "next": "Další dílo",
+    "remove": "Odebrat",
+    "noResults": "Nebyla nalezena žádná díla.",
+    "backTop": "Zpět nahoru",
+    "cartEmpty": "Váš výběr je prázdný.",
+    "cartHint": "Prohlédněte sály a přidejte díla k rezervaci.",
+    "timeline": "Průběh restaurování v dílně",
+    "details": "Detaily, které dělají rozdíl",
+    "read": "Přečíst vysvětlení",
+    "play": "Přehrát video",
+    "login": "Přihlásit se",
+    "register": "Registrovat",
+    "password": "Heslo",
+    "name": "Jméno a příjmení",
+    "contact": "E-mail nebo telefon",
+    "subject": "Předmět dotazu",
+    "description": "Popis",
+    "send": "Odeslat dotaz Jonathanovi",
+    "logout": "Odhlásit se",
+    "customerArea": "Zóna zákazníků a sběratelů",
+    "contactTitle": "Kontakt a bezplatné ocenění",
+    "videoTitle": "Videa o restaurování",
+    "language": "Jazyk",
+    "chooseLanguage": "Vyberte jazyk",
+    "artworkInfo": "Informace o díle",
+    "restorationQuote": "Nabídka restaurování",
+    "appointment": "Schůzka v dílně",
+    "accept": "Souhlasím",
+    "and": "a",
+    "minPassword": "Nejméně 6 znaků",
+    "photoAppraisal": "Ocenění podle fotografie tentýž den",
+    "contactDemo": "Dotaz nebyl odeslán: demo formulář.",
+    "duplicate": "Dílo již je ve výběru",
+    "added": "Dílo přidáno do výběru",
+    "addFirst": "Nejprve přidejte dílo",
+    "loginDemo": "Demo přihlášení",
+    "registerDemo": "Demo registrace",
+    "signedOut": "Odhlášeno"
+  },
+  "sk": {
+    "generation": "Generácia",
+    "handRestoration": "Ručné reštaurovanie",
+    "shellac": "Šelak",
+    "handPolish": "Ručná politúra",
+    "pureGold": "Rýdze zlato",
+    "antiqueGilding": "Staré pozlacovanie",
+    "lecceStone": "Kameň z Lecce",
+    "conservation": "Konzervovanie",
+    "close": "Zavrieť",
+    "previous": "Predchádzajúce dielo",
+    "next": "Nasledujúce dielo",
+    "remove": "Odstrániť",
+    "noResults": "Nenašli sa žiadne diela.",
+    "backTop": "Späť hore",
+    "cartEmpty": "Váš výber je prázdny.",
+    "cartHint": "Preskúmajte sály a pridajte diela na rezerváciu.",
+    "timeline": "Postup reštaurovania v dielni",
+    "details": "Detaily, ktoré robia rozdiel",
+    "read": "Prečítať vysvetlenie",
+    "play": "Prehrať video",
+    "login": "Prihlásiť sa",
+    "register": "Registrovať sa",
+    "password": "Heslo",
+    "name": "Meno a priezvisko",
+    "contact": "E-mail alebo telefón",
+    "subject": "Predmet žiadosti",
+    "description": "Opis",
+    "send": "Odoslať žiadosť Jonathanovi",
+    "logout": "Odhlásiť sa",
+    "customerArea": "Zóna zákazníkov a zberateľov",
+    "contactTitle": "Kontakt a bezplatné ocenenie",
+    "videoTitle": "Videá o reštaurovaní",
+    "language": "Jazyk",
+    "chooseLanguage": "Vybrať jazyk",
+    "artworkInfo": "Informácie o diele",
+    "restorationQuote": "Ponuka reštaurovania",
+    "appointment": "Stretnutie v dielni",
+    "accept": "Súhlasím",
+    "and": "a",
+    "minPassword": "Minimálne 6 znakov",
+    "photoAppraisal": "Ocenenie z fotografie v ten istý deň",
+    "contactDemo": "Žiadosť neodoslaná: demo formulár.",
+    "duplicate": "Dielo už je vo výbere",
+    "added": "Dielo pridané do výberu",
+    "addFirst": "Najskôr pridajte dielo",
+    "loginDemo": "Demo prihlásenie",
+    "registerDemo": "Demo registrácia",
+    "signedOut": "Odhlásené"
+  },
+  "hu": {
+    "generation": "Generáció",
+    "handRestoration": "Kézi restaurálás",
+    "shellac": "Sellak",
+    "handPolish": "Kézi politúrozás",
+    "pureGold": "Színarany",
+    "antiqueGilding": "Antik aranyozás",
+    "lecceStone": "Leccei mészkő",
+    "conservation": "Konzerválás",
+    "close": "Bezárás",
+    "previous": "Előző műtárgy",
+    "next": "Következő műtárgy",
+    "remove": "Eltávolítás",
+    "noResults": "Nem található műtárgy.",
+    "backTop": "Vissza a tetejére",
+    "cartEmpty": "A válogatása üres.",
+    "cartHint": "Fedezze fel a termeket és adjon hozzá lefoglalni kívánt műveket.",
+    "timeline": "A műhelyrestaurálás lépései",
+    "details": "A részletek, amelyek számítanak",
+    "read": "Magyarázat elolvasása",
+    "play": "Videó lejátszása",
+    "login": "Bejelentkezés",
+    "register": "Regisztráció",
+    "password": "Jelszó",
+    "name": "Teljes név",
+    "contact": "E-mail vagy telefon",
+    "subject": "A kérés tárgya",
+    "description": "Leírás",
+    "send": "Kérés küldése Jonathannak",
+    "logout": "Kijelentkezés",
+    "customerArea": "Ügyfél- és gyűjtői terület",
+    "contactTitle": "Kapcsolat és ingyenes értékbecslés",
+    "videoTitle": "Restaurálási videók",
+    "language": "Nyelv",
+    "chooseLanguage": "Nyelvválasztás",
+    "artworkInfo": "Műtárgyinformáció",
+    "restorationQuote": "Restaurálási árajánlat",
+    "appointment": "Időpont a műhelyben",
+    "accept": "Elfogadom",
+    "and": "és",
+    "minPassword": "Legalább 6 karakter",
+    "photoAppraisal": "Fényképes értékbecslés aznap",
+    "contactDemo": "A kérés nem lett elküldve: demóűrlap.",
+    "duplicate": "A műtárgy már szerepel a válogatásban",
+    "added": "A műtárgy hozzáadva",
+    "addFirst": "Először adjon hozzá egy műtárgyat",
+    "loginDemo": "Demóbejelentkezés",
+    "registerDemo": "Demóregisztráció",
+    "signedOut": "Kijelentkezve"
+  },
+  "bg": {
+    "generation": "Поколение",
+    "handRestoration": "Ръчна реставрация",
+    "shellac": "Шеллак",
+    "handPolish": "Ръчно полиране",
+    "pureGold": "Чисто злато",
+    "antiqueGilding": "Старинна позлата",
+    "lecceStone": "Камък от Лече",
+    "conservation": "Консервация",
+    "close": "Затвори",
+    "previous": "Предишно произведение",
+    "next": "Следващо произведение",
+    "remove": "Премахни",
+    "noResults": "Няма намерени произведения.",
+    "backTop": "Към началото",
+    "cartEmpty": "Вашата селекция е празна.",
+    "cartHint": "Разгледайте залите и добавете произведения за резервация.",
+    "timeline": "Етапи на реставрацията в ателието",
+    "details": "Детайлите, които правят разликата",
+    "read": "Прочети обяснението",
+    "play": "Пусни видеото",
+    "login": "Вход",
+    "register": "Регистрация",
+    "password": "Парола",
+    "name": "Име и фамилия",
+    "contact": "Имейл или телефон",
+    "subject": "Тема на запитването",
+    "description": "Описание",
+    "send": "Изпрати запитване до Джонатан",
+    "logout": "Изход",
+    "customerArea": "Зона за клиенти и колекционери",
+    "contactTitle": "Контакт и безплатна оценка",
+    "videoTitle": "Видеа за реставрация",
+    "language": "Език",
+    "chooseLanguage": "Изберете език",
+    "artworkInfo": "Информация за произведението",
+    "restorationQuote": "Оферта за реставрация",
+    "appointment": "Среща в ателието",
+    "accept": "Приемам",
+    "and": "и",
+    "minPassword": "Поне 6 знака",
+    "photoAppraisal": "Оценка по снимка в същия ден",
+    "contactDemo": "Запитването не е изпратено: демо формуляр.",
+    "duplicate": "Произведението вече е в селекцията",
+    "added": "Произведението е добавено",
+    "addFirst": "Първо добавете произведение",
+    "loginDemo": "Демо вход",
+    "registerDemo": "Демо регистрация",
+    "signedOut": "Излязохте"
+  },
+  "hr": {
+    "generation": "Generacija",
+    "handRestoration": "Ručna restauracija",
+    "shellac": "Šelak",
+    "handPolish": "Ručno politiranje",
+    "pureGold": "Čisto zlato",
+    "antiqueGilding": "Antička pozlata",
+    "lecceStone": "Kamen iz Leccea",
+    "conservation": "Konzerviranje",
+    "close": "Zatvori",
+    "previous": "Prethodno djelo",
+    "next": "Sljedeće djelo",
+    "remove": "Ukloni",
+    "noResults": "Nema pronađenih djela.",
+    "backTop": "Na vrh",
+    "cartEmpty": "Vaš je odabir prazan.",
+    "cartHint": "Istražite dvorane i dodajte djela za rezervaciju.",
+    "timeline": "Tijek restauracije u radionici",
+    "details": "Detalji koji čine razliku",
+    "read": "Pročitaj objašnjenje",
+    "play": "Pokreni video",
+    "login": "Prijavi se",
+    "register": "Registriraj se",
+    "password": "Lozinka",
+    "name": "Ime i prezime",
+    "contact": "E-pošta ili telefon",
+    "subject": "Predmet upita",
+    "description": "Opis",
+    "send": "Pošalji upit Jonathanu",
+    "logout": "Odjavi se",
+    "customerArea": "Područje za kupce i kolekcionare",
+    "contactTitle": "Kontakt i besplatna procjena",
+    "videoTitle": "Videozapisi restauracije",
+    "language": "Jezik",
+    "chooseLanguage": "Odaberi jezik",
+    "artworkInfo": "Informacije o djelu",
+    "restorationQuote": "Ponuda za restauraciju",
+    "appointment": "Termin u radionici",
+    "accept": "Prihvaćam",
+    "and": "i",
+    "minPassword": "Najmanje 6 znakova",
+    "photoAppraisal": "Procjena fotografije isti dan",
+    "contactDemo": "Upit nije poslan: demo obrazac.",
+    "duplicate": "Djelo je već u odabiru",
+    "added": "Djelo je dodano u odabir",
+    "addFirst": "Najprije dodajte djelo",
+    "loginDemo": "Demo prijava",
+    "registerDemo": "Demo registracija",
+    "signedOut": "Odjavljeni ste"
+  },
+  "sl": {
+    "generation": "Generacija",
+    "handRestoration": "Ročno restavriranje",
+    "shellac": "Šelak",
+    "handPolish": "Ročno poliranje",
+    "pureGold": "Čisto zlato",
+    "antiqueGilding": "Stara pozlata",
+    "lecceStone": "Kamen iz Lecceja",
+    "conservation": "Konserviranje",
+    "close": "Zapri",
+    "previous": "Prejšnje delo",
+    "next": "Naslednje delo",
+    "remove": "Odstrani",
+    "noResults": "Ni najdenih del.",
+    "backTop": "Na vrh",
+    "cartEmpty": "Vaš izbor je prazen.",
+    "cartHint": "Raziščite dvorane in dodajte dela za rezervacijo.",
+    "timeline": "Potek restavriranja v delavnici",
+    "details": "Podrobnosti, ki naredijo razliko",
+    "read": "Preberi razlago",
+    "play": "Predvajaj video",
+    "login": "Prijava",
+    "register": "Registracija",
+    "password": "Geslo",
+    "name": "Ime in priimek",
+    "contact": "E-pošta ali telefon",
+    "subject": "Zadeva povpraševanja",
+    "description": "Opis",
+    "send": "Pošlji povpraševanje Jonathanu",
+    "logout": "Odjava",
+    "customerArea": "Območje za stranke in zbiratelje",
+    "contactTitle": "Stik in brezplačna cenitev",
+    "videoTitle": "Videoposnetki restavriranja",
+    "language": "Jezik",
+    "chooseLanguage": "Izberi jezik",
+    "artworkInfo": "Informacije o delu",
+    "restorationQuote": "Ponudba za restavriranje",
+    "appointment": "Termin v delavnici",
+    "accept": "Sprejemam",
+    "and": "in",
+    "minPassword": "Najmanj 6 znakov",
+    "photoAppraisal": "Cenitev po fotografiji isti dan",
+    "contactDemo": "Povpraševanje ni poslano: demo obrazec.",
+    "duplicate": "Delo je že v izboru",
+    "added": "Delo je dodano v izbor",
+    "addFirst": "Najprej dodajte delo",
+    "loginDemo": "Demo prijava",
+    "registerDemo": "Demo registracija",
+    "signedOut": "Odjavljeni"
+  },
+  "et": {
+    "generation": "Põlvkond",
+    "handRestoration": "Käsitsi restaureerimine",
+    "shellac": "Šellak",
+    "handPolish": "Käsitsi poleerimine",
+    "pureGold": "Puhas kuld",
+    "antiqueGilding": "Antiikne kullatis",
+    "lecceStone": "Lecce lubjakivi",
+    "conservation": "Konserveerimine",
+    "close": "Sulge",
+    "previous": "Eelmine teos",
+    "next": "Järgmine teos",
+    "remove": "Eemalda",
+    "noResults": "Teoseid ei leitud.",
+    "backTop": "Tagasi üles",
+    "cartEmpty": "Teie valik on tühi.",
+    "cartHint": "Tutvuge saalidega ja lisage broneeritavad teosed.",
+    "timeline": "Restaureerimise etapid töökojas",
+    "details": "Detailid, mis loovad erinevuse",
+    "read": "Loe selgitust",
+    "play": "Esita video",
+    "login": "Logi sisse",
+    "register": "Registreeru",
+    "password": "Parool",
+    "name": "Täisnimi",
+    "contact": "E-post või telefon",
+    "subject": "Päringu teema",
+    "description": "Kirjeldus",
+    "send": "Saada päring Jonathanile",
+    "logout": "Logi välja",
+    "customerArea": "Klientide ja kollektsionääride ala",
+    "contactTitle": "Kontakt ja tasuta hindamine",
+    "videoTitle": "Restaureerimisvideod",
+    "language": "Keel",
+    "chooseLanguage": "Vali keel",
+    "artworkInfo": "Teave teose kohta",
+    "restorationQuote": "Restaureerimispakkumine",
+    "appointment": "Kohtumine töökojas",
+    "accept": "Nõustun",
+    "and": "ja",
+    "minPassword": "Vähemalt 6 märki",
+    "photoAppraisal": "Fotohinnang samal päeval",
+    "contactDemo": "Päringut ei saadetud: demovorm.",
+    "duplicate": "Teos on juba valikus",
+    "added": "Teos lisatud valikusse",
+    "addFirst": "Lisage esmalt teos",
+    "loginDemo": "Demo sisselogimine",
+    "registerDemo": "Demo registreerimine",
+    "signedOut": "Välja logitud"
+  },
+  "lv": {
+    "generation": "Paaudze",
+    "handRestoration": "Restaurācija ar rokām",
+    "shellac": "Šellaka",
+    "handPolish": "Pulēšana ar rokām",
+    "pureGold": "Tīrs zelts",
+    "antiqueGilding": "Antīks zeltījums",
+    "lecceStone": "Lečes kaļķakmens",
+    "conservation": "Konservācija",
+    "close": "Aizvērt",
+    "previous": "Iepriekšējais darbs",
+    "next": "Nākamais darbs",
+    "remove": "Noņemt",
+    "noResults": "Darbi nav atrasti.",
+    "backTop": "Atpakaļ augšā",
+    "cartEmpty": "Jūsu izlase ir tukša.",
+    "cartHint": "Apskatiet zāles un pievienojiet rezervējamos darbus.",
+    "timeline": "Restaurācijas posmi darbnīcā",
+    "details": "Detaļas, kas rada atšķirību",
+    "read": "Lasīt skaidrojumu",
+    "play": "Atskaņot video",
+    "login": "Pieteikties",
+    "register": "Reģistrēties",
+    "password": "Parole",
+    "name": "Vārds un uzvārds",
+    "contact": "E-pasts vai tālrunis",
+    "subject": "Pieprasījuma tēma",
+    "description": "Apraksts",
+    "send": "Nosūtīt pieprasījumu Džonatanam",
+    "logout": "Izrakstīties",
+    "customerArea": "Klientu un kolekcionāru zona",
+    "contactTitle": "Kontakti un bezmaksas novērtējums",
+    "videoTitle": "Restaurācijas video",
+    "language": "Valoda",
+    "chooseLanguage": "Izvēlieties valodu",
+    "artworkInfo": "Informācija par darbu",
+    "restorationQuote": "Restaurācijas tāme",
+    "appointment": "Tikšanās darbnīcā",
+    "accept": "Piekrītu",
+    "and": "un",
+    "minPassword": "Vismaz 6 rakstzīmes",
+    "photoAppraisal": "Foto novērtējums tajā pašā dienā",
+    "contactDemo": "Pieprasījums nav nosūtīts: demo veidlapa.",
+    "duplicate": "Darbs jau ir izlasē",
+    "added": "Darbs pievienots izlasei",
+    "addFirst": "Vispirms pievienojiet darbu",
+    "loginDemo": "Demo pieteikšanās",
+    "registerDemo": "Demo reģistrācija",
+    "signedOut": "Izrakstīts"
+  },
+  "lt": {
+    "generation": "Karta",
+    "handRestoration": "Rankinis restauravimas",
+    "shellac": "Šelakas",
+    "handPolish": "Rankinis poliravimas",
+    "pureGold": "Grynas auksas",
+    "antiqueGilding": "Antikvarinis auksavimas",
+    "lecceStone": "Lečės kalkakmenis",
+    "conservation": "Konservavimas",
+    "close": "Uždaryti",
+    "previous": "Ankstesnis kūrinys",
+    "next": "Kitas kūrinys",
+    "remove": "Pašalinti",
+    "noResults": "Kūrinių nerasta.",
+    "backTop": "Į viršų",
+    "cartEmpty": "Jūsų atranka tuščia.",
+    "cartHint": "Apžiūrėkite sales ir pridėkite norimus rezervuoti kūrinius.",
+    "timeline": "Restauravimo dirbtuvėse etapai",
+    "details": "Detalės, kurios lemia skirtumą",
+    "read": "Skaityti paaiškinimą",
+    "play": "Leisti vaizdo įrašą",
+    "login": "Prisijungti",
+    "register": "Registruotis",
+    "password": "Slaptažodis",
+    "name": "Vardas ir pavardė",
+    "contact": "El. paštas arba telefonas",
+    "subject": "Užklausos tema",
+    "description": "Aprašymas",
+    "send": "Siųsti užklausą Džonatanui",
+    "logout": "Atsijungti",
+    "customerArea": "Klientų ir kolekcininkų zona",
+    "contactTitle": "Kontaktai ir nemokamas vertinimas",
+    "videoTitle": "Restauravimo vaizdo įrašai",
+    "language": "Kalba",
+    "chooseLanguage": "Pasirinkti kalbą",
+    "artworkInfo": "Informacija apie kūrinį",
+    "restorationQuote": "Restauravimo sąmata",
+    "appointment": "Susitikimas dirbtuvėse",
+    "accept": "Sutinku",
+    "and": "ir",
+    "minPassword": "Bent 6 simboliai",
+    "photoAppraisal": "Vertinimas pagal nuotrauką tą pačią dieną",
+    "contactDemo": "Užklausa neišsiųsta: demonstracinė forma.",
+    "duplicate": "Kūrinys jau yra atrankoje",
+    "added": "Kūrinys pridėtas prie atrankos",
+    "addFirst": "Pirmiausia pridėkite kūrinį",
+    "loginDemo": "Demonstracinis prisijungimas",
+    "registerDemo": "Demonstracinė registracija",
+    "signedOut": "Atsijungta"
+  },
+  "mt": {
+    "generation": "Ġenerazzjoni",
+    "handRestoration": "Restawr bl-idejn",
+    "shellac": "Shellac",
+    "handPolish": "Illustrar bl-idejn",
+    "pureGold": "Deheb pur",
+    "antiqueGilding": "Induratura antika",
+    "lecceStone": "Ġebla ta’ Lecce",
+    "conservation": "Konservazzjoni",
+    "close": "Agħlaq",
+    "previous": "Opra preċedenti",
+    "next": "Opra li jmiss",
+    "remove": "Neħħi",
+    "noResults": "Ma nstabet l-ebda opra.",
+    "backTop": "Lura fuq",
+    "cartEmpty": "L-għażla tiegħek hija vojta.",
+    "cartHint": "Esplora s-swali u żid l-opri li trid tirriżerva.",
+    "timeline": "Stadji tar-restawr fil-ħanut",
+    "details": "Id-dettalji li jagħmlu d-differenza",
+    "read": "Aqra l-ispjegazzjoni",
+    "play": "Ara l-vidjo",
+    "login": "Idħol",
+    "register": "Irreġistra",
+    "password": "Password",
+    "name": "Isem sħiħ",
+    "contact": "Email jew telefon",
+    "subject": "Suġġett tat-talba",
+    "description": "Deskrizzjoni",
+    "send": "Ibgħat talba lil Jonathan",
+    "logout": "Oħroġ",
+    "customerArea": "Żona tal-klijenti u kolletturi",
+    "contactTitle": "Kuntatt u valutazzjoni bla ħlas",
+    "videoTitle": "Vidjows tar-restawr",
+    "language": "Lingwa",
+    "chooseLanguage": "Agħżel il-lingwa",
+    "artworkInfo": "Informazzjoni dwar l-opra",
+    "restorationQuote": "Kwotazzjoni għar-restawr",
+    "appointment": "Appuntament fil-ħanut",
+    "accept": "Naċċetta",
+    "and": "u",
+    "minPassword": "Mill-inqas 6 karattri",
+    "photoAppraisal": "Valutazzjoni bir-ritratt fl-istess jum",
+    "contactDemo": "Talba mhux mibgħuta: formola demo.",
+    "duplicate": "L-opra diġà fl-għażla tiegħek",
+    "added": "L-opra miżjuda fl-għażla",
+    "addFirst": "Żid opra l-ewwel",
+    "loginDemo": "Dħul demo",
+    "registerDemo": "Reġistrazzjoni demo",
+    "signedOut": "Ħriġt"
+  },
+  "ga": {
+    "generation": "Glúin",
+    "handRestoration": "Athchóiriú de láimh",
+    "shellac": "Seilic",
+    "handPolish": "Snasú de láimh",
+    "pureGold": "Ór íon",
+    "antiqueGilding": "Óraitheacht sheanda",
+    "lecceStone": "Aolchloch Lecce",
+    "conservation": "Caomhnú",
+    "close": "Dún",
+    "previous": "Saothar roimhe",
+    "next": "An chéad saothar eile",
+    "remove": "Bain",
+    "noResults": "Níor aimsíodh saothar.",
+    "backTop": "Fill ar an mbarr",
+    "cartEmpty": "Tá do rogha folamh.",
+    "cartHint": "Fiosraigh na hallaí agus cuir saothair le cur in áirithe.",
+    "timeline": "Céimeanna athchóirithe sa cheardlann",
+    "details": "Na mionsonraí a dhéanann an difríocht",
+    "read": "Léigh an míniú",
+    "play": "Seinn an físeán",
+    "login": "Sínigh isteach",
+    "register": "Cláraigh",
+    "password": "Pasfhocal",
+    "name": "Ainm iomlán",
+    "contact": "Ríomhphost nó teileafón",
+    "subject": "Ábhar an fhiosrúcháin",
+    "description": "Cur síos",
+    "send": "Seol fiosrúchán chuig Jonathan",
+    "logout": "Sínigh amach",
+    "customerArea": "Limistéar custaiméirí agus bailitheoirí",
+    "contactTitle": "Teagmháil agus luacháil saor in aisce",
+    "videoTitle": "Físeáin athchóirithe",
+    "language": "Teanga",
+    "chooseLanguage": "Roghnaigh teanga",
+    "artworkInfo": "Eolas faoin saothar",
+    "restorationQuote": "Meastachán athchóirithe",
+    "appointment": "Coinne sa cheardlann",
+    "accept": "Glacaim",
+    "and": "agus",
+    "minPassword": "6 charachtar ar a laghad",
+    "photoAppraisal": "Luacháil grianghraif an lá céanna",
+    "contactDemo": "Níor seoladh an fiosrúchán: foirm taispeána.",
+    "duplicate": "Tá an saothar sa rogha cheana",
+    "added": "Cuireadh an saothar leis an rogha",
+    "addFirst": "Cuir saothar leis ar dtús",
+    "loginDemo": "Logáil isteach taispeána",
+    "registerDemo": "Clárú taispeána",
+    "signedOut": "Sínithe amach"
+  },
+  "tr": {
+    "generation": "Nesil",
+    "handRestoration": "El işçiliğiyle restorasyon",
+    "shellac": "Şelak",
+    "handPolish": "Elle cilalama",
+    "pureGold": "Saf altın",
+    "antiqueGilding": "Antika yaldız",
+    "lecceStone": "Lecce kireçtaşı",
+    "conservation": "Konservasyon",
+    "close": "Kapat",
+    "previous": "Önceki eser",
+    "next": "Sonraki eser",
+    "remove": "Kaldır",
+    "noResults": "Eser bulunamadı.",
+    "backTop": "Başa dön",
+    "cartEmpty": "Seçiminiz boş.",
+    "cartHint": "Salonları keşfedin ve ayırtmak istediğiniz eserleri ekleyin.",
+    "timeline": "Atölyedeki restorasyon aşamaları",
+    "details": "Fark yaratan ayrıntılar",
+    "read": "Açıklamayı oku",
+    "play": "Videoyu oynat",
+    "login": "Giriş yap",
+    "register": "Kaydol",
+    "password": "Şifre",
+    "name": "Ad soyad",
+    "contact": "E-posta veya telefon",
+    "subject": "Talep konusu",
+    "description": "Açıklama",
+    "send": "Jonathan’a talep gönder",
+    "logout": "Çıkış yap",
+    "customerArea": "Müşteri ve koleksiyoncu alanı",
+    "contactTitle": "İletişim ve ücretsiz değerleme",
+    "videoTitle": "Restorasyon videoları",
+    "language": "Dil",
+    "chooseLanguage": "Dil seçin",
+    "artworkInfo": "Eser hakkında bilgi",
+    "restorationQuote": "Restorasyon teklifi",
+    "appointment": "Atölyede randevu",
+    "accept": "Kabul ediyorum",
+    "and": "ve",
+    "minPassword": "En az 6 karakter",
+    "photoAppraisal": "Aynı gün fotoğrafla değerleme",
+    "contactDemo": "Talep gönderilmedi: demo formu.",
+    "duplicate": "Eser zaten seçiminizde",
+    "added": "Eser seçiminize eklendi",
+    "addFirst": "Önce bir eser ekleyin",
+    "loginDemo": "Demo giriş",
+    "registerDemo": "Demo kayıt",
+    "signedOut": "Çıkış yapıldı"
+  },
+  "ru": {
+    "generation": "Поколение",
+    "handRestoration": "Ручная реставрация",
+    "shellac": "Шеллак",
+    "handPolish": "Ручная полировка",
+    "pureGold": "Чистое золото",
+    "antiqueGilding": "Старинная позолота",
+    "lecceStone": "Леччийский известняк",
+    "conservation": "Консервация",
+    "close": "Закрыть",
+    "previous": "Предыдущая работа",
+    "next": "Следующая работа",
+    "remove": "Удалить",
+    "noResults": "Произведения не найдены.",
+    "backTop": "Наверх",
+    "cartEmpty": "Ваша подборка пуста.",
+    "cartHint": "Осмотрите залы и добавьте работы для бронирования.",
+    "timeline": "Этапы реставрации в мастерской",
+    "details": "Детали, которые имеют значение",
+    "read": "Читать пояснение",
+    "play": "Воспроизвести видео",
+    "login": "Войти",
+    "register": "Зарегистрироваться",
+    "password": "Пароль",
+    "name": "Имя и фамилия",
+    "contact": "Эл. почта или телефон",
+    "subject": "Тема запроса",
+    "description": "Описание",
+    "send": "Отправить запрос Джонатану",
+    "logout": "Выйти",
+    "customerArea": "Зона клиентов и коллекционеров",
+    "contactTitle": "Контакты и бесплатная оценка",
+    "videoTitle": "Видео о реставрации",
+    "language": "Язык",
+    "chooseLanguage": "Выберите язык",
+    "artworkInfo": "Информация о произведении",
+    "restorationQuote": "Смета реставрации",
+    "appointment": "Встреча в мастерской",
+    "accept": "Я принимаю",
+    "and": "и",
+    "minPassword": "Не менее 6 символов",
+    "photoAppraisal": "Оценка по фото в тот же день",
+    "contactDemo": "Запрос не отправлен: демонстрационная форма.",
+    "duplicate": "Работа уже в подборке",
+    "added": "Работа добавлена в подборку",
+    "addFirst": "Сначала добавьте работу",
+    "loginDemo": "Демонстрационный вход",
+    "registerDemo": "Демонстрационная регистрация",
+    "signedOut": "Вы вышли"
+  },
+  "uk": {
+    "generation": "Покоління",
+    "handRestoration": "Ручна реставрація",
+    "shellac": "Шелак",
+    "handPolish": "Ручне полірування",
+    "pureGold": "Чисте золото",
+    "antiqueGilding": "Старовинна позолота",
+    "lecceStone": "Вапняк Лечче",
+    "conservation": "Консервація",
+    "close": "Закрити",
+    "previous": "Попередній твір",
+    "next": "Наступний твір",
+    "remove": "Видалити",
+    "noResults": "Творів не знайдено.",
+    "backTop": "На початок",
+    "cartEmpty": "Ваша добірка порожня.",
+    "cartHint": "Огляньте зали та додайте твори для резервування.",
+    "timeline": "Етапи реставрації в майстерні",
+    "details": "Деталі, що мають значення",
+    "read": "Читати пояснення",
+    "play": "Відтворити відео",
+    "login": "Увійти",
+    "register": "Зареєструватися",
+    "password": "Пароль",
+    "name": "Ім’я та прізвище",
+    "contact": "Ел. пошта або телефон",
+    "subject": "Тема запиту",
+    "description": "Опис",
+    "send": "Надіслати запит Джонатану",
+    "logout": "Вийти",
+    "customerArea": "Зона клієнтів і колекціонерів",
+    "contactTitle": "Контакти та безкоштовна оцінка",
+    "videoTitle": "Відео про реставрацію",
+    "language": "Мова",
+    "chooseLanguage": "Оберіть мову",
+    "artworkInfo": "Інформація про твір",
+    "restorationQuote": "Кошторис реставрації",
+    "appointment": "Зустріч у майстерні",
+    "accept": "Я приймаю",
+    "and": "і",
+    "minPassword": "Щонайменше 6 символів",
+    "photoAppraisal": "Оцінка за фото того ж дня",
+    "contactDemo": "Запит не надіслано: демонстраційна форма.",
+    "duplicate": "Твір уже в добірці",
+    "added": "Твір додано до добірки",
+    "addFirst": "Спочатку додайте твір",
+    "loginDemo": "Демонстраційний вхід",
+    "registerDemo": "Демонстраційна реєстрація",
+    "signedOut": "Ви вийшли"
+  },
+  "zh": {
+    "generation": "代",
+    "handRestoration": "手工修复",
+    "shellac": "虫胶",
+    "handPolish": "手工抛光",
+    "pureGold": "纯金",
+    "antiqueGilding": "古法镀金",
+    "lecceStone": "莱切石灰岩",
+    "conservation": "保护修复",
+    "close": "关闭",
+    "previous": "上一件作品",
+    "next": "下一件作品",
+    "remove": "移除",
+    "noResults": "未找到艺术品。",
+    "backTop": "返回顶部",
+    "cartEmpty": "您的收藏清单为空。",
+    "cartHint": "探索展厅并添加想要预订的作品。",
+    "timeline": "工坊修复时间线",
+    "details": "细节成就差异",
+    "read": "阅读讲解",
+    "play": "播放视频",
+    "login": "登录",
+    "register": "注册",
+    "password": "密码",
+    "name": "姓名",
+    "contact": "电子邮件或电话",
+    "subject": "咨询主题",
+    "description": "描述",
+    "send": "向乔纳森发送咨询",
+    "logout": "退出登录",
+    "customerArea": "客户与收藏家专区",
+    "contactTitle": "联系我们及免费估价",
+    "videoTitle": "修复视频",
+    "language": "语言",
+    "chooseLanguage": "选择语言",
+    "artworkInfo": "作品信息",
+    "restorationQuote": "修复报价",
+    "appointment": "工坊预约",
+    "accept": "我接受",
+    "and": "与",
+    "minPassword": "至少6个字符",
+    "photoAppraisal": "当天照片估价",
+    "contactDemo": "咨询未发送：演示表单。",
+    "duplicate": "作品已在您的清单中",
+    "added": "作品已添加至清单",
+    "addFirst": "请先添加作品",
+    "loginDemo": "演示登录",
+    "registerDemo": "演示注册",
+    "signedOut": "已退出"
+  },
+  "ja": {
+    "generation": "世代",
+    "handRestoration": "手作業による修復",
+    "shellac": "シェラック",
+    "handPolish": "手磨き",
+    "pureGold": "純金",
+    "antiqueGilding": "伝統的な金箔仕上げ",
+    "lecceStone": "レッチェ石灰岩",
+    "conservation": "保存修復",
+    "close": "閉じる",
+    "previous": "前の作品",
+    "next": "次の作品",
+    "remove": "削除",
+    "noResults": "作品が見つかりません。",
+    "backTop": "ページ上部へ",
+    "cartEmpty": "選択リストは空です。",
+    "cartHint": "展示室を巡り、予約したい作品を追加してください。",
+    "timeline": "工房での修復工程",
+    "details": "違いを生む細部",
+    "read": "解説を読む",
+    "play": "動画を再生",
+    "login": "ログイン",
+    "register": "登録",
+    "password": "パスワード",
+    "name": "氏名",
+    "contact": "メールまたは電話",
+    "subject": "お問い合わせの件名",
+    "description": "説明",
+    "send": "ジョナサンに問い合わせる",
+    "logout": "ログアウト",
+    "customerArea": "顧客・コレクター向けエリア",
+    "contactTitle": "お問い合わせ・無料査定",
+    "videoTitle": "修復動画",
+    "language": "言語",
+    "chooseLanguage": "言語を選択",
+    "artworkInfo": "作品情報",
+    "restorationQuote": "修復見積もり",
+    "appointment": "工房の予約",
+    "accept": "同意します",
+    "and": "および",
+    "minPassword": "6文字以上",
+    "photoAppraisal": "写真による当日査定",
+    "contactDemo": "問い合わせは送信されていません：デモフォーム。",
+    "duplicate": "作品は選択済みです",
+    "added": "作品を選択リストに追加しました",
+    "addFirst": "先に作品を追加してください",
+    "loginDemo": "デモログイン",
+    "registerDemo": "デモ登録",
+    "signedOut": "ログアウトしました"
+  },
+  "ko": {
+    "generation": "세대",
+    "handRestoration": "수작업 복원",
+    "shellac": "셸락",
+    "handPolish": "손광택",
+    "pureGold": "순금",
+    "antiqueGilding": "전통 금박",
+    "lecceStone": "레체 석회암",
+    "conservation": "보존",
+    "close": "닫기",
+    "previous": "이전 작품",
+    "next": "다음 작품",
+    "remove": "제거",
+    "noResults": "작품을 찾을 수 없습니다.",
+    "backTop": "맨 위로",
+    "cartEmpty": "선택 목록이 비어 있습니다.",
+    "cartHint": "전시실을 둘러보고 예약할 작품을 추가하세요.",
+    "timeline": "공방 복원 과정",
+    "details": "차이를 만드는 디테일",
+    "read": "설명 읽기",
+    "play": "영상 재생",
+    "login": "로그인",
+    "register": "회원가입",
+    "password": "비밀번호",
+    "name": "성명",
+    "contact": "이메일 또는 전화",
+    "subject": "문의 주제",
+    "description": "설명",
+    "send": "조나단에게 문의 보내기",
+    "logout": "로그아웃",
+    "customerArea": "고객 및 수집가 공간",
+    "contactTitle": "연락처 및 무료 감정",
+    "videoTitle": "복원 영상",
+    "language": "언어",
+    "chooseLanguage": "언어 선택",
+    "artworkInfo": "작품 정보",
+    "restorationQuote": "복원 견적",
+    "appointment": "공방 방문 예약",
+    "accept": "동의합니다",
+    "and": "및",
+    "minPassword": "최소 6자",
+    "photoAppraisal": "당일 사진 감정",
+    "contactDemo": "문의가 전송되지 않았습니다: 데모 양식.",
+    "duplicate": "이미 선택한 작품입니다",
+    "added": "작품이 선택 목록에 추가되었습니다",
+    "addFirst": "먼저 작품을 추가하세요",
+    "loginDemo": "데모 로그인",
+    "registerDemo": "데모 회원가입",
+    "signedOut": "로그아웃되었습니다"
+  },
+  "ar": {
+    "generation": "جيل",
+    "handRestoration": "ترميم يدوي",
+    "shellac": "شيلاك",
+    "handPolish": "تلميع يدوي",
+    "pureGold": "ذهب خالص",
+    "antiqueGilding": "تذهيب أثري",
+    "lecceStone": "حجر ليتشي الجيري",
+    "conservation": "الحفظ",
+    "close": "إغلاق",
+    "previous": "العمل السابق",
+    "next": "العمل التالي",
+    "remove": "إزالة",
+    "noResults": "لم يتم العثور على أعمال.",
+    "backTop": "العودة للأعلى",
+    "cartEmpty": "اختيارك فارغ.",
+    "cartHint": "استكشف الصالات وأضف الأعمال التي ترغب في حجزها.",
+    "timeline": "مراحل الترميم في الورشة",
+    "details": "التفاصيل التي تصنع الفرق",
+    "read": "اقرأ الشرح",
+    "play": "شغّل الفيديو",
+    "login": "تسجيل الدخول",
+    "register": "إنشاء حساب",
+    "password": "كلمة المرور",
+    "name": "الاسم الكامل",
+    "contact": "البريد الإلكتروني أو الهاتف",
+    "subject": "موضوع الاستفسار",
+    "description": "الوصف",
+    "send": "أرسل طلباً إلى جوناثان",
+    "logout": "تسجيل الخروج",
+    "customerArea": "منطقة العملاء وهواة الجمع",
+    "contactTitle": "التواصل والتقييم المجاني",
+    "videoTitle": "فيديوهات الترميم",
+    "language": "اللغة",
+    "chooseLanguage": "اختر اللغة",
+    "artworkInfo": "معلومات عن العمل",
+    "restorationQuote": "عرض سعر الترميم",
+    "appointment": "موعد في الورشة",
+    "accept": "أوافق",
+    "and": "و",
+    "minPassword": "6 أحرف على الأقل",
+    "photoAppraisal": "تقييم بالصور في اليوم نفسه",
+    "contactDemo": "لم يُرسل الطلب: نموذج تجريبي.",
+    "duplicate": "العمل موجود بالفعل في اختيارك",
+    "added": "تمت إضافة العمل إلى اختيارك",
+    "addFirst": "أضف عملاً أولاً",
+    "loginDemo": "دخول تجريبي",
+    "registerDemo": "تسجيل تجريبي",
+    "signedOut": "تم تسجيل الخروج"
+  },
+  "he": {
+    "generation": "דור",
+    "handRestoration": "שחזור ידני",
+    "shellac": "שלאק",
+    "handPolish": "ליטוש ידני",
+    "pureGold": "זהב טהור",
+    "antiqueGilding": "הזהבה עתיקה",
+    "lecceStone": "אבן גיר מלצ׳ה",
+    "conservation": "שימור",
+    "close": "סגור",
+    "previous": "היצירה הקודמת",
+    "next": "היצירה הבאה",
+    "remove": "הסר",
+    "noResults": "לא נמצאו יצירות.",
+    "backTop": "חזרה לראש הדף",
+    "cartEmpty": "הבחירה שלך ריקה.",
+    "cartHint": "סייר באולמות והוסף יצירות שתרצה להזמין.",
+    "timeline": "שלבי השחזור בסדנה",
+    "details": "הפרטים שעושים את ההבדל",
+    "read": "קרא את ההסבר",
+    "play": "נגן את הסרטון",
+    "login": "התחברות",
+    "register": "הרשמה",
+    "password": "סיסמה",
+    "name": "שם מלא",
+    "contact": "דוא״ל או טלפון",
+    "subject": "נושא הפנייה",
+    "description": "תיאור",
+    "send": "שלח פנייה לג׳ונתן",
+    "logout": "התנתקות",
+    "customerArea": "אזור לקוחות ואספנים",
+    "contactTitle": "יצירת קשר והערכה חינם",
+    "videoTitle": "סרטוני שחזור",
+    "language": "שפה",
+    "chooseLanguage": "בחר שפה",
+    "artworkInfo": "מידע על היצירה",
+    "restorationQuote": "הצעת מחיר לשחזור",
+    "appointment": "פגישה בסדנה",
+    "accept": "אני מסכים",
+    "and": "ו",
+    "minPassword": "לפחות 6 תווים",
+    "photoAppraisal": "הערכה מתמונה באותו יום",
+    "contactDemo": "הפנייה לא נשלחה: טופס הדגמה.",
+    "duplicate": "היצירה כבר בבחירה שלך",
+    "added": "היצירה נוספה לבחירה",
+    "addFirst": "יש להוסיף יצירה תחילה",
+    "loginDemo": "כניסה להדגמה",
+    "registerDemo": "הרשמת הדגמה",
+    "signedOut": "התנתקת"
+  },
+  "fa": {
+    "generation": "نسل",
+    "handRestoration": "مرمت دستی",
+    "shellac": "شلاک",
+    "handPolish": "صیقل دستی",
+    "pureGold": "طلای خالص",
+    "antiqueGilding": "طلاکاری قدیمی",
+    "lecceStone": "سنگ آهک لچه",
+    "conservation": "حفاظت",
+    "close": "بستن",
+    "previous": "اثر قبلی",
+    "next": "اثر بعدی",
+    "remove": "حذف",
+    "noResults": "اثری یافت نشد.",
+    "backTop": "بازگشت به بالا",
+    "cartEmpty": "گزینش شما خالی است.",
+    "cartHint": "سالن‌ها را بگردید و آثار دلخواه برای رزرو را اضافه کنید.",
+    "timeline": "مراحل مرمت در کارگاه",
+    "details": "جزئیاتی که تفاوت ایجاد می‌کنند",
+    "read": "خواندن توضیح",
+    "play": "پخش ویدئو",
+    "login": "ورود",
+    "register": "ثبت‌نام",
+    "password": "رمز عبور",
+    "name": "نام و نام خانوادگی",
+    "contact": "ایمیل یا تلفن",
+    "subject": "موضوع درخواست",
+    "description": "شرح",
+    "send": "ارسال درخواست به جاناتان",
+    "logout": "خروج",
+    "customerArea": "بخش مشتریان و مجموعه‌داران",
+    "contactTitle": "تماس و ارزیابی رایگان",
+    "videoTitle": "ویدئوهای مرمت",
+    "language": "زبان",
+    "chooseLanguage": "انتخاب زبان",
+    "artworkInfo": "اطلاعات اثر",
+    "restorationQuote": "برآورد هزینه مرمت",
+    "appointment": "وقت ملاقات در کارگاه",
+    "accept": "می‌پذیرم",
+    "and": "و",
+    "minPassword": "حداقل ۶ نویسه",
+    "photoAppraisal": "ارزیابی عکس در همان روز",
+    "contactDemo": "درخواست ارسال نشد: فرم نمایشی.",
+    "duplicate": "اثر قبلاً در گزینش شماست",
+    "added": "اثر به گزینش اضافه شد",
+    "addFirst": "ابتدا اثری اضافه کنید",
+    "loginDemo": "ورود نمایشی",
+    "registerDemo": "ثبت‌نام نمایشی",
+    "signedOut": "خارج شدید"
+  },
+  "ur": {
+    "generation": "نسل",
+    "handRestoration": "دستی مرمت",
+    "shellac": "شیلیک",
+    "handPolish": "ہاتھ سے پالش",
+    "pureGold": "خالص سونا",
+    "antiqueGilding": "قدیم سنہری ملمع",
+    "lecceStone": "لیچے کا چونا پتھر",
+    "conservation": "تحفظ",
+    "close": "بند کریں",
+    "previous": "پچھلا فن پارہ",
+    "next": "اگلا فن پارہ",
+    "remove": "ہٹائیں",
+    "noResults": "کوئی فن پارہ نہیں ملا۔",
+    "backTop": "اوپر جائیں",
+    "cartEmpty": "آپ کا انتخاب خالی ہے۔",
+    "cartHint": "ہال دیکھیں اور محفوظ کرنے کے لیے مطلوبہ فن پارے شامل کریں۔",
+    "timeline": "ورکشاپ میں مرمت کے مراحل",
+    "details": "وہ تفصیلات جو فرق پیدا کرتی ہیں",
+    "read": "وضاحت پڑھیں",
+    "play": "ویڈیو چلائیں",
+    "login": "سائن ان",
+    "register": "رجسٹر کریں",
+    "password": "پاس ورڈ",
+    "name": "پورا نام",
+    "contact": "ای میل یا فون",
+    "subject": "درخواست کا موضوع",
+    "description": "تفصیل",
+    "send": "جوناتھن کو درخواست بھیجیں",
+    "logout": "سائن آؤٹ",
+    "customerArea": "صارفین اور جمع کنندگان کا حصہ",
+    "contactTitle": "رابطہ اور مفت قدر پیمائی",
+    "videoTitle": "مرمت کی ویڈیوز",
+    "language": "زبان",
+    "chooseLanguage": "زبان منتخب کریں",
+    "artworkInfo": "فن پارے کی معلومات",
+    "restorationQuote": "مرمت کا تخمینہ",
+    "appointment": "ورکشاپ میں ملاقات",
+    "accept": "میں قبول کرتا ہوں",
+    "and": "اور",
+    "minPassword": "کم از کم 6 حروف",
+    "photoAppraisal": "اسی دن تصویر سے تخمینہ",
+    "contactDemo": "درخواست نہیں بھیجی گئی: ڈیمو فارم۔",
+    "duplicate": "فن پارہ پہلے ہی انتخاب میں ہے",
+    "added": "فن پارہ انتخاب میں شامل ہوگیا",
+    "addFirst": "پہلے فن پارہ شامل کریں",
+    "loginDemo": "ڈیمو سائن ان",
+    "registerDemo": "ڈیمو رجسٹریشن",
+    "signedOut": "سائن آؤٹ ہوگیا"
+  },
+  "hi": {
+    "generation": "पीढ़ी",
+    "handRestoration": "हस्त पुनर्स्थापन",
+    "shellac": "शैलैक",
+    "handPolish": "हाथ से पॉलिश",
+    "pureGold": "शुद्ध सोना",
+    "antiqueGilding": "प्राचीन स्वर्णलेपन",
+    "lecceStone": "लेच्चे चूना पत्थर",
+    "conservation": "संरक्षण",
+    "close": "बंद करें",
+    "previous": "पिछली कलाकृति",
+    "next": "अगली कलाकृति",
+    "remove": "हटाएँ",
+    "noResults": "कोई कलाकृति नहीं मिली।",
+    "backTop": "ऊपर जाएँ",
+    "cartEmpty": "आपका चयन खाली है।",
+    "cartHint": "दीर्घाएँ देखें और आरक्षित करने के लिए कलाकृतियाँ जोड़ें।",
+    "timeline": "कार्यशाला में पुनर्स्थापन के चरण",
+    "details": "वे बारीकियाँ जो अंतर पैदा करती हैं",
+    "read": "व्याख्या पढ़ें",
+    "play": "वीडियो चलाएँ",
+    "login": "साइन इन",
+    "register": "पंजीकरण",
+    "password": "पासवर्ड",
+    "name": "पूरा नाम",
+    "contact": "ईमेल या फ़ोन",
+    "subject": "पूछताछ का विषय",
+    "description": "विवरण",
+    "send": "जोनाथन को अनुरोध भेजें",
+    "logout": "साइन आउट",
+    "customerArea": "ग्राहक और संग्राहक क्षेत्र",
+    "contactTitle": "संपर्क और निःशुल्क मूल्यांकन",
+    "videoTitle": "पुनर्स्थापन वीडियो",
+    "language": "भाषा",
+    "chooseLanguage": "भाषा चुनें",
+    "artworkInfo": "कलाकृति की जानकारी",
+    "restorationQuote": "पुनर्स्थापन अनुमान",
+    "appointment": "कार्यशाला में मुलाक़ात",
+    "accept": "मैं स्वीकार करता हूँ",
+    "and": "और",
+    "minPassword": "कम से कम 6 अक्षर",
+    "photoAppraisal": "उसी दिन फोटो मूल्यांकन",
+    "contactDemo": "अनुरोध नहीं भेजा गया: डेमो फ़ॉर्म।",
+    "duplicate": "कलाकृति पहले से चयन में है",
+    "added": "कलाकृति चयन में जोड़ दी गई",
+    "addFirst": "पहले कलाकृति जोड़ें",
+    "loginDemo": "डेमो साइन इन",
+    "registerDemo": "डेमो पंजीकरण",
+    "signedOut": "साइन आउट हो गया"
+  },
+  "bn": {
+    "generation": "প্রজন্ম",
+    "handRestoration": "হাতে পুনরুদ্ধার",
+    "shellac": "শেলাক",
+    "handPolish": "হাতে পালিশ",
+    "pureGold": "খাঁটি সোনা",
+    "antiqueGilding": "প্রাচীন স্বর্ণলেপ",
+    "lecceStone": "লেচ্চের চুনাপাথর",
+    "conservation": "সংরক্ষণ",
+    "close": "বন্ধ করুন",
+    "previous": "আগের শিল্পকর্ম",
+    "next": "পরের শিল্পকর্ম",
+    "remove": "সরান",
+    "noResults": "কোনো শিল্পকর্ম পাওয়া যায়নি।",
+    "backTop": "উপরে ফিরুন",
+    "cartEmpty": "আপনার নির্বাচন খালি।",
+    "cartHint": "গ্যালারি দেখুন এবং সংরক্ষণের জন্য শিল্পকর্ম যোগ করুন।",
+    "timeline": "কর্মশালায় পুনরুদ্ধারের ধাপ",
+    "details": "যে সূক্ষ্ম বিবরণ পার্থক্য গড়ে দেয়",
+    "read": "ব্যাখ্যা পড়ুন",
+    "play": "ভিডিও চালান",
+    "login": "সাইন ইন",
+    "register": "নিবন্ধন",
+    "password": "পাসওয়ার্ড",
+    "name": "পুরো নাম",
+    "contact": "ইমেল বা ফোন",
+    "subject": "অনুরোধের বিষয়",
+    "description": "বিবরণ",
+    "send": "জনাথনকে অনুরোধ পাঠান",
+    "logout": "সাইন আউট",
+    "customerArea": "গ্রাহক ও সংগ্রাহক এলাকা",
+    "contactTitle": "যোগাযোগ ও বিনামূল্যে মূল্যায়ন",
+    "videoTitle": "পুনরুদ্ধারের ভিডিও",
+    "language": "ভাষা",
+    "chooseLanguage": "ভাষা নির্বাচন করুন",
+    "artworkInfo": "শিল্পকর্মের তথ্য",
+    "restorationQuote": "পুনরুদ্ধারের মূল্যপ্রস্তাব",
+    "appointment": "কর্মশালায় সাক্ষাৎ",
+    "accept": "আমি গ্রহণ করছি",
+    "and": "এবং",
+    "minPassword": "কমপক্ষে ৬ অক্ষর",
+    "photoAppraisal": "একই দিনে ছবি থেকে মূল্যায়ন",
+    "contactDemo": "অনুরোধ পাঠানো হয়নি: ডেমো ফর্ম।",
+    "duplicate": "শিল্পকর্মটি ইতিমধ্যে নির্বাচনে আছে",
+    "added": "শিল্পকর্ম নির্বাচনে যোগ হয়েছে",
+    "addFirst": "প্রথমে শিল্পকর্ম যোগ করুন",
+    "loginDemo": "ডেমো সাইন ইন",
+    "registerDemo": "ডেমো নিবন্ধন",
+    "signedOut": "সাইন আউট হয়েছে"
+  },
+  "th": {
+    "generation": "รุ่น",
+    "handRestoration": "บูรณะด้วยมือ",
+    "shellac": "เชลแล็ก",
+    "handPolish": "ขัดด้วยมือ",
+    "pureGold": "ทองคำบริสุทธิ์",
+    "antiqueGilding": "ปิดทองโบราณ",
+    "lecceStone": "หินปูนเลชเช",
+    "conservation": "การอนุรักษ์",
+    "close": "ปิด",
+    "previous": "ผลงานก่อนหน้า",
+    "next": "ผลงานถัดไป",
+    "remove": "นำออก",
+    "noResults": "ไม่พบผลงาน",
+    "backTop": "กลับด้านบน",
+    "cartEmpty": "รายการที่เลือกยังว่างอยู่",
+    "cartHint": "สำรวจห้องจัดแสดงและเพิ่มผลงานที่ต้องการจอง",
+    "timeline": "ขั้นตอนบูรณะในเวิร์กช็อป",
+    "details": "รายละเอียดที่สร้างความแตกต่าง",
+    "read": "อ่านคำอธิบาย",
+    "play": "เล่นวิดีโอ",
+    "login": "เข้าสู่ระบบ",
+    "register": "ลงทะเบียน",
+    "password": "รหัสผ่าน",
+    "name": "ชื่อ-นามสกุล",
+    "contact": "อีเมลหรือโทรศัพท์",
+    "subject": "หัวข้อการสอบถาม",
+    "description": "รายละเอียด",
+    "send": "ส่งคำขอถึงโจนาธาน",
+    "logout": "ออกจากระบบ",
+    "customerArea": "พื้นที่ลูกค้าและนักสะสม",
+    "contactTitle": "ติดต่อและประเมินราคาฟรี",
+    "videoTitle": "วิดีโอการบูรณะ",
+    "language": "ภาษา",
+    "chooseLanguage": "เลือกภาษา",
+    "artworkInfo": "ข้อมูลผลงาน",
+    "restorationQuote": "ใบเสนอราคาบูรณะ",
+    "appointment": "นัดหมายที่เวิร์กช็อป",
+    "accept": "ฉันยอมรับ",
+    "and": "และ",
+    "minPassword": "อย่างน้อย 6 ตัวอักษร",
+    "photoAppraisal": "ประเมินจากภาพภายในวันเดียว",
+    "contactDemo": "ไม่ได้ส่งคำขอ: แบบฟอร์มสาธิต",
+    "duplicate": "ผลงานอยู่ในรายการแล้ว",
+    "added": "เพิ่มผลงานในรายการแล้ว",
+    "addFirst": "เพิ่มผลงานก่อน",
+    "loginDemo": "เข้าสู่ระบบสาธิต",
+    "registerDemo": "ลงทะเบียนสาธิต",
+    "signedOut": "ออกจากระบบแล้ว"
+  },
+  "vi": {
+    "generation": "Thế hệ",
+    "handRestoration": "Phục chế thủ công",
+    "shellac": "Shellac",
+    "handPolish": "Đánh bóng bằng tay",
+    "pureGold": "Vàng nguyên chất",
+    "antiqueGilding": "Mạ vàng cổ",
+    "lecceStone": "Đá vôi Lecce",
+    "conservation": "Bảo tồn",
+    "close": "Đóng",
+    "previous": "Tác phẩm trước",
+    "next": "Tác phẩm tiếp theo",
+    "remove": "Xóa",
+    "noResults": "Không tìm thấy tác phẩm.",
+    "backTop": "Về đầu trang",
+    "cartEmpty": "Danh sách chọn của bạn trống.",
+    "cartHint": "Khám phá các phòng và thêm tác phẩm muốn đặt trước.",
+    "timeline": "Các bước phục chế tại xưởng",
+    "details": "Những chi tiết tạo nên khác biệt",
+    "read": "Đọc lời giải thích",
+    "play": "Phát video",
+    "login": "Đăng nhập",
+    "register": "Đăng ký",
+    "password": "Mật khẩu",
+    "name": "Họ và tên",
+    "contact": "Email hoặc điện thoại",
+    "subject": "Chủ đề yêu cầu",
+    "description": "Mô tả",
+    "send": "Gửi yêu cầu cho Jonathan",
+    "logout": "Đăng xuất",
+    "customerArea": "Khu vực khách hàng và nhà sưu tập",
+    "contactTitle": "Liên hệ và định giá miễn phí",
+    "videoTitle": "Video phục chế",
+    "language": "Ngôn ngữ",
+    "chooseLanguage": "Chọn ngôn ngữ",
+    "artworkInfo": "Thông tin tác phẩm",
+    "restorationQuote": "Báo giá phục chế",
+    "appointment": "Hẹn tại xưởng",
+    "accept": "Tôi chấp nhận",
+    "and": "và",
+    "minPassword": "Ít nhất 6 ký tự",
+    "photoAppraisal": "Định giá qua ảnh trong ngày",
+    "contactDemo": "Yêu cầu chưa được gửi: biểu mẫu demo.",
+    "duplicate": "Tác phẩm đã có trong danh sách",
+    "added": "Đã thêm tác phẩm vào danh sách",
+    "addFirst": "Hãy thêm tác phẩm trước",
+    "loginDemo": "Đăng nhập demo",
+    "registerDemo": "Đăng ký demo",
+    "signedOut": "Đã đăng xuất"
+  },
+  "id": {
+    "generation": "Generasi",
+    "handRestoration": "Restorasi tangan",
+    "shellac": "Shellac",
+    "handPolish": "Poles tangan",
+    "pureGold": "Emas murni",
+    "antiqueGilding": "Pelapisan emas antik",
+    "lecceStone": "Batu kapur Lecce",
+    "conservation": "Konservasi",
+    "close": "Tutup",
+    "previous": "Karya sebelumnya",
+    "next": "Karya berikutnya",
+    "remove": "Hapus",
+    "noResults": "Tidak ada karya ditemukan.",
+    "backTop": "Kembali ke atas",
+    "cartEmpty": "Pilihan Anda kosong.",
+    "cartHint": "Jelajahi ruang dan tambahkan karya yang ingin dipesan.",
+    "timeline": "Tahapan restorasi di bengkel",
+    "details": "Detail yang membuat perbedaan",
+    "read": "Baca penjelasan",
+    "play": "Putar video",
+    "login": "Masuk",
+    "register": "Daftar",
+    "password": "Kata sandi",
+    "name": "Nama lengkap",
+    "contact": "Email atau telepon",
+    "subject": "Subjek permintaan",
+    "description": "Deskripsi",
+    "send": "Kirim permintaan kepada Jonathan",
+    "logout": "Keluar",
+    "customerArea": "Area pelanggan dan kolektor",
+    "contactTitle": "Kontak dan penilaian gratis",
+    "videoTitle": "Video restorasi",
+    "language": "Bahasa",
+    "chooseLanguage": "Pilih bahasa",
+    "artworkInfo": "Informasi karya",
+    "restorationQuote": "Penawaran restorasi",
+    "appointment": "Janji di bengkel",
+    "accept": "Saya menerima",
+    "and": "dan",
+    "minPassword": "Minimal 6 karakter",
+    "photoAppraisal": "Penilaian foto pada hari yang sama",
+    "contactDemo": "Permintaan tidak dikirim: formulir demo.",
+    "duplicate": "Karya sudah ada dalam pilihan",
+    "added": "Karya ditambahkan ke pilihan",
+    "addFirst": "Tambahkan karya terlebih dahulu",
+    "loginDemo": "Masuk demo",
+    "registerDemo": "Pendaftaran demo",
+    "signedOut": "Berhasil keluar"
+  }
+};
+window.DERCOLE_CARD_LOCALES = {
+  "pt": {
+    "q1": {
+      "title": "Natureza-morta barroca com cobre e figos",
+      "short": "Óleo sobre tela com luz caravaggista e moldura barroca dourada a folha de ouro puro.",
+      "epoch": "Fim do séc. XVII · Escola Napolitana"
+    },
+    "q2": {
+      "title": "Pôr do sol na costa do Salento",
+      "short": "Paisagem romântica de oliveiras antigas e ruínas calcárias, em moldura de nogueira e ouro da época.",
+      "epoch": "Meados do séc. XIX · Óleo sobre madeira"
+    },
+    "m1": {
+      "title": "Cómoda barroca salentina com marchetaria",
+      "short": "Frente ondulada, marchetaria floral de ácer e oliveira, puxadores de bronze brunido.",
+      "epoch": "Meados do séc. XVIII · Nogueira e oliveira"
+    },
+    "m2": {
+      "title": "Consola dourada com mármore de Carrara",
+      "short": "Pernas cabriolé entalhadas, douramento a folha e tampo original de mármore venado.",
+      "epoch": "Início do séc. XIX · Madeira entalhada e mármore"
+    },
+    "s1": {
+      "title": "Busto barroco em pedra de Lecce",
+      "short": "Escultura arquitetónica em pedra calcária cor de mel com drapeado barroco.",
+      "epoch": "Séc. XVII · Mestres do Salento"
+    },
+    "s2": {
+      "title": "Busto neoclássico em mármore de Carrara",
+      "short": "Retrato clássico esculpido em mármore de grão aveludado cor de marfim.",
+      "epoch": "Fim do séc. XVIII · Escultura italiana"
+    },
+    "o1": {
+      "title": "Candeeiro de mesa Murano dos anos 60",
+      "short": "Vidro âmbar canelado soprado à mão e latão brunido original.",
+      "epoch": "Cerca de 1965 · Vidro soprado e latão"
+    },
+    "o2": {
+      "title": "Castiçais barrocos e relógio de bronze",
+      "short": "Par de castiçais de altar entalhados e relógio francês de lareira em bronze patinado.",
+      "epoch": "Séc. XVIII–XIX · Madeira dourada e bronze"
+    }
+  },
+  "nl": {
+    "q1": {
+      "title": "Barok stilleven met koper en vijgen",
+      "short": "Olieverf op doek met caravaggistische lichtval en barokke lijst verguld met zuiver bladgoud.",
+      "epoch": "Eind 17e eeuw · Napolitaanse school"
+    },
+    "q2": {
+      "title": "Zonsondergang aan de kust van Salento",
+      "short": "Romantisch landschap met oude olijfbomen en kalksteenruïnes in een originele notenhouten en gouden lijst.",
+      "epoch": "Midden 19e eeuw · Olie op paneel"
+    },
+    "m1": {
+      "title": "Ingelegde Salentijnse barokcommode",
+      "short": "Gebogen front met bloemeninleg van esdoorn en olijfhout en gebruneerde bronzen grepen.",
+      "epoch": "Midden 18e eeuw · Noten- en olijfhout"
+    },
+    "m2": {
+      "title": "Vergulde consoletafel met Carrara-marmer",
+      "short": "Gesneden cabriolepoten, antieke bladgoudvergulding en origineel geaderd marmer.",
+      "epoch": "Begin 19e eeuw · Houtsculptuur en marmer"
+    },
+    "s1": {
+      "title": "Barokke buste in Lecce-kalksteen",
+      "short": "Architecturaal beeldhouwwerk van honingkleurige kalksteen met zachte barokke plooien.",
+      "epoch": "17e eeuw · Salentijnse steenhouwers"
+    },
+    "s2": {
+      "title": "Neoklassieke buste in Carrara-marmer",
+      "short": "Klassiek portret rondom gebeeldhouwd uit fluweelachtig ivoorkleurig marmer.",
+      "epoch": "Eind 18e eeuw · Italiaanse sculptuur"
+    },
+    "o1": {
+      "title": "Murano-tafellamp uit de jaren zestig",
+      "short": "Handgeblazen geribbeld amberglas met originele gebruneerde messing onderdelen.",
+      "epoch": "Circa 1965 · Geblazen glas en messing"
+    },
+    "o2": {
+      "title": "Barokke kandelaars en bronzen pendule",
+      "short": "Gesneden altaarkandelaars en een Franse bronzen schoorsteenklok met patina.",
+      "epoch": "18e–19e eeuw · Verguld hout en brons"
+    }
+  },
+  "pl": {
+    "q1": {
+      "title": "Barokowa martwa natura z miedzią i figami",
+      "short": "Olej na płótnie ze światłem caravaggiowskim i barokową ramą złoconą czystym złotem.",
+      "epoch": "Koniec XVII w. · Szkoła neapolitańska"
+    },
+    "q2": {
+      "title": "Zachód słońca na wybrzeżu Salento",
+      "short": "Romantyczny krajobraz starych oliwek i wapiennych ruin w oryginalnej ramie z orzecha i złota.",
+      "epoch": "Połowa XIX w. · Olej na desce"
+    },
+    "m1": {
+      "title": "Intarsjowana barokowa komoda z Salento",
+      "short": "Falistą fasadę zdobi kwiatowa intarsja z klonu i oliwki oraz patynowane brązowe uchwyty.",
+      "epoch": "Połowa XVIII w. · Orzech i oliwka"
+    },
+    "m2": {
+      "title": "Złocona konsola z marmurem z Carrary",
+      "short": "Rzeźbione nogi kabriolowe, dawne złocenie płatkowe i oryginalny żyłkowany marmur.",
+      "epoch": "Początek XIX w. · Rzeźbione drewno i marmur"
+    },
+    "s1": {
+      "title": "Barokowe popiersie z kamienia z Lecce",
+      "short": "Rzeźba architektoniczna z miodowego wapienia o delikatnej barokowej draperii.",
+      "epoch": "XVII w. · Mistrzowie Salento"
+    },
+    "s2": {
+      "title": "Neoklasyczne popiersie z marmuru z Carrary",
+      "short": "Klasyczny portret wyrzeźbiony w pełnej bryle z aksamitnego marmuru w kolorze kości słoniowej.",
+      "epoch": "Koniec XVIII w. · Rzeźba włoska"
+    },
+    "o1": {
+      "title": "Lampa stołowa Murano z lat 60.",
+      "short": "Ręcznie dmuchane żebrowane bursztynowe szkło z oryginalnym mosiądzem.",
+      "epoch": "Ok. 1965 · Szkło dmuchane i mosiądz"
+    },
+    "o2": {
+      "title": "Barokowe świeczniki i zegar z brązu",
+      "short": "Para rzeźbionych świeczników ołtarzowych i francuski zegar kominkowy z patynowanego brązu.",
+      "epoch": "XVIII–XIX w. · Złocone drewno i brąz"
+    }
+  },
+  "ro": {
+    "q1": {
+      "title": "Natură statică barocă cu aramă și smochine",
+      "short": "Ulei pe pânză cu lumină caravaggistă și ramă barocă aurită cu foiță de aur pur.",
+      "epoch": "Sfârșitul sec. XVII · Școala napolitană"
+    },
+    "q2": {
+      "title": "Apus pe coasta Salento",
+      "short": "Peisaj romantic cu măslini seculari și ruine calcaroase, în ramă de nuc și aur de epocă.",
+      "epoch": "Mijlocul sec. XIX · Ulei pe lemn"
+    },
+    "m1": {
+      "title": "Comodă barocă din Salento cu intarsii",
+      "short": "Fațadă ondulată cu intarsii florale din arțar și măslin și mânere din bronz patinat.",
+      "epoch": "Mijlocul sec. XVIII · Nuc și măslin"
+    },
+    "m2": {
+      "title": "Consolă aurită cu marmură de Carrara",
+      "short": "Picioare cabriole sculptate, aurire veche și blat original de marmură cu vine.",
+      "epoch": "Începutul sec. XIX · Lemn sculptat și marmură"
+    },
+    "s1": {
+      "title": "Bust baroc din piatră de Lecce",
+      "short": "Sculptură arhitecturală din calcar de culoarea mierii, cu drapaj baroc delicat.",
+      "epoch": "Sec. XVII · Meșteri din Salento"
+    },
+    "s2": {
+      "title": "Bust neoclasic din marmură de Carrara",
+      "short": "Portret clasic sculptat în ronde-bosse din marmură catifelată de culoarea fildeșului.",
+      "epoch": "Sfârșitul sec. XVIII · Sculptură italiană"
+    },
+    "o1": {
+      "title": "Lampă de masă Murano din anii ’60",
+      "short": "Sticlă chihlimbar striată suflată manual, cu alamă originală brunisată.",
+      "epoch": "Circa 1965 · Sticlă suflată și alamă"
+    },
+    "o2": {
+      "title": "Sfeșnice baroce și ceas din bronz",
+      "short": "Pereche de sfeșnice de altar sculptate și ceas francez de șemineu din bronz patinat.",
+      "epoch": "Sec. XVIII–XIX · Lemn aurit și bronz"
+    }
+  },
+  "el": {
+    "q1": {
+      "title": "Μπαρόκ νεκρή φύση με χαλκό και σύκα",
+      "short": "Λάδι σε καμβά με φωτισμό Καραβάτζο και μπαρόκ κορνίζα από φύλλο καθαρού χρυσού.",
+      "epoch": "Τέλη 17ου αι. · Ναπολιτάνικη σχολή"
+    },
+    "q2": {
+      "title": "Ηλιοβασίλεμα στην ακτή του Σαλέντο",
+      "short": "Ρομαντικό τοπίο με αιωνόβιες ελιές και ασβεστολιθικά ερείπια σε αυθεντική κορνίζα καρυδιάς και χρυσού.",
+      "epoch": "Μέσα 19ου αι. · Λάδι σε ξύλο"
+    },
+    "m1": {
+      "title": "Μπαρόκ συρταριέρα Σαλέντο με ένθετα",
+      "short": "Κυματιστή πρόσοψη με ανθικά ένθετα σφενδάμου και ελιάς και μπρούτζινες λαβές.",
+      "epoch": "Μέσα 18ου αι. · Καρυδιά και ελιά"
+    },
+    "m2": {
+      "title": "Επιχρυσωμένη κονσόλα με μάρμαρο Καράρα",
+      "short": "Σκαλιστά καμπύλα πόδια, παλαιά επιχρύσωση και αυθεντική πλάκα μαρμάρου με νερά.",
+      "epoch": "Αρχές 19ου αι. · Σκαλιστό ξύλο και μάρμαρο"
+    },
+    "s1": {
+      "title": "Μπαρόκ προτομή από πέτρα Λέτσε",
+      "short": "Αρχιτεκτονικό γλυπτό από ασβεστόλιθο στο χρώμα του μελιού με απαλές μπαρόκ πτυχώσεις.",
+      "epoch": "17ος αι. · Τεχνίτες Σαλέντο"
+    },
+    "s2": {
+      "title": "Νεοκλασική προτομή από μάρμαρο Καράρα",
+      "short": "Κλασικό ολόγλυφο πορτρέτο από βελούδινο μάρμαρο στο χρώμα του ελεφαντόδοντου.",
+      "epoch": "Τέλη 18ου αι. · Ιταλική γλυπτική"
+    },
+    "o1": {
+      "title": "Επιτραπέζιο φωτιστικό Μουράνο δεκαετίας 1960",
+      "short": "Φυσητό στο χέρι ραβδωτό κεχριμπαρένιο γυαλί με αυθεντικό ορείχαλκο.",
+      "epoch": "Περίπου 1965 · Φυσητό γυαλί και ορείχαλκος"
+    },
+    "o2": {
+      "title": "Μπαρόκ κηροπήγια και μπρούτζινο επιτραπέζιο ρολόι",
+      "short": "Ζεύγος σκαλιστών κηροπηγίων βωμού και γαλλικό ρολόι τζακιού από πατιναρισμένο μπρούντζο.",
+      "epoch": "18ος–19ος αι. · Επιχρυσωμένο ξύλο και μπρούντζος"
+    }
+  },
+  "sv": {
+    "q1": {
+      "title": "Barockstilleben med koppar och fikon",
+      "short": "Olja på duk med caravaggistiskt ljus och barockram förgylld med äkta bladguld.",
+      "epoch": "Sent 1600-tal · Neapolitansk skola"
+    },
+    "q2": {
+      "title": "Solnedgång vid Salentos kust",
+      "short": "Romantiskt landskap med gamla olivträd och kalkstensruiner i samtida valnöts- och guldram.",
+      "epoch": "Mitten av 1800-talet · Olja på pannå"
+    },
+    "m1": {
+      "title": "Salentinsk barockbyrå med intarsia",
+      "short": "Böjd front med blomintarsia i lönn och olivträ och mörkpolerade bronshandtag.",
+      "epoch": "Mitten av 1700-talet · Valnöt och olivträ"
+    },
+    "m2": {
+      "title": "Förgyllt konsolbord med Carraramarmor",
+      "short": "Skurna kabriolben, antik bladguldsförgyllning och originalskiva av ådrad marmor.",
+      "epoch": "Tidigt 1800-tal · Skuret trä och marmor"
+    },
+    "s1": {
+      "title": "Barockbyst i Lecce-kalksten",
+      "short": "Arkitekturskulptur i honungsfärgad kalksten med mjukt barockdraperi.",
+      "epoch": "1600-tal · Stenmästare från Salento"
+    },
+    "s2": {
+      "title": "Nyklassicistisk byst i Carraramarmor",
+      "short": "Klassiskt rundskulpterat porträtt i sammetslen, elfenbensfärgad marmor.",
+      "epoch": "Sent 1700-tal · Italiensk skulptur"
+    },
+    "o1": {
+      "title": "Murano-bordslampa från 1960-talet",
+      "short": "Handblåst räfflat bärnstensglas med ursprungliga mörkpolerade mässingsbeslag.",
+      "epoch": "Cirka 1965 · Blåst glas och mässing"
+    },
+    "o2": {
+      "title": "Barockljusstakar och pendyl i brons",
+      "short": "Ett par snidade altarljusstakar och en fransk pendyl i patinerad brons.",
+      "epoch": "1700–1800-tal · Förgyllt trä och brons"
+    }
+  },
+  "da": {
+    "q1": {
+      "title": "Barokt stilleben med kobber og figner",
+      "short": "Olie på lærred med caravaggistisk lys og barokramme forgyldt med rent bladguld.",
+      "epoch": "Sent 1600-tal · Napolitansk skole"
+    },
+    "q2": {
+      "title": "Solnedgang over Salentos kyst",
+      "short": "Romantisk landskab med gamle oliventræer og kalkstensruiner i original valnødde- og guldramme.",
+      "epoch": "Midten af 1800-tallet · Olie på træ"
+    },
+    "m1": {
+      "title": "Barokkommode fra Salento med intarsia",
+      "short": "Buet front med blomsterintarsia i ahorn og oliventræ samt bronzegreb.",
+      "epoch": "Midten af 1700-tallet · Valnød og oliventræ"
+    },
+    "m2": {
+      "title": "Forgyldt konsolbord med Carraramarmor",
+      "short": "Udskårne cabrioleben, antik bladguldsforgyldning og original åremarmorskive.",
+      "epoch": "Tidligt 1800-tal · Udskåret træ og marmor"
+    },
+    "s1": {
+      "title": "Barokbuste i Lecce-kalksten",
+      "short": "Arkitektonisk skulptur af honningfarvet kalksten med blød barok drapering.",
+      "epoch": "1600-tal · Stenmestre fra Salento"
+    },
+    "s2": {
+      "title": "Neoklassisk buste i Carraramarmor",
+      "short": "Klassisk rundskåret portræt i fløjlsblød elfenbensfarvet marmor.",
+      "epoch": "Sent 1700-tal · Italiensk skulptur"
+    },
+    "o1": {
+      "title": "Murano-bordlampe fra 1960’erne",
+      "short": "Håndblæst ribbet ravfarvet glas med originale brunere messingbeslag.",
+      "epoch": "Ca. 1965 · Blæst glas og messing"
+    },
+    "o2": {
+      "title": "Baroklysestager og bronzepejsur",
+      "short": "Et par udskårne alterlysestager og et fransk pejsur i patineret bronze.",
+      "epoch": "1700–1800-tal · Forgyldt træ og bronze"
+    }
+  },
+  "fi": {
+    "q1": {
+      "title": "Barokkiasetelma kuparista ja viikunoista",
+      "short": "Öljy kankaalle, Caravaggion kaltainen valo ja barokkikehys aidosta lehtikullasta.",
+      "epoch": "1600-luvun loppu · Napolin koulukunta"
+    },
+    "q2": {
+      "title": "Auringonlasku Salenton rannikolla",
+      "short": "Romanttinen maisema vanhoine oliivipuineen ja kalkkikiviraunioineen aikakauden pähkinäpuu- ja kultakehyksessä.",
+      "epoch": "1800-luvun puoliväli · Öljy puulevylle"
+    },
+    "m1": {
+      "title": "Intarsiakoristeinen Salenton barokkilipasto",
+      "short": "Kaareva etuosa, vaahtera- ja oliivipuu-intarsia sekä tummennetut pronssivetimet.",
+      "epoch": "1700-luvun puoliväli · Pähkinä- ja oliivipuu"
+    },
+    "m2": {
+      "title": "Kullattu konsolipöytä Carraran marmorilla",
+      "short": "Veistetyt cabriole-jalat, vanha lehtikullaus ja alkuperäinen juovikas marmorilevy.",
+      "epoch": "1800-luvun alku · Veistetty puu ja marmori"
+    },
+    "s1": {
+      "title": "Barokkirintakuva Leccen kalkkikivestä",
+      "short": "Hunajanvärisestä kalkkikivestä tehty arkkitehtoninen veistos, jossa pehmeä barokkinen laskostus.",
+      "epoch": "1600-luku · Salenton kivimestarit"
+    },
+    "s2": {
+      "title": "Uusklassinen rintakuva Carraran marmorista",
+      "short": "Klassinen ympäri veistetty muotokuva samettisesta norsunluunvärisestä marmorista.",
+      "epoch": "1700-luvun loppu · Italialainen veistos"
+    },
+    "o1": {
+      "title": "1960-luvun Murano-pöytävalaisin",
+      "short": "Käsinpuhallettu uurrettu meripihkanvärinen lasi ja alkuperäiset messinkiosat.",
+      "epoch": "Noin 1965 · Puhallettu lasi ja messinki"
+    },
+    "o2": {
+      "title": "Barokkikynttilänjalat ja pronssinen takkakello",
+      "short": "Veistetyt alttarikynttilänjalat ja ranskalainen patinoitu pronssinen takkakello.",
+      "epoch": "1700–1800-luku · Kullattu puu ja pronssi"
+    }
+  },
+  "no": {
+    "q1": {
+      "title": "Barokkstilleben med kobber og fiken",
+      "short": "Olje på lerret med caravaggistisk lys og barokkramme forgylt med ekte bladgull.",
+      "epoch": "Sent 1600-tall · Napolitansk skole"
+    },
+    "q2": {
+      "title": "Solnedgang ved Salentos kyst",
+      "short": "Romantisk landskap med gamle oliventrær og kalksteinsruiner i samtidig valnøtt- og gullramme.",
+      "epoch": "Midten av 1800-tallet · Olje på panel"
+    },
+    "m1": {
+      "title": "Salentinsk barokkkommode med intarsia",
+      "short": "Buet front med blomsterintarsia i lønn og oliventre og mørkpolerte bronsehåndtak.",
+      "epoch": "Midten av 1700-tallet · Valnøtt og oliventre"
+    },
+    "m2": {
+      "title": "Forgylt konsollbord med Carrara-marmor",
+      "short": "Skårne cabriolebein, antikk bladgullforgylling og original åretegnet marmorplate.",
+      "epoch": "Tidlig 1800-tall · Skåret tre og marmor"
+    },
+    "s1": {
+      "title": "Barokkbyste i Lecce-kalkstein",
+      "short": "Arkitektonisk skulptur i honningfarget kalkstein med mykt barokkdraperi.",
+      "epoch": "1600-tall · Steinmestere fra Salento"
+    },
+    "s2": {
+      "title": "Nyklassisistisk byste i Carrara-marmor",
+      "short": "Klassisk portrett skåret i helfigur av fløyelsmyk, elfenbensfarget marmor.",
+      "epoch": "Sent 1700-tall · Italiensk skulptur"
+    },
+    "o1": {
+      "title": "Murano-bordlampe fra 1960-tallet",
+      "short": "Håndblåst rillet ravglass med originale mørkpolerte messingbeslag.",
+      "epoch": "Ca. 1965 · Blåst glass og messing"
+    },
+    "o2": {
+      "title": "Barokklysestaker og bronsependelur",
+      "short": "Et par utskårne alterlysestaker og fransk peisur i patinert bronse.",
+      "epoch": "1700–1800-tall · Forgylt tre og bronse"
+    }
+  },
+  "cs": {
+    "q1": {
+      "title": "Barokní zátiší s mědí a fíky",
+      "short": "Olej na plátně s caravaggiovským světlem a barokním rámem zlaceným ryzím plátkovým zlatem.",
+      "epoch": "Konec 17. stol. · Neapolská škola"
+    },
+    "q2": {
+      "title": "Západ slunce nad pobřežím Salenta",
+      "short": "Romantická krajina se starými olivovníky a vápencovými ruinami v dobovém ořechovém a zlatém rámu.",
+      "epoch": "Polovina 19. stol. · Olej na desce"
+    },
+    "m1": {
+      "title": "Barokní komoda ze Salenta s intarzií",
+      "short": "Vlnitá fasáda s květinovou intarzií z javoru a olivy a patinovanými bronzovými úchyty.",
+      "epoch": "Polovina 18. stol. · Ořech a oliva"
+    },
+    "m2": {
+      "title": "Zlacený konzolový stolek s carrarským mramorem",
+      "short": "Vyřezávané nohy cabriole, staré plátkové zlacení a původní žilkovaná mramorová deska.",
+      "epoch": "Počátek 19. stol. · Řezané dřevo a mramor"
+    },
+    "s1": {
+      "title": "Barokní busta z leccského kamene",
+      "short": "Architektonická socha z medově zbarveného vápence s měkkou barokní drapérií.",
+      "epoch": "17. stol. · Mistři ze Salenta"
+    },
+    "s2": {
+      "title": "Neoklasicistní busta z carrarského mramoru",
+      "short": "Klasický trojrozměrný portrét ze sametového mramoru barvy slonoviny.",
+      "epoch": "Konec 18. stol. · Italská socha"
+    },
+    "o1": {
+      "title": "Stolní lampa Murano z 60. let",
+      "short": "Ručně foukané žebrované jantarové sklo s původním mosazným kováním.",
+      "epoch": "Kolem 1965 · Foukané sklo a mosaz"
+    },
+    "o2": {
+      "title": "Barokní svícny a bronzové krbové hodiny",
+      "short": "Dvojice vyřezávaných oltářních svícnů a francouzské krbové hodiny z patinovaného bronzu.",
+      "epoch": "18.–19. stol. · Zlacené dřevo a bronz"
+    }
+  },
+  "sk": {
+    "q1": {
+      "title": "Barokové zátišie s meďou a figami",
+      "short": "Olej na plátne s caravaggiovským svetlom a barokovým rámom pozláteným rýdzim zlatým lístkom.",
+      "epoch": "Koniec 17. stor. · Neapolská škola"
+    },
+    "q2": {
+      "title": "Západ slnka nad pobrežím Salenta",
+      "short": "Romantická krajina so starými olivovníkmi a vápencovými ruinami v dobovom orechovom a zlatom ráme.",
+      "epoch": "Polovica 19. stor. · Olej na doske"
+    },
+    "m1": {
+      "title": "Baroková komoda zo Salenta s intarziou",
+      "short": "Vlnité čelo s kvetinovou intarziou z javora a olivy a patinovanými bronzovými úchytmi.",
+      "epoch": "Polovica 18. stor. · Orech a oliva"
+    },
+    "m2": {
+      "title": "Pozlátený konzolový stolík s carrarským mramorom",
+      "short": "Vyrezávané nohy cabriole, staré zlatenie a pôvodná žilkovaná mramorová doska.",
+      "epoch": "Začiatok 19. stor. · Vyrezávané drevo a mramor"
+    },
+    "s1": {
+      "title": "Baroková busta z kameňa z Lecce",
+      "short": "Architektonická socha z medového vápenca s jemnou barokovou drapériou.",
+      "epoch": "17. stor. · Majstri zo Salenta"
+    },
+    "s2": {
+      "title": "Neoklasicistická busta z carrarského mramoru",
+      "short": "Klasický plastický portrét zo zamatového mramoru vo farbe slonoviny.",
+      "epoch": "Koniec 18. stor. · Talianske sochárstvo"
+    },
+    "o1": {
+      "title": "Stolová lampa Murano zo 60. rokov",
+      "short": "Ručne fúkané rebrované jantárové sklo s pôvodným mosadzným kovaním.",
+      "epoch": "Okolo 1965 · Fúkané sklo a mosadz"
+    },
+    "o2": {
+      "title": "Barokové svietniky a bronzové krbové hodiny",
+      "short": "Dvojica vyrezávaných oltárnych svietnikov a francúzske krbové hodiny z patinovaného bronzu.",
+      "epoch": "18.–19. stor. · Pozlátené drevo a bronz"
+    }
+  },
+  "hu": {
+    "q1": {
+      "title": "Barokk csendélet rézzel és fügével",
+      "short": "Olajfestmény vásznon, caravaggiói fénnyel és tiszta aranyfüsttel bevont barokk kerettel.",
+      "epoch": "17. sz. vége · Nápolyi iskola"
+    },
+    "q2": {
+      "title": "Naplemente Salento partján",
+      "short": "Romantikus tájkép ősi olajfákkal és mészkőromokkal, korabeli diófa-arany keretben.",
+      "epoch": "19. sz. közepe · Olaj fatáblán"
+    },
+    "m1": {
+      "title": "Salentói barokk intarziás komód",
+      "short": "Hajlított előlap virágos juhar- és olajfa-intarziával, patinás bronzfogantyúkkal.",
+      "epoch": "18. sz. közepe · Dió- és olajfa"
+    },
+    "m2": {
+      "title": "Aranyozott konzolasztal carrarai márvánnyal",
+      "short": "Faragott ívelt lábak, régi aranyfüstözés és eredeti erezett márványlap.",
+      "epoch": "19. sz. eleje · Faragott fa és márvány"
+    },
+    "s1": {
+      "title": "Barokk mellszobor leccei mészkőből",
+      "short": "Mézszínű mészkőből faragott építészeti szobor finom barokk drapériával.",
+      "epoch": "17. sz. · Salentói kőfaragók"
+    },
+    "s2": {
+      "title": "Neoklasszicista mellszobor carrarai márványból",
+      "short": "Klasszikus körplasztikai portré bársonyos, elefántcsontszínű márványból.",
+      "epoch": "18. sz. vége · Olasz szobrászat"
+    },
+    "o1": {
+      "title": "1960-as évekbeli muranói asztali lámpa",
+      "short": "Kézzel fújt bordázott borostyánüveg eredeti sárgaréz szerelékekkel.",
+      "epoch": "1965 körül · Fújt üveg és sárgaréz"
+    },
+    "o2": {
+      "title": "Barokk gyertyatartók és bronz kandallóóra",
+      "short": "Faragott oltári gyertyatartópár és patinás bronzból készült francia kandallóóra.",
+      "epoch": "18–19. sz. · Aranyozott fa és bronz"
+    }
+  },
+  "bg": {
+    "q1": {
+      "title": "Бароков натюрморт с мед и смокини",
+      "short": "Масло върху платно с караваджиевска светлина и барокова рамка с чист златен варак.",
+      "epoch": "Краят на XVII в. · Неаполитанска школа"
+    },
+    "q2": {
+      "title": "Залез над брега на Саленто",
+      "short": "Романтичен пейзаж със стари маслинови дървета и варовикови руини в орехова и златна рамка от епохата.",
+      "epoch": "Средата на XIX в. · Масло върху дърво"
+    },
+    "m1": {
+      "title": "Бароков скрин от Саленто с интарзия",
+      "short": "Извита фасада с флорални интарзии от клен и маслина и патинирани бронзови дръжки.",
+      "epoch": "Средата на XVIII в. · Орех и маслина"
+    },
+    "m2": {
+      "title": "Позлатена конзола с карарски мрамор",
+      "short": "Резбовани извити крака, стара позлата и оригинална мраморна плоча с жилки.",
+      "epoch": "Началото на XIX в. · Резбовано дърво и мрамор"
+    },
+    "s1": {
+      "title": "Бароков бюст от камък от Лече",
+      "short": "Архитектурна скулптура от меденоцветен варовик с мека барокова драперия.",
+      "epoch": "XVII в. · Майстори от Саленто"
+    },
+    "s2": {
+      "title": "Неокласически бюст от карарски мрамор",
+      "short": "Класически триизмерен портрет от кадифен мрамор с цвят на слонова кост.",
+      "epoch": "Краят на XVIII в. · Италианска скулптура"
+    },
+    "o1": {
+      "title": "Настолна лампа Мурано от 60-те години",
+      "short": "Ръчно издухано оребрено кехлибарено стъкло с оригинални месингови елементи.",
+      "epoch": "Около 1965 г. · Духано стъкло и месинг"
+    },
+    "o2": {
+      "title": "Барокови свещници и бронзов каминен часовник",
+      "short": "Двойка резбовани олтарни свещници и френски каминен часовник от патиниран бронз.",
+      "epoch": "XVIII–XIX в. · Позлатено дърво и бронз"
+    }
+  },
+  "hr": {
+    "q1": {
+      "title": "Barokna mrtva priroda s bakrom i smokvama",
+      "short": "Ulje na platnu s caravaggiovskim svjetlom i baroknim okvirom pozlaćenim čistim zlatnim listićima.",
+      "epoch": "Kraj 17. st. · Napuljska škola"
+    },
+    "q2": {
+      "title": "Zalazak sunca na obali Salenta",
+      "short": "Romantičan krajolik starih maslina i vapnenačkih ruševina u izvornom orahovu i zlatnom okviru.",
+      "epoch": "Sredina 19. st. · Ulje na dasci"
+    },
+    "m1": {
+      "title": "Barokna komoda iz Salenta s intarzijom",
+      "short": "Valovito pročelje s cvjetnom intarzijom javora i masline te brončanim ručkama.",
+      "epoch": "Sredina 18. st. · Orah i maslina"
+    },
+    "m2": {
+      "title": "Pozlaćeni konzolni stol s carrarskim mramorom",
+      "short": "Rezbarene zakrivljene noge, stara pozlata i izvorna žilasta mramorna ploča.",
+      "epoch": "Početak 19. st. · Rezbareno drvo i mramor"
+    },
+    "s1": {
+      "title": "Barokna bista od kamena iz Leccea",
+      "short": "Arhitektonska skulptura od medenog vapnenca s mekom baroknom draperijom.",
+      "epoch": "17. st. · Majstori Salenta"
+    },
+    "s2": {
+      "title": "Neoklasicistička bista od carrarskog mramora",
+      "short": "Klasičan portret klesan u punom volumenu od baršunastog mramora boje bjelokosti.",
+      "epoch": "Kraj 18. st. · Talijansko kiparstvo"
+    },
+    "o1": {
+      "title": "Stolna svjetiljka Murano iz 1960-ih",
+      "short": "Ručno puhano rebrasto jantarno staklo s izvornim mjedenim dijelovima.",
+      "epoch": "Oko 1965. · Puhano staklo i mjed"
+    },
+    "o2": {
+      "title": "Barokni svijećnjaci i brončani kaminski sat",
+      "short": "Par rezbarenih oltarnih svijećnjaka i francuski kaminski sat od patinirane bronce.",
+      "epoch": "18.–19. st. · Pozlaćeno drvo i bronca"
+    }
+  },
+  "sl": {
+    "q1": {
+      "title": "Baročno tihožitje z bakrom in figami",
+      "short": "Olje na platnu s caravaggiovsko svetlobo in baročnim okvirjem iz čistih zlatih lističev.",
+      "epoch": "Konec 17. stol. · Neapeljska šola"
+    },
+    "q2": {
+      "title": "Sončni zahod na obali Salenta",
+      "short": "Romantična pokrajina s starimi oljkami in apnenčastimi ruševinami v izvirnem orehovem in zlatem okvirju.",
+      "epoch": "Sredina 19. stol. · Olje na lesu"
+    },
+    "m1": {
+      "title": "Baročna komoda iz Salenta z intarzijo",
+      "short": "Valovita sprednja stran s cvetlično intarzijo iz javorja in oljke ter bronastimi ročaji.",
+      "epoch": "Sredina 18. stol. · Oreh in oljka"
+    },
+    "m2": {
+      "title": "Pozlačena konzolna miza s carrarskim marmorjem",
+      "short": "Izrezljane ukrivljene noge, stara pozlata in izvirna marmorna plošča z žilami.",
+      "epoch": "Začetek 19. stol. · Rezljan les in marmor"
+    },
+    "s1": {
+      "title": "Baročno poprsje iz kamna Lecce",
+      "short": "Arhitekturna skulptura iz medenega apnenca z mehko baročno draperijo.",
+      "epoch": "17. stol. · Mojstri Salenta"
+    },
+    "s2": {
+      "title": "Neoklasicistično poprsje iz carrarskega marmorja",
+      "short": "Klasični portret, klesan v polnem volumnu iz žametnega marmorja slonokoščene barve.",
+      "epoch": "Konec 18. stol. · Italijansko kiparstvo"
+    },
+    "o1": {
+      "title": "Namizna svetilka Murano iz šestdesetih",
+      "short": "Ročno pihano rebrasto jantarno steklo z izvirnimi medeninastimi deli.",
+      "epoch": "Okoli 1965 · Pihano steklo in medenina"
+    },
+    "o2": {
+      "title": "Baročni svečniki in bronasta kaminska ura",
+      "short": "Par izrezljanih oltarnih svečnikov in francoska kaminska ura iz patinirane bronze.",
+      "epoch": "18.–19. stol. · Pozlačen les in bron"
+    }
+  },
+  "et": {
+    "q1": {
+      "title": "Barokne natüürmort vase ja viigimarjadega",
+      "short": "Õli lõuendil, Caravaggio-laadne valgus ja puhta lehtkullaga kullatud barokkraam.",
+      "epoch": "17. saj lõpp · Napoli koolkond"
+    },
+    "q2": {
+      "title": "Päikeseloojang Salento rannikul",
+      "short": "Romantiline maastik vanade oliivipuude ning lubjakivivaremetega ajastutruus pähklipuu-kuldraamis.",
+      "epoch": "19. saj keskpaik · Õli puidul"
+    },
+    "m1": {
+      "title": "Intarsiaga Salento barokk-kummut",
+      "short": "Laineline esikülg vahtra- ja oliivipuu lilleintarsiaga ning pronkskäepidemetega.",
+      "epoch": "18. saj keskpaik · Pähklipuu ja oliivipuu"
+    },
+    "m2": {
+      "title": "Kullatud konsoollaud Carrara marmoriga",
+      "short": "Nikerdatud kaarjad jalad, antiikne lehtkullatis ja originaalne sooneline marmorplaat.",
+      "epoch": "19. saj algus · Nikerdatud puit ja marmor"
+    },
+    "s1": {
+      "title": "Barokk-büst Lecce lubjakivist",
+      "short": "Meekarva lubjakivist arhitektuuriskulptuur pehme barokse drapeeringuga.",
+      "epoch": "17. saj · Salento kivimeistrid"
+    },
+    "s2": {
+      "title": "Neoklassitsistlik büst Carrara marmorist",
+      "short": "Klassikaline ümarplastiline portree sametisest elevandiluukarva marmorist.",
+      "epoch": "18. saj lõpp · Itaalia skulptuur"
+    },
+    "o1": {
+      "title": "1960. aastate Murano laualamp",
+      "short": "Käsitsi puhutud ribiline merevaiguklaas originaalsete messingdetailidega.",
+      "epoch": "Umbes 1965 · Puhutud klaas ja messing"
+    },
+    "o2": {
+      "title": "Barokk-küünlajalad ja pronksist kaminakell",
+      "short": "Nikerdatud altariküünlajalgade paar ja patineeritud pronksist Prantsuse kaminakell.",
+      "epoch": "18.–19. saj · Kullatud puit ja pronks"
+    }
+  },
+  "lv": {
+    "q1": {
+      "title": "Baroka klusā daba ar varu un vīģēm",
+      "short": "Eļļa uz audekla ar Karavadžo stila gaismu un baroka rāmi, kas apzeltīts ar tīru zelta lapiņu.",
+      "epoch": "17. gs. beigas · Neapoles skola"
+    },
+    "q2": {
+      "title": "Saulriets Salento piekrastē",
+      "short": "Romantiska ainava ar senām olīvām un kaļķakmens drupām laikmeta riekstkoka un zelta rāmī.",
+      "epoch": "19. gs. vidus · Eļļa uz koka"
+    },
+    "m1": {
+      "title": "Salento baroka kumode ar intarsijām",
+      "short": "Izliekta fasāde ar kļavas un olīvkoka ziedu intarsiju un bronzas rokturiem.",
+      "epoch": "18. gs. vidus · Riekstkoks un olīvkoks"
+    },
+    "m2": {
+      "title": "Zeltīta konsole ar Karāras marmoru",
+      "short": "Grieztas izliektas kājas, antīks zeltījums un oriģināla dzīslota marmora plātne.",
+      "epoch": "19. gs. sākums · Grebts koks un marmors"
+    },
+    "s1": {
+      "title": "Baroka krūšutēls no Lečes akmens",
+      "short": "Medus krāsas kaļķakmens arhitektoniska skulptūra ar maigu baroka drapējumu.",
+      "epoch": "17. gs. · Salento meistari"
+    },
+    "s2": {
+      "title": "Neoklasicisma krūšutēls no Karāras marmora",
+      "short": "Klasisks telpisks portrets no samtaina ziloņkaula krāsas marmora.",
+      "epoch": "18. gs. beigas · Itāļu tēlniecība"
+    },
+    "o1": {
+      "title": "1960. gadu Murano galda lampa",
+      "short": "Ar rokām pūsts rievots dzintarkrāsas stikls ar oriģināliem misiņa elementiem.",
+      "epoch": "Ap 1965. g. · Pūsts stikls un misiņš"
+    },
+    "o2": {
+      "title": "Baroka svečturi un bronzas kamīnpulkstenis",
+      "short": "Grebtas altāra svečturu pāris un franču kamīnpulkstenis no patinētas bronzas.",
+      "epoch": "18.–19. gs. · Zeltīts koks un bronza"
+    }
+  },
+  "lt": {
+    "q1": {
+      "title": "Barokinis natiurmortas su variu ir figomis",
+      "short": "Aliejus ant drobės su Karavadžo stiliaus šviesa ir gryno aukso lapeliais auksuotu barokiniu rėmu.",
+      "epoch": "XVII a. pab. · Neapolio mokykla"
+    },
+    "q2": {
+      "title": "Saulėlydis Salento pakrantėje",
+      "short": "Romantiškas senų alyvmedžių ir kalkakmenio griuvėsių peizažas autentiškame riešutmedžio ir aukso rėme.",
+      "epoch": "XIX a. vid. · Aliejus ant lentos"
+    },
+    "m1": {
+      "title": "Salento baroko komoda su intarsija",
+      "short": "Banguotas priekis su klevo ir alyvmedžio gėlių intarsija bei bronzinėmis rankenėlėmis.",
+      "epoch": "XVIII a. vid. · Riešutmedis ir alyvmedis"
+    },
+    "m2": {
+      "title": "Paauksuotas konsolinis stalas su Kararos marmuru",
+      "short": "Dailiai išraižytos lenktos kojos, senovinis auksavimas ir originali gysloto marmuro plokštė.",
+      "epoch": "XIX a. prad. · Drožinėtas medis ir marmuras"
+    },
+    "s1": {
+      "title": "Barokinis biustas iš Lečės akmens",
+      "short": "Medaus spalvos kalkakmenio architektūrinė skulptūra su švelniomis baroko klostėmis.",
+      "epoch": "XVII a. · Salento meistrai"
+    },
+    "s2": {
+      "title": "Neoklasicistinis biustas iš Kararos marmuro",
+      "short": "Klasikinis apvaliosios skulptūros portretas iš aksominio dramblio kaulo spalvos marmuro.",
+      "epoch": "XVIII a. pab. · Italų skulptūra"
+    },
+    "o1": {
+      "title": "XX a. septintojo dešimtmečio Murano stalinė lempa",
+      "short": "Rankomis pūstas gintarinis rievėtas stiklas ir originalios žalvarinės detalės.",
+      "epoch": "Apie 1965 m. · Pūstas stiklas ir žalvaris"
+    },
+    "o2": {
+      "title": "Barokinės žvakidės ir bronzinis židinio laikrodis",
+      "short": "Drožtų altoriaus žvakidžių pora ir prancūziškas patinuotos bronzos židinio laikrodis.",
+      "epoch": "XVIII–XIX a. · Auksuotas medis ir bronza"
+    }
+  },
+  "mt": {
+    "q1": {
+      "title": "Natura morta Barokka bir-ram u t-tin",
+      "short": "Żejt fuq tila b’dawl Caravaggesk u gwarniċ Barokk indurat b’werqa ta’ deheb pur.",
+      "epoch": "Tmiem is-seklu 17 · Skola Naplitana"
+    },
+    "q2": {
+      "title": "Inżul ix-xemx fuq il-kosta tas-Salento",
+      "short": "Pajsaġġ romantiku ta’ siġar taż-żebbuġ antiki u fdalijiet tal-ġebla tal-ġir f’gwarniċ oriġinali tal-ġewż u deheb.",
+      "epoch": "Nofs is-seklu 19 · Żejt fuq injam"
+    },
+    "m1": {
+      "title": "Kommoda Barokka tas-Salento b’intarsjar",
+      "short": "Faċċata mgħawġa b’intarsjar tal-fjuri fl-injam tal-aġġru u ż-żebbuġ u mankijiet tal-bronż.",
+      "epoch": "Nofs is-seklu 18 · Ġewż u żebbuġ"
+    },
+    "m2": {
+      "title": "Mejda tal-konsola indurata bl-irħam ta’ Carrara",
+      "short": "Saqajn mgħawġa minquxin, induratura antika u wiċċ oriġinali tal-irħam bil-vini.",
+      "epoch": "Bidu tas-seklu 19 · Injam minqux u rħam"
+    },
+    "s1": {
+      "title": "Bust Barokk mill-ġebla ta’ Lecce",
+      "short": "Skultura arkitettonika fil-ġebla tal-ġir kulur għasel b’tinjiet Barokki rotob.",
+      "epoch": "Seklu 17 · Artiġjani tas-Salento"
+    },
+    "s2": {
+      "title": "Bust Neoklassiku mill-irħam ta’ Carrara",
+      "short": "Ritratt klassiku skulturat fl-irħam kulur avorju b’nisġa bellusija.",
+      "epoch": "Tmiem is-seklu 18 · Skultura Taljana"
+    },
+    "o1": {
+      "title": "Lampa tal-mejda Murano tas-snin sittin",
+      "short": "Ħġieġ ambra irrigat minfuħ bl-idejn b’partijiet oriġinali tar-ram isfar.",
+      "epoch": "Madwar 1965 · Ħġieġ minfuħ u ram isfar"
+    },
+    "o2": {
+      "title": "Gandlieri Barokki u arloġġ tal-bronż",
+      "short": "Par gandlieri tal-altar minquxin u arloġġ Franċiż tan-nar fil-bronż bil-patina.",
+      "epoch": "Sekli 18–19 · Injam indurat u bronż"
+    }
+  },
+  "ga": {
+    "q1": {
+      "title": "Neamhbheo Bharócach le copar agus figí",
+      "short": "Ola ar chanbhás le solas Caravaggio agus fráma Barócach óraithe le duilleog d’ór íon.",
+      "epoch": "Deireadh an 17ú haois · Scoil Napoli"
+    },
+    "q2": {
+      "title": "Luí na gréine ar chósta Salento",
+      "short": "Tírdhreach rómánsúil de chrainn olóige ársa agus fothracha aolchloiche i bhfráma gallchnó agus óir den tréimhse.",
+      "epoch": "Lár an 19ú haois · Ola ar phainéal"
+    },
+    "m1": {
+      "title": "Cófra tarraiceán Barócach Salento le hinleagan",
+      "short": "Éadan cuartha le hinleagan bláthanna as mailpe agus adhmad olóige agus hanlaí cré-umha.",
+      "epoch": "Lár an 18ú haois · Gallchnó agus ológ"
+    },
+    "m2": {
+      "title": "Tábla consóil óraithe le marmar Carrara",
+      "short": "Cosa cuartha snoite, óraitheacht sheanda agus leac bhunaidh mharmar féitheach.",
+      "epoch": "Tús an 19ú haois · Adhmad snoite agus marmar"
+    },
+    "s1": {
+      "title": "Dealbh chliabhraigh Bharócach d’aolchloch Lecce",
+      "short": "Dealbh ailtireachta d’aolchloch ar dhath na meala le fillteacha Boga Barócacha.",
+      "epoch": "17ú haois · Máistrí cloiche Salento"
+    },
+    "s2": {
+      "title": "Dealbh chliabhraigh nua-chlasaiceach de mharmar Carrara",
+      "short": "Portráid chlasaiceach snoite go hiomlán as marmar mín ar dhath eabhair.",
+      "epoch": "Deireadh an 18ú haois · Dealbhóireacht Iodálach"
+    },
+    "o1": {
+      "title": "Lampa boird Murano ó na 1960idí",
+      "short": "Gloine ómra ribeach séidte de láimh le feistis práis bhunaidh.",
+      "epoch": "Timpeall 1965 · Gloine shéidte agus prás"
+    },
+    "o2": {
+      "title": "Coinnleoirí Barócacha agus clog teallaigh cré-umha",
+      "short": "Péire coinnleoirí altóra snoite agus clog teallaigh Francach de chré-umha patanaithe.",
+      "epoch": "18ú–19ú haois · Adhmad óraithe agus cré-umha"
+    }
+  },
+  "tr": {
+    "q1": {
+      "title": "Bakır ve incirli Barok natürmort",
+      "short": "Caravaggio tarzı ışıklı tuval üzerine yağlıboya, saf altın varaklı Barok çerçeve.",
+      "epoch": "17. yy sonu · Napoli Okulu"
+    },
+    "q2": {
+      "title": "Salento kıyısında gün batımı",
+      "short": "Asırlık zeytin ağaçları ve kireçtaşı kalıntılarından romantik manzara, dönem ceviz ve altın çerçevesinde.",
+      "epoch": "19. yy ortası · Ahşap üzerine yağlıboya"
+    },
+    "m1": {
+      "title": "Kakmalı Salento Barok şifonyer",
+      "short": "Kavisli ön yüz, akçaağaç ve zeytin ağacı çiçek kakmaları, patinalı bronz kulplar.",
+      "epoch": "18. yy ortası · Ceviz ve zeytin ağacı"
+    },
+    "m2": {
+      "title": "Carrara mermerli altın yaldızlı konsol",
+      "short": "Oyma kıvrımlı ayaklar, antika altın varak ve orijinal damarlı mermer tabla.",
+      "epoch": "19. yy başı · Oyma ahşap ve mermer"
+    },
+    "s1": {
+      "title": "Lecce taşından Barok büst",
+      "short": "Bal renginde kireçtaşından, yumuşak Barok kumaş kıvrımlarına sahip mimari heykel.",
+      "epoch": "17. yy · Salento taş ustaları"
+    },
+    "s2": {
+      "title": "Carrara mermerinden Neoklasik büst",
+      "short": "Fildişi tonunda kadifemsi mermerden üç boyutlu klasik portre.",
+      "epoch": "18. yy sonu · İtalyan heykeli"
+    },
+    "o1": {
+      "title": "1960’lar Murano masa lambası",
+      "short": "El üflemesi oluklu amber cam ve orijinal eskitilmiş pirinç bağlantılar.",
+      "epoch": "Yaklaşık 1965 · Üfleme cam ve pirinç"
+    },
+    "o2": {
+      "title": "Barok şamdanlar ve bronz şömine saati",
+      "short": "Bir çift oyma sunak şamdanı ve patinalı bronz Fransız şömine saati.",
+      "epoch": "18.–19. yy · Yaldızlı ahşap ve bronz"
+    }
+  },
+  "ru": {
+    "q1": {
+      "title": "Барочный натюрморт с медью и инжиром",
+      "short": "Масло на холсте с освещением в духе Караваджо и барочной рамой, покрытой чистым сусальным золотом.",
+      "epoch": "Конец XVII в. · Неаполитанская школа"
+    },
+    "q2": {
+      "title": "Закат на побережье Саленто",
+      "short": "Романтический пейзаж со старинными оливами и известняковыми руинами в орехово-золотой раме эпохи.",
+      "epoch": "Середина XIX в. · Масло на дереве"
+    },
+    "m1": {
+      "title": "Инкрустированный барочный комод из Саленто",
+      "short": "Изогнутый фасад с цветочной интарсией из клёна и оливы и патинированными бронзовыми ручками.",
+      "epoch": "Середина XVIII в. · Орех и олива"
+    },
+    "m2": {
+      "title": "Позолоченная консоль с каррарским мрамором",
+      "short": "Резные ножки кабриоль, старинная позолота и оригинальная мраморная плита с прожилками.",
+      "epoch": "Начало XIX в. · Резное дерево и мрамор"
+    },
+    "s1": {
+      "title": "Барочный бюст из камня Лечче",
+      "short": "Архитектурная скульптура из медового известняка с мягкими барочными складками.",
+      "epoch": "XVII в. · Мастера Саленто"
+    },
+    "s2": {
+      "title": "Неоклассический бюст из каррарского мрамора",
+      "short": "Классический круглый портрет из бархатистого мрамора цвета слоновой кости.",
+      "epoch": "Конец XVIII в. · Итальянская скульптура"
+    },
+    "o1": {
+      "title": "Настольная лампа Murano 1960-х годов",
+      "short": "Рифлёное янтарное стекло ручного выдувания с оригинальной латунной арматурой.",
+      "epoch": "Около 1965 · Выдувное стекло и латунь"
+    },
+    "o2": {
+      "title": "Барочные подсвечники и бронзовые каминные часы",
+      "short": "Пара резных алтарных подсвечников и французские каминные часы из патинированной бронзы.",
+      "epoch": "XVIII–XIX вв. · Позолоченное дерево и бронза"
+    }
+  },
+  "uk": {
+    "q1": {
+      "title": "Бароковий натюрморт з міддю та інжиром",
+      "short": "Олія на полотні зі світлом у дусі Караваджо та бароковою рамою з чистим сусальним золотом.",
+      "epoch": "Кінець XVII ст. · Неаполітанська школа"
+    },
+    "q2": {
+      "title": "Захід сонця на узбережжі Саленто",
+      "short": "Романтичний пейзаж зі старими оливами й вапняковими руїнами в горіхово-золотій рамі епохи.",
+      "epoch": "Середина XIX ст. · Олія на дереві"
+    },
+    "m1": {
+      "title": "Бароковий комод із Саленто з інтарсією",
+      "short": "Хвилястий фасад із квітковою інтарсією з клена й оливи та патинованими бронзовими ручками.",
+      "epoch": "Середина XVIII ст. · Горіх і олива"
+    },
+    "m2": {
+      "title": "Позолочена консоль із каррарським мармуром",
+      "short": "Різьблені ніжки кабріоль, старовинна позолота й оригінальна мармурова плита з прожилками.",
+      "epoch": "Початок XIX ст. · Різьблене дерево та мармур"
+    },
+    "s1": {
+      "title": "Барокове погруддя з каменю Лечче",
+      "short": "Архітектурна скульптура з медового вапняку з м’якими бароковими складками.",
+      "epoch": "XVII ст. · Майстри Саленто"
+    },
+    "s2": {
+      "title": "Неокласичне погруддя з каррарського мармуру",
+      "short": "Класичний об’ємний портрет з оксамитового мармуру кольору слонової кістки.",
+      "epoch": "Кінець XVIII ст. · Італійська скульптура"
+    },
+    "o1": {
+      "title": "Настільна лампа Murano 1960-х років",
+      "short": "Ребристе бурштинове скло ручного видування та оригінальна латунна фурнітура.",
+      "epoch": "Близько 1965 · Видувне скло та латунь"
+    },
+    "o2": {
+      "title": "Барокові свічники та бронзовий камінний годинник",
+      "short": "Пара різьблених вівтарних свічників і французький камінний годинник з патинованої бронзи.",
+      "epoch": "XVIII–XIX ст. · Позолочене дерево та бронза"
+    }
+  },
+  "zh": {
+    "q1": {
+      "title": "巴洛克铜器与无花果静物画",
+      "short": "布面油画，卡拉瓦乔式光影与纯金箔镀饰的巴洛克画框。",
+      "epoch": "17世纪末 · 那不勒斯画派"
+    },
+    "q2": {
+      "title": "萨伦托海岸的日落",
+      "short": "古老橄榄树与石灰岩遗迹的浪漫风景画，配原时期胡桃木金饰画框。",
+      "epoch": "19世纪中叶 · 木板油画"
+    },
+    "m1": {
+      "title": "萨伦托巴洛克镶嵌斗柜",
+      "short": "曲面柜身，枫木与橄榄木花卉镶嵌，饰深色青铜拉手。",
+      "epoch": "18世纪中叶 · 胡桃木与橄榄木"
+    },
+    "m2": {
+      "title": "卡拉拉大理石镀金壁桌",
+      "short": "雕刻弯腿、古法金箔镀饰与原装带纹理大理石台面。",
+      "epoch": "19世纪初 · 雕刻木材与大理石"
+    },
+    "s1": {
+      "title": "莱切石灰岩巴洛克半身像",
+      "short": "蜜色石灰岩建筑雕塑，具有柔和的巴洛克衣褶。",
+      "epoch": "17世纪 · 萨伦托石雕工匠"
+    },
+    "s2": {
+      "title": "卡拉拉大理石新古典主义半身像",
+      "short": "象牙色细腻大理石制成的古典圆雕肖像。",
+      "epoch": "18世纪末 · 意大利雕塑"
+    },
+    "o1": {
+      "title": "20世纪60年代穆拉诺台灯",
+      "short": "手工吹制的琥珀色肋纹玻璃，配原装深色黄铜配件。",
+      "epoch": "约1965年 · 吹制玻璃与黄铜"
+    },
+    "o2": {
+      "title": "巴洛克烛台与青铜壁炉钟",
+      "short": "一对雕刻祭坛烛台与一件带古铜色氧化层的法国壁炉钟。",
+      "epoch": "18–19世纪 · 镀金木材与青铜"
+    }
+  },
+  "ja": {
+    "q1": {
+      "title": "銅器とイチジクのバロック静物画",
+      "short": "カラヴァッジョ風の光を描いた油彩画。純金箔で仕上げたバロック様式の額縁付き。",
+      "epoch": "17世紀末 · ナポリ派"
+    },
+    "q2": {
+      "title": "サレント海岸の夕暮れ",
+      "short": "古いオリーブの木と石灰岩の遺跡を描いたロマン主義的風景画。時代当時のクルミ材と金の額縁付き。",
+      "epoch": "19世紀半ば · 板に油彩"
+    },
+    "m1": {
+      "title": "象嵌細工のサレント・バロック様式チェスト",
+      "short": "曲面の前板にカエデ材とオリーブ材の花柄象嵌、ブロンズの取っ手。",
+      "epoch": "18世紀半ば · クルミ材とオリーブ材"
+    },
+    "m2": {
+      "title": "カッラーラ大理石付き金箔コンソールテーブル",
+      "short": "彫刻されたカブリオール脚、古い金箔仕上げ、オリジナルの縞模様大理石天板。",
+      "epoch": "19世紀初頭 · 彫刻木材と大理石"
+    },
+    "s1": {
+      "title": "レッチェ石のバロック様式胸像",
+      "short": "蜂蜜色の石灰岩による建築彫刻。柔らかなバロック様式の衣のひだ。",
+      "epoch": "17世紀 · サレントの石工"
+    },
+    "s2": {
+      "title": "カッラーラ大理石の新古典主義胸像",
+      "short": "象牙色で滑らかな大理石を丸彫りした古典的肖像。",
+      "epoch": "18世紀末 · イタリア彫刻"
+    },
+    "o1": {
+      "title": "1960年代ムラーノのテーブルランプ",
+      "short": "手吹きの琥珀色リブガラスとオリジナルの真鍮製金具。",
+      "epoch": "1965年頃 · 吹きガラスと真鍮"
+    },
+    "o2": {
+      "title": "バロック様式の燭台と青銅製暖炉時計",
+      "short": "彫刻付き祭壇用燭台一対と、古色のある青銅製フランス暖炉時計。",
+      "epoch": "18〜19世紀 · 金箔木材と青銅"
+    }
+  },
+  "ko": {
+    "q1": {
+      "title": "구리와 무화과가 있는 바로크 정물화",
+      "short": "카라바조풍 빛을 담은 캔버스 유화와 순금박 바로크 액자.",
+      "epoch": "17세기 말 · 나폴리 화파"
+    },
+    "q2": {
+      "title": "살렌토 해안의 일몰",
+      "short": "오래된 올리브나무와 석회암 유적을 그린 낭만적 풍경, 동시대 호두나무 금장 액자.",
+      "epoch": "19세기 중반 · 목판 유화"
+    },
+    "m1": {
+      "title": "상감 장식 살렌토 바로크 서랍장",
+      "short": "곡선형 전면, 단풍나무와 올리브나무 꽃무늬 상감, 청동 손잡이.",
+      "epoch": "18세기 중반 · 호두나무와 올리브나무"
+    },
+    "m2": {
+      "title": "카라라 대리석 금박 콘솔 테이블",
+      "short": "조각한 곡선 다리, 고풍스러운 금박, 원래의 무늬 대리석 상판.",
+      "epoch": "19세기 초 · 조각 목재와 대리석"
+    },
+    "s1": {
+      "title": "레체 석회암 바로크 흉상",
+      "short": "꿀빛 석회암 건축 조각으로 부드러운 바로크 옷주름 표현.",
+      "epoch": "17세기 · 살렌토 석공"
+    },
+    "s2": {
+      "title": "카라라 대리석 신고전주의 흉상",
+      "short": "상아색의 부드러운 대리석으로 입체 조각한 고전적 초상.",
+      "epoch": "18세기 말 · 이탈리아 조각"
+    },
+    "o1": {
+      "title": "1960년대 무라노 테이블 램프",
+      "short": "손으로 불어 만든 호박색 골진 유리와 원래의 황동 부속.",
+      "epoch": "1965년경 · 불어 만든 유리와 황동"
+    },
+    "o2": {
+      "title": "바로크 촛대와 청동 벽난로 시계",
+      "short": "조각된 제단 촛대 한 쌍과 고색이 남은 프랑스 청동 벽난로 시계.",
+      "epoch": "18~19세기 · 금박 목재와 청동"
+    }
+  },
+  "ar": {
+    "q1": {
+      "title": "طبيعة صامتة باروكية بالنحاس والتين",
+      "short": "زيت على قماش بإضاءة كارافاجيو وإطار باروكي مذهب بورق الذهب الخالص.",
+      "epoch": "أواخر القرن 17 · مدرسة نابولي"
+    },
+    "q2": {
+      "title": "غروب الشمس على ساحل سالنتو",
+      "short": "منظر رومانسي لأشجار زيتون معمرة وأطلال من الحجر الجيري بإطار جوز وذهب من العصر نفسه.",
+      "epoch": "منتصف القرن 19 · زيت على لوح"
+    },
+    "m1": {
+      "title": "خزانة أدراج باروكية مطعّمة من سالنتو",
+      "short": "واجهة متموجة بتطعيمات زهرية من القيقب والزيتون ومقابض برونزية مصقولة.",
+      "epoch": "منتصف القرن 18 · خشب الجوز والزيتون"
+    },
+    "m2": {
+      "title": "طاولة كونسول مذهبة برخام كارارا",
+      "short": "أرجل منحنية منحوتة وتذهيب قديم وسطح رخامي أصلي معروق.",
+      "epoch": "أوائل القرن 19 · خشب منحوت ورخام"
+    },
+    "s1": {
+      "title": "تمثال نصفي باروكي من حجر ليتشي",
+      "short": "منحوتة معمارية من حجر جيري بلون العسل وطيات باروكية ناعمة.",
+      "epoch": "القرن 17 · حرفيو سالنتو"
+    },
+    "s2": {
+      "title": "تمثال نصفي كلاسيكي حديث من رخام كارارا",
+      "short": "بورتريه كلاسيكي منحوت من جميع الجهات في رخام مخملي عاجي اللون.",
+      "epoch": "أواخر القرن 18 · نحت إيطالي"
+    },
+    "o1": {
+      "title": "مصباح طاولة مورانو من الستينيات",
+      "short": "زجاج كهرماني مضلع منفوخ يدوياً مع ملحقات نحاسية أصلية.",
+      "epoch": "نحو 1965 · زجاج منفوخ ونحاس أصفر"
+    },
+    "o2": {
+      "title": "شمعدانات باروكية وساعة مدفأة برونزية",
+      "short": "زوج من شمعدانات المذبح المنحوتة وساعة مدفأة فرنسية من البرونز المعتّق.",
+      "epoch": "القرنان 18–19 · خشب مذهب وبرونز"
+    }
+  },
+  "he": {
+    "q1": {
+      "title": "טבע דומם בארוקי עם נחושת ותאנים",
+      "short": "שמן על בד באור קרוואג׳יסטי ובמסגרת בארוקית מצופה עלי זהב טהור.",
+      "epoch": "סוף המאה ה־17 · אסכולת נאפולי"
+    },
+    "q2": {
+      "title": "שקיעה בחוף סלנטו",
+      "short": "נוף רומנטי של עצי זית עתיקים וחורבות אבן גיר במסגרת אגוז וזהב מקורית.",
+      "epoch": "אמצע המאה ה־19 · שמן על לוח עץ"
+    },
+    "m1": {
+      "title": "שידה בארוקית מסלנטו עם שיבוצים",
+      "short": "חזית גלית עם שיבוצי פרחים ממייפל וזית וידיות ברונזה.",
+      "epoch": "אמצע המאה ה־18 · אגוז וזית"
+    },
+    "m2": {
+      "title": "שולחן קונסולה מוזהב עם שיש קרארה",
+      "short": "רגליים מעוקלות מגולפות, הזהבת עלים עתיקה ולוח שיש מקורי בעל עורקים.",
+      "epoch": "תחילת המאה ה־19 · עץ מגולף ושיש"
+    },
+    "s1": {
+      "title": "פסל חזה בארוקי מאבן לצ׳ה",
+      "short": "פסל אדריכלי מאבן גיר בגוון דבש עם קפלי בד בארוקיים רכים.",
+      "epoch": "המאה ה־17 · אמני אבן מסלנטו"
+    },
+    "s2": {
+      "title": "פסל חזה נאו־קלאסי משיש קרארה",
+      "short": "דיוקן קלאסי מגולף מכל צד בשיש קטיפתי בגוון שנהב.",
+      "epoch": "סוף המאה ה־18 · פיסול איטלקי"
+    },
+    "o1": {
+      "title": "מנורת שולחן מוראנו משנות השישים",
+      "short": "זכוכית ענבר מחורצת בניפוח ידני עם אביזרי פליז מקוריים.",
+      "epoch": "סביב 1965 · זכוכית מנופחת ופליז"
+    },
+    "o2": {
+      "title": "פמוטים בארוקיים ושעון אח מברונזה",
+      "short": "זוג פמוטי מזבח מגולפים ושעון אח צרפתי מברונזה בעלת פטינה.",
+      "epoch": "המאה ה־18–19 · עץ מוזהב וברונזה"
+    }
+  },
+  "fa": {
+    "q1": {
+      "title": "طبیعت بی‌جان باروک با مس و انجیر",
+      "short": "رنگ‌روغن روی بوم با نورپردازی کاراواجو و قاب باروک پوشیده از ورق طلای خالص.",
+      "epoch": "اواخر قرن ۱۷ · مکتب ناپل"
+    },
+    "q2": {
+      "title": "غروب خورشید در ساحل سالنتو",
+      "short": "منظره‌ای رمانتیک از زیتون‌های کهنسال و خرابه‌های سنگ آهکی در قاب گردو و طلای هم‌دوره.",
+      "epoch": "میانه قرن ۱۹ · روغن روی تخته"
+    },
+    "m1": {
+      "title": "دراور باروک سالنتو با معرق",
+      "short": "نمای منحنی با معرق گل از افرا و زیتون و دستگیره‌های برنزی.",
+      "epoch": "میانه قرن ۱۸ · گردو و زیتون"
+    },
+    "m2": {
+      "title": "میز کنسول طلاکاری‌شده با مرمر کارارا",
+      "short": "پایه‌های منحنی منبت‌کاری‌شده، طلاکاری قدیمی و صفحه مرمر رگه‌دار اصلی.",
+      "epoch": "اوایل قرن ۱۹ · چوب منبت و مرمر"
+    },
+    "s1": {
+      "title": "نیم‌تنه باروک از سنگ لچه",
+      "short": "مجسمه معماری از سنگ آهک عسلی‌رنگ با چین‌های نرم باروک.",
+      "epoch": "قرن ۱۷ · استادکاران سالنتو"
+    },
+    "s2": {
+      "title": "نیم‌تنه نئوکلاسیک از مرمر کارارا",
+      "short": "پرتره کلاسیک تمام‌گرد از مرمر مخملی به رنگ عاج.",
+      "epoch": "اواخر قرن ۱۸ · مجسمه‌سازی ایتالیا"
+    },
+    "o1": {
+      "title": "چراغ رومیزی مورانو دهه ۱۹۶۰",
+      "short": "شیشه کهربایی شیاردار دست‌دم با قطعات برنجی اصلی.",
+      "epoch": "حدود ۱۹۶۵ · شیشه دمیده و برنج"
+    },
+    "o2": {
+      "title": "شمعدان‌های باروک و ساعت شومینه برنزی",
+      "short": "یک جفت شمعدان محراب منبت‌کاری‌شده و ساعت شومینه فرانسوی از برنز پتینه‌دار.",
+      "epoch": "قرن ۱۸–۱۹ · چوب طلاکاری‌شده و برنز"
+    }
+  },
+  "ur": {
+    "q1": {
+      "title": "تانبے اور انجیر کے ساتھ باروک ساکن منظر",
+      "short": "کینوس پر روغنی مصوری، کاراواجیو طرز کی روشنی اور خالص سنہری ورق والا باروک فریم۔",
+      "epoch": "اواخر 17ویں صدی · نیپلز مکتب"
+    },
+    "q2": {
+      "title": "سالنتو کے ساحل پر غروب آفتاب",
+      "short": "قدیم زیتون کے درختوں اور چونا پتھر کے کھنڈرات کا رومانوی منظر، ہم عصر اخروٹ اور سنہری فریم میں۔",
+      "epoch": "وسط 19ویں صدی · لکڑی کے تختے پر روغن"
+    },
+    "m1": {
+      "title": "سالنتو کی جڑاؤ باروک درازوں والی الماری",
+      "short": "خم دار سامنے کا حصہ، میپل اور زیتون کی پھول دار جڑائی اور کانسی کے دستے۔",
+      "epoch": "وسط 18ویں صدی · اخروٹ اور زیتون"
+    },
+    "m2": {
+      "title": "کارارا سنگ مرمر والی سنہری کنسول میز",
+      "short": "تراشے ہوئے خم دار پائے، قدیم سنہری ورق اور اصل رگ دار سنگ مرمر۔",
+      "epoch": "اوائل 19ویں صدی · تراشی ہوئی لکڑی اور سنگ مرمر"
+    },
+    "s1": {
+      "title": "لیچے کے پتھر کا باروک نیم قد مجسمہ",
+      "short": "شہد رنگ چونا پتھر کی معماری مجسمہ سازی، نرم باروک چنٹوں کے ساتھ۔",
+      "epoch": "17ویں صدی · سالنتو کے سنگ تراش"
+    },
+    "s2": {
+      "title": "کارارا سنگ مرمر کا نوکلاسیکی نیم قد مجسمہ",
+      "short": "عاج رنگ مخملی سنگ مرمر میں مکمل سہ جہتی کلاسیکی تصویر۔",
+      "epoch": "اواخر 18ویں صدی · اطالوی مجسمہ سازی"
+    },
+    "o1": {
+      "title": "1960 کی دہائی کا مورانو میز لیمپ",
+      "short": "ہاتھ سے پھونک کر بنایا گیا دھاری دار عنبری شیشہ اور اصل پیتل کی فٹنگ۔",
+      "epoch": "تقریباً 1965 · پھونکا ہوا شیشہ اور پیتل"
+    },
+    "o2": {
+      "title": "باروک شمعدان اور کانسی کی آتش دان گھڑی",
+      "short": "تراشے ہوئے قربان گاہ کے شمعدانوں کا جوڑا اور قدیم پتینا والی فرانسیسی کانسی کی آتش دان گھڑی۔",
+      "epoch": "18ویں–19ویں صدی · سنہری لکڑی اور کانسی"
+    }
+  },
+  "hi": {
+    "q1": {
+      "title": "तांबे और अंजीरों के साथ बारोक स्थिर-जीवन चित्र",
+      "short": "कैनवास पर तेल चित्र, कारावाज्जो शैली की रोशनी और शुद्ध सोने के पत्तों से मढ़ा बारोक फ़्रेम।",
+      "epoch": "17वीं सदी के अंत · नेपोलिटन शैली"
+    },
+    "q2": {
+      "title": "सालेंटो तट पर सूर्यास्त",
+      "short": "प्राचीन जैतून के पेड़ों और चूना पत्थर के खंडहरों का रोमांटिक दृश्य, उसी काल के अखरोट और स्वर्ण फ़्रेम में।",
+      "epoch": "19वीं सदी के मध्य · लकड़ी पर तेल चित्र"
+    },
+    "m1": {
+      "title": "जड़ाईदार सालेंटो बारोक दराज़दार अलमारी",
+      "short": "घुमावदार अग्रभाग, मेपल और जैतून की पुष्प जड़ाई तथा कांस्य हैंडल।",
+      "epoch": "18वीं सदी के मध्य · अखरोट और जैतून की लकड़ी"
+    },
+    "m2": {
+      "title": "करारा संगमरमर वाली स्वर्णमंडित कंसोल मेज़",
+      "short": "नक्काशीदार घुमावदार पाये, पुराना स्वर्णलेपन और मूल धारियों वाला संगमरमर शीर्ष।",
+      "epoch": "19वीं सदी की शुरुआत · नक्काशीदार लकड़ी और संगमरमर"
+    },
+    "s1": {
+      "title": "लेच्चे पत्थर की बारोक अर्धप्रतिमा",
+      "short": "शहद रंग के चूना पत्थर की वास्तुशिल्प मूर्ति, कोमल बारोक वस्त्र-वलियों सहित।",
+      "epoch": "17वीं सदी · सालेंटो के पत्थर शिल्पी"
+    },
+    "s2": {
+      "title": "करारा संगमरमर की नवशास्त्रीय अर्धप्रतिमा",
+      "short": "हाथीदांत रंग के मखमली संगमरमर से पूरी तरह त्रिआयामी शास्त्रीय प्रतिमा।",
+      "epoch": "18वीं सदी के अंत · इतालवी मूर्तिकला"
+    },
+    "o1": {
+      "title": "1960 के दशक का मुरानो टेबल लैंप",
+      "short": "हाथ से फूँका हुआ धारीदार ऐंबर काँच और मूल पीतल की फिटिंग।",
+      "epoch": "लगभग 1965 · फूँका हुआ काँच और पीतल"
+    },
+    "o2": {
+      "title": "बारोक मोमबत्तीदान और कांस्य मेंटल घड़ी",
+      "short": "नक्काशीदार वेदी मोमबत्तीदानों की जोड़ी और पटिना युक्त फ्रांसीसी कांस्य मेंटल घड़ी।",
+      "epoch": "18वीं–19वीं सदी · स्वर्णमंडित लकड़ी और कांस्य"
+    }
+  },
+  "bn": {
+    "q1": {
+      "title": "তামা ও ডুমুরসহ বারোক স্থিরচিত্র",
+      "short": "ক্যানভাসে তেলরং, কারাভাজ্জিও-শৈলীর আলো ও খাঁটি সোনার পাতের বারোক ফ্রেম।",
+      "epoch": "১৭শ শতকের শেষ · নেপলস ঘরানা"
+    },
+    "q2": {
+      "title": "সালেন্তো উপকূলে সূর্যাস্ত",
+      "short": "পুরনো জলপাই গাছ ও চুনাপাথরের ধ্বংসাবশেষের রোমান্টিক দৃশ্য, সমকালীন আখরোট কাঠ ও সোনার ফ্রেমে।",
+      "epoch": "১৯শ শতকের মাঝামাঝি · কাঠে তেলরং"
+    },
+    "m1": {
+      "title": "ইনলে করা সালেন্তো বারোক ড্রয়ার আলমারি",
+      "short": "বাঁকানো সামনের অংশে ম্যাপল ও জলপাই কাঠের ফুলেল ইনলে এবং ব্রোঞ্জের হাতল।",
+      "epoch": "১৮শ শতকের মাঝামাঝি · আখরোট ও জলপাই কাঠ"
+    },
+    "m2": {
+      "title": "কারারা মার্বেলসহ সোনার প্রলেপ দেওয়া কনসোল টেবিল",
+      "short": "খোদাই করা বাঁকা পা, প্রাচীন স্বর্ণলেপ ও মূল শিরাযুক্ত মার্বেল পাটাতন।",
+      "epoch": "১৯শ শতকের শুরু · খোদাই কাঠ ও মার্বেল"
+    },
+    "s1": {
+      "title": "লেচ্চে পাথরের বারোক আবক্ষ মূর্তি",
+      "short": "মধুরঙা চুনাপাথরের স্থাপত্য ভাস্কর্য, কোমল বারোক কাপড়ের ভাঁজসহ।",
+      "epoch": "১৭শ শতক · সালেন্তোর পাথরশিল্পী"
+    },
+    "s2": {
+      "title": "কারারা মার্বেলের নব্যধ্রুপদি আবক্ষ মূর্তি",
+      "short": "হাতির দাঁতের রঙের মসৃণ মার্বেলে পূর্ণ ত্রিমাত্রিক ধ্রুপদি প্রতিকৃতি।",
+      "epoch": "১৮শ শতকের শেষ · ইতালীয় ভাস্কর্য"
+    },
+    "o1": {
+      "title": "১৯৬০-এর দশকের মুরানো টেবিল বাতি",
+      "short": "হাতে ফুঁ দিয়ে তৈরি খাঁজযুক্ত অ্যাম্বার কাচ ও আসল পিতলের ফিটিং।",
+      "epoch": "প্রায় ১৯৬৫ · ফুঁ দেওয়া কাচ ও পিতল"
+    },
+    "o2": {
+      "title": "বারোক মোমবাতিদান ও ব্রোঞ্জের অগ্নিকুণ্ডের ঘড়ি",
+      "short": "খোদাই করা বেদির মোমবাতিদানের জোড়া ও প্যাটিনাযুক্ত ফরাসি ব্রোঞ্জের অগ্নিকুণ্ডের ঘড়ি।",
+      "epoch": "১৮–১৯শ শতক · স্বর্ণলেপিত কাঠ ও ব্রোঞ্জ"
+    }
+  },
+  "th": {
+    "q1": {
+      "title": "ภาพหุ่นนิ่งบาโรกเครื่องทองแดงและมะเดื่อ",
+      "short": "ภาพสีน้ำมันบนผ้าใบ แสงแบบคาราวัจโจและกรอบบาโรกปิดทองคำบริสุทธิ์",
+      "epoch": "ปลายศตวรรษที่ 17 · สำนักเนเปิลส์"
+    },
+    "q2": {
+      "title": "พระอาทิตย์ตกริมชายฝั่งซาเลนโต",
+      "short": "ภาพทิวทัศน์โรแมนติกของต้นมะกอกเก่าแก่และซากหินปูนในกรอบไม้วอลนัทและทองร่วมยุค",
+      "epoch": "กลางศตวรรษที่ 19 · สีน้ำมันบนไม้"
+    },
+    "m1": {
+      "title": "ตู้ลิ้นชักบาโรกซาเลนโตฝังลายไม้",
+      "short": "ด้านหน้าโค้ง ฝังลายดอกไม้จากไม้เมเปิลและมะกอก พร้อมมือจับบรอนซ์",
+      "epoch": "กลางศตวรรษที่ 18 · วอลนัทและไม้มะกอก"
+    },
+    "m2": {
+      "title": "โต๊ะคอนโซลปิดทองพร้อมหินอ่อนคาร์รารา",
+      "short": "ขาโค้งแกะสลัก ปิดทองแบบโบราณ และท็อปหินอ่อนลายเส้นดั้งเดิม",
+      "epoch": "ต้นศตวรรษที่ 19 · ไม้แกะสลักและหินอ่อน"
+    },
+    "s1": {
+      "title": "รูปปั้นครึ่งตัวบาโรกจากหินเลชเช",
+      "short": "ประติมากรรมสถาปัตยกรรมหินปูนสีน้ำผึ้งพร้อมรอยพับผ้าแบบบาโรก",
+      "epoch": "ศตวรรษที่ 17 · ช่างหินซาเลนโต"
+    },
+    "s2": {
+      "title": "รูปปั้นครึ่งตัวนีโอคลาสสิกจากหินอ่อนคาร์รารา",
+      "short": "รูปเหมือนคลาสสิกแกะสลักรอบด้านจากหินอ่อนสีงาช้างเนื้อเนียน",
+      "epoch": "ปลายศตวรรษที่ 18 · ประติมากรรมอิตาลี"
+    },
+    "o1": {
+      "title": "โคมไฟตั้งโต๊ะมูราโนยุค 1960",
+      "short": "แก้วสีอำพันมีสันเป่าด้วยมือ พร้อมอุปกรณ์ทองเหลืองดั้งเดิม",
+      "epoch": "ราวปี 1965 · แก้วเป่าและทองเหลือง"
+    },
+    "o2": {
+      "title": "เชิงเทียนบาโรกและนาฬิกาบรอนซ์บนเตาผิง",
+      "short": "เชิงเทียนแท่นบูชาแกะสลักหนึ่งคู่และนาฬิกาเตาผิงฝรั่งเศสทำจากบรอนซ์มีแพทินา",
+      "epoch": "ศตวรรษที่ 18–19 · ไม้ปิดทองและบรอนซ์"
+    }
+  },
+  "vi": {
+    "q1": {
+      "title": "Tranh tĩnh vật Baroque với đồng và quả sung",
+      "short": "Sơn dầu trên vải với ánh sáng kiểu Caravaggio và khung Baroque dát vàng lá nguyên chất.",
+      "epoch": "Cuối thế kỷ 17 · Trường phái Napoli"
+    },
+    "q2": {
+      "title": "Hoàng hôn trên bờ biển Salento",
+      "short": "Phong cảnh lãng mạn với ô liu cổ thụ và tàn tích đá vôi trong khung gỗ óc chó dát vàng cùng thời.",
+      "epoch": "Giữa thế kỷ 19 · Sơn dầu trên gỗ"
+    },
+    "m1": {
+      "title": "Tủ ngăn kéo Baroque Salento khảm gỗ",
+      "short": "Mặt trước uốn cong, khảm hoa bằng gỗ phong và ô liu, tay nắm đồng patina.",
+      "epoch": "Giữa thế kỷ 18 · Gỗ óc chó và ô liu"
+    },
+    "m2": {
+      "title": "Bàn console mạ vàng với đá cẩm thạch Carrara",
+      "short": "Chân cong chạm khắc, dát vàng cổ và mặt đá cẩm thạch vân nguyên bản.",
+      "epoch": "Đầu thế kỷ 19 · Gỗ chạm khắc và đá cẩm thạch"
+    },
+    "s1": {
+      "title": "Tượng bán thân Baroque bằng đá Lecce",
+      "short": "Tác phẩm điêu khắc kiến trúc bằng đá vôi màu mật ong với nếp áo Baroque mềm mại.",
+      "epoch": "Thế kỷ 17 · Nghệ nhân đá Salento"
+    },
+    "s2": {
+      "title": "Tượng bán thân Tân cổ điển bằng đá cẩm thạch Carrara",
+      "short": "Chân dung cổ điển tạc tròn bằng đá cẩm thạch mịn màu ngà.",
+      "epoch": "Cuối thế kỷ 18 · Điêu khắc Ý"
+    },
+    "o1": {
+      "title": "Đèn bàn Murano thập niên 1960",
+      "short": "Thủy tinh hổ phách có gân thổi thủ công với phụ kiện đồng thau nguyên bản.",
+      "epoch": "Khoảng 1965 · Thủy tinh thổi và đồng thau"
+    },
+    "o2": {
+      "title": "Chân nến Baroque và đồng hồ lò sưởi bằng đồng",
+      "short": "Cặp chân nến bàn thờ chạm khắc và đồng hồ lò sưởi Pháp bằng đồng có patina.",
+      "epoch": "Thế kỷ 18–19 · Gỗ dát vàng và đồng"
+    }
+  },
+  "id": {
+    "q1": {
+      "title": "Lukisan alam benda Barok dengan tembaga dan buah ara",
+      "short": "Cat minyak di kanvas dengan cahaya gaya Caravaggio dan bingkai Barok berlapis daun emas murni.",
+      "epoch": "Akhir abad ke-17 · Mazhab Napoli"
+    },
+    "q2": {
+      "title": "Matahari terbenam di pesisir Salento",
+      "short": "Lanskap romantis pohon zaitun tua dan reruntuhan batu kapur dalam bingkai kenari dan emas sezaman.",
+      "epoch": "Pertengahan abad ke-19 · Cat minyak di panel"
+    },
+    "m1": {
+      "title": "Lemari laci Barok Salento dengan tatahan",
+      "short": "Bagian depan melengkung dengan tatahan bunga kayu maple dan zaitun serta pegangan perunggu.",
+      "epoch": "Pertengahan abad ke-18 · Kayu kenari dan zaitun"
+    },
+    "m2": {
+      "title": "Meja konsol berlapis emas dengan marmer Carrara",
+      "short": "Kaki lengkung berukir, pelapisan emas antik, dan permukaan marmer berurat asli.",
+      "epoch": "Awal abad ke-19 · Kayu ukir dan marmer"
+    },
+    "s1": {
+      "title": "Patung dada Barok dari batu Lecce",
+      "short": "Patung arsitektural batu kapur berwarna madu dengan lipatan kain Barok yang lembut.",
+      "epoch": "Abad ke-17 · Pengrajin batu Salento"
+    },
+    "s2": {
+      "title": "Patung dada Neoklasik dari marmer Carrara",
+      "short": "Potret klasik yang dipahat tiga dimensi dari marmer halus berwarna gading.",
+      "epoch": "Akhir abad ke-18 · Patung Italia"
+    },
+    "o1": {
+      "title": "Lampu meja Murano era 1960-an",
+      "short": "Kaca ambar beralur yang ditiup tangan dengan kelengkapan kuningan asli.",
+      "epoch": "Sekitar 1965 · Kaca tiup dan kuningan"
+    },
+    "o2": {
+      "title": "Tempat lilin Barok dan jam perapian perunggu",
+      "short": "Sepasang tempat lilin altar berukir dan jam perapian Prancis dari perunggu berpatina.",
+      "epoch": "Abad ke-18–19 · Kayu berlapis emas dan perunggu"
+    }
+  }
+};
+window.DERCOLE_MODAL_COPY = {
+  "it": {
+    "contactQuote": "«Mandami una foto del tuo mobile o dipinto: ti risponderò personalmente con una prima stima e un consiglio di restauro.»",
+    "msg": "Raccontaci il pezzo, le dimensioni o l’epoca presunta...",
+    "videoIntro": "Le tecniche di restauro tramandate da padre in figlio, raccontate da Jonathan. I filmati saranno disponibili quando verranno pubblicati.",
+    "video": [
+      [
+        "Ebanisteria",
+        "Lucidatura a gommalacca a tampone",
+        "Decine di velature manuali come mi insegnò mio padre per risvegliare il noce massello."
+      ],
+      [
+        "Quadri e oro",
+        "Come riconoscere una cornice autentica",
+        "Con la lente osservo bolo, crettatura e segni dello scalpello dietro la foglia d’oro."
+      ],
+      [
+        "Scultura",
+        "Conservazione della pietra leccese",
+        "Consolidamento minerale rispettoso della porosità calcarea del Barocco salentino."
+      ]
+    ],
+    "inquiry": "Desidero informazioni su:",
+    "reserve": "Vorrei riservare o ricevere informazioni sulla mia selezione:",
+    "session": "Accesso dimostrativo attivo. I dati del profilo sono salvati solo nel browser."
+  },
+  "en": {
+    "contactQuote": "“Send me a photo of your furniture or painting: I will personally reply with an initial appraisal and restoration advice.”",
+    "msg": "Tell us about the piece, its dimensions or estimated period…",
+    "videoIntro": "Jonathan describes restoration techniques passed from father to son. Videos will be available when published.",
+    "video": [
+      [
+        "Cabinetmaking",
+        "Hand-rubbed shellac polishing",
+        "Dozens of hand-applied coats, as my father taught me, to revive solid walnut."
+      ],
+      [
+        "Paintings and gold",
+        "How to recognize an authentic frame",
+        "Under magnification I examine the bole, craquelure and chisel marks behind the gold leaf."
+      ],
+      [
+        "Sculpture",
+        "Conservation of Lecce limestone",
+        "Mineral consolidation that respects the natural porosity of Salento Baroque limestone."
+      ]
+    ],
+    "inquiry": "I would like information about:",
+    "reserve": "I would like to reserve or receive information about my selection:",
+    "session": "Demo sign-in active. Profile data is stored in this browser only."
+  },
+  "fr": {
+    "contactQuote": "« Envoyez-moi une photo de votre meuble ou tableau : je vous répondrai personnellement avec une première estimation et des conseils de restauration. »",
+    "msg": "Décrivez la pièce, ses dimensions ou son époque présumée…",
+    "videoIntro": "Jonathan présente les techniques de restauration transmises de père en fils. Les vidéos seront disponibles dès leur publication.",
+    "video": [
+      [
+        "Ébénisterie",
+        "Polissage à la gomme-laque au tampon",
+        "Des dizaines de couches appliquées à la main, comme mon père me l’a appris, pour raviver le noyer massif."
+      ],
+      [
+        "Tableaux et or",
+        "Reconnaître un cadre authentique",
+        "À la loupe, j’examine le bol d’Arménie, les craquelures et les marques de ciseau sous la feuille d’or."
+      ],
+      [
+        "Sculpture",
+        "Conservation de la pierre de Lecce",
+        "Consolidation minérale respectueuse de la porosité naturelle du calcaire baroque du Salento."
+      ]
+    ],
+    "inquiry": "Je souhaite obtenir des informations sur :",
+    "reserve": "Je souhaite réserver ou obtenir des informations sur ma sélection :",
+    "session": "Connexion de démonstration active. Les données du profil sont enregistrées uniquement dans ce navigateur."
+  },
+  "de": {
+    "contactQuote": "„Senden Sie mir ein Foto Ihres Möbels oder Gemäldes. Ich antworte persönlich mit einer ersten Schätzung und Empfehlungen zur Restaurierung.“",
+    "msg": "Beschreiben Sie das Stück, seine Maße oder die vermutete Epoche…",
+    "videoIntro": "Jonathan erklärt Restaurierungstechniken, die vom Vater an den Sohn weitergegeben wurden. Videos stehen nach Veröffentlichung zur Verfügung.",
+    "video": [
+      [
+        "Kunsttischlerei",
+        "Schellackpolitur von Hand",
+        "Dutzende von Hand aufgetragene Schichten, wie mein Vater es mir beibrachte, bringen massives Walnussholz zum Leben."
+      ],
+      [
+        "Gemälde und Gold",
+        "Einen authentischen Rahmen erkennen",
+        "Mit der Lupe untersuche ich Poliment, Krakelee und Meißelspuren unter dem Blattgold."
+      ],
+      [
+        "Skulptur",
+        "Konservierung von Lecce-Kalkstein",
+        "Mineralische Festigung, die die natürliche Porosität des barocken Salento-Kalksteins respektiert."
+      ]
+    ],
+    "inquiry": "Ich wünsche Informationen zu:",
+    "reserve": "Ich möchte meine Auswahl reservieren oder Informationen dazu erhalten:",
+    "session": "Demo-Anmeldung aktiv. Profildaten werden nur in diesem Browser gespeichert."
+  },
+  "es": {
+    "contactQuote": "«Envíame una foto de tu mueble o pintura: te responderé personalmente con una primera tasación y consejos de restauración.»",
+    "msg": "Cuéntanos sobre la pieza, sus dimensiones o la época estimada…",
+    "videoIntro": "Jonathan explica las técnicas de restauración transmitidas de padre a hijo. Los vídeos estarán disponibles cuando se publiquen.",
+    "video": [
+      [
+        "Ebanistería",
+        "Pulido con goma laca a muñequilla",
+        "Decenas de capas manuales, como me enseñó mi padre, para revitalizar la madera maciza de nogal."
+      ],
+      [
+        "Pinturas y oro",
+        "Cómo reconocer un marco auténtico",
+        "Con la lupa observo el bol, el craquelado y las marcas del cincel bajo el pan de oro."
+      ],
+      [
+        "Escultura",
+        "Conservación de la piedra de Lecce",
+        "Consolidación mineral que respeta la porosidad natural del barroco salentino."
+      ]
+    ],
+    "inquiry": "Deseo información sobre:",
+    "reserve": "Me gustaría reservar o recibir información sobre mi selección:",
+    "session": "Inicio de sesión de demostración activo. Los datos del perfil se guardan solo en este navegador."
+  }
+};

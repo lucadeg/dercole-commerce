@@ -472,7 +472,7 @@ a{color:inherit;text-decoration:none}
 }
 .artisan-photo-stage .pose.active{opacity:1;transform:translateX(-50%) scale(1)}
 .wood-beams-stage{
-  position:absolute;left:72.5%;top:30.8%;width:42%;aspect-ratio:620 / 240;
+  position:absolute;left:72.5%;top:25.8%;width:42%;aspect-ratio:620 / 240;
   transform:translate(-50%,-50%);pointer-events:none;z-index:5;
 }
 .scroll-beam{
@@ -1290,10 +1290,10 @@ a{color:inherit;text-decoration:none}
           <input id="cf-email" type="text" required placeholder="Es. +39 333 0000000">
           <label for="cf-topic">Oggetto della richiesta</label>
           <select id="cf-topic">
-            <option>Valutazione gratuita mobile o dipinto</option>
-            <option>Informazioni su un pezzo in galleria</option>
-            <option>Preventivo di restauro conservativo</option>
-            <option>Appuntamento in bottega a Lecce</option>
+            <option value="appraisal">Valutazione gratuita mobile o dipinto</option>
+            <option value="gallery">Informazioni su un pezzo in galleria</option>
+            <option value="restoration">Preventivo di restauro conservativo</option>
+            <option value="appointment">Appuntamento in bottega a Lecce</option>
           </select>
           <label for="cf-msg">Descrizione</label>
           <textarea id="cf-msg" rows="3" required placeholder="Raccontaci il pezzo, le dimensioni o l’epoca presunta..."></textarea>
@@ -1480,7 +1480,7 @@ a{color:inherit;text-decoration:none}
         <label for="rg-pass">Password</label>
         <input id="rg-pass" type="password" required minlength="6" placeholder="Minimo 6 caratteri">
         <label style="display:flex;gap:8px;align-items:center;text-transform:none;letter-spacing:0;font-size:11.5px;color:var(--muted);margin-top:10px">
-          <input type="checkbox" required style="width:auto"> Accetto <button type="button" onclick="openLegal('terms')" style="text-decoration:underline;color:var(--gold-bright)">Termini</button> e <button type="button" onclick="openLegal('privacy')" style="text-decoration:underline;color:var(--gold-bright)">Privacy</button>
+          <input type="checkbox" required style="width:auto"> <span data-i18n="accept">Accetto</span> <button type="button" onclick="openLegal('terms')" style="text-decoration:underline;color:var(--gold-bright)">Termini</button> <span data-i18n="and">e</span> <button type="button" onclick="openLegal('privacy')" style="text-decoration:underline;color:var(--gold-bright)">Privacy</button>
         </label>
         <div style="margin-top:14px">
           <button type="submit" class="btn-primary" style="width:100%">Crea Account</button>
@@ -1502,6 +1502,7 @@ a{color:inherit;text-decoration:none}
 
 <script src="assets/i18n-extra.js"></script>
 <script src="assets/i18n-40.js"></script>
+<script src="assets/i18n-ui.js"></script>
 <script>
 /* =====================================================================
    BLOCCO CENTRALIZZATO ASSET (ASSET_URLS)
@@ -1722,10 +1723,36 @@ function getLang40(code){
   if (!d) return null;
   return d[code || window.__currentLang || 'it'] || d.en || d.it;
 }
+function getLabels(code = window.__currentLang || 'it'){
+  const dict = window.DERCOLE_UI_LABELS;
+  return dict[code] || dict.en;
+}
+function getModalCopy(code = window.__currentLang || 'it'){
+  const dict = window.DERCOLE_MODAL_COPY;
+  return dict[code] || dict.en;
+}
 function getUiExtra(code){
   const ex = window.DERCOLE_I18N_EXTRA && window.DERCOLE_I18N_EXTRA.ui;
-  if (!ex) return null;
-  return ex[code] || ex.en || ex.it;
+  const base = (ex && (ex[code] || ex.en || ex.it)) || {};
+  const forty = getLang40(code) || {};
+  const labels = getLabels(code);
+  const local = Boolean(ex && ex[code]);
+  return {
+    ...base, ...forty,
+    noResults: forty.noResults || labels.noResults,
+    bttLabel: forty.bttLabel || labels.backTop,
+    prodTimelineTitle: forty.prodTimelineTitle || labels.timeline,
+    jvEye: forty.jvEye || labels.videoTitle + ' · Jonathan D’Ercole',
+    jvTitle: forty.jvTitle || labels.details,
+    jvToggleRead: forty.jvToggleRead || '▶ ' + labels.read,
+    jvTogglePlay: forty.jvTogglePlay || '▶ ' + labels.play,
+    cartEmpty: forty.cartEmpty || labels.cartEmpty + '<br>' + labels.cartHint,
+    blog: forty.blog ? forty.blog.map(([tag,title,desc]) => ({tag,title,desc})) : base.blog,
+    faq: forty.faq ? forty.faq.map(([q,a]) => ({q,a})) : base.faq,
+    blogLang: forty.blog || local ? code : 'en',
+    faqLang: forty.faq || local ? code : 'en',
+    legalLang: local ? code : 'en'
+  };
 }
 function getItemLoc(item, code){
   if (!code || code === 'it') return item;
@@ -1734,7 +1761,8 @@ function getItemLoc(item, code){
   const dict = catEx[code] || catEx.en;
   const tr = dict && dict[item.id];
   if (!tr) return item;
-  return { ...item, ...tr };
+  const card = window.DERCOLE_CARD_LOCALES[code]?.[item.id];
+  return { ...item, ...tr, ...card, detailLang: catEx[code] ? code : 'en' };
 }
 function getActiveLangMeta(code){
   const c = code || window.__currentLang || 'it';
@@ -1743,7 +1771,7 @@ function getActiveLangMeta(code){
 function formatLocalPrice(priceNum, code){
   try {
     const meta = getActiveLangMeta(code);
-    const fmt = new Intl.NumberFormat(meta[0] === 'it' ? 'it-IT' : 'en-US', { style:'currency', currency: meta[4], maximumFractionDigits:0 });
+    const fmt = new Intl.NumberFormat(meta[0], { style:'currency', currency: meta[4], maximumFractionDigits:0 });
     return fmt.format(Math.round(priceNum * meta[3]));
   } catch {
     return '€ ' + priceNum.toLocaleString('it-IT');
@@ -2093,6 +2121,7 @@ function openProduct(id){
   $('#prod-title').textContent = item.title;
   $('#prod-price').textContent = formatLocalPrice(raw.priceNum, code);
   $('#prod-story').textContent = item.story;
+  ['#prod-story','#prod-specs','#prod-timeline','#jv-teaser','#jv-script'].forEach(sel => { $(sel).lang = item.detailLang || code; });
   $('#prod-specs').innerHTML = Object.entries(item.specs).map(([k,v]) => `<div class="spec-item"><small>${k}</small><span>${v}</span></div>`).join('');
   $('#prod-timeline').innerHTML = item.timeline.map(([t,d]) => `<div class="tl-step"><i></i><div><strong>${t}</strong><span>${d}</span></div></div>`).join('');
   if (ux) {
@@ -2123,7 +2152,7 @@ $('#jv-toggle-btn').addEventListener('click', () => {
     vEl.play().catch(()=>{});
   } else {
     $('#jv-script').classList.toggle('open');
-    toast('Spiegazione di Jonathan aperta (aggiungi l’MP4 in ASSET_URLS.piecesVideo)');
+    // The expanded transcript is already visible; no developer-facing message.
   }
 });
 
@@ -2142,7 +2171,7 @@ function renderCart(){
       <div class="cart-item">
         <img src="${raw.img}" alt="${item.title}">
         <div><strong>${item.title}</strong><span>${formatLocalPrice(raw.priceNum, code)}</span></div>
-        <button type="button" data-rm="${i}" aria-label="Rimuovi" style="color:var(--dim);font-size:18px;padding:4px 8px">×</button>
+        <button type="button" data-rm="${i}" aria-label="${getLabels(code).remove}" style="color:var(--dim);font-size:18px;padding:4px 8px">×</button>
       </div>
     `;
     }).join('');
@@ -2152,23 +2181,23 @@ function renderCart(){
 }
 $('#prod-add').addEventListener('click', () => {
   if (!activeProduct) return;
-  if (cart.some(x => x.id === activeProduct.id)) toast('Opera già presente nella Selezione');
-  else { cart.push(activeProduct); renderCart(); toast('Aggiunto alla tua Selezione'); }
+  if (cart.some(x => x.id === activeProduct.id)) toast(getLabels().duplicate);
+  else { cart.push(activeProduct); renderCart(); toast(getLabels().added); }
   closeModal('product-modal'); $('#cart-drawer').classList.add('open');
 });
 $('#prod-inquire').addEventListener('click', () => {
   closeModal('product-modal');
-  if (activeProduct) $('#cf-msg').value = `Desidero informazioni su: ${activeProduct.title} (${activeProduct.price}).`;
+  if (activeProduct) $('#cf-msg').value = `${getLabels().artworkInfo}: ${getItemLoc(activeProduct, window.__currentLang).title} (${formatLocalPrice(activeProduct.priceNum)}).`;
   openModal('contact-modal');
 });
 $('#open-cart').addEventListener('click', () => { renderCart(); $('#cart-drawer').classList.add('open'); });
 $('#close-cart').addEventListener('click', () => $('#cart-drawer').classList.remove('open'));
 $('#cart-checkout').addEventListener('click', () => {
-  if (!cart.length) { toast('Aggiungi prima un pezzo alla Selezione'); return; }
-  const names = cart.map(x => `• ${x.title} (${x.price})`).join('\n');
+  if (!cart.length) { toast(getLabels().addFirst); return; }
+  const names = cart.map(x => `• ${getItemLoc(x, window.__currentLang).title} (${formatLocalPrice(x.priceNum)})`).join('\n');
   $('#cart-drawer').classList.remove('open');
-  $('#cf-topic').value = 'Informazioni su un pezzo in galleria';
-  $('#cf-msg').value = `Vorrei riservare o ricevere informazioni sulla mia Selezione:\n${names}`;
+  $('#cf-topic').value = 'gallery';
+  $('#cf-msg').value = `${(I18N_MAP[window.__currentLang] || I18N_MAP.en).cartBtn}:\n${names}`;
   openModal('contact-modal');
 });
 
@@ -2220,7 +2249,7 @@ $$('#gallery-choice-grid .g-choice').forEach(btn => {
     const base = ['quadri', 'mobili', 'statue', 'oggetti'];
     rebuildExhibits([chosen, ...base.filter(c => c !== chosen)]);
     $$('#gallery-choice-grid .g-choice').forEach(b => b.classList.toggle('selected', b === btn));
-    toast(`Jonathan ti accompagna nella sala: ${chosen.toUpperCase()}`);
+    toast(CATEGORIES[chosen].label);
     scrollToProgress(0.56);
   });
 });
@@ -2235,7 +2264,7 @@ $('#gbar-next').addEventListener('click', () => stepExhibit(1));
 
 $('#contact-form').addEventListener('submit', e => {
   e.preventDefault(); closeModal('contact-modal'); e.target.reset();
-  toast('Richiesta inviata! Jonathan ti risponderà in giornata.');
+  toast(getLabels().contactDemo);
 });
 
 /* ---------- 40-LANGUAGE I18N ENGINE + RTL + LIVE DOM TRANSLATION ---------- */
@@ -3211,6 +3240,7 @@ if (langSel) {
     window.__currentLang = meta[0];
     document.documentElement.lang = meta[0];
     document.documentElement.dir = meta[2];
+    code = meta[0];
     const t = I18N_MAP[code] || I18N_MAP.en;
     const ux = getUiExtra(code);
     const setT = (sel, txt) => { const el = $(sel); if (el) el.textContent = txt; };
@@ -3316,6 +3346,7 @@ if (langSel) {
     const hallWords = {it:'Sala',en:'Hall',fr:'Salle',de:'Saal',es:'Sala',pt:'Sala',nl:'Zaal',pl:'Sala',ro:'Sala',el:'Αίθουσα',sv:'Sal',da:'Sal',fi:'Sali',no:'Sal',cs:'Sál',sk:'Sála',hu:'Terem',bg:'Зала',hr:'Dvorana',sl:'Dvorana',et:'Saal',lv:'Zāle',lt:'Salė',mt:'Sala',ga:'Halla',tr:'Salon',ru:'Зал',uk:'Зал',zh:'展厅',ja:'展室',ko:'전시실',ar:'صالة',he:'אולם',fa:'تالار',ur:'ہال',hi:'कक्ष',bn:'কক্ষ',th:'ห้อง',vi:'Phòng',id:'Ruang'};
     const hw = hallWords[code] || hallWords.en;
     const rom = ['I','II','III','IV'];
+    $('#gallery-choice-grid .g-choice small').forEach((el,i) => { el.textContent = hw + ' ' + rom[i]; });
     ['quadri','mobili','statue','oggetti'].forEach((cat, idx) => {
       CATEGORIES[cat].label = `${hw} ${rom[idx]} · ${t.cats[cat]}`;
     });
@@ -3407,14 +3438,17 @@ if (langSel) {
       // Journal / Blog cards
       if (ux) {
         $$('#ec-storie .ec-blog-card').forEach((card, i) => {
-          const b = ux.blog[i]; if (!b) return;
+          const b = ux.blog?.[i]; if (!b) return;
+          card.lang = ux.blogLang;
+          const image = card.querySelector('img'); if (image) image.alt = b.title;
           const sm = card.querySelector('small'); if (sm) sm.textContent = b.tag;
           const h3 = card.querySelector('h3'); if (h3) h3.textContent = b.title;
           const p = card.querySelector('p'); if (p) p.textContent = b.desc;
         });
         // FAQ items
         $$('#ec-storie .ec-faq details').forEach((det, i) => {
-          const f = ux.faq[i]; if (!f) return;
+          const f = ux.faq?.[i]; if (!f) return;
+          det.lang = ux.faqLang;
           const su = det.querySelector('summary'); if (su) su.textContent = f.q;
           const p = det.querySelector('p'); if (p) p.textContent = f.a;
         });
@@ -3457,6 +3491,8 @@ if (langSel) {
       }
     }
 
+    applySupplementalLabels(code, t, l40, ux, ec);
+
     // Re-render catalog grid & 3D exhibits & cart in the newly selected language
     if (window.__renderEcGrid) window.__renderEcGrid();
     if (typeof orderedItems !== 'undefined' && orderedItems.length) rebuildExhibits(catOrder);
@@ -3464,10 +3500,118 @@ if (langSel) {
 
     try { localStorage.setItem('dercole_lang', code); } catch {}
   }
-  const savedLang = (() => { try { return localStorage.getItem('dercole_lang'); } catch { return null; } })() || 'it';
+  const requestedLang = new URLSearchParams(location.search).get('lang');
+  const storedLang = (() => { try { return localStorage.getItem('dercole_lang'); } catch { return null; } })();
+  const savedLang = [requestedLang, storedLang, 'it'].find(code => LANGS_40.some(row => row[0] === code));
   langSel.value = savedLang;
   window.__applyLangInit = () => applyLang(savedLang);
-  langSel.addEventListener('change', e => { applyLang(e.target.value); toast(`Lingua: ${e.target.value.toUpperCase()}`); });
+  langSel.addEventListener('change', e => { applyLang(e.target.value); toast(`${getLabels(e.target.value).language}: ${e.target.options[e.target.selectedIndex].text}`); });
+}
+
+/* Localize the remaining static controls, status messages, and accessible names. */
+function applySupplementalLabels(code, t, forty, ux, ec){
+  const l = getLabels(code);
+  const copy = getModalCopy(code);
+  const copyLang = window.DERCOLE_MODAL_COPY[code] ? code : 'en';
+  const set = (selector, value, lang = code) => {
+    if (value == null) return;
+    $(selector).forEach(el => { el.textContent = value; el.lang = lang; });
+  };
+  const attr = (selector, name, value) => {
+    if (value != null) $(selector).forEach(el => el.setAttribute(name, value));
+  };
+  const stat0 = $('.story-chapter[data-ch="0"] .h-stat span');
+  if (stat0[0]) stat0[0].textContent = l.generation;
+  if (stat0[1]) stat0[1].textContent = l.handRestoration;
+  const stat1 = $('.story-chapter[data-ch="1"] .h-stat');
+  [[l.shellac,l.handPolish],[l.pureGold,l.antiqueGilding],[l.lecceStone,l.conservation]].forEach(([title,sub],i)=>{
+    if (stat1[i]) {
+      stat1[i].querySelector('strong').textContent = title;
+      stat1[i].querySelector('span').textContent = sub;
+    }
+  });
+  set('#nav-brand span', forty.brandSub);
+  set('#legal-modal .modal-card > small', forty.brandSub);
+  const vat = $('#plaques-right .wall-plaque-card:last-child li')[1];
+  if (vat && vat.querySelector('strong')) vat.firstChild.textContent = forty.vatLabel + ': ';
+  set('#video-modal .modal-card > small', t.nav3 + ' · Lecce');
+  set('#video-title', l.videoTitle);
+  set('#video-modal .modal-card > p', copy.videoIntro, copyLang);
+  $('#video-grid .video-card').forEach((card,i)=>{
+    const data = copy.video[i]; if (!data) return;
+    card.lang = copyLang;
+    card.querySelector('.v-body small').textContent = data[0];
+    card.querySelector('.v-body h4').textContent = data[1];
+    card.querySelector('.v-body p').textContent = data[2];
+    card.querySelector('.v-thumb .bg').alt = data[1];
+  });
+  set('#contact-title', l.contactTitle);
+  set('#contact-modal .contact-jon-wrap p', copy.contactQuote, copyLang);
+  ['#cf-name','#rg-name'].forEach(s => { set('label[for="'+s.slice(1)+'"]',l.name); attr(s,'placeholder',l.name); });
+  set('label[for="cf-email"]',l.contact);
+  attr('#cf-email','placeholder',l.contact);
+  set('label[for="cf-topic"]',l.subject);
+  set('label[for="cf-msg"]',l.description);
+  attr('#cf-msg','placeholder',copyLang === code ? copy.msg : l.description);
+  const topics = [forty.eval, l.artworkInfo, l.restorationQuote, l.appointment];
+  $('#cf-topic option').forEach((option,i) => { option.textContent = topics[i]; });
+  set('#contact-form button[type="submit"]',l.send);
+  const info = $('#contact-modal .info-list > div');
+  [[t.nav3,'Via di Leuca, 57 — 73100 Lecce'],[t.pShop,forty.hours+' / '+forty.pm],[forty.eval,l.photoAppraisal]].forEach(([title,value],i)=>{
+    if (!info[i]) return;
+    const strong = info[i].querySelector('strong');
+    if (strong) { strong.textContent = title; info[i].replaceChildren(strong,document.createTextNode(value)); }
+  });
+  set('#auth-modal .modal-card > small',l.customerArea);
+  set('#auth-title',t.account+' D’Ercole');
+  set('#auth-logged-in p:not(#auth-welcome)',copy.session,copyLang);
+  set('#auth-logout',l.logout);
+  set('[data-auth-tab="login"], #login-form button[type="submit"]',l.login);
+  set('[data-auth-tab="register"], #register-form button[type="submit"]',l.register);
+  set('#shop-pay-login',l.login+' · Shop');
+  set('label[for="lg-pass"], label[for="rg-pass"]',l.password);
+  attr('#rg-pass','placeholder',l.minPassword);
+  set('[data-i18n="accept"]',l.accept);
+  set('[data-i18n="and"]',l.and);
+  set('#register-form button[onclick*="terms"]',forty.leg[1]);
+  set('#register-form button[onclick*="privacy"]',forty.leg[0]);
+  set('#product-modal .timeline h4',ux.prodTimelineTitle);
+  set('#product-modal .jv-body small',ux.jvEye);
+  set('#jv-title',ux.jvTitle);
+  set('#jv-toggle-btn',ux.jvToggleRead);
+  attr('.modal-close','aria-label',l.close);
+  attr('#gbar-prev','aria-label',l.previous);
+  attr('#gbar-next','aria-label',l.next);
+  attr('#lang-select','aria-label',l.chooseLanguage);
+  attr('#cart-drawer','aria-label',t.cartTitle);
+  attr('#ec-search','aria-label',ec.search);
+  attr('#ec-cat-filter','aria-label',forty.allHalls);
+  attr('#ec-sort','aria-label',forty.sort[0]);
+  attr('#ec-ba','aria-label',ec.baTitle);
+  attr('#ec-ba .raw','alt',ec.before);
+  attr('#ec-ba-clip img','alt',ec.after);
+  attr('#phase-rail','aria-label',t.nav1);
+  attr('#gallery-bar','aria-label',t.nav2);
+  attr('#layer-gallery','aria-label',t.nav2);
+  attr('#layer-workshop','aria-label',t.nav3);
+  attr('#layer-artisan','aria-label',t.nav1);
+  attr('#layer-frame','aria-label',t.nav0);
+  attr('#site-footer','aria-label',t.pContacts);
+  attr('#plaques-left','aria-label',t.pShop);
+  attr('#plaques-right','aria-label',t.pContacts);
+  attr('.nav-links','aria-label',t.nav1);
+  attr('.promo-ribbon','aria-label',ec.promo);
+  attr('.ec-trust','aria-label',ec.tr.map(pair=>pair[0]).join(' · '));
+  // Localized alternatives describe the subject without changing the image.
+  attr('#workshop-bg','alt',t.nav3+' · D’Ercole');
+  attr('#welcome-jonathan','alt',forty.ciceroneRole);
+  attr('.story-portrait','alt','Jonathan D’Ercole · '+t.pills[0]);
+  attr('.artisan-photo-stage [data-pose="master"]','alt',forty.nameplate);
+  attr('.artisan-photo-stage [data-pose="present"]','alt',forty.ciceroneRole);
+  attr('#jv-pose-img','alt',ux.jvEye);
+  attr('#contact-modal .contact-jon-wrap img','alt',forty.nameplate);
+  attr('#door-left img, #door-right img, #door-stone-frame','alt',t.nav0+' · D’Ercole');
+  document.title = 'D’Ercole — '+forty.brandSub+' · Jonathan D’Ercole';
 }
 
 /* ---------- AUTH (Registrazione, Login & Accedi con Shop) ---------- */
@@ -3476,7 +3620,7 @@ function syncAuthUI(){
   const li = $('#auth-logged-in'), fm = $('#auth-forms'), btn = $('#open-auth-btn');
   if (li) li.style.display = logged ? 'block' : 'none';
   if (fm) fm.style.display = logged ? 'none' : 'block';
-  if (logged && $('#auth-welcome')) $('#auth-welcome').textContent = `Benvenuto, ${currentUser.name} (${currentUser.email})`;
+  if (logged && $('#auth-welcome')) $('#auth-welcome').textContent = `${currentUser.name} (${currentUser.email})`;
   if (btn) {
     const t = (typeof I18N_MAP !== 'undefined' && (I18N_MAP[window.__currentLang] || I18N_MAP.en)) || null;
     btn.textContent = logged ? currentUser.name : (t ? t.account : 'Account');
@@ -3494,23 +3638,23 @@ $('#login-form')?.addEventListener('submit', e => {
   const email = $('#lg-email').value;
   currentUser = { name: email.split('@')[0], email };
   try { localStorage.setItem('dercole_user', JSON.stringify(currentUser)); } catch {}
-  syncAuthUI(); closeModal('auth-modal'); toast('Accesso effettuato!');
+  syncAuthUI(); closeModal('auth-modal'); toast(getLabels().loginDemo);
 });
 $('#register-form')?.addEventListener('submit', e => {
   e.preventDefault();
   currentUser = { name: $('#rg-name').value, email: $('#rg-email').value };
   try { localStorage.setItem('dercole_user', JSON.stringify(currentUser)); } catch {}
-  syncAuthUI(); closeModal('auth-modal'); toast('Registrazione completata!');
+  syncAuthUI(); closeModal('auth-modal'); toast(getLabels().registerDemo);
 });
 $('#shop-pay-login')?.addEventListener('click', () => {
   currentUser = { name: 'Shop User', email: 'shop@dercoleantichita.it' };
   try { localStorage.setItem('dercole_user', JSON.stringify(currentUser)); } catch {}
-  syncAuthUI(); closeModal('auth-modal'); toast('Accesso con Shop completato!');
+  syncAuthUI(); closeModal('auth-modal'); toast(getLabels().loginDemo);
 });
 $('#auth-logout')?.addEventListener('click', () => {
   currentUser = null;
   try { localStorage.removeItem('dercole_user'); } catch {}
-  syncAuthUI(); toast('Disconnesso');
+  syncAuthUI(); toast(getLabels().signedOut);
 });
 syncAuthUI();
 
@@ -3535,7 +3679,9 @@ window.openLegal = function(kind){
   const ux = getUiExtra(window.__currentLang || 'it');
   const doc = (ux && ux.legal && ux.legal[kind]) || LEGAL_DOCS[kind] || LEGAL_DOCS.terms;
   $('#legal-title').textContent = doc.title;
+  $('#legal-title').lang = ux.legalLang;
   $('#legal-body').innerHTML = doc.html;
+  $('#legal-body').lang = ux.legalLang;
   openModal('legal-modal');
 };
 
