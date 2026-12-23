@@ -300,3 +300,30 @@ a{color:inherit;text-decoration:none}
   .lab-jon{height:40vh}
   .trust-strip,.blog-grid,.footer-grid,.mega-panel{grid-template-columns:1fr}
 }
+
+
+/* Brownfield accessibility and responsive localization fixes. */
+.skip-link{position:fixed;inset-block-start:8px;inset-inline-start:8px;z-index:200;transform:translateY(-200%);background:var(--cream);color:#140f0b;padding:12px}
+.skip-link:focus{transform:none}
+:focus-visible{outline:2px solid var(--gold-bright);outline-offset:3px}
+.accessible-dialog{position:fixed;inset:0;margin:auto;max-height:calc(100dvh - 24px);max-width:calc(100vw - 24px);width:min(900px,calc(100vw - 24px));overflow:auto;color:var(--cream);background:#1c150f;border:1px solid var(--gold-soft);padding:24px}
+.accessible-dialog::backdrop{background:#090604bf}
+.accessible-dialog.drawer{inset-inline-start:auto;inset-inline-end:0;inset-block:0;margin:0;height:100dvh;max-height:100dvh;width:min(440px,100%);max-width:100%;padding:24px}
+.accessible-dialog h2{padding-inline-end:28px}
+.artwork-detail{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px;margin-block:20px}
+.artwork-detail img{width:100%;height:auto;object-fit:contain;max-height:480px}
+.artwork-detail dt{font-weight:600;color:var(--gold-bright)}
+.artwork-detail dd{margin:0 0 8px}
+.artwork-price{font-size:1.35rem}
+.artwork-image{width:100%;border:0;display:block;padding:0;cursor:pointer}
+.catalog-search{display:flex;align-items:center;gap:8px;flex:1;min-width:min(100%,200px)}
+.catalog-search input{width:100%;min-width:0}
+.selection-row{display:grid;grid-template-columns:64px minmax(0,1fr) auto;align-items:start;gap:12px;margin:12px 0;padding:12px;border:1px solid var(--gold-soft)}
+.selection-row img{width:64px;height:64px;object-fit:cover}
+.selection-row button{min-width:44px;min-height:44px}
+.faq-heading{margin-block:36px 14px}
+.status-announcement:not(:empty){position:fixed;inset-block-end:16px;inset-inline-start:50%;transform:translateX(-50%);z-index:100;background:#1c150f;color:var(--cream);padding:12px;border:1px solid var(--gold)}
+.reduced-hero{height:auto;min-height:75vh}
+.reduced-hero .door-hero-sticky{position:relative;min-height:75vh}
+@media(max-width:700px){.site-header{flex-wrap:wrap}.main-nav{display:flex;flex-wrap:wrap;gap:8px;width:100%;order:3}.header-tools{flex-wrap:wrap}.accessible-dialog{padding:18px}.p-actions{flex-wrap:wrap}.catalog-controls{flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:0.01ms!important;transition-duration:0.01ms!important}}

@@ -10,6 +10,24 @@ document.title="D’Ercole Antichità — "+t.checkout;
 for(const element of document.querySelectorAll("[data-label]")) element.textContent=t[element.dataset.label];
 const config=window.DERCOLE_COMMERCE_CONFIG;
 let api,cart,storeKey,active=false,completed=false,orderAttempted=false;
+let stripe,card,clientSecret;
+async function loadStripe(){
+  if(!window.Stripe){
+    await new Promise((resolve,reject)=>{
+      const script=document.createElement("script");
+      script.src="https://js.stripe.com/v3/";
+      script.async=true;
+      const timer=setTimeout(()=>reject(new CommerceError("stripe_load_timeout")),15000);
+      script.onload=()=>{clearTimeout(timer);resolve()};
+      script.onerror=()=>{clearTimeout(timer);reject(new CommerceError("stripe_load_failed"))};
+      document.head.append(script);
+    });
+  }
+  if(typeof window.Stripe!=="function") throw new CommerceError("stripe_load_failed");
+  return window.Stripe(api.configuration.stripeTestPublishableKey);
+}
+function clearStripe(){if(card){card.destroy();card=undefined}clientSecret=undefined; $("stripe-card").hidden=true;}
+
 const status=message=>{$("status").textContent=message};
 const money=(value,currency)=>Number.isFinite(value)&&currency?new Intl.NumberFormat(language,{style:"currency",currency:currency.toUpperCase()}).format(value):"—";
 function showError(){status(t.unavailable);$("retry").hidden=false}
@@ -22,7 +40,7 @@ async function run(action){
   setBusy(true);$("retry").hidden=true;status("");
   try{await action()}catch{showError()}finally{setBusy(false)}
 }
-const hidePayment=()=>{$("payment-form").hidden=true;$("shipping-form").hidden=true};
+const hidePayment=()=>{clearStripe();$("payment-form").hidden=true;$("shipping-form").hidden=true};
 function render(){
   const lines=$("cart-lines");lines.replaceChildren();
   if(!cart.items.length){lines.textContent=t.cart_empty;hidePayment();$("address-form").hidden=true}
@@ -89,27 +107,48 @@ $("address-form").addEventListener("submit",event=>{
     $("shipping-form").hidden=false;render();
   });
 });
-$("shipping-options").addEventListener("change",()=>{$("payment-form").hidden=true});
+$("shipping-options").addEventListener("change",()=>{clearStripe();$("payment-form").hidden=true});
 $("shipping-form").addEventListener("submit",event=>{
   event.preventDefault();
   run(async()=>{
     if(orderAttempted)throw new CommerceError("order_confirmation_pending");
     cart=await api.chooseShipping(cart.id,$("shipping-options").value);
-    cart=await api.prepareManualPayment(cart.id);
+    clearStripe();
     $("payment-form").reset();
-    $("payment-form").hidden=false;
+    if(api.configuration.stripeTestPublishableKey){
+      const prepared=await api.prepareStripePayment(cart.id);
+      cart=prepared.cart;clientSecret=prepared.clientSecret;
+      stripe ||= await loadStripe();
+      const supported=["ar","bg","cs","da","de","el","en","es","et","fi","fr","he","hr","hu","id","it","ja","ko","lt","lv","ms","mt","nb","nl","pl","pt","ro","ru","sk","sl","sv","th","tr","vi","zh"];
+      const localeCode=language==="no"?"nb":language;
+      card=stripe.elements({locale:supported.includes(localeCode)?localeCode:"auto"}).create("card",{hidePostalCode:true});
+      $("payment-description").textContent=t.stripe_test;
+      $("payment-confirmation").textContent=t.stripe_test;
+      $("payment-form").hidden=false;$("stripe-card").hidden=false;
+      card.mount($("stripe-card"));
+    }else{
+      cart=await api.prepareManualPayment(cart.id);
+      $("payment-description").textContent=t.manual;
+      $("payment-confirmation").textContent=t.manual;
+      $("payment-form").hidden=false;
+    }
     render();
   });
 });
 $("payment-form").addEventListener("submit",event=>{
   event.preventDefault();
   run(async()=>{
-    // Only the explicit manual payment option is supported. A failed or ambiguous
-    // completion is never retried automatically and never shown as an order.
+    // A failed or ambiguous payment/completion is never retried automatically.
     if(orderAttempted)throw new CommerceError("order_confirmation_pending");
     orderAttempted=true;
     sessionStorage.setItem(storeKey+"_pending",cart.id);
-    const order=await api.completeManualOrder(cart.id);
+    let order;
+    if(api.configuration.stripeTestPublishableKey){
+      if(!stripe||!card||!clientSecret)throw new CommerceError("invalid_payment_session");
+      const result=await stripe.confirmCardPayment(clientSecret,{payment_method:{card}});
+      if(result.error||!["requires_capture","succeeded"].includes(result.paymentIntent?.status)||result.paymentIntent?.livemode!==false)throw new CommerceError("stripe_confirmation_failed");
+      order=await api.completeStripeOrder(cart.id);
+    }else order=await api.completeManualOrder(cart.id);
     completed=true;sessionStorage.removeItem(storeKey);sessionStorage.removeItem(storeKey+"_pending");
     $("checkout-content").hidden=true;$("order").hidden=false;
     $("order").textContent=t.order_received+" — "+(order.display_id||order.id);

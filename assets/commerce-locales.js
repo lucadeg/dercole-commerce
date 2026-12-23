@@ -41,7 +41,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "orders": "Ordini",
     "login": "Accedi",
     "logout": "Esci",
-    "password": "Password"
+    "password": "Password",
+    "stripe_test": "Pagamento con carta (solo test)",
+    "draft_email": "Apri bozza email"
   },
   "en": {
     "add": "Add to cart",
@@ -85,7 +87,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "orders": "Orders",
     "login": "Sign in",
     "logout": "Sign out",
-    "password": "Password"
+    "password": "Password",
+    "stripe_test": "Card payment (test only)",
+    "draft_email": "Open email draft"
   },
   "fr": {
     "add": "Ajouter au panier",
@@ -129,7 +133,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "orders": "Commandes",
     "login": "Se connecter",
     "logout": "Se déconnecter",
-    "password": "Mot de passe"
+    "password": "Mot de passe",
+    "stripe_test": "Paiement par carte (test uniquement)",
+    "draft_email": "Ouvrir un brouillon d’e-mail"
   },
   "de": {
     "add": "In den Warenkorb",
@@ -173,7 +179,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "orders": "Bestellungen",
     "login": "Anmelden",
     "logout": "Abmelden",
-    "password": "Passwort"
+    "password": "Passwort",
+    "stripe_test": "Kartenzahlung (nur Test)",
+    "draft_email": "E-Mail-Entwurf öffnen"
   },
   "es": {
     "add": "Añadir al carrito",
@@ -217,7 +225,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "orders": "Pedidos",
     "login": "Iniciar sesión",
     "logout": "Cerrar sesión",
-    "password": "Contraseña"
+    "password": "Contraseña",
+    "stripe_test": "Pago con tarjeta (solo prueba)",
+    "draft_email": "Abrir borrador de correo"
   },
   "pt": {
     "add": "Adicionar ao carrinho",
@@ -261,7 +271,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "orders": "Encomendas",
     "login": "Entrar",
     "logout": "Sair",
-    "password": "Palavra-passe"
+    "password": "Palavra-passe",
+    "stripe_test": "Pagamento por cartão (apenas teste)",
+    "draft_email": "Abrir rascunho de e-mail"
   },
   "nl": {
     "add": "In winkelwagen",
@@ -305,7 +317,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "orders": "Bestellingen",
     "login": "Inloggen",
     "logout": "Uitloggen",
-    "password": "Wachtwoord"
+    "password": "Wachtwoord",
+    "stripe_test": "Kaartbetaling (alleen test)",
+    "draft_email": "E-mailconcept openen"
   },
   "pl": {
     "add": "Dodaj do koszyka",
@@ -349,7 +363,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "orders": "Zamówienia",
     "login": "Zaloguj się",
     "logout": "Wyloguj się",
-    "password": "Hasło"
+    "password": "Hasło",
+    "stripe_test": "Płatność kartą (tylko test)",
+    "draft_email": "Otwórz wersję roboczą e-maila"
   },
   "ro": {
     "add": "Adaugă în coș",
@@ -393,7 +409,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "orders": "Comenzi",
     "login": "Autentificare",
     "logout": "Deconectare",
-    "password": "Parolă"
+    "password": "Parolă",
+    "stripe_test": "Plată cu cardul (doar test)",
+    "draft_email": "Deschide schița e-mailului"
   },
   "el": {
     "add": "Προσθήκη στο καλάθι",
@@ -437,7 +455,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "orders": "Παραγγελίες",
     "login": "Σύνδεση",
     "logout": "Αποσύνδεση",
-    "password": "Κωδικός πρόσβασης"
+    "password": "Κωδικός πρόσβασης",
+    "stripe_test": "Πληρωμή με κάρτα (μόνο δοκιμή)",
+    "draft_email": "Άνοιγμα πρόχειρου email"
   },
   "sv": {
     "add": "Lägg i varukorgen",
@@ -481,7 +501,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "orders": "Beställningar",
     "login": "Logga in",
     "logout": "Logga ut",
-    "password": "Lösenord"
+    "password": "Lösenord",
+    "stripe_test": "Kortbetalning (endast test)",
+    "draft_email": "Öppna e-postutkast"
   },
   "da": {
     "add": "Læg i kurv",
@@ -525,7 +547,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "orders": "Ordrer",
     "login": "Log ind",
     "logout": "Log ud",
-    "password": "Adgangskode"
+    "password": "Adgangskode",
+    "stripe_test": "Kortbetaling (kun test)",
+    "draft_email": "Åbn mailkladde"
   },
   "fi": {
     "add": "Lisää ostoskoriin",
@@ -569,7 +593,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "orders": "Tilaukset",
     "login": "Kirjaudu",
     "logout": "Kirjaudu ulos",
-    "password": "Salasana"
+    "password": "Salasana",
+    "stripe_test": "Korttimaksu (vain testi)",
+    "draft_email": "Avaa sähköpostiluonnos"
   },
   "no": {
     "add": "Legg i handlekurven",
@@ -613,7 +639,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "orders": "Bestillinger",
     "login": "Logg inn",
     "logout": "Logg ut",
-    "password": "Passord"
+    "password": "Passord",
+    "stripe_test": "Kortbetaling (kun test)",
+    "draft_email": "Åpne e-postutkast"
   },
   "cs": {
     "add": "Přidat do košíku",
@@ -657,7 +685,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "orders": "Objednávky",
     "login": "Přihlásit se",
     "logout": "Odhlásit se",
-    "password": "Heslo"
+    "password": "Heslo",
+    "stripe_test": "Platba kartou (pouze test)",
+    "draft_email": "Otevřít koncept e-mailu"
   },
   "sk": {
     "add": "Pridať do košíka",
@@ -701,7 +731,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "orders": "Objednávky",
     "login": "Prihlásiť sa",
     "logout": "Odhlásiť sa",
-    "password": "Heslo"
+    "password": "Heslo",
+    "stripe_test": "Platba kartou (iba test)",
+    "draft_email": "Otvoriť koncept e-mailu"
   },
   "hu": {
     "add": "Kosárba teszem",
@@ -745,7 +777,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "orders": "Megrendelések",
     "login": "Bejelentkezés",
     "logout": "Kijelentkezés",
-    "password": "Jelszó"
+    "password": "Jelszó",
+    "stripe_test": "Kártyás fizetés (csak teszt)",
+    "draft_email": "E-mail-piszkozat megnyitása"
   },
   "bg": {
     "add": "Добави в количката",
@@ -789,7 +823,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "orders": "Поръчки",
     "login": "Вход",
     "logout": "Изход",
-    "password": "Парола"
+    "password": "Парола",
+    "stripe_test": "Плащане с карта (само тест)",
+    "draft_email": "Отвори чернова на имейл"
   },
   "hr": {
     "add": "Dodaj u košaricu",
@@ -833,7 +869,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "orders": "Narudžbe",
     "login": "Prijavi se",
     "logout": "Odjavi se",
-    "password": "Lozinka"
+    "password": "Lozinka",
+    "stripe_test": "Plaćanje karticom (samo test)",
+    "draft_email": "Otvori nacrt e-pošte"
   },
   "sl": {
     "add": "Dodaj v košarico",
@@ -877,7 +915,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "orders": "Naročila",
     "login": "Prijava",
     "logout": "Odjava",
-    "password": "Geslo"
+    "password": "Geslo",
+    "stripe_test": "Plačilo s kartico (samo preizkus)",
+    "draft_email": "Odpri osnutek e-pošte"
   },
   "et": {
     "add": "Lisa ostukorvi",
@@ -921,7 +961,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "orders": "Tellimused",
     "login": "Logi sisse",
     "logout": "Logi välja",
-    "password": "Parool"
+    "password": "Parool",
+    "stripe_test": "Kaardimakse (ainult test)",
+    "draft_email": "Ava e-kirja mustand"
   },
   "lv": {
     "add": "Pievienot grozam",
@@ -965,7 +1007,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "orders": "Pasūtījumi",
     "login": "Pieteikties",
     "logout": "Izrakstīties",
-    "password": "Parole"
+    "password": "Parole",
+    "stripe_test": "Maksājums ar karti (tikai tests)",
+    "draft_email": "Atvērt e-pasta melnrakstu"
   },
   "lt": {
     "add": "Įdėti į krepšelį",
@@ -1009,7 +1053,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "orders": "Užsakymai",
     "login": "Prisijungti",
     "logout": "Atsijungti",
-    "password": "Slaptažodis"
+    "password": "Slaptažodis",
+    "stripe_test": "Mokėjimas kortele (tik bandymas)",
+    "draft_email": "Atverti el. laiško juodraštį"
   },
   "mt": {
     "add": "Żid mal-basket",
@@ -1053,7 +1099,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "orders": "Ordnijiet",
     "login": "Idħol",
     "logout": "Oħroġ",
-    "password": "Password"
+    "password": "Password",
+    "stripe_test": "Ħlas bil-kard (test biss)",
+    "draft_email": "Iftaħ abbozz ta’ email"
   },
   "ga": {
     "add": "Cuir sa chiseán",
@@ -1097,7 +1145,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "orders": "Orduithe",
     "login": "Sínigh isteach",
     "logout": "Sínigh amach",
-    "password": "Pasfhocal"
+    "password": "Pasfhocal",
+    "stripe_test": "Íocaíocht le cárta (tástáil amháin)",
+    "draft_email": "Oscail dréacht ríomhphoist"
   },
   "tr": {
     "add": "Sepete ekle",
@@ -1141,7 +1191,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "orders": "Siparişler",
     "login": "Giriş yap",
     "logout": "Çıkış yap",
-    "password": "Şifre"
+    "password": "Şifre",
+    "stripe_test": "Kartla ödeme (yalnızca test)",
+    "draft_email": "E-posta taslağını aç"
   },
   "ru": {
     "add": "В корзину",
@@ -1185,7 +1237,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "orders": "Заказы",
     "login": "Войти",
     "logout": "Выйти",
-    "password": "Пароль"
+    "password": "Пароль",
+    "stripe_test": "Оплата картой (только тест)",
+    "draft_email": "Открыть черновик письма"
   },
   "uk": {
     "add": "Додати до кошика",
@@ -1229,7 +1283,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "orders": "Замовлення",
     "login": "Увійти",
     "logout": "Вийти",
-    "password": "Пароль"
+    "password": "Пароль",
+    "stripe_test": "Оплата карткою (лише тест)",
+    "draft_email": "Відкрити чернетку листа"
   },
   "zh": {
     "add": "加入购物车",
@@ -1273,7 +1329,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "orders": "订单",
     "login": "登录",
     "logout": "退出登录",
-    "password": "密码"
+    "password": "密码",
+    "stripe_test": "银行卡支付（仅测试）",
+    "draft_email": "打开邮件草稿"
   },
   "ja": {
     "add": "カートに入れる",
@@ -1317,7 +1375,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "orders": "注文",
     "login": "ログイン",
     "logout": "ログアウト",
-    "password": "パスワード"
+    "password": "パスワード",
+    "stripe_test": "カード決済（テスト専用）",
+    "draft_email": "メールの下書きを開く"
   },
   "ko": {
     "add": "장바구니에 담기",
@@ -1361,7 +1421,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "orders": "주문 내역",
     "login": "로그인",
     "logout": "로그아웃",
-    "password": "비밀번호"
+    "password": "비밀번호",
+    "stripe_test": "카드 결제 (테스트 전용)",
+    "draft_email": "이메일 초안 열기"
   },
   "ar": {
     "add": "أضف إلى السلة",
@@ -1405,7 +1467,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "orders": "الطلبات",
     "login": "تسجيل الدخول",
     "logout": "تسجيل الخروج",
-    "password": "كلمة المرور"
+    "password": "كلمة المرور",
+    "stripe_test": "الدفع بالبطاقة (اختبار فقط)",
+    "draft_email": "فتح مسودة البريد الإلكتروني"
   },
   "he": {
     "add": "הוספה לסל",
@@ -1449,7 +1513,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "orders": "הזמנות",
     "login": "התחברות",
     "logout": "התנתקות",
-    "password": "סיסמה"
+    "password": "סיסמה",
+    "stripe_test": "תשלום בכרטיס (בדיקה בלבד)",
+    "draft_email": "פתיחת טיוטת דוא״ל"
   },
   "fa": {
     "add": "افزودن به سبد",
@@ -1493,7 +1559,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "orders": "سفارش‌ها",
     "login": "ورود",
     "logout": "خروج",
-    "password": "رمز عبور"
+    "password": "رمز عبور",
+    "stripe_test": "پرداخت با کارت (فقط آزمایشی)",
+    "draft_email": "باز کردن پیش‌نویس ایمیل"
   },
   "ur": {
     "add": "ٹوکری میں شامل کریں",
@@ -1537,7 +1605,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "orders": "آرڈرز",
     "login": "سائن ان",
     "logout": "سائن آؤٹ",
-    "password": "پاس ورڈ"
+    "password": "پاس ورڈ",
+    "stripe_test": "کارڈ سے ادائیگی (صرف آزمائش)",
+    "draft_email": "ای میل کا مسودہ کھولیں"
   },
   "hi": {
     "add": "कार्ट में जोड़ें",
@@ -1581,7 +1651,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "orders": "ऑर्डर",
     "login": "साइन इन",
     "logout": "साइन आउट",
-    "password": "पासवर्ड"
+    "password": "पासवर्ड",
+    "stripe_test": "कार्ड भुगतान (केवल परीक्षण)",
+    "draft_email": "ईमेल का ड्राफ़्ट खोलें"
   },
   "bn": {
     "add": "কার্টে যোগ করুন",
@@ -1625,7 +1697,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "orders": "অর্ডার",
     "login": "সাইন ইন",
     "logout": "সাইন আউট",
-    "password": "পাসওয়ার্ড"
+    "password": "পাসওয়ার্ড",
+    "stripe_test": "কার্ডে পেমেন্ট (শুধু পরীক্ষা)",
+    "draft_email": "ইমেলের খসড়া খুলুন"
   },
   "th": {
     "add": "เพิ่มลงตะกร้า",
@@ -1669,7 +1743,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "orders": "คำสั่งซื้อ",
     "login": "เข้าสู่ระบบ",
     "logout": "ออกจากระบบ",
-    "password": "รหัสผ่าน"
+    "password": "รหัสผ่าน",
+    "stripe_test": "ชำระด้วยบัตร (ทดสอบเท่านั้น)",
+    "draft_email": "เปิดอีเมลฉบับร่าง"
   },
   "vi": {
     "add": "Thêm vào giỏ hàng",
@@ -1713,7 +1789,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "orders": "Đơn hàng",
     "login": "Đăng nhập",
     "logout": "Đăng xuất",
-    "password": "Mật khẩu"
+    "password": "Mật khẩu",
+    "stripe_test": "Thanh toán bằng thẻ (chỉ thử nghiệm)",
+    "draft_email": "Mở thư nháp"
   },
   "id": {
     "add": "Tambahkan ke keranjang",
@@ -1757,6 +1835,8 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "orders": "Pesanan",
     "login": "Masuk",
     "logout": "Keluar",
-    "password": "Kata sandi"
+    "password": "Kata sandi",
+    "stripe_test": "Pembayaran kartu (khusus uji coba)",
+    "draft_email": "Buka draf email"
   }
 };

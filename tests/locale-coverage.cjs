@@ -7,9 +7,9 @@ const fs = require("node:fs");
 const path = require("node:path");
 const read = file => fs.readFileSync(path.join(__dirname, "..", file), "utf8");
 
-function audit({html, forty, ui, extra, restoration}, assert) {
+function audit({html, forty, ui, extra, restoration, commerce}, assert) {
   const window = {};
-  for (const source of [extra, forty, ui, restoration]) new Function('window', source)(window);
+  for (const source of [extra, forty, ui, restoration, commerce]) new Function('window', source)(window);
   const section = (start, end) => {
     const i = html.indexOf(start), j = html.indexOf(end, i);
     assert(i !== -1 && j > i, 'Expected source section: ' + start);
@@ -40,6 +40,7 @@ function audit({html, forty, ui, extra, restoration}, assert) {
   const nonempty = s => typeof s === 'string' && s.trim().length > 0;
   for (const [code, , direction] of LANGS_40) {
     const t = I18N_MAP[code], l = window.DERCOLE_I18N_40[code];
+    assert(nonempty(window.DERCOLE_COMMERCE_LOCALES[code].draft_email), "Missing email draft label " + code);
     const ux = getters.getUiExtra(code), copy = getters.getModalCopy(code);
     assert(t && l && window.DERCOLE_UI_LABELS[code], 'Missing locale ' + code);
     assert(direction === (['ar','he','fa','ur'].includes(code) ? 'rtl' : 'ltr'), 'Invalid direction: ' + code);
@@ -80,5 +81,5 @@ function audit({html, forty, ui, extra, restoration}, assert) {
   return {locales, products, supplementalChecks, legalDocuments, narratives, scripts, timelineSteps, rtl:4};
 }
 
-const result = audit({html: read("index.html"), forty: read("assets/i18n-40.js"), ui: read("assets/i18n-ui.js"), extra: read("assets/i18n-extra.js"), restoration: read("assets/i18n-restoration.js")}, assert);
+const result = audit({html: read("index.html"), commerce: read("assets/commerce-locales.js"), forty: read("assets/i18n-40.js"), ui: read("assets/i18n-ui.js"), extra: read("assets/i18n-extra.js"), restoration: read("assets/i18n-restoration.js")}, assert);
 console.log(JSON.stringify(result));

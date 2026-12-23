@@ -51,7 +51,7 @@ window.DERCOLE_I18N_EXTRA = {
       legal: {
         terms: {
           title: 'Termini e Condizioni di Vendita',
-          html: '<h4>1. Oggetto</h4><p>I presenti termini regolano l’acquisto online e su prenotazione di opere d’arte, mobili antichi, sculture e oggetti vintage offerti da D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, P.IVA IT 00000000000).</p><h4>2. Autenticità e Garanzia</h4><p>Ogni opera è accompagnata da certificato di autenticità e scheda tecnica di restauro conservativo. I restauri eseguiti in bottega godono di garanzia di 24 mesi.</p><h4>3. Spedizioni e Diritto di Recesso</h4><p>Le spedizioni avvengono con casse museali assicurate. Per acquisti a distanza dei consumatori UE si applica il diritto di recesso entro 14 giorni dalla consegna.</p>'
+          html: '<h4>1. Oggetto</h4><p>I presenti termini regolano l’acquisto online e su prenotazione di opere d’arte, mobili antichi, sculture e oggetti vintage offerti da D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce).</p><h4>2. Autenticità e Garanzia</h4><p>Ogni opera è accompagnata da certificato di autenticità e scheda tecnica di restauro conservativo. I restauri eseguiti in bottega godono di garanzia di 24 mesi.</p><h4>3. Spedizioni e Diritto di Recesso</h4><p>Le spedizioni avvengono con casse museali assicurate. Per acquisti a distanza dei consumatori UE si applica il diritto di recesso entro 14 giorni dalla consegna.</p>'
         },
         privacy: {
           title: 'Privacy Policy (GDPR)',
@@ -108,7 +108,7 @@ window.DERCOLE_I18N_EXTRA = {
       legal: {
         terms: {
           title: 'Terms and Conditions of Sale',
-          html: '<h4>1. Subject</h4><p>These terms govern online and reserved purchases of artworks, antique furniture, sculptures, and vintage objects offered by D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, VAT IT 00000000000).</p><h4>2. Authenticity &amp; Warranty</h4><p>Each piece comes with a certificate of authenticity and a conservative restoration sheet. Workshop restorations carry a 24-month warranty.</p><h4>3. Shipping &amp; Right of Withdrawal</h4><p>Shipments travel in insured museum crates. For distance purchases by EU consumers, a 14-day right of withdrawal applies from delivery.</p>'
+          html: '<h4>1. Subject</h4><p>These terms govern online and reserved purchases of artworks, antique furniture, sculptures, and vintage objects offered by D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce).</p><h4>2. Authenticity &amp; Warranty</h4><p>Each piece comes with a certificate of authenticity and a conservative restoration sheet. Workshop restorations carry a 24-month warranty.</p><h4>3. Shipping &amp; Right of Withdrawal</h4><p>Shipments travel in insured museum crates. For distance purchases by EU consumers, a 14-day right of withdrawal applies from delivery.</p>'
         },
         privacy: {
           title: 'Privacy Policy (GDPR)',
@@ -165,7 +165,7 @@ window.DERCOLE_I18N_EXTRA = {
       legal: {
         terms: {
           title: 'Conditions Générales de Vente',
-          html: '<h4>1. Objet</h4><p>Les présentes conditions régissent l’achat en ligne et sur réservation d’œuvres d’art, meubles anciens, sculptures et objets vintage proposés par D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, TVA IT 00000000000).</p><h4>2. Authenticité et Garantie</h4><p>Chaque œuvre est accompagnée d’un certificat d’authenticité et d’une fiche de restauration conservatrice. Les restaurations réalisées à l’atelier sont garanties 24 mois.</p><h4>3. Livraison et Droit de Rétractation</h4><p>Les expéditions s’effectuent en caisses muséales assurées. Pour les achats à distance des consommateurs de l’UE, un délai de rétractation de 14 jours s’applique à compter de la livraison.</p>'
+          html: '<h4>1. Objet</h4><p>Les présentes conditions régissent l’achat en ligne et sur réservation d’œuvres d’art, meubles anciens, sculptures et objets vintage proposés par D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce).</p><h4>2. Authenticité et Garantie</h4><p>Chaque œuvre est accompagnée d’un certificat d’authenticité et d’une fiche de restauration conservatrice. Les restaurations réalisées à l’atelier sont garanties 24 mois.</p><h4>3. Livraison et Droit de Rétractation</h4><p>Les expéditions s’effectuent en caisses muséales assurées. Pour les achats à distance des consommateurs de l’UE, un délai de rétractation de 14 jours s’applique à compter de la livraison.</p>'
         },
         privacy: {
           title: 'Politique de Confidentialité (RGPD)',
@@ -222,7 +222,7 @@ window.DERCOLE_I18N_EXTRA = {
       legal: {
         terms: {
           title: 'Allgemeine Geschäftsbedingungen',
-          html: '<h4>1. Gegenstand</h4><p>Diese Bedingungen regeln den Online- und Reservierungskauf von Kunstwerken, antiken Möbeln, Skulpturen und Vintage-Objekten von D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, USt-IdNr. IT 00000000000).</p><h4>2. Echtheit &amp; Garantie</h4><p>Jedes Werk wird mit Echtheitszertifikat und Restaurierungsbericht geliefert. Werkstattrestaurierungen haben 24 Monate Garantie.</p><h4>3. Versand &amp; Widerrufsrecht</h4><p>Der Versand erfolgt in versicherten Museumskisten. Für EU-Verbraucher gilt im Fernabsatz ein 14-tägiges Widerrufsrecht ab Lieferung.</p>'
+          html: '<h4>1. Gegenstand</h4><p>Diese Bedingungen regeln den Online- und Reservierungskauf von Kunstwerken, antiken Möbeln, Skulpturen und Vintage-Objekten von D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce).</p><h4>2. Echtheit &amp; Garantie</h4><p>Jedes Werk wird mit Echtheitszertifikat und Restaurierungsbericht geliefert. Werkstattrestaurierungen haben 24 Monate Garantie.</p><h4>3. Versand &amp; Widerrufsrecht</h4><p>Der Versand erfolgt in versicherten Museumskisten. Für EU-Verbraucher gilt im Fernabsatz ein 14-tägiges Widerrufsrecht ab Lieferung.</p>'
         },
         privacy: {
           title: 'Datenschutzerklärung (DSGVO)',
@@ -279,7 +279,7 @@ window.DERCOLE_I18N_EXTRA = {
       legal: {
         terms: {
           title: 'Términos y Condiciones de Venta',
-          html: '<h4>1. Objeto</h4><p>Estos términos regulan la compra online y bajo reserva de obras de arte, muebles antiguos, esculturas y objetos vintage de D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, IVA IT 00000000000).</p><h4>2. Autenticidad y Garantía</h4><p>Cada obra incluye certificado de autenticidad y ficha de restauración conservativa con garantía de 24 meses.</p><h4>3. Envíos y Desistimiento</h4><p>Los envíos viajan en cajas museísticas aseguradas. Los consumidores de la UE disponen de 14 días para desistir desde la entrega.</p>'
+          html: '<h4>1. Objeto</h4><p>Estos términos regulan la compra online y bajo reserva de obras de arte, muebles antiguos, esculturas y objetos vintage de D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce).</p><h4>2. Autenticidad y Garantía</h4><p>Cada obra incluye certificado de autenticidad y ficha de restauración conservativa con garantía de 24 meses.</p><h4>3. Envíos y Desistimiento</h4><p>Los envíos viajan en cajas museísticas aseguradas. Los consumidores de la UE disponen de 14 días para desistir desde la entrega.</p>'
         },
         privacy: {
           title: 'Política de Privacidad (RGPD)',

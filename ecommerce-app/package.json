@@ -7,7 +7,11 @@
     "dev": "vite --port 5173",
     "build": "vite build",
     "preview": "vite preview --port 4173",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "generate:locales": "node scripts/generate-locales.cjs",
+    "predev": "npm run generate:locales",
+    "prebuild": "npm run generate:locales",
+    "pretypecheck": "npm run generate:locales"
   },
   "dependencies": {
     "lucide-react": "^0.460.0",

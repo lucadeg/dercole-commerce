@@ -1,192 +1,66 @@
 'use client';
 import { useEffect, useRef, useState } from 'react';
-import { LangMeta, translate } from '../i18n/languages';
-import { CategoryId } from '../data/catalog';
+import { assetUrl, categories, locale, type LangMeta, type CategoryId } from '../i18n/languages';
 
-interface Props {
-  lang: LangMeta;
-  onSelectCategory: (cat: CategoryId) => void;
-  onOpenContact: () => void;
+interface Props{
+  lang:LangMeta;
+  onSelectCategory:(cat:CategoryId)=>void;
+  onOpenContact:()=>void;
 }
+const backgrounds=['hero-bottega.jpg','story-bg-heritage.jpg','story-bg-galleries.jpg'];
+const poses=['welcome-arms.png','story-hands.png','present-right.png'];
 
-const CHAPTERS = [
-  {
-    bg: '/assets/hero-bottega.jpg',
-    pose: '/assets/jonathan-web/welcome-arms.png',
-    eyebrow: 'Via di Leuca, 57 • Lecce',
-    title: 'Il mio laboratorio',
-    quote: '«Benvenuto tra le volte in pietra leccese dove restauro mobili, quadri e sculture con la stessa cura di mio padre.»',
-    bio: 'Entri nel cuore operativo di D’Ercole Antichità & Vintage: gommalacca a tampone, doratura a foglia e conservazione rispettosa.'
-  },
-  {
-    bg: '/assets/story-bg-heritage.jpg',
-    pose: '/assets/jonathan-web/story-hands.png',
-    eyebrow: 'Cresciuto in bottega sin da bambino',
-    title: 'L’eredità di mio padre',
-    quote: '«I miei primi giocattoli erano i trucioli di noce e il tampone di gommalacca tra le mani di mio padre.»',
-    bio: 'Sin da piccolo ho imparato ad ascoltare il legno, riconoscere la patina autentica e preservare un’arte sempre più rara e ricercata nel mondo.'
-  },
-  {
-    bg: '/assets/story-bg-galleries.jpg',
-    pose: '/assets/jonathan-web/present-right.png',
-    eyebrow: 'La tua guida privata nelle sale',
-    title: 'Scegli la prima galleria',
-    quote: '«Dimmi da quale sala vuoi iniziare: ti mostrerò ogni opera spiegandoti dettagli nascosti e restauro in video.»',
-    bio: 'Seleziona una collezione per scendere subito nel catalogo e-commerce completo e ispezionare ogni pezzo.'
-  }
-];
-
-export function ImmersiveDoorHero({ lang, onSelectCategory, onOpenContact }: Props) {
-  const sectionRef = useRef<HTMLElement | null>(null);
-  const [progress, setProgress] = useState(0);
-  const [chapter, setChapter] = useState(0);
-
-  useEffect(() => {
-    const onScroll = () => {
-      const el = sectionRef.current;
-      if (!el) return;
-      const rect = el.getBoundingClientRect();
-      const max = Math.max(1, el.offsetHeight - window.innerHeight);
-      const p = Math.max(0, Math.min(1, -rect.top / max));
+export function ImmersiveDoorHero({lang,onSelectCategory,onOpenContact}:Props){
+  const section=useRef<HTMLElement|null>(null);
+  const [progress,setProgress]=useState(0);
+  const [chapter,setChapter]=useState(0);
+  const [reduced,setReduced]=useState(false);
+  const l=locale(lang.code),t=l.labels;
+  useEffect(()=>{
+    const media=matchMedia('(prefers-reduced-motion: reduce)');
+    const onPreference=()=>setReduced(media.matches);
+    onPreference();media.addEventListener('change',onPreference);
+    let frame=0;
+    const update=()=>{
+      frame=0;
+      const el=section.current;if(!el)return;
+      const p=Math.max(0,Math.min(1,-el.getBoundingClientRect().top/Math.max(1,el.offsetHeight-window.innerHeight)));
       setProgress(p);
-      if (p > 0.68) setChapter(2);
-      else if (p > 0.48) setChapter(1);
-      else if (p > 0.28) setChapter(0);
     };
-    window.addEventListener('scroll', onScroll, { passive: true });
-    onScroll();
-    return () => window.removeEventListener('scroll', onScroll);
-  }, []);
-
-  const doorOpen = Math.min(1, Math.max(0, progress / 0.42));
-  const facadeOpacity = Math.max(0, 1 - Math.max(0, (progress - 0.34) / 0.16));
-  const uiOpacity = Math.max(0, 1 - progress / 0.22);
-
-  const openDoor = () => {
-    const el = sectionRef.current;
-    if (!el) return;
-    window.scrollTo({ top: el.offsetTop + el.offsetHeight * 0.56, behavior: 'smooth' });
-  };
-
-  const cur = CHAPTERS[chapter];
-
-  return (
-    <section className="door-hero-section" ref={sectionRef} id="la-soglia" aria-label="Ingresso bottega D’Ercole">
-      <div className="door-hero-sticky">
-        {/* Laboratorio + Jonathan storytelling visible through ALL 3 chapters */}
-        <div className="lab-behind">
-          {CHAPTERS.map((ch, idx) => (
-            <img
-              key={ch.bg}
-              className="lab-bg"
-              src={ch.bg}
-              alt={ch.title}
-              style={{ opacity: chapter === idx ? 1 : 0, transition: 'opacity .8s ease' }}
-            />
-          ))}
-          <div className="lab-veil" />
-          <div className="lab-welcome">
-            <img className="lab-jon" src={cur.pose} alt="Jonathan D’Ercole maestro restauratore" />
-            <div className="lab-copy">
-              <div className="eyebrow">{cur.eyebrow}</div>
-              <h2><em>{cur.title}</em></h2>
-              <p style={{ fontFamily: 'var(--serif)', fontStyle: 'italic', fontSize: '20px', color: 'var(--cream)' }}>
-                {cur.quote}
-              </p>
-              <p>{cur.bio}</p>
-              <div className="chapter-pills">
-                {['I · Laboratorio', 'II · Storia', 'III · Sale'].map((lbl, idx) => (
-                  <button
-                    key={lbl}
-                    type="button"
-                    className={`chapter-pill ${chapter === idx ? 'active' : ''}`}
-                    onClick={() => setChapter(idx)}
-                  >
-                    {lbl}
-                  </button>
-                ))}
-              </div>
-              <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', marginTop: '14px' }}>
-                {(['quadri', 'mobili', 'statue', 'oggetti'] as CategoryId[]).map(cat => (
-                  <button
-                    key={cat}
-                    type="button"
-                    className="btn-outline"
-                    onClick={() => onSelectCategory(cat)}
-                  >
-                    {cat.toUpperCase()} →
-                  </button>
-                ))}
-              </div>
-            </div>
-          </div>
-        </div>
-
-        {/* Seamless Pietra Leccese Continuation Facade + 3D Opening Doors */}
-        <div className="door-facade" style={{ opacity: facadeOpacity, pointerEvents: facadeOpacity > 0.3 ? 'auto' : 'none' }}>
-          <div className="wall-plaque l" aria-label="Bottega e orari">
-            <div className="plaque-box">
-              <h4>Bottega &amp; Orari</h4>
-              <ul>
-                <li><strong>Via di Leuca, 57</strong></li>
-                <li>73100 Lecce (LE) — Italia</li>
-                <li>Lun–Sab: 09:30–13:00 / 16:30–20:00</li>
-              </ul>
-            </div>
-            <div className="plaque-box">
-              <h4>Le 4 Sale</h4>
-              <ul>
-                {(['quadri', 'mobili', 'statue', 'oggetti'] as CategoryId[]).map(c => (
-                  <li key={c}><button type="button" onClick={() => onSelectCategory(c)}>→ {c.toUpperCase()}</button></li>
-                ))}
-              </ul>
-            </div>
-          </div>
-
-          <div className="wall-plaque r" aria-label="Contatti e partita iva">
-            <div className="plaque-box">
-              <h4>Contatti Diretti</h4>
-              <ul>
-                <li>Tel/WA: +39 0832 000 000</li>
-                <li>info@dercoleantichita.it</li>
-                <li><button type="button" style={{ color: 'var(--gold-bright)', textDecoration: 'underline' }} onClick={onOpenContact}>Valutazione Gratuita</button></li>
-              </ul>
-            </div>
-            <div className="plaque-box">
-              <h4>Dati &amp; Info</h4>
-              <ul>
-                <li><strong>P.IVA: IT 00000000000</strong></li>
-                <li>Privacy · Cookie Policy</li>
-                <li>Spedizioni assicurate UE</li>
-              </ul>
-            </div>
-          </div>
-
-          <div className="door-arch-box">
-            <img className="muro-wing l" src="/assets/muro-sx.jpg" alt="" aria-hidden="true" />
-            <img className="muro-wing r" src="/assets/muro-dx.jpg" alt="" aria-hidden="true" />
-            <div className="door-cavity">
-              <div className="d-leaf l" style={{ transform: `rotateY(${-doorOpen * 102}deg)` }}>
-                <img src="/assets/portone-anta-sx.png" alt="Anta sinistra portone antico" />
-              </div>
-              <div className="d-leaf r" style={{ transform: `rotateY(${doorOpen * 102}deg)` }}>
-                <img src="/assets/portone-anta-dx.png" alt="Anta destra portone antico" />
-              </div>
-            </div>
-            <img className="door-stone" src="/assets/portone-cornice.png" alt="Portale barocco in pietra leccese" />
-          </div>
-
-          <div className="door-center-ui" style={{ opacity: uiOpacity }}>
-            <div className="door-feather-scrim">
-              <h1>D’ERCOLE</h1>
-              <p>{translate(lang.code, 'heroTag')}</p>
-              <button type="button" className="btn-gold" style={{ marginTop: '18px' }} onClick={openDoor}>
-                {translate(lang.code, 'enterBtn')}
-              </button>
-            </div>
+    const scroll=()=>{if(!frame)frame=requestAnimationFrame(update)};
+    window.addEventListener('scroll',scroll,{passive:true});update();
+    return ()=>{window.removeEventListener('scroll',scroll);media.removeEventListener('change',onPreference);if(frame)cancelAnimationFrame(frame)};
+  },[]);
+  const ready=reduced||progress>=.42;
+  const opening=reduced?1:Math.min(1,progress/.42);
+  const facade=ready?0:Math.max(0,1-Math.max(0,(progress-.25)/.17));
+  const open=()=>{const el=section.current;if(el)window.scrollTo({top:window.scrollY+el.getBoundingClientRect().top+(el.offsetHeight-window.innerHeight)*.55,behavior:reduced?'instant':'smooth'})};
+  const cur=l.chapters[chapter];
+  return <section ref={section} id="la-soglia" className={'door-hero-section'+(reduced?' reduced-hero':'')} aria-label={t.navDoor}>
+    <div className="door-hero-sticky">
+      <div className="lab-behind">
+        <img className="lab-bg" src={assetUrl('assets/'+backgrounds[chapter])} alt="" decoding="async" />
+        <div className="lab-veil"/>
+        <div className="lab-welcome" aria-hidden={!ready}>
+          <img className="lab-jon" src={assetUrl('assets/jonathan-web/'+poses[chapter])} alt="Jonathan D’Ercole"/>
+          <div className="lab-copy"><div className="eyebrow">{cur.eyebrow}</div><h2>{cur.title}</h2>{cur.quote&&<p>{cur.quote}</p>}<p>{cur.bio}</p>
+            <div className="chapter-pills">{l.pills.map((label,i)=><button type="button" disabled={!ready} key={i} aria-pressed={i===chapter} className={'chapter-pill '+(i===chapter?'active':'')} onClick={()=>setChapter(i)}>{label}</button>)}</div>
+            <div className="chapter-pills">{categories.map(cat=><button type="button" disabled={!ready} key={cat} className="btn-outline" onClick={()=>onSelectCategory(cat)}>{l.cats[cat]}</button>)}</div>
+            <button type="button" disabled={!ready} className="btn-outline" onClick={onOpenContact}>{t.contact}</button>
           </div>
         </div>
       </div>
-    </section>
-  );
+      {!ready&&<div className="door-facade" style={{opacity:facade}}>
+        <div className="wall-plaque l"><div className="plaque-box"><h4>{t.pShop}</h4><ul><li>Via di Leuca, 57</li><li>{t.footerCountry}</li><li>{l.hours}</li><li>{l.pm}</li></ul></div></div>
+        <div className="wall-plaque r"><div className="plaque-box"><h4>{t.pContacts}</h4><button type="button" onClick={onOpenContact}>{t.contact}</button></div></div>
+        <div className="door-arch-box">
+          <img className="muro-wing l" src={assetUrl('assets/muro-sx.jpg')} alt=""/>
+          <img className="muro-wing r" src={assetUrl('assets/muro-dx.jpg')} alt=""/>
+          <div className="door-cavity"><div className="d-leaf l" style={{transform:'rotateY('+(-opening*102)+'deg)'}}><img src={assetUrl('assets/portone-anta-sx.png')} alt=""/></div><div className="d-leaf r" style={{transform:'rotateY('+(opening*102)+'deg)'}}><img src={assetUrl('assets/portone-anta-dx.png')} alt=""/></div></div>
+          <img className="door-stone" src={assetUrl('assets/portone-cornice.png')} alt=""/>
+        </div>
+        <div className="door-center-ui"><div className="door-feather-scrim"><h1>D’ERCOLE</h1><p>{t.heroTag}</p><button className="btn-gold" type="button" onClick={open}>{t.enterBtn}</button></div></div>
+      </div>}
+    </div>
+  </section>;
 }
