@@ -31,6 +31,20 @@ try {
     assert.equal(result.current,code);
     assert.equal(result.label,result.expected,code);
     assert.ok(result.address);
+    const dialogs = await page.evaluate(code => {
+      window.openLegal('privacy');
+      const legal = getUiExtra(code).legal.privacy;
+      const legalOk = document.querySelector('#legal-title').textContent === legal.title &&
+        document.querySelector('#legal-body').innerHTML === legal.html;
+      closeModal('legal-modal');
+      openProduct(CATALOG[0].id);
+      const item = getItemLoc(CATALOG[0],code);
+      const productOk = document.querySelector('#prod-title').textContent === item.title &&
+        document.querySelector('#prod-story').textContent === item.story;
+      closeModal('product-modal');
+      return {legalOk,productOk};
+    }, code);
+    assert.deepEqual(dialogs,{legalOk:true,productOk:true},code);
   }
   assert.deepEqual(errors,[]);
   console.log('Exhibition language selector and email draft labels PASS',codes.length);

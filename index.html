@@ -2193,7 +2193,7 @@ document.addEventListener('keydown', e => {
   if (e.key === 'Escape') { $$('.modal.open').forEach(m => closeModal(m.id)); $('#cart-drawer').classList.remove('open'); }
 });
 
-function openProduct(id){
+function openProduct(id, refreshOnly = false){
   const raw = CATALOG.find(x => x.id === id);
   if (!raw) return;
   const code = window.__currentLang || 'it';
@@ -2226,7 +2226,7 @@ function openProduct(id){
   vEl.src = ASSET_URLS.piecesVideo[raw.id] || '';
   const hasVid = !!ASSET_URLS.piecesVideo[raw.id];
   $('#jv-toggle-btn').textContent = ux ? (hasVid ? ux.jvTogglePlay : ux.jvToggleRead) : (hasVid ? '▶ Riproduci il video del maestro' : '▶ Leggi & guarda la spiegazione');
-  openModal('product-modal');
+  if (!refreshOnly) openModal('product-modal');
 }
 
 $('#jv-toggle-btn').addEventListener('click', () => {
@@ -3601,6 +3601,18 @@ if (langSel) {
     }
 
     applySupplementalLabels(code, t, l40, ux, ec);
+    // Refresh open content without moving focus or reopening the dialog.
+    const legal = $('#legal-modal');
+    if (legal.classList.contains('open') && legal.dataset.kind) {
+      const doc = ux.legal[legal.dataset.kind] || ux.legal.terms;
+      $('#legal-title').textContent = doc.title;
+      $('#legal-title').lang = ux.legalLang;
+      $('#legal-body').innerHTML = doc.html;
+      $('#legal-body').lang = ux.legalLang;
+    }
+    if ($('#product-modal').classList.contains('open') && activeProduct) {
+      openProduct(activeProduct.id, true);
+    }
 
     // Re-render catalog grid & 3D exhibits & cart in the newly selected language
     if (window.__renderEcGrid) window.__renderEcGrid();
@@ -3655,6 +3667,8 @@ function applySupplementalLabels(code, t, forty, ux, ec){
   set('#contact-title', l.contactTitle);
   set('#contact-modal .contact-jon-wrap p', copy.contactQuote, copyLang);
   ['#cf-name','#rg-name'].forEach(s => { set('label[for="'+s.slice(1)+'"]',l.name); attr(s,'placeholder',l.name); });
+  set('label[for="lg-email"], label[for="rg-email"]',l.email);
+  attr('#lg-email, #rg-email','placeholder','name@example.com');
   set('label[for="cf-email"]',l.contact);
   attr('#cf-email','placeholder',l.contact);
   set('label[for="cf-topic"]',l.subject);
@@ -3758,6 +3772,7 @@ const LEGAL_DOCS = {
 window.openLegal = function(kind){
   const ux = getUiExtra(window.__currentLang || 'it');
   const doc = (ux && ux.legal && ux.legal[kind]) || LEGAL_DOCS[kind] || LEGAL_DOCS.terms;
+  $('#legal-modal').dataset.kind = kind;
   $('#legal-title').textContent = doc.title;
   $('#legal-title').lang = ux.legalLang;
   $('#legal-body').innerHTML = doc.html;
