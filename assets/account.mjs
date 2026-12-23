@@ -11,11 +11,12 @@ for(const element of document.querySelectorAll("[data-label]"))element.textConte
 let api;
 try{api=createMedusaClient(window.DERCOLE_COMMERCE_CONFIG);$("login").hidden=false}
 catch{$("status").textContent=t.retry}
-let busy=false;
+let busy=false, view=0;
 $("login").addEventListener("submit",async event=>{
   event.preventDefault();
   if(busy||!api)return;
   busy=true;
+  const current=++view;
   const form=event.currentTarget;
   const fields=new FormData(form);
   const email=String(fields.get("email")), password=String(fields.get("password"));
@@ -24,6 +25,7 @@ $("login").addEventListener("submit",async event=>{
   try{
     await api.login(email,password);
     const orders=await api.listCustomerOrders();
+    if(view!==current)return;
     const list=$("order-list");list.replaceChildren();
     if(!orders.length)list.textContent=t.no_results;
     for(const order of orders){
@@ -34,8 +36,18 @@ $("login").addEventListener("submit",async event=>{
       row.append(title,amount);list.append(row);
     }
     form.reset();form.hidden=true;$("orders").hidden=false;
-  }catch{api.logout();$("status").textContent=t.retry}
-  finally{busy=false}
+  }catch{if(view===current){api.logout();$("status").textContent=t.retry}}
+  finally{if(view===current)busy=false}
 });
-$("logout").addEventListener("click",()=>{api?.logout();$("order-list").replaceChildren();$("orders").hidden=true;$("login").hidden=false});
-window.addEventListener("pagehide",()=>api?.logout());
+function clearAccount(){
+  view++;
+  busy=false;
+  api?.logout();
+  $("order-list").replaceChildren();
+  $("orders").hidden=true;
+  $("login").reset();
+  $("login").hidden=!api;
+  if(api)$("status").textContent="";
+}
+$("logout").addEventListener("click",clearAccount);
+window.addEventListener("pagehide",clearAccount);

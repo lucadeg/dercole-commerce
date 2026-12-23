@@ -147,3 +147,30 @@ test("Stripe session originates from the configured region provider, not a clien
   assert.deepEqual(calls.find(c=>c.p.endsWith("/payment-sessions")).body,{provider_id:"pp_stripe_stripe"});
   await assert.rejects(api.completeStripeOrder("cart_fixture"),/order_not_confirmed/);
 });
+test("order history loads every page and rejects repeated rows",async()=>{
+ let duplicate=false;
+ const {api}=fixture(c=>{
+   if(c.path.startsWith("/auth"))return response({token:"fixture"});
+   const offset=c.path==="/store/orders?offset=1"?1:0;
+   return response({orders:[{id:offset&&!duplicate?"second":"first"}],offset,count:2});
+ });
+ await api.login("qa@example.invalid","fixture");
+ assert.deepEqual((await api.listCustomerOrders()).map(o=>o.id),["first","second"]);
+ duplicate=true;
+ await assert.rejects(api.listCustomerOrders(),/invalid_order_history/);
+});
+test("logout invalidates pending customer requests",async()=>{
+ let finish;
+ const {api}=fixture(()=>new Promise(resolve=>{finish=resolve}));
+ const pending=api.login("qa@example.invalid","fixture");
+ api.logout();finish(response({token:"fixture"}));
+ await assert.rejects(pending,/authentication_required/);
+ await assert.rejects(api.listCustomerOrders(),/authentication_required/);
+});
+test("failed account switch never reuses a previous session",async()=>{
+ let deny=false;
+ const {api}=fixture(()=>deny?response({},401):response({token:"fixture"}));
+ await api.login("qa@example.invalid","fixture");deny=true;
+ await assert.rejects(api.login("qa2@example.invalid","fixture"));
+ await assert.rejects(api.listCustomerOrders(),/authentication_required/);
+});
