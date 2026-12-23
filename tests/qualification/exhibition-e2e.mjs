@@ -17,7 +17,7 @@ try {
       return route.fulfill({path:resolve('../..'+url.pathname)});
     return route.abort();
   });
-  await page.goto('http://127.0.0.1/',{waitUntil:'domcontentloaded'});
+  await page.goto('http://127.0.0.1/?lang=it',{waitUntil:'domcontentloaded'});
   const codes=await page.locator('#lang-select option').evaluateAll(options=>options.map(o=>o.value));
   assert.equal(new Set(codes).size,40);
   for(const code of codes){
@@ -31,20 +31,61 @@ try {
     assert.equal(result.current,code);
     assert.equal(result.label,result.expected,code);
     assert.ok(result.address);
-    const dialogs = await page.evaluate(code => {
-      window.openLegal('privacy');
-      const legal = getUiExtra(code).legal.privacy;
-      const legalOk = document.querySelector('#legal-title').textContent === legal.title &&
-        document.querySelector('#legal-body').innerHTML === legal.html;
-      closeModal('legal-modal');
+    const previous = codes[(codes.indexOf(code)+codes.length-1)%codes.length];
+    const failures = await page.evaluate(({code,previous})=>{
+      const failures = [];
+      const change = value => {
+        const select = document.querySelector('#lang-select');
+        select.value = value;
+        select.dispatchEvent(new Event('change'));
+      };
+      const check = (ok,key) => { if (!ok) failures.push(key); };
+      const labels = window.DERCOLE_COMMERCE_LOCALES[code];
+      document.querySelector('#open-auth-btn').click();
+      check(document.querySelector('#toast').textContent===labels.account_unavailable,'account');
+      for (const kind of ['terms','privacy','cookies']) {
+        change(previous);
+        window.openLegal(kind);
+        change(code);
+        const legal = getUiExtra(code).legal[kind];
+        const template = document.createElement('template');
+        template.innerHTML = legal.html;
+        check(document.querySelector('#legal-title').textContent===legal.title &&
+          document.querySelector('#legal-body').innerHTML===template.innerHTML,kind);
+        closeModal('legal-modal');
+      }
+      change(previous);
       openProduct(CATALOG[0].id);
+      document.querySelector('#jv-script').classList.add('open');
+      change(code);
       const item = getItemLoc(CATALOG[0],code);
-      const productOk = document.querySelector('#prod-title').textContent === item.title &&
-        document.querySelector('#prod-story').textContent === item.story;
-      closeModal('product-modal');
-      return {legalOk,productOk};
-    }, code);
-    assert.deepEqual(dialogs,{legalOk:true,productOk:true},code);
+      check(document.querySelector('#prod-title').textContent===item.title &&
+        document.querySelector('#prod-story').textContent===item.story &&
+        document.querySelector('#jv-script').classList.contains('open'),'product');
+      change(previous);
+      document.querySelector('#prod-inquire').click();
+      change(code);
+      const message = document.querySelector('#cf-msg');
+      check(message.value.includes(item.title) && message.value.startsWith(getLabels(code).artworkInfo),'inquiry');
+      closeModal('contact-modal');
+      change(previous);
+      if (!cart.length) {
+        openProduct(CATALOG[0].id);
+        document.querySelector('#prod-add').click();
+      }
+      document.querySelector('#cart-checkout').click();
+      change(code);
+      check(message.value.startsWith(I18N_MAP[code].cartBtn) && message.value.includes(item.title),'reservation');
+      message.value = 'Customer input';
+      message.dispatchEvent(new Event('input'));
+      change(previous);
+      change(code);
+      check(message.value==='Customer input','manual edit');
+      closeModal('contact-modal');
+      check(new URL(location.href).searchParams.get('lang')===code,'url');
+      return failures;
+    },{code,previous});
+    assert.deepEqual(failures,[],code+' '+failures.join(', '));
   }
   assert.deepEqual(errors,[]);
   console.log('Exhibition language selector and email draft labels PASS',codes.length);

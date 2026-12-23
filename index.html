@@ -2220,10 +2220,12 @@ function openProduct(id, refreshOnly = false){
   $('#jv-pose-img').src = ASSET_URLS.jonathan[raw.cat] || ASSET_URLS.jonathan.quadri;
   $('#jv-teaser').textContent = item.videoTeaser;
   $('#jv-script').innerHTML = item.videoScript;
+  if (!refreshOnly) {
   $('#jv-script').classList.remove('open');
   const vEl = $('#jv-video-el');
   vEl.pause(); vEl.style.display = 'none';
   vEl.src = ASSET_URLS.piecesVideo[raw.id] || '';
+  }
   const hasVid = !!ASSET_URLS.piecesVideo[raw.id];
   $('#jv-toggle-btn').textContent = ux ? (hasVid ? ux.jvTogglePlay : ux.jvToggleRead) : (hasVid ? '▶ Riproduci il video del maestro' : '▶ Leggi & guarda la spiegazione');
   if (!refreshOnly) openModal('product-modal');
@@ -2272,9 +2274,25 @@ $('#prod-add').addEventListener('click', () => {
   else { cart.push(activeProduct); renderCart(); toast(getLabels().added); }
   closeModal('product-modal'); $('#cart-drawer').classList.add('open');
 });
+let generatedInquiry = null;
+$('#cf-msg').addEventListener('input', () => { generatedInquiry = null; });
+function refreshInquiry(){
+  if (!generatedInquiry) return;
+  const {items, selection} = generatedInquiry;
+  const code = window.__currentLang;
+  const lines = items.map(raw => getItemLoc(raw, code).title + ' (' + formatLocalPrice(raw.priceNum, code) + ')');
+  $('#cf-msg').value = selection
+    ? I18N_MAP[code].cartBtn + ':\n' + lines.map(line => '• ' + line).join('\n')
+    : getLabels(code).artworkInfo + ': ' + lines[0] + '.';
+}
+function prepareInquiry(items, selection){
+  $('#cf-topic').value = 'gallery';
+  generatedInquiry = {items:[...items], selection};
+  refreshInquiry();
+}
 $('#prod-inquire').addEventListener('click', () => {
   closeModal('product-modal');
-  if (activeProduct) $('#cf-msg').value = `${getLabels().artworkInfo}: ${getItemLoc(activeProduct, window.__currentLang).title} (${formatLocalPrice(activeProduct.priceNum)}).`;
+  if (activeProduct) prepareInquiry([activeProduct], false);
   openModal('contact-modal');
 });
 $('#open-cart').addEventListener('click', () => { renderCart(); $('#cart-drawer').classList.add('open'); });
@@ -2295,10 +2313,8 @@ $('#cart-checkout').addEventListener('click', async () => {
     } finally { button.disabled = false; }
     return;
   }
-  const names = cart.map(x => `• ${getItemLoc(x, window.__currentLang).title} (${formatLocalPrice(x.priceNum)})`).join('\n');
   $('#cart-drawer').classList.remove('open');
-  $('#cf-topic').value = 'gallery';
-  $('#cf-msg').value = `${(I18N_MAP[window.__currentLang] || I18N_MAP.en).cartBtn}:\n${names}`;
+  prepareInquiry(cart, true);
   openModal('contact-modal');
 });
 
@@ -3601,6 +3617,12 @@ if (langSel) {
     }
 
     applySupplementalLabels(code, t, l40, ux, ec);
+    refreshInquiry();
+    const currentUrl = new URL(location.href);
+    if (currentUrl.searchParams.has('lang') && currentUrl.searchParams.get('lang') !== code) {
+      currentUrl.searchParams.set('lang',code);
+      history.replaceState(history.state,'',currentUrl);
+    }
     // Refresh open content without moving focus or reopening the dialog.
     const legal = $('#legal-modal');
     if (legal.classList.contains('open') && legal.dataset.kind) {
@@ -3667,7 +3689,7 @@ function applySupplementalLabels(code, t, forty, ux, ec){
   set('#contact-title', l.contactTitle);
   set('#contact-modal .contact-jon-wrap p', copy.contactQuote, copyLang);
   ['#cf-name','#rg-name'].forEach(s => { set('label[for="'+s.slice(1)+'"]',l.name); attr(s,'placeholder',l.name); });
-  set('label[for="lg-email"], label[for="rg-email"]',l.email);
+  set('label[for="lg-email"], label[for="rg-email"]',window.DERCOLE_COMMERCE_LOCALES[code].email);
   attr('#lg-email, #rg-email','placeholder','name@example.com');
   set('label[for="cf-email"]',l.contact);
   attr('#cf-email','placeholder',l.contact);
@@ -3744,7 +3766,7 @@ function openCustomerAccount(){
   const code = window.__currentLang || 'it';
   if (window.DERCOLE_COMMERCE_CONFIG?.provider === 'medusa') {
     location.assign('./account.html?lang=' + encodeURIComponent(code));
-  } else { toast(window.DERCOLE_COMMERCE_LOCALES[code].retry); }
+  } else { toast(window.DERCOLE_COMMERCE_LOCALES[code].account_unavailable); }
 }
 $('#open-auth-btn')?.addEventListener('click', openCustomerAccount);
 $('#login-form')?.addEventListener('submit', event => { event.preventDefault(); openCustomerAccount(); });

@@ -4,13 +4,14 @@ const locales=window.DERCOLE_COMMERCE_LOCALES;
 const selected=new URLSearchParams(location.search).get("lang");
 const lang=Object.hasOwn(locales,selected)?selected:"it";
 const t=locales[lang];
+for(const link of document.querySelectorAll('header a[href="./"]')) link.href="./?lang="+encodeURIComponent(lang);
 document.documentElement.lang=lang;
 document.documentElement.dir=["ar","he","fa","ur"].includes(lang)?"rtl":"ltr";
 document.title="D’Ercole Antichità — "+t.account;
 for(const element of document.querySelectorAll("[data-label]"))element.textContent=t[element.dataset.label];
 let api;
 try{api=createMedusaClient(window.DERCOLE_COMMERCE_CONFIG);$("login").hidden=false}
-catch{$("status").textContent=t.retry}
+catch{$("status").textContent=t.account_unavailable}
 let busy=false, view=0;
 $("login").addEventListener("submit",async event=>{
   event.preventDefault();
@@ -27,7 +28,7 @@ $("login").addEventListener("submit",async event=>{
     const orders=await api.listCustomerOrders();
     if(view!==current)return;
     const list=$("order-list");list.replaceChildren();
-    if(!orders.length)list.textContent=t.no_results;
+    if(!orders.length)list.textContent=t.no_orders;
     for(const order of orders){
       const row=document.createElement("article");row.className="line";
       const title=document.createElement("strong");title.textContent="#"+(order.display_id||order.id);

@@ -43,7 +43,11 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "logout": "Esci",
     "password": "Password",
     "stripe_test": "Pagamento con carta (solo test)",
-    "draft_email": "Apri bozza email"
+    "draft_email": "Apri bozza email",
+    "account_unavailable": "Area clienti non disponibile.",
+    "no_orders": "Non hai ancora effettuato ordini.",
+    "shipping_unavailable": "Spedizione non disponibile per questo indirizzo.",
+    "order_pending": "Conferma dell’ordine non ricevuta. Contatta la bottega prima di riprovare."
   },
   "en": {
     "add": "Add to cart",
@@ -89,7 +93,11 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "logout": "Sign out",
     "password": "Password",
     "stripe_test": "Card payment (test only)",
-    "draft_email": "Open email draft"
+    "draft_email": "Open email draft",
+    "account_unavailable": "Customer accounts are unavailable.",
+    "no_orders": "You have no orders yet.",
+    "shipping_unavailable": "Shipping is unavailable for this address.",
+    "order_pending": "Order confirmation not received. Contact the shop before trying again."
   },
   "fr": {
     "add": "Ajouter au panier",
@@ -135,7 +143,11 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "logout": "Se déconnecter",
     "password": "Mot de passe",
     "stripe_test": "Paiement par carte (test uniquement)",
-    "draft_email": "Ouvrir un brouillon d’e-mail"
+    "draft_email": "Ouvrir un brouillon d’e-mail",
+    "account_unavailable": "L’espace client est indisponible.",
+    "no_orders": "Vous n’avez pas encore passé de commande.",
+    "shipping_unavailable": "La livraison est indisponible à cette adresse.",
+    "order_pending": "Confirmation de commande non reçue. Contactez la boutique avant de réessayer."
   },
   "de": {
     "add": "In den Warenkorb",
@@ -181,7 +193,11 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "logout": "Abmelden",
     "password": "Passwort",
     "stripe_test": "Kartenzahlung (nur Test)",
-    "draft_email": "E-Mail-Entwurf öffnen"
+    "draft_email": "E-Mail-Entwurf öffnen",
+    "account_unavailable": "Der Kundenbereich ist nicht verfügbar.",
+    "no_orders": "Sie haben noch keine Bestellungen aufgegeben.",
+    "shipping_unavailable": "An diese Adresse kann nicht geliefert werden.",
+    "order_pending": "Keine Bestellbestätigung erhalten. Kontaktieren Sie das Geschäft, bevor Sie es erneut versuchen."
   },
   "es": {
     "add": "Añadir al carrito",
@@ -227,7 +243,11 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "logout": "Cerrar sesión",
     "password": "Contraseña",
     "stripe_test": "Pago con tarjeta (solo prueba)",
-    "draft_email": "Abrir borrador de correo"
+    "draft_email": "Abrir borrador de correo",
+    "account_unavailable": "El área de clientes no está disponible.",
+    "no_orders": "Aún no has realizado ningún pedido.",
+    "shipping_unavailable": "No hay envíos disponibles para esta dirección.",
+    "order_pending": "No se ha recibido la confirmación del pedido. Contacta con la tienda antes de volver a intentarlo."
   },
   "pt": {
     "add": "Adicionar ao carrinho",
@@ -273,7 +293,11 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "logout": "Sair",
     "password": "Palavra-passe",
     "stripe_test": "Pagamento por cartão (apenas teste)",
-    "draft_email": "Abrir rascunho de e-mail"
+    "draft_email": "Abrir rascunho de e-mail",
+    "account_unavailable": "A área de cliente está indisponível.",
+    "no_orders": "Ainda não fez nenhuma encomenda.",
+    "shipping_unavailable": "Não há entregas disponíveis para esta morada.",
+    "order_pending": "Não foi recebida a confirmação da encomenda. Contacte a loja antes de tentar novamente."
   },
   "nl": {
     "add": "In winkelwagen",
@@ -319,7 +343,11 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "logout": "Uitloggen",
     "password": "Wachtwoord",
     "stripe_test": "Kaartbetaling (alleen test)",
-    "draft_email": "E-mailconcept openen"
+    "draft_email": "E-mailconcept openen",
+    "account_unavailable": "Het klantportaal is niet beschikbaar.",
+    "no_orders": "U hebt nog geen bestellingen geplaatst.",
+    "shipping_unavailable": "Bezorging op dit adres is niet mogelijk.",
+    "order_pending": "Geen bestelbevestiging ontvangen. Neem contact op met de winkel voordat u het opnieuw probeert."
   },
   "pl": {
     "add": "Dodaj do koszyka",
@@ -365,7 +393,11 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "logout": "Wyloguj się",
     "password": "Hasło",
     "stripe_test": "Płatność kartą (tylko test)",
-    "draft_email": "Otwórz wersję roboczą e-maila"
+    "draft_email": "Otwórz wersję roboczą e-maila",
+    "account_unavailable": "Panel klienta jest niedostępny.",
+    "no_orders": "Nie masz jeszcze żadnych zamówień.",
+    "shipping_unavailable": "Dostawa pod ten adres jest niedostępna.",
+    "order_pending": "Nie otrzymano potwierdzenia zamówienia. Przed ponowną próbą skontaktuj się ze sklepem."
   },
   "ro": {
     "add": "Adaugă în coș",
@@ -411,7 +443,11 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "logout": "Deconectare",
     "password": "Parolă",
     "stripe_test": "Plată cu cardul (doar test)",
-    "draft_email": "Deschide schița e-mailului"
+    "draft_email": "Deschide schița e-mailului",
+    "account_unavailable": "Contul de client nu este disponibil.",
+    "no_orders": "Nu ai plasat încă nicio comandă.",
+    "shipping_unavailable": "Livrarea la această adresă nu este disponibilă.",
+    "order_pending": "Nu s-a primit confirmarea comenzii. Contactează magazinul înainte de a încerca din nou."
   },
   "el": {
     "add": "Προσθήκη στο καλάθι",
@@ -457,7 +493,11 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "logout": "Αποσύνδεση",
     "password": "Κωδικός πρόσβασης",
     "stripe_test": "Πληρωμή με κάρτα (μόνο δοκιμή)",
-    "draft_email": "Άνοιγμα πρόχειρου email"
+    "draft_email": "Άνοιγμα πρόχειρου email",
+    "account_unavailable": "Η περιοχή πελατών δεν είναι διαθέσιμη.",
+    "no_orders": "Δεν έχετε κάνει ακόμη καμία παραγγελία.",
+    "shipping_unavailable": "Δεν είναι δυνατή η αποστολή σε αυτή τη διεύθυνση.",
+    "order_pending": "Δεν λάβαμε επιβεβαίωση της παραγγελίας. Επικοινωνήστε με το κατάστημα πριν δοκιμάσετε ξανά."
   },
   "sv": {
     "add": "Lägg i varukorgen",
@@ -503,7 +543,11 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "logout": "Logga ut",
     "password": "Lösenord",
     "stripe_test": "Kortbetalning (endast test)",
-    "draft_email": "Öppna e-postutkast"
+    "draft_email": "Öppna e-postutkast",
+    "account_unavailable": "Kundsidan är inte tillgänglig.",
+    "no_orders": "Du har inte gjort några beställningar än.",
+    "shipping_unavailable": "Leverans till den här adressen är inte möjlig.",
+    "order_pending": "Ingen orderbekräftelse har tagits emot. Kontakta butiken innan du försöker igen."
   },
   "da": {
     "add": "Læg i kurv",
@@ -549,7 +593,11 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "logout": "Log ud",
     "password": "Adgangskode",
     "stripe_test": "Kortbetaling (kun test)",
-    "draft_email": "Åbn mailkladde"
+    "draft_email": "Åbn mailkladde",
+    "account_unavailable": "Kundeområdet er ikke tilgængeligt.",
+    "no_orders": "Du har endnu ikke afgivet nogen ordrer.",
+    "shipping_unavailable": "Levering til denne adresse er ikke mulig.",
+    "order_pending": "Ordrebekræftelsen er ikke modtaget. Kontakt butikken, før du prøver igen."
   },
   "fi": {
     "add": "Lisää ostoskoriin",
@@ -595,7 +643,11 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "logout": "Kirjaudu ulos",
     "password": "Salasana",
     "stripe_test": "Korttimaksu (vain testi)",
-    "draft_email": "Avaa sähköpostiluonnos"
+    "draft_email": "Avaa sähköpostiluonnos",
+    "account_unavailable": "Asiakastili ei ole käytettävissä.",
+    "no_orders": "Et ole vielä tehnyt tilauksia.",
+    "shipping_unavailable": "Tähän osoitteeseen ei voi toimittaa.",
+    "order_pending": "Tilausvahvistusta ei saatu. Ota yhteyttä myymälään ennen kuin yrität uudelleen."
   },
   "no": {
     "add": "Legg i handlekurven",
@@ -641,7 +693,11 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "logout": "Logg ut",
     "password": "Passord",
     "stripe_test": "Kortbetaling (kun test)",
-    "draft_email": "Åpne e-postutkast"
+    "draft_email": "Åpne e-postutkast",
+    "account_unavailable": "Kundesiden er ikke tilgjengelig.",
+    "no_orders": "Du har ingen bestillinger ennå.",
+    "shipping_unavailable": "Levering til denne adressen er ikke mulig.",
+    "order_pending": "Ordrebekreftelsen er ikke mottatt. Kontakt butikken før du prøver igjen."
   },
   "cs": {
     "add": "Přidat do košíku",
@@ -687,7 +743,11 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "logout": "Odhlásit se",
     "password": "Heslo",
     "stripe_test": "Platba kartou (pouze test)",
-    "draft_email": "Otevřít koncept e-mailu"
+    "draft_email": "Otevřít koncept e-mailu",
+    "account_unavailable": "Zákaznická sekce není dostupná.",
+    "no_orders": "Zatím nemáte žádné objednávky.",
+    "shipping_unavailable": "Na tuto adresu nelze doručit zásilku.",
+    "order_pending": "Potvrzení objednávky nedorazilo. Než to zkusíte znovu, kontaktujte obchod."
   },
   "sk": {
     "add": "Pridať do košíka",
@@ -733,7 +793,11 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "logout": "Odhlásiť sa",
     "password": "Heslo",
     "stripe_test": "Platba kartou (iba test)",
-    "draft_email": "Otvoriť koncept e-mailu"
+    "draft_email": "Otvoriť koncept e-mailu",
+    "account_unavailable": "Zákaznícka zóna nie je dostupná.",
+    "no_orders": "Zatiaľ nemáte žiadne objednávky.",
+    "shipping_unavailable": "Na túto adresu nie je možné doručiť zásielku.",
+    "order_pending": "Potvrdenie objednávky neprišlo. Pred ďalším pokusom kontaktujte obchod."
   },
   "hu": {
     "add": "Kosárba teszem",
@@ -779,7 +843,11 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "logout": "Kijelentkezés",
     "password": "Jelszó",
     "stripe_test": "Kártyás fizetés (csak teszt)",
-    "draft_email": "E-mail-piszkozat megnyitása"
+    "draft_email": "E-mail-piszkozat megnyitása",
+    "account_unavailable": "Az ügyfélfiók nem érhető el.",
+    "no_orders": "Még nincs rendelése.",
+    "shipping_unavailable": "Erre a címre nem tudunk szállítani.",
+    "order_pending": "Nem érkezett rendelés-visszaigazolás. Újabb próbálkozás előtt vegye fel a kapcsolatot az üzlettel."
   },
   "bg": {
     "add": "Добави в количката",
@@ -825,7 +893,11 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "logout": "Изход",
     "password": "Парола",
     "stripe_test": "Плащане с карта (само тест)",
-    "draft_email": "Отвори чернова на имейл"
+    "draft_email": "Отвори чернова на имейл",
+    "account_unavailable": "Клиентският профил е недостъпен.",
+    "no_orders": "Все още нямате поръчки.",
+    "shipping_unavailable": "Доставката до този адрес не е възможна.",
+    "order_pending": "Не е получено потвърждение на поръчката. Свържете се с магазина, преди да опитате отново."
   },
   "hr": {
     "add": "Dodaj u košaricu",
@@ -871,7 +943,11 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "logout": "Odjavi se",
     "password": "Lozinka",
     "stripe_test": "Plaćanje karticom (samo test)",
-    "draft_email": "Otvori nacrt e-pošte"
+    "draft_email": "Otvori nacrt e-pošte",
+    "account_unavailable": "Korisnički račun nije dostupan.",
+    "no_orders": "Još nemate narudžbi.",
+    "shipping_unavailable": "Dostava na ovu adresu nije dostupna.",
+    "order_pending": "Potvrda narudžbe nije primljena. Obratite se trgovini prije ponovnog pokušaja."
   },
   "sl": {
     "add": "Dodaj v košarico",
@@ -917,7 +993,11 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "logout": "Odjava",
     "password": "Geslo",
     "stripe_test": "Plačilo s kartico (samo preizkus)",
-    "draft_email": "Odpri osnutek e-pošte"
+    "draft_email": "Odpri osnutek e-pošte",
+    "account_unavailable": "Uporabniški račun ni na voljo.",
+    "no_orders": "Nimate še nobenega naročila.",
+    "shipping_unavailable": "Dostava na ta naslov ni na voljo.",
+    "order_pending": "Potrditve naročila nismo prejeli. Pred ponovnim poskusom se obrnite na trgovino."
   },
   "et": {
     "add": "Lisa ostukorvi",
@@ -963,7 +1043,11 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "logout": "Logi välja",
     "password": "Parool",
     "stripe_test": "Kaardimakse (ainult test)",
-    "draft_email": "Ava e-kirja mustand"
+    "draft_email": "Ava e-kirja mustand",
+    "account_unavailable": "Kliendikonto pole saadaval.",
+    "no_orders": "Teil pole veel tellimusi.",
+    "shipping_unavailable": "Sellele aadressile ei saa tarnida.",
+    "order_pending": "Tellimuse kinnitust ei saadud. Enne uuesti proovimist võtke kauplusega ühendust."
   },
   "lv": {
     "add": "Pievienot grozam",
@@ -1009,7 +1093,11 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "logout": "Izrakstīties",
     "password": "Parole",
     "stripe_test": "Maksājums ar karti (tikai tests)",
-    "draft_email": "Atvērt e-pasta melnrakstu"
+    "draft_email": "Atvērt e-pasta melnrakstu",
+    "account_unavailable": "Klienta konts nav pieejams.",
+    "no_orders": "Jums vēl nav pasūtījumu.",
+    "shipping_unavailable": "Piegāde uz šo adresi nav pieejama.",
+    "order_pending": "Pasūtījuma apstiprinājums nav saņemts. Pirms mēģināt vēlreiz, sazinieties ar veikalu."
   },
   "lt": {
     "add": "Įdėti į krepšelį",
@@ -1055,7 +1143,11 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "logout": "Atsijungti",
     "password": "Slaptažodis",
     "stripe_test": "Mokėjimas kortele (tik bandymas)",
-    "draft_email": "Atverti el. laiško juodraštį"
+    "draft_email": "Atverti el. laiško juodraštį",
+    "account_unavailable": "Kliento paskyra nepasiekiama.",
+    "no_orders": "Kol kas neturite užsakymų.",
+    "shipping_unavailable": "Šiuo adresu pristatyti negalime.",
+    "order_pending": "Užsakymo patvirtinimas negautas. Prieš bandydami dar kartą susisiekite su parduotuve."
   },
   "mt": {
     "add": "Żid mal-basket",
@@ -1101,7 +1193,11 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "logout": "Oħroġ",
     "password": "Password",
     "stripe_test": "Ħlas bil-kard (test biss)",
-    "draft_email": "Iftaħ abbozz ta’ email"
+    "draft_email": "Iftaħ abbozz ta’ email",
+    "account_unavailable": "Iż-żona tal-klijenti mhix disponibbli.",
+    "no_orders": "Għad m’għandekx ordnijiet.",
+    "shipping_unavailable": "Il-kunsinna mhix disponibbli għal dan l-indirizz.",
+    "order_pending": "Ma waslitx il-konferma tal-ordni. Ikkuntattja l-ħanut qabel terġa’ tipprova."
   },
   "ga": {
     "add": "Cuir sa chiseán",
@@ -1147,7 +1243,11 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "logout": "Sínigh amach",
     "password": "Pasfhocal",
     "stripe_test": "Íocaíocht le cárta (tástáil amháin)",
-    "draft_email": "Oscail dréacht ríomhphoist"
+    "draft_email": "Oscail dréacht ríomhphoist",
+    "account_unavailable": "Níl an limistéar do chustaiméirí ar fáil.",
+    "no_orders": "Níl aon ordú déanta agat fós.",
+    "shipping_unavailable": "Níl seachadadh ar fáil ag an seoladh seo.",
+    "order_pending": "Ní bhfuarthas deimhniú an ordaithe. Déan teagmháil leis an siopa sula mbainfidh tú triail eile as."
   },
   "tr": {
     "add": "Sepete ekle",
@@ -1193,7 +1293,11 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "logout": "Çıkış yap",
     "password": "Şifre",
     "stripe_test": "Kartla ödeme (yalnızca test)",
-    "draft_email": "E-posta taslağını aç"
+    "draft_email": "E-posta taslağını aç",
+    "account_unavailable": "Müşteri hesabına erişilemiyor.",
+    "no_orders": "Henüz siparişiniz yok.",
+    "shipping_unavailable": "Bu adrese teslimat yapılamıyor.",
+    "order_pending": "Sipariş onayı alınamadı. Tekrar denemeden önce mağazayla iletişime geçin."
   },
   "ru": {
     "add": "В корзину",
@@ -1239,7 +1343,11 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "logout": "Выйти",
     "password": "Пароль",
     "stripe_test": "Оплата картой (только тест)",
-    "draft_email": "Открыть черновик письма"
+    "draft_email": "Открыть черновик письма",
+    "account_unavailable": "Личный кабинет недоступен.",
+    "no_orders": "У вас пока нет заказов.",
+    "shipping_unavailable": "Доставка по этому адресу недоступна.",
+    "order_pending": "Подтверждение заказа не получено. Перед повторной попыткой свяжитесь с магазином."
   },
   "uk": {
     "add": "Додати до кошика",
@@ -1285,7 +1393,11 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "logout": "Вийти",
     "password": "Пароль",
     "stripe_test": "Оплата карткою (лише тест)",
-    "draft_email": "Відкрити чернетку листа"
+    "draft_email": "Відкрити чернетку листа",
+    "account_unavailable": "Особистий кабінет недоступний.",
+    "no_orders": "У вас ще немає замовлень.",
+    "shipping_unavailable": "Доставка за цією адресою недоступна.",
+    "order_pending": "Підтвердження замовлення не отримано. Перш ніж повторити спробу, зв’яжіться з магазином."
   },
   "zh": {
     "add": "加入购物车",
@@ -1331,7 +1443,11 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "logout": "退出登录",
     "password": "密码",
     "stripe_test": "银行卡支付（仅测试）",
-    "draft_email": "打开邮件草稿"
+    "draft_email": "打开邮件草稿",
+    "account_unavailable": "客户中心暂时无法使用。",
+    "no_orders": "您还没有订单。",
+    "shipping_unavailable": "此地址暂不支持配送。",
+    "order_pending": "尚未收到订单确认。请先联系店铺，再重试。"
   },
   "ja": {
     "add": "カートに入れる",
@@ -1377,7 +1493,11 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "logout": "ログアウト",
     "password": "パスワード",
     "stripe_test": "カード決済（テスト専用）",
-    "draft_email": "メールの下書きを開く"
+    "draft_email": "メールの下書きを開く",
+    "account_unavailable": "現在、マイページをご利用いただけません。",
+    "no_orders": "まだご注文はありません。",
+    "shipping_unavailable": "この住所には配送できません。",
+    "order_pending": "注文の確認が取れていません。再度お試しになる前に店舗にお問い合わせください。"
   },
   "ko": {
     "add": "장바구니에 담기",
@@ -1423,7 +1543,11 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "logout": "로그아웃",
     "password": "비밀번호",
     "stripe_test": "카드 결제 (테스트 전용)",
-    "draft_email": "이메일 초안 열기"
+    "draft_email": "이메일 초안 열기",
+    "account_unavailable": "현재 고객 계정을 이용할 수 없습니다.",
+    "no_orders": "아직 주문 내역이 없습니다.",
+    "shipping_unavailable": "이 주소로는 배송할 수 없습니다.",
+    "order_pending": "주문 확인을 받지 못했습니다. 다시 시도하기 전에 매장에 문의해 주세요."
   },
   "ar": {
     "add": "أضف إلى السلة",
@@ -1469,7 +1593,11 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "logout": "تسجيل الخروج",
     "password": "كلمة المرور",
     "stripe_test": "الدفع بالبطاقة (اختبار فقط)",
-    "draft_email": "فتح مسودة البريد الإلكتروني"
+    "draft_email": "فتح مسودة البريد الإلكتروني",
+    "account_unavailable": "منطقة العملاء غير متاحة.",
+    "no_orders": "ليس لديك أي طلبات حتى الآن.",
+    "shipping_unavailable": "الشحن غير متاح لهذا العنوان.",
+    "order_pending": "لم يصل تأكيد الطلب. تواصل مع المتجر قبل المحاولة مرة أخرى."
   },
   "he": {
     "add": "הוספה לסל",
@@ -1515,7 +1643,11 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "logout": "התנתקות",
     "password": "סיסמה",
     "stripe_test": "תשלום בכרטיס (בדיקה בלבד)",
-    "draft_email": "פתיחת טיוטת דוא״ל"
+    "draft_email": "פתיחת טיוטת דוא״ל",
+    "account_unavailable": "אזור הלקוחות אינו זמין.",
+    "no_orders": "עדיין אין לך הזמנות.",
+    "shipping_unavailable": "אין אפשרות למשלוח לכתובת זו.",
+    "order_pending": "לא התקבל אישור להזמנה. יש לפנות לחנות לפני ניסיון נוסף."
   },
   "fa": {
     "add": "افزودن به سبد",
@@ -1561,7 +1693,11 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "logout": "خروج",
     "password": "رمز عبور",
     "stripe_test": "پرداخت با کارت (فقط آزمایشی)",
-    "draft_email": "باز کردن پیش‌نویس ایمیل"
+    "draft_email": "باز کردن پیش‌نویس ایمیل",
+    "account_unavailable": "حساب کاربری در دسترس نیست.",
+    "no_orders": "هنوز سفارشی ثبت نکرده‌اید.",
+    "shipping_unavailable": "ارسال به این نشانی امکان‌پذیر نیست.",
+    "order_pending": "تأیید سفارش دریافت نشد. پیش از تلاش دوباره با فروشگاه تماس بگیرید."
   },
   "ur": {
     "add": "ٹوکری میں شامل کریں",
@@ -1607,7 +1743,11 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "logout": "سائن آؤٹ",
     "password": "پاس ورڈ",
     "stripe_test": "کارڈ سے ادائیگی (صرف آزمائش)",
-    "draft_email": "ای میل کا مسودہ کھولیں"
+    "draft_email": "ای میل کا مسودہ کھولیں",
+    "account_unavailable": "صارف کا اکاؤنٹ دستیاب نہیں ہے۔",
+    "no_orders": "آپ نے ابھی تک کوئی آرڈر نہیں دیا۔",
+    "shipping_unavailable": "اس پتے پر ترسیل دستیاب نہیں ہے۔",
+    "order_pending": "آرڈر کی تصدیق موصول نہیں ہوئی۔ دوبارہ کوشش کرنے سے پہلے دکان سے رابطہ کریں۔"
   },
   "hi": {
     "add": "कार्ट में जोड़ें",
@@ -1653,7 +1793,11 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "logout": "साइन आउट",
     "password": "पासवर्ड",
     "stripe_test": "कार्ड भुगतान (केवल परीक्षण)",
-    "draft_email": "ईमेल का ड्राफ़्ट खोलें"
+    "draft_email": "ईमेल का ड्राफ़्ट खोलें",
+    "account_unavailable": "ग्राहक खाता उपलब्ध नहीं है।",
+    "no_orders": "आपने अभी तक कोई ऑर्डर नहीं दिया है।",
+    "shipping_unavailable": "इस पते पर डिलीवरी उपलब्ध नहीं है।",
+    "order_pending": "ऑर्डर की पुष्टि नहीं मिली। दोबारा कोशिश करने से पहले दुकान से संपर्क करें।"
   },
   "bn": {
     "add": "কার্টে যোগ করুন",
@@ -1699,7 +1843,11 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "logout": "সাইন আউট",
     "password": "পাসওয়ার্ড",
     "stripe_test": "কার্ডে পেমেন্ট (শুধু পরীক্ষা)",
-    "draft_email": "ইমেলের খসড়া খুলুন"
+    "draft_email": "ইমেলের খসড়া খুলুন",
+    "account_unavailable": "গ্রাহক অ্যাকাউন্ট এখন উপলব্ধ নয়।",
+    "no_orders": "আপনি এখনও কোনো অর্ডার করেননি।",
+    "shipping_unavailable": "এই ঠিকানায় পণ্য পৌঁছে দেওয়া সম্ভব নয়।",
+    "order_pending": "অর্ডারের নিশ্চিতকরণ পাওয়া যায়নি। আবার চেষ্টা করার আগে দোকানে যোগাযোগ করুন।"
   },
   "th": {
     "add": "เพิ่มลงตะกร้า",
@@ -1745,7 +1893,11 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "logout": "ออกจากระบบ",
     "password": "รหัสผ่าน",
     "stripe_test": "ชำระด้วยบัตร (ทดสอบเท่านั้น)",
-    "draft_email": "เปิดอีเมลฉบับร่าง"
+    "draft_email": "เปิดอีเมลฉบับร่าง",
+    "account_unavailable": "ไม่สามารถใช้งานบัญชีลูกค้าได้",
+    "no_orders": "คุณยังไม่มีคำสั่งซื้อ",
+    "shipping_unavailable": "ไม่สามารถจัดส่งไปยังที่อยู่นี้ได้",
+    "order_pending": "ยังไม่ได้รับการยืนยันคำสั่งซื้อ โปรดติดต่อร้านค้าก่อนลองอีกครั้ง"
   },
   "vi": {
     "add": "Thêm vào giỏ hàng",
@@ -1791,7 +1943,11 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "logout": "Đăng xuất",
     "password": "Mật khẩu",
     "stripe_test": "Thanh toán bằng thẻ (chỉ thử nghiệm)",
-    "draft_email": "Mở thư nháp"
+    "draft_email": "Mở thư nháp",
+    "account_unavailable": "Không thể truy cập tài khoản khách hàng.",
+    "no_orders": "Bạn chưa có đơn hàng nào.",
+    "shipping_unavailable": "Không thể giao hàng đến địa chỉ này.",
+    "order_pending": "Chưa nhận được xác nhận đơn hàng. Vui lòng liên hệ với cửa hàng trước khi thử lại."
   },
   "id": {
     "add": "Tambahkan ke keranjang",
@@ -1837,6 +1993,10 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "logout": "Keluar",
     "password": "Kata sandi",
     "stripe_test": "Pembayaran kartu (khusus uji coba)",
-    "draft_email": "Buka draf email"
+    "draft_email": "Buka draf email",
+    "account_unavailable": "Akun pelanggan tidak tersedia.",
+    "no_orders": "Anda belum memiliki pesanan.",
+    "shipping_unavailable": "Pengiriman ke alamat ini tidak tersedia.",
+    "order_pending": "Konfirmasi pesanan belum diterima. Hubungi toko sebelum mencoba lagi."
   }
 };

@@ -4,6 +4,7 @@ const query=new URLSearchParams(location.search);
 const locales=window.DERCOLE_COMMERCE_LOCALES;
 const language=Object.hasOwn(locales,query.get("lang"))?query.get("lang"):"it";
 const t=locales[language];
+for(const link of document.querySelectorAll('header a[href="./"]')) link.href="./?lang="+encodeURIComponent(language);
 document.documentElement.lang=language;
 document.documentElement.dir=["ar","he","fa","ur"].includes(language)?"rtl":"ltr";
 document.title="D’Ercole Antichità — "+t.checkout;
@@ -30,15 +31,24 @@ function clearStripe(){if(card){card.destroy();card=undefined}clientSecret=undef
 
 const status=message=>{$("status").textContent=message};
 const money=(value,currency)=>Number.isFinite(value)&&currency?new Intl.NumberFormat(language,{style:"currency",currency:currency.toUpperCase()}).format(value):"—";
-function showError(){status(t.unavailable);$("retry").hidden=false}
+function showError(error){
+  if(orderAttempted){
+    status(t.order_pending);
+    $("retry").hidden=true;
+    return;
+  }
+  status(error?.code==="shipping_unavailable" ? t.shipping_unavailable :
+    error?.code==="empty_selection" ? t.cart_empty : t.unavailable);
+  $("retry").hidden=error?.code==="shipping_unavailable";
+}
 function setBusy(value){
   active=value;
-  for(const control of document.querySelectorAll("main button,main input,main select")) control.disabled=value;
+  for(const control of document.querySelectorAll("main button,main input,main select")) control.disabled=value||orderAttempted;
 }
 async function run(action){
   if(active||completed)return;
   setBusy(true);$("retry").hidden=true;status("");
-  try{await action()}catch{showError()}finally{setBusy(false)}
+  try{await action()}catch(error){showError(error)}finally{setBusy(false)}
 }
 const hidePayment=()=>{clearStripe();$("payment-form").hidden=true;$("shipping-form").hidden=true};
 function render(){
@@ -155,7 +165,7 @@ $("payment-form").addEventListener("submit",event=>{
   });
 });
 $("retry").addEventListener("click",()=>{
-  if(orderAttempted){status(t.unavailable);return}
+  if(orderAttempted){status(t.order_pending);return}
   location.reload();
 });
 run(init);
