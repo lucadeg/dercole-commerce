@@ -10,6 +10,11 @@ interface Props{
 const backgrounds=['hero-bottega.jpg','story-bg-heritage.jpg','story-bg-galleries.jpg'];
 const poses=['welcome-arms.png','story-hands.png','present-right.png'];
 
+function travelHeight(section:HTMLElement){
+  const scene=section.querySelector<HTMLElement>('.door-hero-sticky');
+  const top=scene?parseFloat(getComputedStyle(scene).top)||0:0;
+  return Math.max(1,section.offsetHeight-(scene?.offsetHeight||innerHeight)-top);
+}
 export function ImmersiveDoorHero({lang,onSelectCategory,onOpenContact}:Props){
   const section=useRef<HTMLElement|null>(null);
   const [progress,setProgress]=useState(0);
@@ -24,17 +29,17 @@ export function ImmersiveDoorHero({lang,onSelectCategory,onOpenContact}:Props){
     const update=()=>{
       frame=0;
       const el=section.current;if(!el)return;
-      const p=Math.max(0,Math.min(1,-el.getBoundingClientRect().top/Math.max(1,el.offsetHeight-window.innerHeight)));
+      const p=Math.max(0,Math.min(1,-el.getBoundingClientRect().top/travelHeight(el)));
       setProgress(p);
     };
     const scroll=()=>{if(!frame)frame=requestAnimationFrame(update)};
-    window.addEventListener('scroll',scroll,{passive:true});update();
-    return ()=>{window.removeEventListener('scroll',scroll);media.removeEventListener('change',onPreference);if(frame)cancelAnimationFrame(frame)};
+    window.addEventListener('scroll',scroll,{passive:true});window.addEventListener('resize',scroll);update();
+    return ()=>{window.removeEventListener('scroll',scroll);window.removeEventListener('resize',scroll);media.removeEventListener('change',onPreference);if(frame)cancelAnimationFrame(frame)};
   },[]);
   const ready=reduced||progress>=.42;
   const opening=reduced?1:Math.min(1,progress/.42);
   const facade=ready?0:Math.max(0,1-Math.max(0,(progress-.25)/.17));
-  const open=()=>{const el=section.current;if(el)window.scrollTo({top:window.scrollY+el.getBoundingClientRect().top+(el.offsetHeight-window.innerHeight)*.55,behavior:reduced?'instant':'smooth'})};
+  const open=()=>{const el=section.current;if(el)window.scrollTo({top:window.scrollY+el.getBoundingClientRect().top+travelHeight(el)*.55,behavior:reduced?'instant':'smooth'})};
   const cur=l.chapters[chapter];
   return <section ref={section} id="la-soglia" className={'door-hero-section'+(reduced?' reduced-hero':'')} aria-label={t.navDoor}>
     <div className="door-hero-sticky">
@@ -59,7 +64,7 @@ export function ImmersiveDoorHero({lang,onSelectCategory,onOpenContact}:Props){
           <div className="door-cavity"><div className="d-leaf l" style={{transform:'rotateY('+(-opening*102)+'deg)'}}><img src={assetUrl('assets/portone-anta-sx.png')} alt=""/></div><div className="d-leaf r" style={{transform:'rotateY('+(opening*102)+'deg)'}}><img src={assetUrl('assets/portone-anta-dx.png')} alt=""/></div></div>
           <img className="door-stone" src={assetUrl('assets/portone-cornice.png')} alt=""/>
         </div>
-        <div className="door-center-ui"><div className="door-feather-scrim"><h1>D’ERCOLE</h1><p>{t.heroTag}</p><button className="btn-gold" type="button" onClick={open}>{t.enterBtn}</button></div></div>
+        <div className="door-center-ui" style={{opacity:Math.max(0,1-progress/.22)}}><div className="door-feather-scrim"><h1>D’ERCOLE</h1><p>{t.heroTag}</p><button className="btn-gold" type="button" onClick={open}>{t.enterBtn}</button></div></div>
       </div>}
     </div>
   </section>;

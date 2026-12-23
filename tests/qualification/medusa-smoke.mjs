@@ -43,6 +43,27 @@ try{
   console.log('Isolated runtime smoke PASS');
   const config=JSON.parse(await readFile(env.QA_EXPORT_PATH,'utf8'));
   const api=createMedusaClient(config,(url,init)=>fetch(url,{...init,headers:{...init.headers,connection:'close'}}));
+  assert.equal(config.medusa.baseUrl,'http://127.0.0.1:'+apiPort);
+  async function createCustomer(email) {
+    const password=generated();
+    const post=async(path,body,token)=>{
+      const headers={'Content-Type':'application/json','x-publishable-api-key':config.medusa.publishableKey};
+      if(token)headers.Authorization='Bearer '+token;
+      const r=await fetch(config.medusa.baseUrl+path,{method:'POST',headers,body:JSON.stringify(body),redirect:'error'});
+      if(!r.ok)throw Error('Local customer setup failed '+path+' '+r.status);
+      return r.json();
+    };
+    const identity=await post('/auth/customer/emailpass/register',{email,password});
+    assert.ok(identity.token);
+    const {customer}=await post('/store/customers',{email,first_name:'QA',last_name:'Fixture'},identity.token);
+    assert.ok(customer.id);
+    return {email,password};
+  }
+  const owner=await createCustomer('qa@example.invalid');
+  const other=await createCustomer('qa-other@example.invalid');
+  await api.login(owner.email,owner.password);
+  assert.equal((await api.listCustomerOrders()).length,0);
+  console.log('Customer registration and login PASS');
   const a=await api.createCart();
   const bad=await fetch(config.medusa.baseUrl+'/store/carts/'+a.id+'/line-items',{method:'POST',headers:{'Content-Type':'application/json','x-publishable-api-key':config.medusa.publishableKey},body:JSON.stringify({variant_id:config.medusa.variants.q1,quantity:2})});
   console.log('Unique artwork quantity two rejected HTTP',bad.status);
@@ -55,10 +76,24 @@ try{
   cart=await api.chooseShipping(a.id,options[0].id);
   await api.prepareManualPayment(a.id);
   const order=await api.completeManualOrder(a.id);assert.ok(order.id);console.log('Real isolated order created (manual, no charge):',order.id);
+  const history=await api.listCustomerOrders();
+  assert.equal(history.length,1);
+  assert.equal(history[0].id,order.id);
+  api.logout();
+  await assert.rejects(api.listCustomerOrders(),e=>e.code==='authentication_required');
+  await api.login(other.email,other.password);
+  assert.equal((await api.listCustomerOrders()).length,0);
+  api.logout();
+  console.log('Order ownership, logout and customer separation PASS');
   const b=await api.createCart();await assert.rejects(api.addArtwork(b.id,'q1'),e=>e.code==='request_failed'&&[400,409,422].includes(e.status));
   console.log('Second purchase of sole stock rejected');
   env.QA_ORDER_ID=order.id;
   run(['exec','./src/scripts/cancel-isolated-qa.ts']);
+  await api.login(owner.email,owner.password);
+  const canceled=await api.listCustomerOrders();
+  assert.equal(canceled.find(item=>item.id===order.id)?.status,'canceled');
+  api.logout();
+  console.log('Canceled order visible to customer PASS');
   const restored=await api.addArtwork(b.id,'q1');
   assert.equal(restored.items.length,1);
   console.log('Checkout, reservation, cancellation and stock release PASS');

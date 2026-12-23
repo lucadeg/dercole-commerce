@@ -316,7 +316,7 @@ a{color:inherit;text-decoration:none}
 }
 .door-overlay-ui h1{
   font-family:var(--serif);font-weight:400;
-  font-size:clamp(34px,4.8vw,68px);letter-spacing:.34em;margin-right:-.34em;line-height:1;
+  font-size:clamp(26px,3vw,42px);letter-spacing:.18em;margin:0;white-space:nowrap;line-height:1;
   color:#fff8ea;
   text-shadow:0 6px 28px rgba(0,0,0,.95), 0 2px 6px rgba(0,0,0,.95);
 }
@@ -903,12 +903,12 @@ a{color:inherit;text-decoration:none}
 /* Father & son unified transparent portrait handles Chapter 0 cleanly without overlapping wood props */
 
 </style>
-<link rel="stylesheet" href="assets/mobile.css">
+<link rel="stylesheet" href="assets/mobile.css?v=tour-2">
 </head>
 <body>
 <div class="promo-ribbon" role="region" aria-label="Promozione">
   <span id="promo-text">Spedizione assicurata in tutta Europa · Consulenza privata con Jonathan D’Ercole</span>
-  <span><strong id="promo-timer">48:19:42</strong></span>
+
 </div>
 
 <div class="edge-stripes l" aria-hidden="true"></div>
@@ -1708,13 +1708,13 @@ function setChapter(ch){
   $$('#layer-workshop img.bg').forEach(bg => bg.classList.toggle('active', Number(bg.dataset.sbg) === currentChapter));
 }
 $$('#story-pills .story-pill').forEach(p => p.addEventListener('click', () => {
-  setChapter(Number(p.dataset.ch));
+
   const targetMap = [0.34, 0.42, 0.49];
   scrollToProgress(targetMap[Number(p.dataset.ch)]);
 }));
 $$('[data-next-ch]').forEach(b => b.addEventListener('click', () => {
   const nxt = Number(b.dataset.nextCh);
-  setChapter(nxt);
+
   const targetMap = [0.34, 0.42, 0.49];
   scrollToProgress(targetMap[nxt]);
 }));
@@ -1792,6 +1792,7 @@ function rebuildExhibits(order){
   orderedItems = [];
   catOrder.forEach(c => CATALOG.filter(x => x.cat === c).forEach(x => orderedItems.push(x)));
   const root = $('#exhibits-root');
+  lastRoom='';
   const code = window.__currentLang || 'it';
   const t = (typeof I18N_MAP !== 'undefined' && (I18N_MAP[code] || I18N_MAP.en)) || null;
   root.innerHTML = orderedItems.map((raw, idx) => {
@@ -1800,7 +1801,7 @@ function rebuildExhibits(order){
     const exTag = t ? t.exTag : '▶ Jonathan spiega l’opera';
     const exBtn = t ? t.inspect : 'Ispeziona';
     return `
-    <article class="exhibit" data-id="${raw.id}" data-idx="${idx}" tabindex="0" role="button" aria-label="${exBtn}: ${item.title}">
+    <article class="exhibit" hidden inert data-id="${raw.id}" data-idx="${idx}" tabindex="0" role="button" aria-label="${exBtn}: ${item.title}">
       <div class="ex-img-wrap">
         <img src="${raw.img}" alt="${item.title}" loading="lazy">
         <span class="ex-video-tag">${exTag}</span>
@@ -1846,8 +1847,8 @@ $('#video-grid').innerHTML = ASSET_URLS.videos.map(v => `
 
 /* ---------- Scroll helpers ---------- */
 function scrollToProgress(p){
-  const max = $('#scroll-track').offsetHeight - window.innerHeight;
-  window.scrollTo({ top: Math.max(0, Math.min(1, p)) * max, behavior: 'smooth' });
+  const max = tourRange();
+  window.scrollTo({ top: Math.max(0, Math.min(1, p)) * max, behavior: motionReduced.matches ? 'instant' : 'smooth' });
 }
 function itemIndexToProgress(idx){
   const start = 0.56, end = 0.98;
@@ -1896,43 +1897,76 @@ document.addEventListener('keydown',event=>{
 tourNext.addEventListener('click',()=>scrollToProgress(Number(tourNext.dataset.target)));
 const scrollHint = $('#scroll-hint');
 
-let lastCicerone = '', lastAutoCh = -1, lastBadgeSrc = '';
+let lastCicerone = '', lastBadgeSrc = '';
 function setCicerone(msg, avatarSrc){
   if (msg !== lastCicerone) { lastCicerone = msg; ciceroneLine.textContent = msg; }
   if (avatarSrc && avatarSrc !== lastBadgeSrc) { lastBadgeSrc = avatarSrc; badgeAvatarImg.src = avatarSrc; }
 }
 // Keep the current room in view when the phone rotates. Browser chrome
 // height changes must not restart the visit or snap the catalog to the stage.
-let paintNeeded=true, tourWidth=innerWidth, previousRange=0;
-let settledArtwork=null, settleTimer;
+const motionReduced=matchMedia('(prefers-reduced-motion: reduce)');
+const track=$('#scroll-track');
+const stage=$('#stage');
+const header=$('#header');
+const footerEl=$('#commerce-sections');
+const progressUnit=document.createElement('div');
+progressUnit.style.cssText='position:absolute;width:0;height:100vh;height:100svh;pointer-events:none;visibility:hidden';
+track.append(progressUnit);
+function tourRange(){
+  return Math.max(1,track.offsetHeight-(compactTour.matches?progressUnit.offsetHeight:innerHeight));
+}
+let tourWidth=innerWidth, previousRange=0, frameId=0;
+let activeIndex=-1, lastRoom='', phase=0;
+function scheduleRender(){
+  if(!frameId)frameId=requestAnimationFrame(render);
+}
 function updateScroll(){
-  paintNeeded=true;
-  const max = Math.max(1, $('#scroll-track').offsetHeight - window.innerHeight);
+  const max=tourRange();
   if(compactTour.matches && previousRange && tourWidth!==innerWidth && targetP>0 && targetP<1){
     window.scrollTo({top:targetP*max,behavior:'instant'});
   }
   tourWidth=innerWidth;
   previousRange=max;
-  targetP = clamp01(window.scrollY / max);
-  if(compactTour.matches){
-    clearTimeout(settleTimer);
-    settledArtwork=null;
-    if(targetP>=.56 && targetP<.98){
-      settleTimer=setTimeout(()=>{
-        settledArtwork=Math.round(range(targetP,.56,.98)*(orderedItems.length-1));
-        paintNeeded=true;
-      },180);
-    }
-  }
+  targetP=clamp01(scrollY/max);
+  scheduleRender();
 }
-
-let galleryPosition=0;
+// Size the stage around translated controls, including wrapped headings.
+function measureTour(){
+  for(const [name,value] of [
+    ['--tour-top',header.offsetTop+header.offsetHeight],
+    ['--room-height',roomBanner.offsetHeight],
+    ['--bar-height',galleryBar.offsetHeight],
+    ['--step-height',Math.max(44,tourNext.offsetHeight)]
+  ]){
+    const val=Math.ceil(value)+'px';
+    if(document.documentElement.style.getPropertyValue(name)!==val)
+      document.documentElement.style.setProperty(name,val);
+  }
+  scheduleRender();
+}
+const tourObserver=new ResizeObserver(measureTour);
+[header,roomBanner,galleryBar,tourNext].forEach(node=>tourObserver.observe(node));
+motionReduced.addEventListener('change',scheduleRender);
+// A small dead band prevents repeated switches around a boundary during touch bounce.
+function band(value,previous,edges,margin){
+  let index=previous;
+  while(index<edges.length && value>=edges[index]+margin)index++;
+  while(index>0 && value<edges[index-1]-margin)index--;
+  return index;
+}
 function render(){
-  if(compactTour.matches && !paintNeeded && smoothP===targetP){ requestAnimationFrame(render); return; }
-  paintNeeded=false;
-  smoothP += (targetP - smoothP) * (compactTour.matches ? .28 : .11);
-  if (Math.abs(targetP - smoothP) < 0.0002) smoothP = targetP;
+  frameId=0;
+  const compact=compactTour.matches;
+  const overFooter=footerEl.getBoundingClientRect().top<innerHeight-2;
+  const footerCovered=footerEl.getBoundingClientRect().top<=header.getBoundingClientRect().bottom;
+  const fast=motionReduced.matches || overFooter;
+  smoothP += (targetP - smoothP) * (fast ? 1 : compact ? .32 : .17);
+  if (Math.abs(targetP - smoothP) < .0002) smoothP = targetP;
   const p = smoothP;
+  phase=band(p,phase,[.14,.29,.535],.004);
+  if(stage.inert!==footerCovered)stage.inert=footerCovered;
+  stage.classList.toggle('covered',footerCovered);
+  document.body.classList.toggle('in-catalog',overFooter);
 
   /* FASE 1 (0.00 -> 0.19): Grand 3D solid-wood double doors swing open into "Il mio laboratorio" */
   const dOpen = easeInOut(range(p, 0.01, 0.15));
@@ -1952,24 +1986,21 @@ function render(){
   const wScale = 1.12 - easeInOut(range(p, 0.04, 0.30)) * 0.10;
   layerWorkshop.style.opacity = (wIn * Math.max(0.0, wFadeToGallery)).toFixed(3);
   workshopBg.style.transform = `scale(${wScale.toFixed(4)})`;
-  const welcOp = range(p, 0.13, 0.19) * (1 - range(p, 0.26, 0.32));
+  const welcOp = phase===1 ? range(p,.115,.18) : 0;
+  layerWorkshop.classList.toggle('welcoming',phase===1);
   welcomeJonathan.style.opacity = welcOp.toFixed(3);
   welcomeJonathan.style.transform = `translateY(${((1 - welcOp) * 26).toFixed(1)}px) scale(${(0.96 + welcOp * 0.04).toFixed(3)})`;
   workshopCaption.style.opacity = welcOp.toFixed(3);
   workshopCaption.style.transform = `translateY(${((1 - welcOp) * 18).toFixed(1)}px)`;
 
   /* FASE 3 (0.29 -> 0.54): Jonathan's 3-Chapter Story + Gallery Choice */
-  const aIn = easeInOut(range(p, 0.28, 0.33));
-  const aOut = 1 - easeInOut(range(p, 0.51, 0.55));
-  const aOp = Math.min(aIn, aOut);
-  layerArtisan.style.opacity = aOp.toFixed(3);
-  layerArtisan.style.transform = `translateY(${((1 - aIn) * 22 - (1 - aOut) * 18).toFixed(1)}px)`;
-  layerArtisan.classList.toggle('active', aOp > 0.45);
-
-  if (p >= 0.30 && p < 0.53) {
-    const autoCh = p < 0.38 ? 0 : p < 0.45 ? 1 : 2;
-    if (autoCh !== lastAutoCh || currentChapter !== autoCh) { lastAutoCh = autoCh; setChapter(autoCh); }
-  }
+  const aOp=phase===2?1:0;
+  layerArtisan.style.opacity=String(aOp);
+  layerArtisan.classList.toggle('active',!!aOp);
+  if(aOp){
+    const nextChapter=band(p,currentChapter,[.38,.45],.004);
+    if(nextChapter!==currentChapter)setChapter(nextChapter);
+  }else if(phase<2 && currentChapter!==0)setChapter(0);
 
   /* Scroll-driven single wood beam replacement in Jonathan's hands (Chapter 0: 0.29 -> 0.38) */
   const beamEls = $$('#wood-beams-stage .scroll-beam');
@@ -2026,70 +2057,41 @@ function render(){
   }
 
   /* FASE 4 (0.52 -> 1.00): 3D Perspective Walkthrough + Guided Cutout */
-  const gOp = easeInOut(range(p, 0.51, 0.57));
-  layerGallery.style.opacity = gOp.toFixed(3);
-  layerGallery.classList.toggle('active', gOp > 0.4);
-
-  const gProgress = range(p, 0.56, 0.98);
-  const travel=gProgress * Math.max(1, orderedItems.length - 1);
-  if(!compactTour.matches || settledArtwork===null || Math.abs(galleryPosition-settledArtwork)>1){
-    galleryPosition=travel;
-  }else{
-    galleryPosition+=(settledArtwork-galleryPosition)*.28;
-    if(Math.abs(galleryPosition-settledArtwork)<.002)galleryPosition=settledArtwork;
-    else paintNeeded=true;
-  }
-  const activeFloat=galleryPosition;
-  const spacingZ = compactTour.matches ? 420 : 860;
-  const exhibits = $$('#exhibits-root .exhibit');
-  let nearestIdx = 0, minDist = 999;
-
-  exhibits.forEach((el, i) => {
-    const rel = i - activeFloat;
-    const z = -rel * spacingZ;
-    // Keep only the active exhibit razor-sharp and centered; push adjacent exhibits deep & clean with zero text collision
-    const absRel = Math.abs(rel);
-    const vis = absRel < 1.35;
-    let op = 0;
-    if (vis) {
-      op = Math.max(0, 1 - Math.pow(absRel * 1.12, 1.55));
-    }
-    const yDrift = rel * 24;
-    el.style.opacity = (op * gOp).toFixed(3);
-    el.inert=op<=.6||gOp<=.6;
-    el.style.pointerEvents = (op > 0.6 && gOp > 0.6) ? 'auto' : 'none';
-    el.style.transform = `translate3d(-50%, calc(-50% + ${yDrift.toFixed(1)}px), ${z.toFixed(1)}px)`;
-    el.style.zIndex = Math.round(1000 - absRel * 100);
-    if (absRel < minDist) { minDist = absRel; nearestIdx = i; }
+  const gOp=phase===3;
+  layerGallery.style.opacity=gOp?'1':'0';
+  layerGallery.classList.toggle('active',gOp);
+  layerGallery.inert=!gOp;
+  const travel=range(p,.56,.98)*Math.max(1,orderedItems.length-1);
+  const exhibits=$$('#exhibits-root .exhibit');
+  // One readable, interactive artwork. Depth changes never mix two text surfaces.
+  const nearestIdx=activeIndex<0||Math.abs(travel-activeIndex)>.56?Math.round(travel):activeIndex;
+  activeIndex=nearestIdx;
+  exhibits.forEach((el,i)=>{
+    const visible=gOp && i===nearestIdx;
+    if(el.inert===visible)el.inert=!visible;
+    if(el.hidden===visible)el.hidden=!visible;
+    if(!visible)return;
+    const distance=Math.min(1,Math.abs(travel-i)/.56);
+    const depth=motionReduced.matches?0:distance*distance*(compact?38:86);
+    el.style.transform='translate3d(-50%,-50%,'+(-depth).toFixed(2)+'px)';
   });
-
-  // Subtle first-person walk-in zoom on the active museum room backdrop
-  const activeBg = $('#room-backdrops img.room-bg.active');
-  if (activeBg) {
-    const roomZoom = 1.03 + ((activeFloat % 2) / 2) * 0.08;
-    activeBg.style.transform = `scale(${roomZoom.toFixed(4)})`;
-  }
-
-  const compact=compactTour.matches;
-  layerArtisan.inert=aOp<=.45;
+  layerArtisan.inert=!aOp;
   layerFrame.inert=uiFade<.25;
-  galleryBar.inert=gOp<=.55;
+  galleryBar.inert=!gOp||overFooter;
   scrollHint.style.pointerEvents=p<.08?'auto':'none';
-  const next=p<.29?.34:p<.38?.42:p<.45?.49:.56;
+  const next=phase===1?.34:currentChapter===0?.42:currentChapter===1?.49:.56;
   const labels=I18N_MAP[window.__currentLang];
-  tourNext.hidden=!compact||p<.15||p>=.52;
+  tourNext.hidden=!compact||phase===0||phase===3||overFooter;
   if(!tourNext.hidden){
     const text=(next===.34?labels.nav1:next===.42?labels.pills[1]:next===.49?labels.pills[2]:labels.nav2)+' ↓';
     if(tourNext.textContent!==text)tourNext.textContent=text;
     tourNext.dataset.target=String(next);
   }
-  const footerEl = $('#commerce-sections') || $('#site-footer');
-  const overFooter = footerEl && footerEl.getBoundingClientRect().top < window.innerHeight * 0.92;
-  galleryGuide.classList.toggle('show', gOp > 0.55 && !overFooter);
-  scrollHint.style.opacity = p < 0.08 ? '1' : '0';
-  ciceroneBadge.classList.toggle('show', p > 0.16 && !overFooter);
-  galleryBar.classList.toggle('show', gOp > 0.55 && !overFooter);
-  roomBanner.classList.toggle('show', gOp > 0.55 && !overFooter);
+  galleryGuide.classList.toggle('show',gOp&&!overFooter);
+  scrollHint.style.opacity=p<.08?'1':'0';
+  ciceroneBadge.classList.toggle('show',phase>0&&!overFooter);
+  galleryBar.classList.toggle('show',gOp&&!overFooter);
+  roomBanner.classList.toggle('show',gOp&&!overFooter);
 
   const dots = $$('#phase-rail .p-dot');
   const phaseIdx = p < 0.17 ? 0 : p < 0.29 ? 1 : p < 0.45 ? 2 : p < 0.53 ? 3 : 4;
@@ -2120,7 +2122,8 @@ function render(){
     setCicerone(cicArr[3], ASSET_URLS.jonathan.present);
   } else {
     const curItem = orderedItems[nearestIdx];
-    if (curItem) {
+    if (curItem && gOp && lastRoom!==[nearestIdx,curItem.id,window.__currentLang].join('/')) {
+      lastRoom=[nearestIdx,curItem.id,window.__currentLang].join('/');
       $('#gbar-cur').textContent = String(nearestIdx + 1).padStart(2, '0');
       $('#room-banner-num').textContent = CATEGORIES[curItem.cat].label;
       $('#room-banner-title').textContent = CATEGORIES[curItem.cat].title;
@@ -2130,7 +2133,7 @@ function render(){
       $$('#room-backdrops img.room-bg').forEach(bg => bg.classList.toggle('active', bg.dataset.room === curItem.cat));
     }
   }
-  requestAnimationFrame(render);
+  if(smoothP!==targetP)scheduleRender();
 }
 
 /* ---------- Golden Dust Motes Canvas ---------- */
@@ -2145,7 +2148,8 @@ function render(){
   }
   let last = performance.now();
   function tick(now){
-    if(compactTour.matches||document.hidden){last=now;requestAnimationFrame(tick);return}
+    pending=0;
+    if(compactTour.matches||motionReduced.matches||document.hidden||stage.inert){last=now;return}
     const dt = Math.min(.05, (now - last)/1000); last = now;
     ctx.setTransform(dpr,0,0,dpr,0,0); ctx.clearRect(0,0,W,H);
     for (const m of motes) {
@@ -2154,9 +2158,17 @@ function render(){
       ctx.beginPath(); ctx.arc(m.x, m.y, m.r, 0, Math.PI*2);
       ctx.fillStyle = `rgba(240,207,130,${(m.a*(.65+.35*Math.sin(m.ph))).toFixed(3)})`; ctx.fill();
     }
-    requestAnimationFrame(tick);
+    resume();
   }
-  requestAnimationFrame(tick);
+  let pending=0;
+  function resume(){
+    if(!pending)pending=requestAnimationFrame(tick);
+  }
+  compactTour.addEventListener('change',resume);
+  motionReduced.addEventListener('change',resume);
+  document.addEventListener('visibilitychange',resume);
+  new MutationObserver(resume).observe(stage,{attributes:true,attributeFilter:['inert']});
+  resume();
 })();
 
 /* ---------- Modals, Product Inspection & Video ---------- */
@@ -2290,14 +2302,13 @@ $('#cart-checkout').addEventListener('click', async () => {
   const word = $('#hero-word');
   const tag = $('#hero-tag');
   if (!word) return;
-  const text = 'D’ERCOLE';
-  word.innerHTML = [...text].map(c => `<span>${c}</span>`).join('');
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (reduce) {
-    [...word.children].forEach(s => s.style.opacity = '1');
-    if (tag) tag.style.opacity = '0.94';
+  if(compactTour.matches || motionReduced.matches){
+    word.textContent='D’ERCOLE';
+    if(tag)tag.style.opacity='1';
     return;
   }
+  const text = 'D’ERCOLE';
+  word.innerHTML = [...text].map(c => `<span>${c}</span>`).join('');
   $('#layer-frame').animate(
     [{ transform: 'scale(1.16)' }, { transform: 'scale(1)' }],
     { duration: 1150, easing: 'cubic-bezier(.22,.8,.3,1)', fill: 'both' }
@@ -2340,9 +2351,9 @@ $$('#gallery-choice-grid .g-choice').forEach(btn => {
 
 $$('#gbar-tabs .gbar-tab').forEach(btn => btn.addEventListener('click', () => scrollToProgress(catToProgress(btn.dataset.cat))));
 function stepExhibit(dir){
-  const cur = Math.round(range(targetP, 0.56, 0.98) * (orderedItems.length - 1));
-  if(compactTour.matches&&cur===orderedItems.length-1&&dir>0){$('#commerce-sections').scrollIntoView({behavior:'smooth'});return}
-  if(compactTour.matches&&cur===0&&dir<0){scrollToProgress(.49);return}
+  const cur = Math.max(0,activeIndex);
+  if(cur===orderedItems.length-1&&dir>0){$('#commerce-sections').scrollIntoView({behavior:'smooth'});return}
+  if(cur===0&&dir<0){scrollToProgress(.49);return}
   scrollToProgress(itemIndexToProgress(Math.max(0, Math.min(orderedItems.length - 1, cur + dir))));
 }
 $('#gbar-prev').addEventListener('click', () => stepExhibit(-1));
@@ -3755,22 +3766,11 @@ renderCart();
 if (window.__applyLangInit) window.__applyLangInit();
 window.addEventListener('scroll', updateScroll, { passive: true });
 window.addEventListener('resize', updateScroll);
+measureTour();
 updateScroll();
-requestAnimationFrame(render);
 
-/* ---------- LIVE COUNTDOWN, CATALOG DISCOVERY, BEFORE/AFTER & BACK TO TOP ---------- */
+/* ---------- CATALOG DISCOVERY, BEFORE/AFTER & BACK TO TOP ---------- */
 (function initEnterpriseExtras(){
-  // Countdown timer
-  let secs = 48*3600 + 19*60 + 42;
-  const tEl = $('#promo-timer');
-  if (tEl) setInterval(() => {
-    secs = secs > 0 ? secs - 1 : 48*3600;
-    const h = String(Math.floor(secs/3600)).padStart(2,'0');
-    const m = String(Math.floor((secs%3600)/60)).padStart(2,'0');
-    const s = String(secs%60).padStart(2,'0');
-    tEl.textContent = `${h}:${m}:${s}`;
-  }, 1000);
-
   // Interactive Catalog Grid with Search, Category Filter & Price Sort (fully localized)
   function renderEcGrid(){
     const grid = $('#ec-grid'); if (!grid) return;
@@ -3843,7 +3843,7 @@ requestAnimationFrame(render);
   const btt = $('#btt-btn');
   if (btt) {
     btt.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
-    window.addEventListener('scroll', () => btt.classList.toggle('show', window.scrollY > window.innerHeight * 1.4), { passive: true });
+    btt.classList.add('show');
   }
 })();
 

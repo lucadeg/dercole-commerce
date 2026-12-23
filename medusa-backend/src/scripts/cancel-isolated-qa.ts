@@ -1,3 +1,4 @@
+import { availability } from "../lib/inventory-mirror";
 import type { ExecArgs } from "@medusajs/framework/types";
 import { Modules } from "@medusajs/framework/utils";
 import { cancelOrderWorkflow } from "@medusajs/medusa/core-flows";
@@ -18,7 +19,9 @@ export default async function cancelFixture({container}:ExecArgs) {
   const held=await reservations();
   assert.equal(held.length,1);
   assert.equal(Number(held[0].quantity),1);
+  assert.equal(await availability(inventory,"QA-UNIQUE",held[0].location_id),0);
   await cancelOrderWorkflow(container).run({input:{order_id:orderId}});
   assert.equal((await orders.retrieveOrder(orderId)).status,"canceled");
   assert.equal((await reservations()).length,0);
+  assert.equal(await availability(inventory,"QA-UNIQUE",held[0].location_id),1);
 }

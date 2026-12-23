@@ -37,6 +37,7 @@ export function validateConfig(config) {
 export function createMedusaClient(config, fetcher = globalThis.fetch) {
   const m = validateConfig(config);
   let token = "";
+  let session = 0;
   async function request(path, {method = "GET", body, authenticated = false} = {}) {
     if (authenticated && !token) throw new CommerceError("authentication_required", 401);
     const headers = {"Accept":"application/json","x-publishable-api-key":m.publishableKey};
@@ -141,13 +142,36 @@ export function createMedusaClient(config, fetcher = globalThis.fetch) {
       return result.order;
     },
     async login(email,password){
+      token = "";
+      const attempt = ++session;
       if (!email || !password) throw new CommerceError("authentication_required");
       const result = await request("/auth/customer/emailpass",{method:"POST",body:{email,password}});
       if (typeof result.token !== "string" || !result.token) throw new CommerceError("authentication_failed");
+      if (attempt !== session) throw new CommerceError("authentication_required");
       token = result.token;
     },
-    logout(){ token = ""; },
-    async listCustomerOrders(){ return (await request("/store/orders",{authenticated:true})).orders || []; }
+    logout(){ session++; token = ""; },
+    async listCustomerOrders(){
+      const active = session, orders = [], seen = new Set();
+      let count;
+      do {
+        const path = orders.length ? "/store/orders?offset="+orders.length : "/store/orders";
+        const page = await request(path,{authenticated:true});
+        if(active !== session) throw new CommerceError("authentication_required");
+        if(!Array.isArray(page.orders)) throw new CommerceError("invalid_order_history");
+        if(count === undefined) count = page.count ?? page.orders.length;
+        if(!Number.isSafeInteger(count) || count < 0 || count > 10000 ||
+           (page.count !== undefined && count !== page.count) ||
+           (page.offset !== undefined && page.offset !== orders.length) ||
+           (!page.orders.length && count > orders.length)) throw new CommerceError("invalid_order_history");
+        for(const order of page.orders){
+          if(!order?.id || seen.has(order.id) || orders.length >= count) throw new CommerceError("invalid_order_history");
+          seen.add(order.id);
+          orders.push(order);
+        }
+      } while(orders.length < count);
+      return orders;
+    }
   };
   return api;
 }
