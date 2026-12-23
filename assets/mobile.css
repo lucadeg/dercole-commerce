@@ -3,7 +3,7 @@
 html:has(.modal.open,.accessible-dialog[open],#cart-drawer.open){overflow:hidden}
 .modal:not(.open),#cart-drawer:not(.open){visibility:hidden}
 @media(max-width:1120px),(pointer:coarse) and (max-width:1366px){
-  :root{--head:calc(58px + env(safe-area-inset-top));--safe:env(safe-area-inset-bottom);--screen:100dvh;scroll-padding-top:var(--head)}
+  :root{--head:calc(58px + env(safe-area-inset-top));--safe:env(safe-area-inset-bottom);--screen:100svh;scroll-padding-top:var(--head)}
   html,body{overflow-x:clip;overflow-wrap:anywhere}
   body :is(button,input,select,textarea,summary){min-height:44px;touch-action:manipulation}
   body :is(input,textarea,select){font-size:16px;min-width:0;max-width:100%}
@@ -30,14 +30,14 @@ html:has(.modal.open,.accessible-dialog[open],#cart-drawer.open){overflow:hidden
   #open-auth-btn:before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f6e8cd' stroke-width='1.6'%3E%3Ccircle cx='12' cy='7' r='4'/%3E%3Cpath d='M4 21v-2a8 6 0 0 1 16 0v2'/%3E%3C/svg%3E")}
   #cart-count,.site-header .badge-cnt{position:absolute;top:2px;inset-inline-end:0;display:grid;place-items:center;font:600 10px/1 sans-serif;width:16px;height:16px;letter-spacing:0;margin:0;background:var(--gold);color:#160f09;border-radius:50%}
   #header .nav-links,.site-header .main-nav{display:none}
-  .tour-menu[aria-expanded=true]~:is(.nav-links,.main-nav){display:grid!important;position:absolute;inset:100% 0 auto;width:100%;max-height:calc(100dvh - var(--head));overflow:auto;overscroll-behavior:contain;padding:8px 22px 18px;gap:0;background:#17110dfa;box-shadow:0 20px 34px #0008}
+  .tour-menu[aria-expanded=true]~:is(.nav-links,.main-nav){display:grid!important;position:absolute;inset:100% 0 auto;width:100%;max-height:calc(100svh - var(--head));overflow:auto;overscroll-behavior:contain;padding:8px 22px 18px;gap:0;background:#17110dfa;box-shadow:0 20px 34px #0008}
   :is(.nav-links,.main-nav)>:is(a,button){padding:14px 0;font-size:13px;letter-spacing:.1em;color:var(--cream);text-align:start;border-bottom:1px solid #b89a643d}
-  #stage,.door-hero-sticky{top:var(--head);height:calc(100dvh - var(--head));width:100%;bottom:auto}
-  #door-arch,.door-arch-box{height:100%;width:calc((100dvh - var(--head)) * .75);max-width:none;flex:none;direction:ltr}
+  #stage,.door-hero-sticky{top:var(--head);height:calc(100svh - var(--head));width:100%;bottom:auto}
+  #door-arch,.door-arch-box{height:100%;width:calc((100svh - var(--head)) * .75);max-width:none;flex:none;direction:ltr}
   #door-opening,.door-cavity{direction:ltr}
   .door-overlay-ui,.door-center-ui{padding:0;background:radial-gradient(ellipse at center,#0c0605cd,transparent 70%)}
   .door-scrim,.door-feather-scrim{width:100%;max-width:480px;padding:24px 16px}
-  #hero-word,.door-feather-scrim h1{font-size:clamp(32px,9vw,54px);margin:0;letter-spacing:.18em;direction:ltr;white-space:nowrap}
+  #hero-word,.door-feather-scrim h1{font-size:clamp(22px,6.3vw,34px);margin:0;letter-spacing:.14em;direction:ltr;white-space:nowrap}
   #hero-tag,.door-feather-scrim p{font-size:12px;line-height:1.55;letter-spacing:.13em;max-width:28em;margin:12px 0 0;color:#ffe4a8}
   .museum-plaque{margin-top:14px;padding:7px 12px}
   .museum-plaque p{letter-spacing:.12em;font-size:12px}
@@ -46,12 +46,12 @@ html:has(.modal.open,.accessible-dialog[open],#cart-drawer.open){overflow:hidden
   #scroll-hint span{letter-spacing:.1em;font-size:11px}
   #scroll-hint .line{height:8px}
   .welcome-stage,.lab-welcome{display:flex;flex-direction:column;justify-content:center;align-items:center;padding:16px 18px calc(58px + var(--safe));gap:10px;background:linear-gradient(transparent,#0b0604c9 80%)}
-  .welcome-jonathan,.lab-jon{width:100%;height:min(40dvh,410px);min-height:0;object-fit:contain;object-position:center bottom}
+  .welcome-jonathan,.lab-jon{width:100%;height:min(40svh,410px);min-height:0;object-fit:contain;object-position:center bottom}
   .workshop-caption,.lab-copy{padding:0;text-align:center;min-width:0}
   .workshop-caption p,.lab-copy p,.artisan-copy .artisan-bio{font-size:15px;line-height:1.48}
   #layer-artisan{padding:8px 16px calc(62px + var(--safe));background:#100a07b8}
   #layer-artisan .artisan-grid{grid-template-columns:1fr;gap:10px;max-height:100%;height:100%;overflow:auto;align-content:start;padding-bottom:16px;scrollbar-width:thin}
-  .artisan-photo-stage{height:min(29dvh,320px);overflow:hidden}
+  .artisan-photo-stage{height:min(29svh,320px);overflow:hidden}
   .artisan-nameplate{display:none}
   .artisan-copy{min-width:0;max-width:660px;margin:auto;text-align:start}
   .artisan-copy h2{font-size:clamp(24px,6.6vw,34px);line-height:1.1}
@@ -66,8 +66,8 @@ html:has(.modal.open,.accessible-dialog[open],#cart-drawer.open){overflow:hidden
   #room-banner h3{font-size:20px;letter-spacing:0}
   #room-banner small{letter-spacing:.13em}
   #gallery-guide{display:none}
-  .exhibit{left:50%;top:50%;width:min(92vw,480px);max-height:calc(100dvh - var(--head) - 154px - var(--safe));overflow:auto;padding:12px;grid-template-columns:minmax(0,1fr);gap:10px}
-  .exhibit .ex-img-wrap{aspect-ratio:auto;height:min(30dvh,61vw)}
+  .exhibit{left:50%;top:50%;width:min(92vw,480px);max-height:calc(100svh - var(--head) - 154px - var(--safe));overflow:auto;padding:12px;grid-template-columns:minmax(0,1fr);gap:10px}
+  .exhibit .ex-img-wrap{aspect-ratio:auto;height:min(30svh,61vw)}
   .exhibit .ex-img-wrap img{object-fit:contain}
   .exhibit .ex-meta p{font-size:14px;line-height:1.4}
   .exhibit .ex-meta small{display:none}
@@ -104,8 +104,8 @@ html:has(.modal.open,.accessible-dialog[open],#cart-drawer.open){overflow:hidden
 #tour-next[hidden]{display:none}
 @media(max-height:700px) and (max-width:1120px){
   .exhibit .ex-meta p,.museum-plaque,#room-banner h3{display:none}
-  .exhibit{max-height:calc(100dvh - var(--head) - 108px - var(--safe))}
-  .welcome-jonathan{height:30dvh}
+  .exhibit{max-height:calc(100svh - var(--head) - 108px - var(--safe))}
+  .welcome-jonathan{height:30svh}
 }
 @media(max-height:520px) and (max-width:1120px){
   #scroll-hint,.ex-video-tag,.exhibit .ex-epoch{display:none}
@@ -115,7 +115,7 @@ html:has(.modal.open,.accessible-dialog[open],#cart-drawer.open){overflow:hidden
   .workshop-caption h2{font-size:24px}
   .workshop-caption .eyebrow{display:none}
   .exhibit{grid-template-columns:38% minmax(0,1fr);width:min(93vw,640px);padding:6px}
-  .exhibit .ex-img-wrap{height:calc(100dvh - 196px)}
+  .exhibit .ex-img-wrap{height:calc(100svh - 196px)}
   .exhibit .ex-meta h4{font-size:18px}
   .exhibit .ex-foot{margin-top:3px}
   .door-scrim,.door-feather-scrim{padding:0 10px}
@@ -126,7 +126,7 @@ html:has(.modal.open,.accessible-dialog[open],#cart-drawer.open){overflow:hidden
   .door-hero-section{padding-top:var(--head)}
   .door-hero-sticky{perspective:none}
   .lab-welcome{height:100%;overflow:auto;justify-content:flex-start;padding:12px 18px 32px}
-  .lab-jon{height:34dvh;flex:none}
+  .lab-jon{height:34svh;flex:none}
   .lab-copy{max-width:min(100%,600px)}
   .lab-copy .chapter-pills{justify-content:center;flex-wrap:wrap}
   .lab-copy .chapter-pill{padding:8px}
@@ -152,7 +152,7 @@ html:has(.modal.open,.accessible-dialog[open],#cart-drawer.open){overflow:hidden
   #gallery-bar:not(.show){visibility:hidden}
   .jonathan-video-box{grid-template-columns:74px minmax(0,1fr);padding:10px;gap:10px}
   .jv-body button{max-width:100%;letter-spacing:.05em}
-  .artisan-photo-stage:has([data-pose=present].active){height:min(24dvh,270px)}
+  .artisan-photo-stage:has([data-pose=present].active){height:min(24svh,270px)}
   .cart-head{gap:12px}
   .cart-head h3{line-height:1.1;font-size:23px}
   .cart-foot{padding-top:10px}
@@ -184,4 +184,112 @@ html:has(.modal.open,.accessible-dialog[open],#cart-drawer.open){overflow:hidden
   #header .nav-links button,.main-nav a,.main-nav button{min-height:46px}
   #tour-next{line-height:1.2}
   .exhibit .ex-video-tag{max-width:calc(100% - 20px)}
+}
+
+/* Only the current exhibit is painted. Its text never cross-fades with a neighbour. */
+#gallery-bar:not(.show){visibility:hidden}
+.exhibit[hidden],body:not(.in-catalog) #btt-btn.show{display:none}
+#stage.covered{display:block;visibility:hidden}
+#hero-word,.door-feather-scrim h1{flex:none;white-space:nowrap;overflow-wrap:normal;word-break:keep-all;unicode-bidi:isolate;direction:ltr;max-width:100%;text-align:center}
+#hero-tag,.door-feather-scrim p{margin-inline:0;text-wrap:balance;overflow-wrap:anywhere;line-height:1.55}
+.door-scrim,.door-feather-scrim{min-width:0}
+.lab-welcome[aria-hidden=true]{visibility:hidden;pointer-events:none}
+.exhibit{backdrop-filter:none;transform-style:flat;overflow-wrap:anywhere}
+.exhibit .ex-meta,.exhibit .ex-img-wrap,.artisan-grid>*{min-width:0}
+.exhibit .ex-foot{flex-wrap:wrap}
+#room-banner{top:calc(var(--tour-top,100px) + 8px);transition:none}
+#room-banner h3{line-height:1.1;text-wrap:balance}
+body.in-catalog :is(#phase-rail,#gallery-guide,#cicerone-badge,#gallery-bar,#room-banner,#scroll-hint){visibility:hidden}
+#layer-artisan:not(.active),#layer-gallery:not(.active){visibility:hidden}
+#layer-workshop .welcome-stage{background:none}
+#layer-workshop .vignette{background:linear-gradient(180deg,#100b0766,#120d0944 30%,#100a08e0)}
+#layer-workshop .workshop-caption{text-shadow:0 2px 6px #000}
+#layer-workshop .workshop-caption p{color:#fff3dc}
+#header .nav-links button{overflow-wrap:anywhere}
+.artisan-grid,.lab-welcome,.exhibit{overflow-anchor:none}
+#gallery-bar{transition:none;transform:none}
+#layer-gallery .exhibit{top:50%;overflow-y:auto;scrollbar-width:thin}
+#layer-gallery #corridor{bottom:calc(var(--bar-height,54px) + 12px + env(safe-area-inset-bottom))}
+#layer-gallery #exhibits-root{position:absolute;inset:0;transform-style:preserve-3d}
+#layer-gallery .exhibit{max-height:100%}
+@media(min-width:1121px){
+  .door-scrim,.door-feather-scrim{max-width:min(44vw,620px);padding:24px}
+  .door-overlay-ui .hero-tag,.door-feather-scrim p{max-width:min(23vw,300px);letter-spacing:.13em;font-size:12px}
+  #header{gap:14px;padding:12px 2.5vw;min-height:64px;background:#100b09e8}
+  #header .brand,.hdr-actions{flex:none}
+  #header .brand span{max-width:19vw;letter-spacing:.12em;line-height:1.3}
+  #header .nav-links{gap:1.2vw;min-width:0}
+  #header .nav-links button{letter-spacing:.1em;line-height:1.35}
+  #header .pill-btn{letter-spacing:.1em;max-width:13vw;white-space:normal;overflow-wrap:anywhere}
+  #phase-rail{right:12px}
+  #phase-rail .p-dot span{position:absolute;right:18px;white-space:nowrap}
+  #phase-rail .p-dot.active:not(:hover) span{opacity:0}
+  #phase-rail .p-dot:hover span{background:#160f0c;padding:5px}
+  #layer-artisan{padding:calc(var(--tour-top,100px) + 12px) 5vw 24px}
+  #layer-artisan .artisan-grid{height:100%;max-height:100%;overflow:auto;align-items:center}
+  #layer-artisan .artisan-photo-stage{height:min(68vh,calc(100vh - var(--tour-top,100px) - 48px));max-width:100%}
+  .artisan-photo-stage .pose{max-width:100%}
+  .artisan-nameplate{max-width:100%;white-space:normal;text-align:center;letter-spacing:.12em}
+  #cicerone-badge{display:none}
+  .wall-plaques{top:calc(50% + var(--tour-top,100px)/2);width:min(23vw,37vh,345px);gap:0}
+  .wall-plaque-card{padding:14% 10%;min-height:0;overflow-wrap:anywhere}
+  .wall-plaque-card h4{font-size:12px;letter-spacing:.06em}
+  .wall-plaque-card ul{gap:2px}
+  .wall-plaque-card li,.wall-plaque-card button,.wall-plaque-card a{font-size:clamp(10px,.8vw,12px);line-height:1.24}
+  #room-banner{width:min(65vw,840px)}
+  #room-banner h3{font-size:clamp(20px,3.3vh,28px)}
+  #gallery-guide{height:min(54vh,36vw);width:20vw;left:1vw}
+  #gallery-guide img{max-width:100%;object-position:bottom}
+  #gallery-bar{bottom:14px;max-width:90vw}
+  #layer-gallery #corridor{top:calc(var(--tour-top,100px) + var(--room-height,62px) + 22px);bottom:calc(var(--bar-height,58px) + 32px)}
+  .exhibit{left:58%;width:min(66vw,760px)}
+  .exhibit .ex-img-wrap{max-height:calc(100vh - var(--tour-top,100px) - var(--room-height,62px) - var(--bar-height,58px) - 120px)}
+  .exhibit .ex-img-wrap img{object-fit:contain}
+  .promo-ribbon{white-space:normal;text-align:center;letter-spacing:.1em;line-height:1.25}
+  .lab-welcome{max-height:100%;overflow-y:auto;padding-top:24px}
+  .lab-jon{max-width:40%;object-fit:contain;object-position:bottom}
+  .lab-copy{max-height:100%;overflow-y:auto}
+}
+@media(min-width:1121px) and (max-height:680px){
+  .wall-plaques,.wall-plaque{display:none}
+  .welcome-stage{padding-top:var(--tour-top,90px)}
+  .welcome-jonathan{height:70vh}
+  .exhibit .ex-meta p{display:none}
+  #scroll-hint{padding:6px 12px}
+}
+@media(max-width:1120px),(pointer:coarse) and (max-width:1366px){
+  #hero-word,.door-feather-scrim h1{font-size:clamp(21px,min(6.3vw,6.8svh),34px);letter-spacing:.14em}
+  .door-hero-section{height:210svh}
+  #stage,.door-hero-sticky{height:calc(100svh - var(--head))}
+  #layer-gallery #corridor{top:calc(var(--room-height,48px) + 18px)}
+  #layer-artisan{padding:8px 16px calc(var(--step-height,44px) + 18px + var(--safe))}
+  .welcome-stage{padding-bottom:calc(var(--step-height,44px) + 18px + var(--safe))}
+  #layer-artisan .artisan-grid{grid-template-columns:minmax(0,1fr)}
+  .story-chapter,.artisan-photo-stage .pose,.wood-beam-label,#room-banner,#scroll-hint{animation:none;transition:none}
+  #stage :is(.exhibit,.door-leaf,.pose,.room-bg,.bg,#door-ui,#layer-frame,#layer-workshop,#layer-gallery,#layer-artisan){will-change:auto}
+  #stage :is(.room-bg,.bg){transition:opacity .2s linear}
+  #stage .exhibit:hover .ex-img-wrap img{transform:none}
+  #stage .door-leaf{backface-visibility:hidden}
+  #stage .door-scrim,.enter-cta,#gallery-bar,.hdr-lang,.site-header{backdrop-filter:none}
+  #room-banner{width:min(94vw,560px)}
+  #room-banner small{letter-spacing:.08em}
+  #room-banner h3{font-size:clamp(17px,4.8vw,22px)}
+  #stage .exhibit .ex-img-wrap{height:min(27svh,59vw)}
+  .artisan-photo-stage:has([data-pose=present].active){height:min(29svh,320px)}
+  #scroll-hint{transition:none}
+  .door-overlay-ui #hero-tag,.door-feather-scrim p{max-width:min(80vw,320px);font-size:11px;letter-spacing:.11em}
+  #stage .welcome-jonathan{height:min(38svh,390px)}
+  #stage .workshop-caption{max-height:100%;overflow-y:auto;pointer-events:auto}
+  #layer-workshop:not(.welcoming) .workshop-caption{pointer-events:none}
+  #gallery-bar{bottom:var(--safe)}
+}
+@media(max-height:520px) and (max-width:1120px){
+  #stage .exhibit .ex-img-wrap{height:min(38svh,calc(100svh - 194px))}
+  #stage .welcome-jonathan{height:100%}
+  #stage .workshop-caption{min-height:0}
+  #stage .workshop-caption h2{font-size:21px}
+}
+@media(prefers-reduced-motion:reduce){
+  #stage *,#scroll-hint *,.door-hero-section *{transition:none!important;animation:none!important}
+  #dust{display:none}
 }

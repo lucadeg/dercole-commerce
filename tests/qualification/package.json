@@ -7,6 +7,7 @@
     "browser": "node react-e2e.mjs",
     "exhibition": "node exhibition-e2e.mjs",
     "mobile": "node mobile.mjs",
+    "scroll": "node scroll-e2e.mjs",
     "backend": "node medusa-smoke.mjs"
   },
   "dependencies": {
