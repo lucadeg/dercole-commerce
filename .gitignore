@@ -5,3 +5,12 @@ dist/
 assets/jonathan-restauratore/
 tea-house.html
 *.log
+
+# Build-time projection, generated from the canonical exhibition sources.
+ecommerce-app/src/i18n/generated.json
+ecommerce-app/src/i18n/generated/
+# Isolated fixture databases and transient qualification runtime.
+tests/qualification/postgres-qa-*/
+tests/qualification/commerce-qa*.json
+tests/qualification/tmp/
+tests/qualification/qa-config-*/

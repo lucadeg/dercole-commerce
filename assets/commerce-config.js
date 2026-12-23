@@ -9,6 +9,7 @@ window.DERCOLE_COMMERCE_CONFIG = Object.freeze({
     regionId: "",
     salesChannelId: "",
     manualPayments: false,
+    stripeTestPublishableKey: "",
     variants: {}
   }
 });

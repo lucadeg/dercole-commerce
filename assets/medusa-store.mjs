@@ -1,6 +1,7 @@
 const ID = /^[A-Za-z0-9_-]+$/;
 const ARTWORKS = new Set(["q1","q2","m1","m2","s1","s2","o1","o2"]);
 const MANUAL_PROVIDER = "pp_system_default";
+const STRIPE_PROVIDER = "pp_stripe_stripe";
 const id = value => {
   if (typeof value !== "string" || !ID.test(value)) throw new TypeError("Invalid resource ID");
   return encodeURIComponent(value);
@@ -28,7 +29,10 @@ export function validateConfig(config) {
   if (!m.variants || typeof m.variants !== "object" || Object.keys(m.variants).some(key => !ARTWORKS.has(key))) throw new CommerceError("not_configured");
   const variants = Object.values(m.variants);
   if (!variants.length || variants.some(value => typeof value !== "string" || !/^variant_[A-Za-z0-9_-]+$/.test(value)) || new Set(variants).size !== variants.length) throw new CommerceError("invalid_variants");
-  return { ...m, baseUrl:url.origin, variants:{...m.variants}, manualPayments:m.manualPayments === true };
+  const stripeKey = m.stripeTestPublishableKey || "";
+  if (stripeKey && (typeof stripeKey !== "string" || !/^pk_test_[A-Za-z0-9_]+$/.test(stripeKey))) throw new CommerceError("stripe_test_key_required");
+  if (stripeKey && m.manualPayments === true) throw new CommerceError("ambiguous_payment_mode");
+  return { ...m, baseUrl:url.origin, variants:{...m.variants}, stripeTestPublishableKey:stripeKey, manualPayments:m.manualPayments === true };
 }
 export function createMedusaClient(config, fetcher = globalThis.fetch) {
   const m = validateConfig(config);
@@ -110,6 +114,25 @@ export function createMedusaClient(config, fetcher = globalThis.fetch) {
       const result = await request("/store/payment-collections/"+id(collection.id)+"/payment-sessions",{method:"POST",body:{provider_id:MANUAL_PROVIDER}});
       if (!result.payment_collection?.id) throw new CommerceError("invalid_payment_collection");
       return api.retrieveCart(cartId);
+    },
+    async prepareStripePayment(cartId){
+      if (!m.stripeTestPublishableKey || !(await api.paymentProviders()).some(item=>item.id===STRIPE_PROVIDER)) throw new CommerceError("stripe_unavailable");
+      const cart = await api.retrieveCart(cartId);
+      if (!cart.items.length || !cart.shipping_methods?.length || !cart.email || !cart.shipping_address?.country_code) throw new CommerceError("checkout_incomplete");
+      if (cart.items.some(item=>item.quantity!==1 || !Object.values(m.variants).includes(item.variant_id))) throw new CommerceError("invalid_cart");
+      const collection = cart.payment_collection || (await request("/store/payment-collections",{method:"POST",body:{cart_id:cartId}})).payment_collection;
+      if (!collection?.id) throw new CommerceError("invalid_payment_collection");
+      const result = await request("/store/payment-collections/"+id(collection.id)+"/payment-sessions",{method:"POST",body:{provider_id:STRIPE_PROVIDER}});
+      const session=result.payment_collection?.payment_sessions?.find(s=>s.provider_id===STRIPE_PROVIDER && ["pending","requires_more"].includes(s.status));
+      const secret=session?.data?.client_secret;
+      if (typeof secret!=="string" || !/^pi_[A-Za-z0-9]+_secret_[A-Za-z0-9]+$/.test(secret)) throw new CommerceError("invalid_payment_session");
+      return {clientSecret:secret,cart:await api.retrieveCart(cartId)};
+    },
+    async completeStripeOrder(cartId){
+      if (!m.stripeTestPublishableKey) throw new CommerceError("stripe_unavailable");
+      const result = await request(path(cartId)+"/complete",{method:"POST"});
+      if (result.type !== "order" || !result.order?.id) throw new CommerceError("order_not_confirmed");
+      return result.order;
     },
     async completeManualOrder(cartId){
       if (!m.manualPayments) throw new CommerceError("manual_unavailable");

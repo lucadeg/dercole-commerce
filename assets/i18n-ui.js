@@ -6239,7 +6239,7 @@ window.DERCOLE_LEGAL_LOCALES = {
   "pt": {
     "terms": {
       "title": "Termos e condições de venda",
-      "html": "<h4>1. Objeto</h4><p>Estes termos regem as compras online e mediante reserva de obras de arte, mobili antigo, esculturas e objetos vintage oferecidos por D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, IVA IT 00000000000).</p><h4>2. Autenticidade e garantia</h4><p>Cada peça inclui um certificado de autenticidade e uma ficha de restauro conservativo. Os restauros realizados na oficina têm uma garantia de 24 meses.</p><h4>3. Envios e direito de desistência</h4><p>Os envios são efetuados em caixas de padrão museológico, com seguro. Nas compras à distância por consumidores da UE, aplica-se um direito de desistência de 14 dias após a entrega.</p>"
+      "html": "<h4>1. Objeto</h4><p>Estes termos regem as compras online e mediante reserva de obras de arte, mobili antigo, esculturas e objetos vintage oferecidos por D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce).</p><h4>2. Autenticidade e garantia</h4><p>Cada peça inclui um certificado de autenticidade e uma ficha de restauro conservativo. Os restauros realizados na oficina têm uma garantia de 24 meses.</p><h4>3. Envios e direito de desistência</h4><p>Os envios são efetuados em caixas de padrão museológico, com seguro. Nas compras à distância por consumidores da UE, aplica-se um direito de desistência de 14 dias após a entrega.</p>"
     },
     "privacy": {
       "title": "Política de privacidade (RGPD)",
@@ -6253,7 +6253,7 @@ window.DERCOLE_LEGAL_LOCALES = {
   "nl": {
     "terms": {
       "title": "Verkoopvoorwaarden",
-      "html": "<h4>1. Onderwerp</h4><p>Deze voorwaarden regelen online aankopen en reserveringen van kunstwerken, antieke meubels, beelden en vintageobjecten aangeboden door D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, BTW IT 00000000000).</p><h4>2. Authenticiteit en garantie</h4><p>Elk stuk krijgt een echtheidscertificaat en een fiche van de conserverende restauratie. Restauraties in het atelier hebben een garantie van 24 maanden.</p><h4>3. Verzending en herroepingsrecht</h4><p>Zendingen worden in verzekerde museumkisten vervoerd. Voor aankopen op afstand door EU-consumenten geldt een herroepingsrecht van 14 dagen vanaf levering.</p>"
+      "html": "<h4>1. Onderwerp</h4><p>Deze voorwaarden regelen online aankopen en reserveringen van kunstwerken, antieke meubels, beelden en vintageobjecten aangeboden door D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce).</p><h4>2. Authenticiteit en garantie</h4><p>Elk stuk krijgt een echtheidscertificaat en een fiche van de conserverende restauratie. Restauraties in het atelier hebben een garantie van 24 maanden.</p><h4>3. Verzending en herroepingsrecht</h4><p>Zendingen worden in verzekerde museumkisten vervoerd. Voor aankopen op afstand door EU-consumenten geldt een herroepingsrecht van 14 dagen vanaf levering.</p>"
     },
     "privacy": {
       "title": "Privacybeleid (AVG)",
@@ -6267,7 +6267,7 @@ window.DERCOLE_LEGAL_LOCALES = {
   "pl": {
     "terms": {
       "title": "Warunki sprzedaży",
-      "html": "<h4>1. Przedmiot</h4><p>Niniejsze warunki regulują zakupy online oraz rezerwacje dzieł sztuki, mebli antycznych, rzeźb i przedmiotów vintage oferowanych przez D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, NIP/VAT IT 00000000000).</p><h4>2. Autentyczność i gwarancja</h4><p>Każdy przedmiot otrzymuje certyfikat autentyczności oraz dokumentację konserwatorską. Prace konserwatorskie wykonane w pracowni objęte są 24-miesięczną gwarancją.</p><h4>3. Wysyłka i prawo odstąpienia</h4><p>Przesyłki są transportowane w ubezpieczonych skrzyniach muzealnych. Konsumentom z UE przy zakupie na odległość przysługuje prawo odstąpienia od umowy w ciągu 14 dni od dostawy.</p>"
+      "html": "<h4>1. Przedmiot</h4><p>Niniejsze warunki regulują zakupy online oraz rezerwacje dzieł sztuki, mebli antycznych, rzeźb i przedmiotów vintage oferowanych przez D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce).</p><h4>2. Autentyczność i gwarancja</h4><p>Każdy przedmiot otrzymuje certyfikat autentyczności oraz dokumentację konserwatorską. Prace konserwatorskie wykonane w pracowni objęte są 24-miesięczną gwarancją.</p><h4>3. Wysyłka i prawo odstąpienia</h4><p>Przesyłki są transportowane w ubezpieczonych skrzyniach muzealnych. Konsumentom z UE przy zakupie na odległość przysługuje prawo odstąpienia od umowy w ciągu 14 dni od dostawy.</p>"
     },
     "privacy": {
       "title": "Polityka prywatności (RODO)",
@@ -6281,7 +6281,7 @@ window.DERCOLE_LEGAL_LOCALES = {
   "ro": {
     "terms": {
       "title": "Termeni și condiții de vânzare",
-      "html": "<h4>1. Obiect</h4><p>Acești termeni reglementează achizițiile online și prin rezervare ale operelor de artă, mobilierului de epocă, sculpturilor și obiectelor vintage oferite de D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, TVA IT 00000000000).</p><h4>2. Autenticitate și garanție</h4><p>Fiecare piesă este însoțită de un certificat de autenticitate și o fișă de restaurare conservativă. Restaurările efectuate în atelier beneficiază de o garanție de 24 de luni.</p><h4>3. Livrare și drept de retragere</h4><p>Expedițiile sunt transportate în lăzi muzeale asigurate. Pentru achizițiile la distanță ale consumatorilor din UE se aplică un drept de retragere de 14 zile de la livrare.</p>"
+      "html": "<h4>1. Obiect</h4><p>Acești termeni reglementează achizițiile online și prin rezervare ale operelor de artă, mobilierului de epocă, sculpturilor și obiectelor vintage oferite de D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce).</p><h4>2. Autenticitate și garanție</h4><p>Fiecare piesă este însoțită de un certificat de autenticitate și o fișă de restaurare conservativă. Restaurările efectuate în atelier beneficiază de o garanție de 24 de luni.</p><h4>3. Livrare și drept de retragere</h4><p>Expedițiile sunt transportate în lăzi muzeale asigurate. Pentru achizițiile la distanță ale consumatorilor din UE se aplică un drept de retragere de 14 zile de la livrare.</p>"
     },
     "privacy": {
       "title": "Politica de confidențialitate (RGPD)",
@@ -6295,7 +6295,7 @@ window.DERCOLE_LEGAL_LOCALES = {
   "el": {
     "terms": {
       "title": "Όροι και προϋποθέσεις πώλησης",
-      "html": "<h4>1. Αντικείμενο</h4><p>Οι παρόντες όροι διέπουν τις ηλεκτρονικές αγορές και κρατήσεις έργων τέχνης, παλαιών επίπλων, γλυπτών και vintage αντικειμένων που προσφέρει η D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, ΑΦΜ IT 00000000000).</p><h4>2. Γνησιότητα και εγγύηση</h4><p>Κάθε αντικείμενο συνοδεύεται από πιστοποιητικό γνησιότητας και δελτίο συντήρησης. Οι εργασίες συντήρησης στο εργαστήριο καλύπτονται από εγγύηση 24 μηνών.</p><h4>3. Αποστολές και δικαίωμα υπαναχώρησης</h4><p>Οι αποστολές πραγματοποιούνται σε ασφαλισμένα κιβώτια μουσειακών προδιαγραφών. Για αγορές εξ αποστάσεως από καταναλωτές της ΕΕ ισχύει δικαίωμα υπαναχώρησης 14 ημερών από την παράδοση.</p>"
+      "html": "<h4>1. Αντικείμενο</h4><p>Οι παρόντες όροι διέπουν τις ηλεκτρονικές αγορές και κρατήσεις έργων τέχνης, παλαιών επίπλων, γλυπτών και vintage αντικειμένων που προσφέρει η D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce).</p><h4>2. Γνησιότητα και εγγύηση</h4><p>Κάθε αντικείμενο συνοδεύεται από πιστοποιητικό γνησιότητας και δελτίο συντήρησης. Οι εργασίες συντήρησης στο εργαστήριο καλύπτονται από εγγύηση 24 μηνών.</p><h4>3. Αποστολές και δικαίωμα υπαναχώρησης</h4><p>Οι αποστολές πραγματοποιούνται σε ασφαλισμένα κιβώτια μουσειακών προδιαγραφών. Για αγορές εξ αποστάσεως από καταναλωτές της ΕΕ ισχύει δικαίωμα υπαναχώρησης 14 ημερών από την παράδοση.</p>"
     },
     "privacy": {
       "title": "Πολιτική απορρήτου (ΓΚΠΔ)",
@@ -6309,7 +6309,7 @@ window.DERCOLE_LEGAL_LOCALES = {
   "sv": {
     "terms": {
       "title": "Försäljningsvillkor",
-      "html": "<h4>1. Omfattning</h4><p>Dessa villkor reglerar köp online och genom reservation av konstverk, antika möbler, skulpturer och vintageföremål som erbjuds av D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, Momsnr IT 00000000000).</p><h4>2. Äkthet och garanti</h4><p>Varje föremål levereras med äkthetsintyg och ett dokument om konserverande restaurering. Restaureringar i verkstaden har 24 månaders garanti.</p><h4>3. Frakt och ångerrätt</h4><p>Försändelser transporteras i försäkrade museilådor. För distansköp av konsumenter inom EU gäller 14 dagars ångerrätt från leveransen.</p>"
+      "html": "<h4>1. Omfattning</h4><p>Dessa villkor reglerar köp online och genom reservation av konstverk, antika möbler, skulpturer och vintageföremål som erbjuds av D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce).</p><h4>2. Äkthet och garanti</h4><p>Varje föremål levereras med äkthetsintyg och ett dokument om konserverande restaurering. Restaureringar i verkstaden har 24 månaders garanti.</p><h4>3. Frakt och ångerrätt</h4><p>Försändelser transporteras i försäkrade museilådor. För distansköp av konsumenter inom EU gäller 14 dagars ångerrätt från leveransen.</p>"
     },
     "privacy": {
       "title": "Integritetspolicy (GDPR)",
@@ -6323,7 +6323,7 @@ window.DERCOLE_LEGAL_LOCALES = {
   "da": {
     "terms": {
       "title": "Salgsbetingelser",
-      "html": "<h4>1. Omfang</h4><p>Disse betingelser regulerer onlinekøb og reservationer af kunstværker, antikke møbler, skulpturer og vintagegenstande, som tilbydes af D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, CVR/Moms IT 00000000000).</p><h4>2. Ægthed og garanti</h4><p>Hver genstand leveres med et ægthedscertifikat og et dokument om konserverende restaurering. Restaureringer udført på værkstedet har 24 måneders garanti.</p><h4>3. Forsendelse og fortrydelsesret</h4><p>Forsendelser transporteres i forsikrede museumskasser. Ved fjernsalg til forbrugere i EU gælder en fortrydelsesret på 14 dage fra levering.</p>"
+      "html": "<h4>1. Omfang</h4><p>Disse betingelser regulerer onlinekøb og reservationer af kunstværker, antikke møbler, skulpturer og vintagegenstande, som tilbydes af D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce).</p><h4>2. Ægthed og garanti</h4><p>Hver genstand leveres med et ægthedscertifikat og et dokument om konserverende restaurering. Restaureringer udført på værkstedet har 24 måneders garanti.</p><h4>3. Forsendelse og fortrydelsesret</h4><p>Forsendelser transporteres i forsikrede museumskasser. Ved fjernsalg til forbrugere i EU gælder en fortrydelsesret på 14 dage fra levering.</p>"
     },
     "privacy": {
       "title": "Privatlivspolitik (GDPR)",
@@ -6337,7 +6337,7 @@ window.DERCOLE_LEGAL_LOCALES = {
   "fi": {
     "terms": {
       "title": "Myyntiehdot",
-      "html": "<h4>1. Soveltamisala</h4><p>Nämä ehdot koskevat D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, ALV IT 00000000000) tarjoamien taideteosten, antiikkihuonekalujen, veistosten ja vintage-esineiden verkko-ostoja ja varauksia.</p><h4>2. Aitous ja takuu</h4><p>Jokaisen esineen mukana toimitetaan aitoustodistus ja konservointirestauroinnin dokumentaatio. Verstaalla tehdyn restauroinnin takuu on 24 kuukautta.</p><h4>3. Toimitus ja peruuttamisoikeus</h4><p>Lähetykset kuljetetaan vakuutetuissa museotason laatikoissa. EU:n kuluttajien etäostoihin sovelletaan 14 päivän peruuttamisoikeutta toimituksesta alkaen.</p>"
+      "html": "<h4>1. Soveltamisala</h4><p>Nämä ehdot koskevat D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce) tarjoamien taideteosten, antiikkihuonekalujen, veistosten ja vintage-esineiden verkko-ostoja ja varauksia.</p><h4>2. Aitous ja takuu</h4><p>Jokaisen esineen mukana toimitetaan aitoustodistus ja konservointirestauroinnin dokumentaatio. Verstaalla tehdyn restauroinnin takuu on 24 kuukautta.</p><h4>3. Toimitus ja peruuttamisoikeus</h4><p>Lähetykset kuljetetaan vakuutetuissa museotason laatikoissa. EU:n kuluttajien etäostoihin sovelletaan 14 päivän peruuttamisoikeutta toimituksesta alkaen.</p>"
     },
     "privacy": {
       "title": "Tietosuojakäytäntö (GDPR)",
@@ -6351,7 +6351,7 @@ window.DERCOLE_LEGAL_LOCALES = {
   "no": {
     "terms": {
       "title": "Salgsvilkår",
-      "html": "<h4>1. Omfang</h4><p>Disse vilkårene regulerer nettkjøp og reservasjoner av kunstverk, antikke møbler, skulpturer og vintagegjenstander som tilbys av D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, MVA IT 00000000000).</p><h4>2. Ekthet og garanti</h4><p>Hver gjenstand leveres med ekthetssertifikat og dokumentasjon av konserverende restaurering. Restaureringer utført i verkstedet har 24 måneders garanti.</p><h4>3. Forsendelse og angrerett</h4><p>Forsendelser transporteres i forsikrede museumskasser. Ved fjernsalg til forbrukere i EU gjelder 14 dagers angrerett fra levering.</p>"
+      "html": "<h4>1. Omfang</h4><p>Disse vilkårene regulerer nettkjøp og reservasjoner av kunstverk, antikke møbler, skulpturer og vintagegjenstander som tilbys av D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce).</p><h4>2. Ekthet og garanti</h4><p>Hver gjenstand leveres med ekthetssertifikat og dokumentasjon av konserverende restaurering. Restaureringer utført i verkstedet har 24 måneders garanti.</p><h4>3. Forsendelse og angrerett</h4><p>Forsendelser transporteres i forsikrede museumskasser. Ved fjernsalg til forbrukere i EU gjelder 14 dagers angrerett fra levering.</p>"
     },
     "privacy": {
       "title": "Personvernerklæring (GDPR)",
@@ -6365,7 +6365,7 @@ window.DERCOLE_LEGAL_LOCALES = {
   "cs": {
     "terms": {
       "title": "Obchodní podmínky",
-      "html": "<h4>1. Předmět</h4><p>Tyto podmínky upravují online nákupy a rezervace uměleckých děl, starožitného nábytku, soch a vintage předmětů nabízených společností D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, DIČ IT 00000000000).</p><h4>2. Pravost a záruka</h4><p>Každý předmět je dodáván s certifikátem pravosti a dokumentací konzervačního restaurování. Na restaurování v dílně platí 24měsíční záruka.</p><h4>3. Doprava a právo na odstoupení</h4><p>Zásilky se přepravují v pojištěných bednách muzejní kvality. U nákupů na dálku spotřebitelů v EU platí právo odstoupit do 14 dnů od dodání.</p>"
+      "html": "<h4>1. Předmět</h4><p>Tyto podmínky upravují online nákupy a rezervace uměleckých děl, starožitného nábytku, soch a vintage předmětů nabízených společností D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce).</p><h4>2. Pravost a záruka</h4><p>Každý předmět je dodáván s certifikátem pravosti a dokumentací konzervačního restaurování. Na restaurování v dílně platí 24měsíční záruka.</p><h4>3. Doprava a právo na odstoupení</h4><p>Zásilky se přepravují v pojištěných bednách muzejní kvality. U nákupů na dálku spotřebitelů v EU platí právo odstoupit do 14 dnů od dodání.</p>"
     },
     "privacy": {
       "title": "Zásady ochrany osobních údajů (GDPR)",
@@ -6379,7 +6379,7 @@ window.DERCOLE_LEGAL_LOCALES = {
   "sk": {
     "terms": {
       "title": "Podmienky predaja",
-      "html": "<h4>1. Predmet</h4><p>Tieto podmienky upravujú online nákupy a rezervácie umeleckých diel, starožitného nábytku, sôch a vintage predmetov ponúkaných spoločnosťou D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, IČ DPH IT 00000000000).</p><h4>2. Pravosť a záruka</h4><p>Každý predmet je dodávaný s certifikátom pravosti a dokumentáciou konzervačného reštaurovania. Na reštaurovanie v dielni sa vzťahuje 24-mesačná záruka.</p><h4>3. Doprava a právo na odstúpenie</h4><p>Zásielky sa prepravujú v poistených debnách múzejnej kvality. Pri nákupoch na diaľku spotrebiteľov v EÚ platí právo na odstúpenie do 14 dní od dodania.</p>"
+      "html": "<h4>1. Predmet</h4><p>Tieto podmienky upravujú online nákupy a rezervácie umeleckých diel, starožitného nábytku, sôch a vintage predmetov ponúkaných spoločnosťou D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce).</p><h4>2. Pravosť a záruka</h4><p>Každý predmet je dodávaný s certifikátom pravosti a dokumentáciou konzervačného reštaurovania. Na reštaurovanie v dielni sa vzťahuje 24-mesačná záruka.</p><h4>3. Doprava a právo na odstúpenie</h4><p>Zásielky sa prepravujú v poistených debnách múzejnej kvality. Pri nákupoch na diaľku spotrebiteľov v EÚ platí právo na odstúpenie do 14 dní od dodania.</p>"
     },
     "privacy": {
       "title": "Zásady ochrany osobných údajov (GDPR)",
@@ -6393,7 +6393,7 @@ window.DERCOLE_LEGAL_LOCALES = {
   "hu": {
     "terms": {
       "title": "Értékesítési feltételek",
-      "html": "<h4>1. Tárgy</h4><p>E feltételek szabályozzák a következő szolgáltató által kínált műtárgyak, antik bútorok, szobrok és vintage tárgyak online vásárlását és foglalását: D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, Adószám IT 00000000000).</p><h4>2. Eredetiség és garancia</h4><p>Minden darabhoz eredetiségigazolás és konzerváló restaurálási adatlap tartozik. A műhelyben végzett restaurálásokra 24 hónapos garancia érvényes.</p><h4>3. Szállítás és elállási jog</h4><p>A küldeményeket biztosított múzeumi szállítóládákban szállítjuk. Az uniós fogyasztók távvásárlásai esetén a kézbesítéstől számított 14 napos elállási jog érvényes.</p>"
+      "html": "<h4>1. Tárgy</h4><p>E feltételek szabályozzák a következő szolgáltató által kínált műtárgyak, antik bútorok, szobrok és vintage tárgyak online vásárlását és foglalását: D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce).</p><h4>2. Eredetiség és garancia</h4><p>Minden darabhoz eredetiségigazolás és konzerváló restaurálási adatlap tartozik. A műhelyben végzett restaurálásokra 24 hónapos garancia érvényes.</p><h4>3. Szállítás és elállási jog</h4><p>A küldeményeket biztosított múzeumi szállítóládákban szállítjuk. Az uniós fogyasztók távvásárlásai esetén a kézbesítéstől számított 14 napos elállási jog érvényes.</p>"
     },
     "privacy": {
       "title": "Adatvédelmi tájékoztató (GDPR)",
@@ -6407,7 +6407,7 @@ window.DERCOLE_LEGAL_LOCALES = {
   "bg": {
     "terms": {
       "title": "Условия за продажба",
-      "html": "<h4>1. Предмет</h4><p>Настоящите условия уреждат онлайн покупките и резервациите на произведения на изкуството, антикварни мебели, скулптури и винтидж предмети, предлагани от D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, ДДС IT 00000000000).</p><h4>2. Автентичност и гаранция</h4><p>Всеки предмет е придружен от сертификат за автентичност и документ за консервационна реставрация. Реставрациите в ателието имат 24-месечна гаранция.</p><h4>3. Доставка и право на отказ</h4><p>Пратките се превозват в застраховани музейни каси. При дистанционни покупки от потребители в ЕС се прилага 14-дневно право на отказ от датата на доставка.</p>"
+      "html": "<h4>1. Предмет</h4><p>Настоящите условия уреждат онлайн покупките и резервациите на произведения на изкуството, антикварни мебели, скулптури и винтидж предмети, предлагани от D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce).</p><h4>2. Автентичност и гаранция</h4><p>Всеки предмет е придружен от сертификат за автентичност и документ за консервационна реставрация. Реставрациите в ателието имат 24-месечна гаранция.</p><h4>3. Доставка и право на отказ</h4><p>Пратките се превозват в застраховани музейни каси. При дистанционни покупки от потребители в ЕС се прилага 14-дневно право на отказ от датата на доставка.</p>"
     },
     "privacy": {
       "title": "Политика за поверителност (ОРЗД)",
@@ -6421,7 +6421,7 @@ window.DERCOLE_LEGAL_LOCALES = {
   "hr": {
     "terms": {
       "title": "Uvjeti prodaje",
-      "html": "<h4>1. Predmet</h4><p>Ovim uvjetima uređuju se internetske kupnje i rezervacije umjetničkih djela, antiknog namještaja, skulptura i vintage predmeta koje nudi D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, PDV IT 00000000000).</p><h4>2. Autentičnost i jamstvo</h4><p>Svaki predmet dolazi s potvrdom o autentičnosti i dokumentacijom konzervatorske restauracije. Restauracije u radionici imaju 24-mjesečno jamstvo.</p><h4>3. Dostava i pravo na jednostrani raskid</h4><p>Pošiljke se prevoze u osiguranim muzejskim sanducima. Za kupnju na daljinu od strane potrošača u EU primjenjuje se pravo na raskid ugovora u roku od 14 dana od dostave.</p>"
+      "html": "<h4>1. Predmet</h4><p>Ovim uvjetima uređuju se internetske kupnje i rezervacije umjetničkih djela, antiknog namještaja, skulptura i vintage predmeta koje nudi D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce).</p><h4>2. Autentičnost i jamstvo</h4><p>Svaki predmet dolazi s potvrdom o autentičnosti i dokumentacijom konzervatorske restauracije. Restauracije u radionici imaju 24-mjesečno jamstvo.</p><h4>3. Dostava i pravo na jednostrani raskid</h4><p>Pošiljke se prevoze u osiguranim muzejskim sanducima. Za kupnju na daljinu od strane potrošača u EU primjenjuje se pravo na raskid ugovora u roku od 14 dana od dostave.</p>"
     },
     "privacy": {
       "title": "Pravila privatnosti (GDPR)",
@@ -6435,7 +6435,7 @@ window.DERCOLE_LEGAL_LOCALES = {
   "sl": {
     "terms": {
       "title": "Splošni pogoji prodaje",
-      "html": "<h4>1. Predmet</h4><p>Ti pogoji urejajo spletne nakupe in rezervacije umetniških del, starinskega pohištva, kipov in vintage predmetov, ki jih ponuja D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, DDV IT 00000000000).</p><h4>2. Pristnost in garancija</h4><p>Vsak predmet ima potrdilo o pristnosti in dokumentacijo o konservatorskem restavriranju. Za restavriranje v delavnici velja 24-mesečna garancija.</p><h4>3. Dostava in pravica do odstopa</h4><p>Pošiljke se prevažajo v zavarovanih muzejskih zabojih. Za nakupe na daljavo s strani potrošnikov v EU velja pravica do odstopa v 14 dneh od dostave.</p>"
+      "html": "<h4>1. Predmet</h4><p>Ti pogoji urejajo spletne nakupe in rezervacije umetniških del, starinskega pohištva, kipov in vintage predmetov, ki jih ponuja D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce).</p><h4>2. Pristnost in garancija</h4><p>Vsak predmet ima potrdilo o pristnosti in dokumentacijo o konservatorskem restavriranju. Za restavriranje v delavnici velja 24-mesečna garancija.</p><h4>3. Dostava in pravica do odstopa</h4><p>Pošiljke se prevažajo v zavarovanih muzejskih zabojih. Za nakupe na daljavo s strani potrošnikov v EU velja pravica do odstopa v 14 dneh od dostave.</p>"
     },
     "privacy": {
       "title": "Politika zasebnosti (GDPR)",
@@ -6449,7 +6449,7 @@ window.DERCOLE_LEGAL_LOCALES = {
   "et": {
     "terms": {
       "title": "Müügitingimused",
-      "html": "<h4>1. Ese</h4><p>Need tingimused reguleerivad ettevõtja D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, KMKR IT 00000000000) pakutavate kunstiteoste, antiikmööbli, skulptuuride ja vintage-esemete veebipõhiseid oste ning broneeringuid.</p><h4>2. Autentsus ja garantii</h4><p>Iga esemega kaasneb autentsussertifikaat ja konserveeriva restaureerimise dokumentatsioon. Töökojas tehtud restaureerimisel on 24-kuuline garantii.</p><h4>3. Tarne ja taganemisõigus</h4><p>Saadetisi transporditakse kindlustatud muuseumikastides. ELi tarbijate kauglepingute alusel tehtud ostude puhul kehtib 14-päevane taganemisõigus alates tarnimisest.</p>"
+      "html": "<h4>1. Ese</h4><p>Need tingimused reguleerivad ettevõtja D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce) pakutavate kunstiteoste, antiikmööbli, skulptuuride ja vintage-esemete veebipõhiseid oste ning broneeringuid.</p><h4>2. Autentsus ja garantii</h4><p>Iga esemega kaasneb autentsussertifikaat ja konserveeriva restaureerimise dokumentatsioon. Töökojas tehtud restaureerimisel on 24-kuuline garantii.</p><h4>3. Tarne ja taganemisõigus</h4><p>Saadetisi transporditakse kindlustatud muuseumikastides. ELi tarbijate kauglepingute alusel tehtud ostude puhul kehtib 14-päevane taganemisõigus alates tarnimisest.</p>"
     },
     "privacy": {
       "title": "Privaatsuspoliitika (GDPR)",
@@ -6463,7 +6463,7 @@ window.DERCOLE_LEGAL_LOCALES = {
   "lv": {
     "terms": {
       "title": "Pārdošanas noteikumi",
-      "html": "<h4>1. Priekšmets</h4><p>Šie noteikumi regulē tiešsaistes pirkumus un rezervācijas attiecībā uz mākslas darbiem, antīkām mēbelēm, skulptūrām un vintāžas priekšmetiem, ko piedāvā D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, PVN IT 00000000000).</p><h4>2. Autentiskums un garantija</h4><p>Katram priekšmetam pievienots autentiskuma sertifikāts un konservējošās restaurācijas apraksts. Darbnīcā veiktiem restaurācijas darbiem ir 24 mēnešu garantija.</p><h4>3. Piegāde un atteikuma tiesības</h4><p>Sūtījumi tiek pārvadāti apdrošinātās muzeju standarta kastēs. ES patērētāju distances pirkumiem piemēro 14 dienu atteikuma tiesības no piegādes dienas.</p>"
+      "html": "<h4>1. Priekšmets</h4><p>Šie noteikumi regulē tiešsaistes pirkumus un rezervācijas attiecībā uz mākslas darbiem, antīkām mēbelēm, skulptūrām un vintāžas priekšmetiem, ko piedāvā D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce).</p><h4>2. Autentiskums un garantija</h4><p>Katram priekšmetam pievienots autentiskuma sertifikāts un konservējošās restaurācijas apraksts. Darbnīcā veiktiem restaurācijas darbiem ir 24 mēnešu garantija.</p><h4>3. Piegāde un atteikuma tiesības</h4><p>Sūtījumi tiek pārvadāti apdrošinātās muzeju standarta kastēs. ES patērētāju distances pirkumiem piemēro 14 dienu atteikuma tiesības no piegādes dienas.</p>"
     },
     "privacy": {
       "title": "Privātuma politika (VDAR)",
@@ -6477,7 +6477,7 @@ window.DERCOLE_LEGAL_LOCALES = {
   "lt": {
     "terms": {
       "title": "Pardavimo sąlygos",
-      "html": "<h4>1. Dalykas</h4><p>Šios sąlygos reglamentuoja D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, PVM IT 00000000000) siūlomų meno kūrinių, antikvarinių baldų, skulptūrų ir vintažinių daiktų pirkimą internetu bei rezervavimą.</p><h4>2. Autentiškumas ir garantija</h4><p>Kiekvienas daiktas pateikiamas su autentiškumo sertifikatu ir konservuojamojo restauravimo dokumentu. Dirbtuvėse atliktam restauravimui taikoma 24 mėnesių garantija.</p><h4>3. Pristatymas ir atsisakymo teisė</h4><p>Siuntos gabenamos apdraustose muziejinėse dėžėse. ES vartotojams perkant nuotoliniu būdu taikoma 14 dienų atsisakymo teisė nuo pristatymo.</p>"
+      "html": "<h4>1. Dalykas</h4><p>Šios sąlygos reglamentuoja D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce) siūlomų meno kūrinių, antikvarinių baldų, skulptūrų ir vintažinių daiktų pirkimą internetu bei rezervavimą.</p><h4>2. Autentiškumas ir garantija</h4><p>Kiekvienas daiktas pateikiamas su autentiškumo sertifikatu ir konservuojamojo restauravimo dokumentu. Dirbtuvėse atliktam restauravimui taikoma 24 mėnesių garantija.</p><h4>3. Pristatymas ir atsisakymo teisė</h4><p>Siuntos gabenamos apdraustose muziejinėse dėžėse. ES vartotojams perkant nuotoliniu būdu taikoma 14 dienų atsisakymo teisė nuo pristatymo.</p>"
     },
     "privacy": {
       "title": "Privatumo politika (BDAR)",
@@ -6491,7 +6491,7 @@ window.DERCOLE_LEGAL_LOCALES = {
   "mt": {
     "terms": {
       "title": "Termini u kundizzjonijiet tal-bejgħ",
-      "html": "<h4>1. Suġġett</h4><p>Dawn it-termini jirregolaw ix-xiri onlajn u r-riżervazzjonijiet ta’ opri tal-arti, għamara antika, skulturi u oġġetti vintage offruti minn D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, VAT IT 00000000000).</p><h4>2. Awtentiċità u garanzija</h4><p>Kull biċċa tiġi b’ċertifikat ta’ awtentiċità u dokument ta’ restawr konservattiv. Ir-restawr li jsir fil-ħanut għandu garanzija ta’ 24 xahar.</p><h4>3. Kunsinna u dritt ta’ rtirar</h4><p>Il-kunsinni jivvjaġġaw f’kaxxi ta’ standard mużewali assigurati. Għax-xiri mill-bogħod mill-konsumaturi tal-UE japplika dritt ta’ rtirar ta’ 14-il jum mill-kunsinna.</p>"
+      "html": "<h4>1. Suġġett</h4><p>Dawn it-termini jirregolaw ix-xiri onlajn u r-riżervazzjonijiet ta’ opri tal-arti, għamara antika, skulturi u oġġetti vintage offruti minn D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce).</p><h4>2. Awtentiċità u garanzija</h4><p>Kull biċċa tiġi b’ċertifikat ta’ awtentiċità u dokument ta’ restawr konservattiv. Ir-restawr li jsir fil-ħanut għandu garanzija ta’ 24 xahar.</p><h4>3. Kunsinna u dritt ta’ rtirar</h4><p>Il-kunsinni jivvjaġġaw f’kaxxi ta’ standard mużewali assigurati. Għax-xiri mill-bogħod mill-konsumaturi tal-UE japplika dritt ta’ rtirar ta’ 14-il jum mill-kunsinna.</p>"
     },
     "privacy": {
       "title": "Politika ta’ privatezza (GDPR)",
@@ -6505,7 +6505,7 @@ window.DERCOLE_LEGAL_LOCALES = {
   "ga": {
     "terms": {
       "title": "Téarmaí agus coinníollacha díola",
-      "html": "<h4>1. Ábhar</h4><p>Rialaíonn na téarmaí seo ceannacháin ar líne agus áirithintí ar shaothair ealaíne, troscán seanda, dealbha agus earraí seanré a thairgeann D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, CBL IT 00000000000).</p><h4>2. Barántúlacht agus ráthaíocht</h4><p>Tagann deimhniú barántúlachta agus bileog athchóirithe chaomhnaithe le gach píosa. Tá ráthaíocht 24 mí ar athchóiriú a dhéantar sa cheardlann.</p><h4>3. Loingseoireacht agus ceart aistarraingthe</h4><p>Iompraítear lastais i gcliathbhoscaí muirmhúsaeim faoi árachas. Tá ceart aistarraingthe 14 lá ón seachadadh i bhfeidhm ar cheannacháin chian-díola ag tomhaltóirí san AE.</p>"
+      "html": "<h4>1. Ábhar</h4><p>Rialaíonn na téarmaí seo ceannacháin ar líne agus áirithintí ar shaothair ealaíne, troscán seanda, dealbha agus earraí seanré a thairgeann D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce).</p><h4>2. Barántúlacht agus ráthaíocht</h4><p>Tagann deimhniú barántúlachta agus bileog athchóirithe chaomhnaithe le gach píosa. Tá ráthaíocht 24 mí ar athchóiriú a dhéantar sa cheardlann.</p><h4>3. Loingseoireacht agus ceart aistarraingthe</h4><p>Iompraítear lastais i gcliathbhoscaí muirmhúsaeim faoi árachas. Tá ceart aistarraingthe 14 lá ón seachadadh i bhfeidhm ar cheannacháin chian-díola ag tomhaltóirí san AE.</p>"
     },
     "privacy": {
       "title": "Polasaí príobháideachais (RGCS)",
@@ -6519,7 +6519,7 @@ window.DERCOLE_LEGAL_LOCALES = {
   "tr": {
     "terms": {
       "title": "Satış hüküm ve koşulları",
-      "html": "<h4>1. Konu</h4><p>Bu koşullar, D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, KDV IT 00000000000) tarafından sunulan sanat eserleri, antika mobilyalar, heykeller ve vintage objelerin çevrimiçi ve rezervasyonlu satın alımlarını düzenler.</p><h4>2. Özgünlük ve garanti</h4><p>Her parçayla birlikte özgünlük sertifikası ve koruyucu restorasyon belgesi verilir. Atölyede gerçekleştirilen restorasyonlar 24 ay garantilidir.</p><h4>3. Gönderim ve cayma hakkı</h4><p>Gönderiler sigortalı müze kasalarında taşınır. AB tüketicilerinin mesafeli alımlarında teslimattan itibaren 14 günlük cayma hakkı geçerlidir.</p>"
+      "html": "<h4>1. Konu</h4><p>Bu koşullar, D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce) tarafından sunulan sanat eserleri, antika mobilyalar, heykeller ve vintage objelerin çevrimiçi ve rezervasyonlu satın alımlarını düzenler.</p><h4>2. Özgünlük ve garanti</h4><p>Her parçayla birlikte özgünlük sertifikası ve koruyucu restorasyon belgesi verilir. Atölyede gerçekleştirilen restorasyonlar 24 ay garantilidir.</p><h4>3. Gönderim ve cayma hakkı</h4><p>Gönderiler sigortalı müze kasalarında taşınır. AB tüketicilerinin mesafeli alımlarında teslimattan itibaren 14 günlük cayma hakkı geçerlidir.</p>"
     },
     "privacy": {
       "title": "Gizlilik politikası (GDPR)",
@@ -6533,7 +6533,7 @@ window.DERCOLE_LEGAL_LOCALES = {
   "ru": {
     "terms": {
       "title": "Условия продажи",
-      "html": "<h4>1. Предмет</h4><p>Настоящие условия регулируют онлайн-покупки и бронирование произведений искусства, антикварной мебели, скульптур и винтажных предметов, предлагаемых D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, НДС IT 00000000000).</p><h4>2. Подлинность и гарантия</h4><p>Каждый предмет сопровождается сертификатом подлинности и документом о консервационной реставрации. На реставрацию, выполненную в мастерской, действует гарантия 24 месяца.</p><h4>3. Доставка и право на отказ</h4><p>Отправления перевозятся в застрахованных музейных ящиках. При дистанционных покупках потребителей из ЕС действует 14-дневное право на отказ с момента доставки.</p>"
+      "html": "<h4>1. Предмет</h4><p>Настоящие условия регулируют онлайн-покупки и бронирование произведений искусства, антикварной мебели, скульптур и винтажных предметов, предлагаемых D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce).</p><h4>2. Подлинность и гарантия</h4><p>Каждый предмет сопровождается сертификатом подлинности и документом о консервационной реставрации. На реставрацию, выполненную в мастерской, действует гарантия 24 месяца.</p><h4>3. Доставка и право на отказ</h4><p>Отправления перевозятся в застрахованных музейных ящиках. При дистанционных покупках потребителей из ЕС действует 14-дневное право на отказ с момента доставки.</p>"
     },
     "privacy": {
       "title": "Политика конфиденциальности (GDPR)",
@@ -6547,7 +6547,7 @@ window.DERCOLE_LEGAL_LOCALES = {
   "uk": {
     "terms": {
       "title": "Умови продажу",
-      "html": "<h4>1. Предмет</h4><p>Ці умови регулюють онлайн-покупки та резервування творів мистецтва, антикварних меблів, скульптур і вінтажних предметів, які пропонує D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, ПДВ IT 00000000000).</p><h4>2. Автентичність і гарантія</h4><p>Кожен предмет супроводжується сертифікатом автентичності та документом про консерваційну реставрацію. На реставрацію, виконану в майстерні, надається гарантія 24 місяці.</p><h4>3. Доставка та право на відмову</h4><p>Відправлення перевозяться в застрахованих музейних ящиках. Для дистанційних покупок споживачів ЄС діє право на відмову протягом 14 днів від доставки.</p>"
+      "html": "<h4>1. Предмет</h4><p>Ці умови регулюють онлайн-покупки та резервування творів мистецтва, антикварних меблів, скульптур і вінтажних предметів, які пропонує D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce).</p><h4>2. Автентичність і гарантія</h4><p>Кожен предмет супроводжується сертифікатом автентичності та документом про консерваційну реставрацію. На реставрацію, виконану в майстерні, надається гарантія 24 місяці.</p><h4>3. Доставка та право на відмову</h4><p>Відправлення перевозяться в застрахованих музейних ящиках. Для дистанційних покупок споживачів ЄС діє право на відмову протягом 14 днів від доставки.</p>"
     },
     "privacy": {
       "title": "Політика конфіденційності (GDPR)",
@@ -6561,7 +6561,7 @@ window.DERCOLE_LEGAL_LOCALES = {
   "zh": {
     "terms": {
       "title": "销售条款与条件",
-      "html": "<h4>1. 适用范围</h4><p>本条款适用于 D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, 税号 IT 00000000000) 提供的艺术品、古董家具、雕塑及复古物件的在线购买和预订购买。</p><h4>2. 真品认证与保修</h4><p>每件物品均附真品证书和保护性修复记录。工坊进行的修复享有24个月保修。</p><h4>3. 运输与撤回权</h4><p>货物通过投保的博物馆级木箱运输。欧盟消费者进行远程购买时，自交付之日起享有14天撤回权。</p>"
+      "html": "<h4>1. 适用范围</h4><p>本条款适用于 D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce) 提供的艺术品、古董家具、雕塑及复古物件的在线购买和预订购买。</p><h4>2. 真品认证与保修</h4><p>每件物品均附真品证书和保护性修复记录。工坊进行的修复享有24个月保修。</p><h4>3. 运输与撤回权</h4><p>货物通过投保的博物馆级木箱运输。欧盟消费者进行远程购买时，自交付之日起享有14天撤回权。</p>"
     },
     "privacy": {
       "title": "隐私政策（GDPR）",
@@ -6575,7 +6575,7 @@ window.DERCOLE_LEGAL_LOCALES = {
   "ja": {
     "terms": {
       "title": "販売利用規約",
-      "html": "<h4>1. 対象</h4><p>本規約は、D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, VAT IT 00000000000) が提供する美術品、アンティーク家具、彫刻、ヴィンテージ品のオンライン購入および予約購入に適用されます。</p><h4>2. 真正性・保証</h4><p>各商品には真正性証明書と保存修復の記録が付属します。工房で行われた修復には24か月の保証が付きます。</p><h4>3. 配送と撤回権</h4><p>作品は保険付きの美術館仕様木箱で配送されます。EUの消費者による通信販売の購入には、引渡しから14日間の撤回権が適用されます。</p>"
+      "html": "<h4>1. 対象</h4><p>本規約は、D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce) が提供する美術品、アンティーク家具、彫刻、ヴィンテージ品のオンライン購入および予約購入に適用されます。</p><h4>2. 真正性・保証</h4><p>各商品には真正性証明書と保存修復の記録が付属します。工房で行われた修復には24か月の保証が付きます。</p><h4>3. 配送と撤回権</h4><p>作品は保険付きの美術館仕様木箱で配送されます。EUの消費者による通信販売の購入には、引渡しから14日間の撤回権が適用されます。</p>"
     },
     "privacy": {
       "title": "プライバシーポリシー（GDPR）",
@@ -6589,7 +6589,7 @@ window.DERCOLE_LEGAL_LOCALES = {
   "ko": {
     "terms": {
       "title": "판매 약관",
-      "html": "<h4>1. 적용 대상</h4><p>본 약관은 D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, VAT IT 00000000000)에서 제공하는 미술품, 앤티크 가구, 조각품 및 빈티지 물품의 온라인 구매와 예약 구매에 적용됩니다.</p><h4>2. 진품 인증 및 보증</h4><p>모든 작품에는 진품 증명서와 보존 복원 기록이 제공됩니다. 공방에서 진행한 복원에는 24개월 보증이 적용됩니다.</p><h4>3. 배송 및 철회권</h4><p>배송 물품은 보험이 적용된 박물관 규격 상자에 담겨 운송됩니다. EU 소비자의 원격 구매에는 배송일로부터 14일간의 철회권이 적용됩니다.</p>"
+      "html": "<h4>1. 적용 대상</h4><p>본 약관은 D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce)에서 제공하는 미술품, 앤티크 가구, 조각품 및 빈티지 물품의 온라인 구매와 예약 구매에 적용됩니다.</p><h4>2. 진품 인증 및 보증</h4><p>모든 작품에는 진품 증명서와 보존 복원 기록이 제공됩니다. 공방에서 진행한 복원에는 24개월 보증이 적용됩니다.</p><h4>3. 배송 및 철회권</h4><p>배송 물품은 보험이 적용된 박물관 규격 상자에 담겨 운송됩니다. EU 소비자의 원격 구매에는 배송일로부터 14일간의 철회권이 적용됩니다.</p>"
     },
     "privacy": {
       "title": "개인정보 처리방침(GDPR)",
@@ -6603,7 +6603,7 @@ window.DERCOLE_LEGAL_LOCALES = {
   "ar": {
     "terms": {
       "title": "شروط وأحكام البيع",
-      "html": "<h4>1. النطاق</h4><p>تنظم هذه الشروط عمليات الشراء عبر الإنترنت والشراء بالحجز للأعمال الفنية والأثاث العتيق والمنحوتات والقطع الفينتاج التي تقدمها D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, ضريبة IT 00000000000).</p><h4>2. الأصالة والضمان</h4><p>تأتي كل قطعة مع شهادة أصالة ووثيقة ترميم تحفظي. تحمل الترميمات المنجزة في الورشة ضماناً لمدة 24 شهراً.</p><h4>3. الشحن وحق العدول</h4><p>تنقل الشحنات في صناديق متحفية مؤمن عليها. بالنسبة للمشتريات عن بعد التي يقوم بها مستهلكو الاتحاد الأوروبي، يسري حق العدول لمدة 14 يوماً من التسليم.</p>"
+      "html": "<h4>1. النطاق</h4><p>تنظم هذه الشروط عمليات الشراء عبر الإنترنت والشراء بالحجز للأعمال الفنية والأثاث العتيق والمنحوتات والقطع الفينتاج التي تقدمها D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce).</p><h4>2. الأصالة والضمان</h4><p>تأتي كل قطعة مع شهادة أصالة ووثيقة ترميم تحفظي. تحمل الترميمات المنجزة في الورشة ضماناً لمدة 24 شهراً.</p><h4>3. الشحن وحق العدول</h4><p>تنقل الشحنات في صناديق متحفية مؤمن عليها. بالنسبة للمشتريات عن بعد التي يقوم بها مستهلكو الاتحاد الأوروبي، يسري حق العدول لمدة 14 يوماً من التسليم.</p>"
     },
     "privacy": {
       "title": "سياسة الخصوصية (GDPR)",
@@ -6617,7 +6617,7 @@ window.DERCOLE_LEGAL_LOCALES = {
   "he": {
     "terms": {
       "title": "תנאי מכירה",
-      "html": "<h4>1. נושא</h4><p>תנאים אלה חלים על רכישות מקוונות ורכישות בהזמנה מראש של יצירות אמנות, ריהוט עתיק, פסלים ופריטי וינטג׳ המוצעים על ידי D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, מע״מ IT 00000000000).</p><h4>2. אותנטיות ואחריות</h4><p>כל פריט מגיע עם תעודת אותנטיות וגיליון שימור ושחזור. עבודות השחזור בסדנה מכוסות באחריות של 24 חודשים.</p><h4>3. משלוח וזכות ביטול</h4><p>משלוחים מועברים בארגזים בתקן מוזיאלי עם ביטוח. ברכישות מרחוק של צרכני האיחוד האירופי קיימת זכות ביטול של 14 יום ממועד המסירה.</p>"
+      "html": "<h4>1. נושא</h4><p>תנאים אלה חלים על רכישות מקוונות ורכישות בהזמנה מראש של יצירות אמנות, ריהוט עתיק, פסלים ופריטי וינטג׳ המוצעים על ידי D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce).</p><h4>2. אותנטיות ואחריות</h4><p>כל פריט מגיע עם תעודת אותנטיות וגיליון שימור ושחזור. עבודות השחזור בסדנה מכוסות באחריות של 24 חודשים.</p><h4>3. משלוח וזכות ביטול</h4><p>משלוחים מועברים בארגזים בתקן מוזיאלי עם ביטוח. ברכישות מרחוק של צרכני האיחוד האירופי קיימת זכות ביטול של 14 יום ממועד המסירה.</p>"
     },
     "privacy": {
       "title": "מדיניות פרטיות (GDPR)",
@@ -6631,7 +6631,7 @@ window.DERCOLE_LEGAL_LOCALES = {
   "fa": {
     "terms": {
       "title": "شرایط و ضوابط فروش",
-      "html": "<h4>1. موضوع</h4><p>این شرایط بر خرید آنلاین و خرید از طریق رزرو آثار هنری، مبلمان عتیقه، مجسمه‌ها و اشیای وینتیج عرضه‌شده توسط D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, مالیات IT 00000000000) حاکم است.</p><h4>2. اصالت و ضمانت</h4><p>هر قطعه همراه با گواهی اصالت و برگه مرمت حفاظتی ارائه می‌شود. مرمت‌های انجام‌شده در کارگاه دارای ضمانت ۲۴ ماهه هستند.</p><h4>3. ارسال و حق انصراف</h4><p>محموله‌ها در جعبه‌های موزه‌ای بیمه‌شده حمل می‌شوند. برای خریدهای از راه دور مصرف‌کنندگان اتحادیه اروپا، حق انصراف ۱۴ روزه از زمان تحویل اعمال می‌شود.</p>"
+      "html": "<h4>1. موضوع</h4><p>این شرایط بر خرید آنلاین و خرید از طریق رزرو آثار هنری، مبلمان عتیقه، مجسمه‌ها و اشیای وینتیج عرضه‌شده توسط D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce) حاکم است.</p><h4>2. اصالت و ضمانت</h4><p>هر قطعه همراه با گواهی اصالت و برگه مرمت حفاظتی ارائه می‌شود. مرمت‌های انجام‌شده در کارگاه دارای ضمانت ۲۴ ماهه هستند.</p><h4>3. ارسال و حق انصراف</h4><p>محموله‌ها در جعبه‌های موزه‌ای بیمه‌شده حمل می‌شوند. برای خریدهای از راه دور مصرف‌کنندگان اتحادیه اروپا، حق انصراف ۱۴ روزه از زمان تحویل اعمال می‌شود.</p>"
     },
     "privacy": {
       "title": "سیاست حریم خصوصی (GDPR)",
@@ -6645,7 +6645,7 @@ window.DERCOLE_LEGAL_LOCALES = {
   "ur": {
     "terms": {
       "title": "فروخت کی شرائط و ضوابط",
-      "html": "<h4>1. موضوع</h4><p>یہ شرائط D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, ٹیکس IT 00000000000) کی طرف سے پیش کردہ فن پاروں، قدیم فرنیچر، مجسموں اور ونٹیج اشیاء کی آن لائن خریداری اور بکنگ والی خریداری پر لاگو ہوتی ہیں۔</p><h4>2. اصلیت اور وارنٹی</h4><p>ہر چیز کے ساتھ اصلیت کا سرٹیفکیٹ اور تحفظی بحالی کی دستاویز فراہم کی جاتی ہے۔ ورکشاپ میں کی گئی بحالی کی 24 ماہ کی وارنٹی ہے۔</p><h4>3. ترسیل اور دستبرداری کا حق</h4><p>اشیاء بیمہ شدہ عجائب گھر کے معیار کے صندوقوں میں منتقل ہوتی ہیں۔ یورپی یونین کے صارفین کی دور سے خریداری کے لیے ڈلیوری کے بعد 14 دن کا حقِ دستبرداری لاگو ہوتا ہے۔</p>"
+      "html": "<h4>1. موضوع</h4><p>یہ شرائط D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce) کی طرف سے پیش کردہ فن پاروں، قدیم فرنیچر، مجسموں اور ونٹیج اشیاء کی آن لائن خریداری اور بکنگ والی خریداری پر لاگو ہوتی ہیں۔</p><h4>2. اصلیت اور وارنٹی</h4><p>ہر چیز کے ساتھ اصلیت کا سرٹیفکیٹ اور تحفظی بحالی کی دستاویز فراہم کی جاتی ہے۔ ورکشاپ میں کی گئی بحالی کی 24 ماہ کی وارنٹی ہے۔</p><h4>3. ترسیل اور دستبرداری کا حق</h4><p>اشیاء بیمہ شدہ عجائب گھر کے معیار کے صندوقوں میں منتقل ہوتی ہیں۔ یورپی یونین کے صارفین کی دور سے خریداری کے لیے ڈلیوری کے بعد 14 دن کا حقِ دستبرداری لاگو ہوتا ہے۔</p>"
     },
     "privacy": {
       "title": "رازداری کی پالیسی (GDPR)",
@@ -6659,7 +6659,7 @@ window.DERCOLE_LEGAL_LOCALES = {
   "hi": {
     "terms": {
       "title": "बिक्री के नियम और शर्तें",
-      "html": "<h4>1. विषय</h4><p>ये शर्तें D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, कर IT 00000000000) द्वारा प्रस्तुत कलाकृतियों, प्राचीन फर्नीचर, मूर्तियों और विंटेज वस्तुओं की ऑनलाइन और आरक्षित खरीद पर लागू होती हैं।</p><h4>2. प्रामाणिकता और वारंटी</h4><p>हर वस्तु के साथ प्रामाणिकता प्रमाणपत्र और संरक्षणात्मक पुनर्स्थापन का विवरण मिलता है। कार्यशाला में किए गए पुनर्स्थापन पर 24 महीने की वारंटी है।</p><h4>3. शिपिंग और वापसी का अधिकार</h4><p>वस्तुएँ बीमाकृत संग्रहालय-मानक बक्सों में भेजी जाती हैं। यूरोपीय संघ के उपभोक्ताओं की दूरस्थ खरीद पर डिलीवरी से 14 दिनों का अनुबंध से हटने का अधिकार लागू है।</p>"
+      "html": "<h4>1. विषय</h4><p>ये शर्तें D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce) द्वारा प्रस्तुत कलाकृतियों, प्राचीन फर्नीचर, मूर्तियों और विंटेज वस्तुओं की ऑनलाइन और आरक्षित खरीद पर लागू होती हैं।</p><h4>2. प्रामाणिकता और वारंटी</h4><p>हर वस्तु के साथ प्रामाणिकता प्रमाणपत्र और संरक्षणात्मक पुनर्स्थापन का विवरण मिलता है। कार्यशाला में किए गए पुनर्स्थापन पर 24 महीने की वारंटी है।</p><h4>3. शिपिंग और वापसी का अधिकार</h4><p>वस्तुएँ बीमाकृत संग्रहालय-मानक बक्सों में भेजी जाती हैं। यूरोपीय संघ के उपभोक्ताओं की दूरस्थ खरीद पर डिलीवरी से 14 दिनों का अनुबंध से हटने का अधिकार लागू है।</p>"
     },
     "privacy": {
       "title": "गोपनीयता नीति (GDPR)",
@@ -6673,7 +6673,7 @@ window.DERCOLE_LEGAL_LOCALES = {
   "bn": {
     "terms": {
       "title": "বিক্রয়ের শর্তাবলি",
-      "html": "<h4>1. বিষয়</h4><p>এই শর্তাবলি D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, ভ্যাট IT 00000000000) কর্তৃক প্রদত্ত শিল্পকর্ম, প্রাচীন আসবাব, ভাস্কর্য ও ভিন্টেজ সামগ্রীর অনলাইন ও সংরক্ষণপূর্বক কেনাকাটা নিয়ন্ত্রণ করে।</p><h4>2. সত্যতা ও ওয়ারেন্টি</h4><p>প্রতিটি সামগ্রীর সঙ্গে সত্যতার সনদ এবং সংরক্ষণমূলক পুনরুদ্ধারের নথি থাকে। কর্মশালায় করা পুনরুদ্ধারে ২৪ মাসের ওয়ারেন্টি রয়েছে।</p><h4>3. পরিবহন ও প্রত্যাহারের অধিকার</h4><p>পণ্য বীমাকৃত জাদুঘর-মানের বাক্সে পরিবহন করা হয়। ইইউ ভোক্তাদের দূরবর্তী কেনাকাটায় সরবরাহের পর থেকে ১৪ দিনের চুক্তি প্রত্যাহারের অধিকার প্রযোজ্য।</p>"
+      "html": "<h4>1. বিষয়</h4><p>এই শর্তাবলি D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce) কর্তৃক প্রদত্ত শিল্পকর্ম, প্রাচীন আসবাব, ভাস্কর্য ও ভিন্টেজ সামগ্রীর অনলাইন ও সংরক্ষণপূর্বক কেনাকাটা নিয়ন্ত্রণ করে।</p><h4>2. সত্যতা ও ওয়ারেন্টি</h4><p>প্রতিটি সামগ্রীর সঙ্গে সত্যতার সনদ এবং সংরক্ষণমূলক পুনরুদ্ধারের নথি থাকে। কর্মশালায় করা পুনরুদ্ধারে ২৪ মাসের ওয়ারেন্টি রয়েছে।</p><h4>3. পরিবহন ও প্রত্যাহারের অধিকার</h4><p>পণ্য বীমাকৃত জাদুঘর-মানের বাক্সে পরিবহন করা হয়। ইইউ ভোক্তাদের দূরবর্তী কেনাকাটায় সরবরাহের পর থেকে ১৪ দিনের চুক্তি প্রত্যাহারের অধিকার প্রযোজ্য।</p>"
     },
     "privacy": {
       "title": "গোপনীয়তা নীতি (GDPR)",
@@ -6687,7 +6687,7 @@ window.DERCOLE_LEGAL_LOCALES = {
   "th": {
     "terms": {
       "title": "ข้อกำหนดและเงื่อนไขการขาย",
-      "html": "<h4>1. ขอบเขต</h4><p>ข้อกำหนดเหล่านี้ควบคุมการซื้อออนไลน์และการซื้อโดยการจองผลงานศิลปะ เฟอร์นิเจอร์โบราณ ประติมากรรม และสิ่งของวินเทจที่นำเสนอโดย D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, VAT IT 00000000000)</p><h4>2. ความแท้และการรับประกัน</h4><p>ทุกชิ้นมาพร้อมใบรับรองความแท้และเอกสารการบูรณะเชิงอนุรักษ์ การบูรณะในเวิร์กชอปรับประกัน 24 เดือน</p><h4>3. การจัดส่งและสิทธิในการถอนตัว</h4><p>สินค้าขนส่งในลังมาตรฐานพิพิธภัณฑ์ที่มีประกัน สำหรับการซื้อทางไกลโดยผู้บริโภคในสหภาพยุโรป มีสิทธิถอนตัวภายใน 14 วันนับจากการส่งมอบ</p>"
+      "html": "<h4>1. ขอบเขต</h4><p>ข้อกำหนดเหล่านี้ควบคุมการซื้อออนไลน์และการซื้อโดยการจองผลงานศิลปะ เฟอร์นิเจอร์โบราณ ประติมากรรม และสิ่งของวินเทจที่นำเสนอโดย D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce)</p><h4>2. ความแท้และการรับประกัน</h4><p>ทุกชิ้นมาพร้อมใบรับรองความแท้และเอกสารการบูรณะเชิงอนุรักษ์ การบูรณะในเวิร์กชอปรับประกัน 24 เดือน</p><h4>3. การจัดส่งและสิทธิในการถอนตัว</h4><p>สินค้าขนส่งในลังมาตรฐานพิพิธภัณฑ์ที่มีประกัน สำหรับการซื้อทางไกลโดยผู้บริโภคในสหภาพยุโรป มีสิทธิถอนตัวภายใน 14 วันนับจากการส่งมอบ</p>"
     },
     "privacy": {
       "title": "นโยบายความเป็นส่วนตัว (GDPR)",
@@ -6701,7 +6701,7 @@ window.DERCOLE_LEGAL_LOCALES = {
   "vi": {
     "terms": {
       "title": "Điều khoản và điều kiện bán hàng",
-      "html": "<h4>1. Đối tượng điều chỉnh</h4><p>Các điều khoản này điều chỉnh việc mua trực tuyến và mua theo hình thức đặt trước các tác phẩm nghệ thuật, nội thất cổ, tác phẩm điêu khắc và đồ vật vintage do D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, VAT IT 00000000000) cung cấp.</p><h4>2. Tính xác thực và bảo hành</h4><p>Mỗi món đồ đi kèm chứng nhận xác thực và hồ sơ phục chế bảo tồn. Công việc phục chế tại xưởng được bảo hành 24 tháng.</p><h4>3. Vận chuyển và quyền rút khỏi hợp đồng</h4><p>Hàng được vận chuyển trong thùng gỗ tiêu chuẩn bảo tàng có bảo hiểm. Đối với việc mua từ xa của người tiêu dùng EU, quyền rút khỏi hợp đồng có thời hạn 14 ngày kể từ khi giao hàng.</p>"
+      "html": "<h4>1. Đối tượng điều chỉnh</h4><p>Các điều khoản này điều chỉnh việc mua trực tuyến và mua theo hình thức đặt trước các tác phẩm nghệ thuật, nội thất cổ, tác phẩm điêu khắc và đồ vật vintage do D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce) cung cấp.</p><h4>2. Tính xác thực và bảo hành</h4><p>Mỗi món đồ đi kèm chứng nhận xác thực và hồ sơ phục chế bảo tồn. Công việc phục chế tại xưởng được bảo hành 24 tháng.</p><h4>3. Vận chuyển và quyền rút khỏi hợp đồng</h4><p>Hàng được vận chuyển trong thùng gỗ tiêu chuẩn bảo tàng có bảo hiểm. Đối với việc mua từ xa của người tiêu dùng EU, quyền rút khỏi hợp đồng có thời hạn 14 ngày kể từ khi giao hàng.</p>"
     },
     "privacy": {
       "title": "Chính sách quyền riêng tư (GDPR)",
@@ -6715,7 +6715,7 @@ window.DERCOLE_LEGAL_LOCALES = {
   "id": {
     "terms": {
       "title": "Syarat dan ketentuan penjualan",
-      "html": "<h4>1. Ruang lingkup</h4><p>Ketentuan ini mengatur pembelian daring dan pembelian melalui pemesanan karya seni, furnitur antik, patung, dan benda vintage yang ditawarkan oleh D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce, PPN IT 00000000000).</p><h4>2. Keaslian dan garansi</h4><p>Setiap benda dilengkapi sertifikat keaslian serta lembar dokumentasi restorasi konservatif. Restorasi yang dilakukan di bengkel bergaransi 24 bulan.</p><h4>3. Pengiriman dan hak pembatalan</h4><p>Kiriman diangkut dalam peti berstandar museum yang diasuransikan. Untuk pembelian jarak jauh oleh konsumen UE, berlaku hak pembatalan selama 14 hari sejak barang diterima.</p>"
+      "html": "<h4>1. Ruang lingkup</h4><p>Ketentuan ini mengatur pembelian daring dan pembelian melalui pemesanan karya seni, furnitur antik, patung, dan benda vintage yang ditawarkan oleh D’Ercole Antichità &amp; Vintage (Via di Leuca, 57 — 73100 Lecce).</p><h4>2. Keaslian dan garansi</h4><p>Setiap benda dilengkapi sertifikat keaslian serta lembar dokumentasi restorasi konservatif. Restorasi yang dilakukan di bengkel bergaransi 24 bulan.</p><h4>3. Pengiriman dan hak pembatalan</h4><p>Kiriman diangkut dalam peti berstandar museum yang diasuransikan. Untuk pembelian jarak jauh oleh konsumen UE, berlaku hak pembatalan selama 14 hari sejak barang diterima.</p>"
     },
     "privacy": {
       "title": "Kebijakan privasi (GDPR)",

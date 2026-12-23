@@ -1,6 +1,6 @@
 'use client';
 import { useRef, useState } from 'react';
-import { LangMeta, translate } from '../i18n/languages';
+import { LangMeta, translate, assetUrl } from '../i18n/languages';
 
 export function BeforeAfterSlider({ lang }: { lang: LangMeta }) {
   const wrapRef = useRef<HTMLDivElement | null>(null);
@@ -19,7 +19,7 @@ export function BeforeAfterSlider({ lang }: { lang: LangMeta }) {
       ref={wrapRef}
       className="ba-wrap"
       role="slider"
-      aria-label="Confronto prima e dopo il restauro"
+      aria-label={translate(lang.code, "baTitle")}
       aria-valuemin={0}
       aria-valuemax={100}
       aria-valuenow={Math.round(pos)}
@@ -31,9 +31,9 @@ export function BeforeAfterSlider({ lang }: { lang: LangMeta }) {
         if (e.key === 'ArrowRight') setPos(p => Math.min(96, p + 4));
       }}
     >
-      <img className="before" src="/assets/mobili-1.jpg" alt="Comò barocco prima del restauro a gommalacca" />
+      <img className="before" src={assetUrl("assets/mobili-1.jpg")} alt={translate(lang.code, "before")} />
       <div className="ba-clip" style={{ clipPath: `inset(0 ${100 - pos}% 0 0)` }}>
-        <img src="/assets/mobili-1.jpg" alt="Comò barocco dopo il restauro a gommalacca" />
+        <img src={assetUrl("assets/mobili-1.jpg")} alt={translate(lang.code, "after")} />
       </div>
       <span className="ba-label l">{translate(lang.code, 'after')}</span>
       <span className="ba-label r">{translate(lang.code, 'before')}</span>
@@ -43,3 +43,4 @@ export function BeforeAfterSlider({ lang }: { lang: LangMeta }) {
     </div>
   );
 }
+

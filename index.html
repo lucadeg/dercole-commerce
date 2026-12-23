@@ -33,7 +33,6 @@
   "name": "D'Ercole Antichità & Vintage",
   "image": "https://lucadeg.github.io/dercole-commerce/assets/hero-bottega.jpg",
   "url": "https://lucadeg.github.io/dercole-commerce/",
-  "telephone": "+39 0832 000000",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "Via di Leuca, 57",
@@ -904,6 +903,7 @@ a{color:inherit;text-decoration:none}
 /* Father & son unified transparent portrait handles Chapter 0 cleanly without overlapping wood props */
 
 </style>
+<link rel="stylesheet" href="assets/mobile.css">
 </head>
 <body>
 <div class="promo-ribbon" role="region" aria-label="Promozione">
@@ -916,11 +916,12 @@ a{color:inherit;text-decoration:none}
 
 <!-- Persistent Minimal Header -->
 <header id="header">
+  <button type="button" class="tour-menu" aria-expanded="false" aria-controls="tour-nav" aria-label="Menu"></button>
   <a href="#top" class="brand" id="nav-brand">
     <strong>D’ERCOLE</strong>
     <span>Antichità &amp; Vintage • Lecce</span>
   </a>
-  <nav class="nav-links" aria-label="Navigazione percorso">
+  <nav id="tour-nav" class="nav-links" aria-label="Navigazione percorso">
     <button type="button" data-jump="0">La Soglia</button>
     <button type="button" data-jump="0.34">La Storia</button>
     <button type="button" data-jump="0.50">Le Gallerie</button>
@@ -1000,7 +1001,6 @@ a{color:inherit;text-decoration:none}
       <div class="wall-plaque-card">
         <h4>Contatti Diretti</h4>
         <ul>
-          <li>Tel / WA: <a href="tel:+390832000000">+39 0832 000 000</a></li>
           <li>Email: <a href="mailto:info@dercoleantichita.it">info@dercoleantichita.it</a></li>
           <li>IG: <a href="https://instagram.com/dercoleantichita" target="_blank" rel="noopener">@dercoleantichita</a></li>
           <li><button type="button" onclick="openModal('contact-modal')" style="color:var(--gold-bright);text-decoration:underline">Valutazione Gratuita</button></li>
@@ -1010,7 +1010,6 @@ a{color:inherit;text-decoration:none}
         <h4>Dati &amp; Info</h4>
         <ul>
           <li><strong>D’Ercole Antichità &amp; Vintage</strong></li>
-          <li>P.IVA: <strong>IT 00000000000</strong></li>
           <li>Spedizioni assicurate</li>
           <li><button type="button" onclick="openLegal('privacy')">Privacy</button> · <button type="button" onclick="openLegal('terms')">Termini</button> · <button type="button" onclick="openLegal('cookies')">Cookie</button></li>
         </ul>
@@ -1201,6 +1200,7 @@ a{color:inherit;text-decoration:none}
 </div>
 
 <!-- Bottom-right Gallery Switcher Bar -->
+<button id="tour-next" type="button" hidden></button>
 <div id="gallery-bar" aria-label="Controlli galleria">
   <div class="gbar-count"><span id="gbar-cur">01</span><small> / 08</small></div>
   <button type="button" class="gbar-arrow" id="gbar-prev" aria-label="Opera precedente">‹</button>
@@ -1429,7 +1429,6 @@ a{color:inherit;text-decoration:none}
     <div class="footer-col">
       <h4>Contatti Diretti</h4>
       <ul>
-        <li>Tel / WhatsApp: <a href="tel:+390832000000">+39 0832 000 000</a></li>
         <li>Email: <a href="mailto:info@dercoleantichita.it">info@dercoleantichita.it</a></li>
         <li>Instagram: <a href="https://instagram.com/dercoleantichita" target="_blank" rel="noopener">@dercoleantichita</a></li>
         <li><button type="button" onclick="openModal('contact-modal')" style="color:var(--gold-bright);text-decoration:underline">Richiedi Valutazione Gratuita</button></li>
@@ -1437,7 +1436,7 @@ a{color:inherit;text-decoration:none}
     </div>
   </div>
   <div class="footer-bottom">
-    <div>© 2026 <strong>D’Ercole Antichità &amp; Vintage</strong> di Jonathan D’Ercole · <strong>P.IVA: IT 00000000000</strong></div>
+    <div>© 2026 <strong>D’Ercole Antichità &amp; Vintage</strong> di Jonathan D’Ercole</div>
     <div style="display:flex;gap:14px;flex-wrap:wrap">
       <button type="button" onclick="openLegal('terms')" style="text-decoration:underline">Termini e Condizioni</button>
       <button type="button" onclick="openLegal('privacy')" style="text-decoration:underline">Privacy Policy</button>
@@ -1501,10 +1500,10 @@ a{color:inherit;text-decoration:none}
 </div>
 
 <script src="assets/commerce-config.js"></script>
-<script src="assets/commerce-locales.js?v=9132b96b34a9-2"></script>
-<script src="assets/i18n-extra.js"></script>
+<script src="assets/commerce-locales.js?v=20261223-1"></script>
+<script src="assets/i18n-extra.js?v=20261223-1"></script>
 <script src="assets/i18n-40.js?v=11f9528377b1"></script>
-<script src="assets/i18n-ui.js?v=47a08f90fc7d"></script>
+<script src="assets/i18n-ui.js?v=20261223-1"></script>
 <script src="assets/i18n-restoration.js?v=c7e6e7f8d936"></script>
 <script>
 /* =====================================================================
@@ -1700,6 +1699,7 @@ const $$ = s => [...document.querySelectorAll(s)];
 /* ---------- Story Chapter Switcher inside Fase 3 ---------- */
 let currentChapter = 0;
 function setChapter(ch){
+  if(compactTour.matches && currentChapter!==ch) $('.artisan-grid').scrollTop=0;
   currentChapter = Math.max(0, Math.min(2, ch));
   $$('#story-pills .story-pill').forEach(p => p.classList.toggle('active', Number(p.dataset.ch) === currentChapter));
   $$('.story-chapter').forEach(c => c.classList.toggle('active', Number(c.dataset.ch) === currentChapter));
@@ -1881,6 +1881,19 @@ const ciceroneLine = $('#cicerone-line');
 const badgeAvatarImg = $('#badge-avatar-img');
 const galleryBar = $('#gallery-bar');
 const roomBanner = $('#room-banner');
+const compactTour=matchMedia('(max-width:1120px),(pointer:coarse) and (max-width:1366px)');
+const tourToggle=$('.tour-menu');
+const tourNext=$('#tour-next');
+document.addEventListener('click',event=>{
+  const expand=tourToggle.contains(event.target)&&tourToggle.getAttribute('aria-expanded')!=='true';
+  tourToggle.setAttribute('aria-expanded',String(expand));
+});
+document.addEventListener('keydown',event=>{
+  if(event.key==='Escape'&&tourToggle.getAttribute('aria-expanded')==='true'){
+    tourToggle.setAttribute('aria-expanded','false');tourToggle.focus();
+  }
+});
+tourNext.addEventListener('click',()=>scrollToProgress(Number(tourNext.dataset.target)));
 const scrollHint = $('#scroll-hint');
 
 let lastCicerone = '', lastAutoCh = -1, lastBadgeSrc = '';
@@ -1888,13 +1901,36 @@ function setCicerone(msg, avatarSrc){
   if (msg !== lastCicerone) { lastCicerone = msg; ciceroneLine.textContent = msg; }
   if (avatarSrc && avatarSrc !== lastBadgeSrc) { lastBadgeSrc = avatarSrc; badgeAvatarImg.src = avatarSrc; }
 }
+// Keep the current room in view when the phone rotates. Browser chrome
+// height changes must not restart the visit or snap the catalog to the stage.
+let paintNeeded=true, tourWidth=innerWidth, previousRange=0;
+let settledArtwork=null, settleTimer;
 function updateScroll(){
+  paintNeeded=true;
   const max = Math.max(1, $('#scroll-track').offsetHeight - window.innerHeight);
+  if(compactTour.matches && previousRange && tourWidth!==innerWidth && targetP>0 && targetP<1){
+    window.scrollTo({top:targetP*max,behavior:'instant'});
+  }
+  tourWidth=innerWidth;
+  previousRange=max;
   targetP = clamp01(window.scrollY / max);
+  if(compactTour.matches){
+    clearTimeout(settleTimer);
+    settledArtwork=null;
+    if(targetP>=.56 && targetP<.98){
+      settleTimer=setTimeout(()=>{
+        settledArtwork=Math.round(range(targetP,.56,.98)*(orderedItems.length-1));
+        paintNeeded=true;
+      },180);
+    }
+  }
 }
 
+let galleryPosition=0;
 function render(){
-  smoothP += (targetP - smoothP) * 0.11;
+  if(compactTour.matches && !paintNeeded && smoothP===targetP){ requestAnimationFrame(render); return; }
+  paintNeeded=false;
+  smoothP += (targetP - smoothP) * (compactTour.matches ? .28 : .11);
   if (Math.abs(targetP - smoothP) < 0.0002) smoothP = targetP;
   const p = smoothP;
 
@@ -1932,7 +1968,7 @@ function render(){
 
   if (p >= 0.30 && p < 0.53) {
     const autoCh = p < 0.38 ? 0 : p < 0.45 ? 1 : 2;
-    if (autoCh !== lastAutoCh) { lastAutoCh = autoCh; setChapter(autoCh); }
+    if (autoCh !== lastAutoCh || currentChapter !== autoCh) { lastAutoCh = autoCh; setChapter(autoCh); }
   }
 
   /* Scroll-driven single wood beam replacement in Jonathan's hands (Chapter 0: 0.29 -> 0.38) */
@@ -1995,8 +2031,16 @@ function render(){
   layerGallery.classList.toggle('active', gOp > 0.4);
 
   const gProgress = range(p, 0.56, 0.98);
-  const activeFloat = gProgress * Math.max(1, orderedItems.length - 1);
-  const spacingZ = 860;
+  const travel=gProgress * Math.max(1, orderedItems.length - 1);
+  if(!compactTour.matches || settledArtwork===null || Math.abs(galleryPosition-settledArtwork)>1){
+    galleryPosition=travel;
+  }else{
+    galleryPosition+=(settledArtwork-galleryPosition)*.28;
+    if(Math.abs(galleryPosition-settledArtwork)<.002)galleryPosition=settledArtwork;
+    else paintNeeded=true;
+  }
+  const activeFloat=galleryPosition;
+  const spacingZ = compactTour.matches ? 420 : 860;
   const exhibits = $$('#exhibits-root .exhibit');
   let nearestIdx = 0, minDist = 999;
 
@@ -2012,6 +2056,7 @@ function render(){
     }
     const yDrift = rel * 24;
     el.style.opacity = (op * gOp).toFixed(3);
+    el.inert=op<=.6||gOp<=.6;
     el.style.pointerEvents = (op > 0.6 && gOp > 0.6) ? 'auto' : 'none';
     el.style.transform = `translate3d(-50%, calc(-50% + ${yDrift.toFixed(1)}px), ${z.toFixed(1)}px)`;
     el.style.zIndex = Math.round(1000 - absRel * 100);
@@ -2025,6 +2070,19 @@ function render(){
     activeBg.style.transform = `scale(${roomZoom.toFixed(4)})`;
   }
 
+  const compact=compactTour.matches;
+  layerArtisan.inert=aOp<=.45;
+  layerFrame.inert=uiFade<.25;
+  galleryBar.inert=gOp<=.55;
+  scrollHint.style.pointerEvents=p<.08?'auto':'none';
+  const next=p<.29?.34:p<.38?.42:p<.45?.49:.56;
+  const labels=I18N_MAP[window.__currentLang];
+  tourNext.hidden=!compact||p<.15||p>=.52;
+  if(!tourNext.hidden){
+    const text=(next===.34?labels.nav1:next===.42?labels.pills[1]:next===.49?labels.pills[2]:labels.nav2)+' ↓';
+    if(tourNext.textContent!==text)tourNext.textContent=text;
+    tourNext.dataset.target=String(next);
+  }
   const footerEl = $('#commerce-sections') || $('#site-footer');
   const overFooter = footerEl && footerEl.getBoundingClientRect().top < window.innerHeight * 0.92;
   galleryGuide.classList.toggle('show', gOp > 0.55 && !overFooter);
@@ -2087,6 +2145,7 @@ function render(){
   }
   let last = performance.now();
   function tick(now){
+    if(compactTour.matches||document.hidden){last=now;requestAnimationFrame(tick);return}
     const dt = Math.min(.05, (now - last)/1000); last = now;
     ctx.setTransform(dpr,0,0,dpr,0,0); ctx.clearRect(0,0,W,H);
     for (const m of motes) {
@@ -2105,7 +2164,7 @@ function toast(msg){
   const t = $('#toast'); t.textContent = msg; t.classList.add('show');
   clearTimeout(toast._t); toast._t = setTimeout(() => t.classList.remove('show'), 2800);
 }
-function openModal(id){ document.getElementById(id).classList.add('open'); document.body.classList.add('modal-open'); }
+function openModal(id){ const modal=document.getElementById(id); modal.classList.add('open'); modal.querySelector('.modal-card').scrollTop=0; modal.querySelector('.modal-close').focus({preventScroll:true}); document.body.classList.add('modal-open'); }
 function closeModal(id){
   document.getElementById(id).classList.remove('open');
   if (id === 'product-modal') { const v = $('#jv-video-el'); v.pause(); v.style.display = 'none'; $('#jv-script').classList.remove('open'); }
@@ -2169,6 +2228,7 @@ $('#jv-toggle-btn').addEventListener('click', () => {
 /* ---------- Cart ---------- */
 function renderCart(){
   $('#cart-count').textContent = cart.length;
+  $('#open-cart').setAttribute('aria-label',$('[data-i18n="cart"]').textContent+' '+cart.length);
   const list = $('#cart-items');
   const code = window.__currentLang || 'it';
   const ux = getUiExtra(code);
@@ -2273,22 +2333,28 @@ $$('#gallery-choice-grid .g-choice').forEach(btn => {
     const base = ['quadri', 'mobili', 'statue', 'oggetti'];
     rebuildExhibits([chosen, ...base.filter(c => c !== chosen)]);
     $$('#gallery-choice-grid .g-choice').forEach(b => b.classList.toggle('selected', b === btn));
-    toast(CATEGORIES[chosen].label);
+    if(!compactTour.matches)toast(CATEGORIES[chosen].label);
     scrollToProgress(0.56);
   });
 });
 
 $$('#gbar-tabs .gbar-tab').forEach(btn => btn.addEventListener('click', () => scrollToProgress(catToProgress(btn.dataset.cat))));
 function stepExhibit(dir){
-  const cur = Math.round(range(smoothP, 0.56, 0.98) * (orderedItems.length - 1));
+  const cur = Math.round(range(targetP, 0.56, 0.98) * (orderedItems.length - 1));
+  if(compactTour.matches&&cur===orderedItems.length-1&&dir>0){$('#commerce-sections').scrollIntoView({behavior:'smooth'});return}
+  if(compactTour.matches&&cur===0&&dir<0){scrollToProgress(.49);return}
   scrollToProgress(itemIndexToProgress(Math.max(0, Math.min(orderedItems.length - 1, cur + dir))));
 }
 $('#gbar-prev').addEventListener('click', () => stepExhibit(-1));
 $('#gbar-next').addEventListener('click', () => stepExhibit(1));
 
 $('#contact-form').addEventListener('submit', e => {
-  e.preventDefault(); closeModal('contact-modal'); e.target.reset();
-  toast(getLabels().contactDemo);
+  e.preventDefault();
+  const address = document.querySelector('#plaques-right a[href^="mailto:"]')?.getAttribute('href');
+  if (!address || !/^mailto:[^?\s@]+@[^?\s@]+$/i.test(address)) { toast(getLabels().contactDemo); return; }
+  const subject = $('#cf-topic').selectedOptions[0].textContent;
+  const body = [$('#cf-name').value, $('#cf-email').value, '', $('#cf-msg').value].join('\r\n');
+  location.href = address + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
 });
 
 /* ---------- 40-LANGUAGE I18N ENGINE + RTL + LIVE DOM TRANSLATION ---------- */
@@ -3273,6 +3339,9 @@ if (langSel) {
     setT('[data-i18n="account"]', currentUser ? currentUser.name : t.account);
     setT('[data-i18n="cart"]', t.cart);
     setT('#enter-btn', t.enter);
+    $('.hdr-actions').dataset.locale=code.toUpperCase();
+    tourToggle.setAttribute('aria-label', [t.nav0,t.nav1,t.nav2].join(' · '));
+    $('#open-auth-btn').setAttribute('aria-label',t.account);
     setT('#hero-tag', t.tag);
     setT('#scroll-hint span', t.scroll);
     const navs = $$('#header .nav-links button');
@@ -3385,7 +3454,7 @@ if (langSel) {
     legBtns.forEach((b, i) => { if (lb[i]) b.textContent = lb[i]; });
     const rEval = $('#plaques-right .wall-plaque-card:first-child button');
     if (rEval) rEval.textContent = (l40 && l40.eval) || sc.eval;
-    const rShip = $$('#plaques-right .wall-plaque-card:last-child li')[2];
+    const rShip = $$('#plaques-right .wall-plaque-card:last-child li')[1];
     if (rShip) rShip.textContent = (l40 && l40.ship) || sc.ship;
     if (!l40) setCicerone(sc.cic, lastBadgeSrc || ASSET_URLS.jonathan.walk);
 
@@ -3507,8 +3576,7 @@ if (langSel) {
       if (fb) {
         const leftDiv = fb.querySelector('div:first-child');
         const byTxt = (l40 && l40.footerBy) || ux.footerBy;
-        const vatTxt = (l40 && l40.vatLabel) || ux.vatLabel;
-        if (leftDiv) leftDiv.innerHTML = `© 2026 <strong>D’Ercole Antichità &amp; Vintage</strong> ${byTxt} · <strong>${vatTxt}: IT 00000000000</strong>`;
+        if (leftDiv) leftDiv.innerHTML = `© 2026 <strong>D’Ercole Antichità &amp; Vintage</strong> ${byTxt}`;
         const legLinks = fb.querySelectorAll('button');
         if (legLinks[0]) legLinks[0].textContent = (l40 && l40.legalTerms) || ux.legalTerms;
         if (legLinks[1]) legLinks[1].textContent = (l40 && l40.legalPrivacy) || ux.legalPrivacy;
@@ -3557,8 +3625,6 @@ function applySupplementalLabels(code, t, forty, ux, ec){
   });
   set('#nav-brand span', forty.brandSub);
   set('#legal-modal .modal-card > small', forty.brandSub);
-  const vat = $$('#plaques-right .wall-plaque-card:last-child li')[1];
-  if (vat && vat.querySelector('strong')) vat.firstChild.textContent = forty.vatLabel + ': ';
   set('#video-modal .modal-card > small', t.nav3 + ' · Lecce');
   set('#video-title', l.videoTitle);
   set('#video-modal .modal-card > p', copy.videoIntro, copyLang);
@@ -3580,7 +3646,7 @@ function applySupplementalLabels(code, t, forty, ux, ec){
   attr('#cf-msg','placeholder',copyLang === code ? copy.msg : l.description);
   const topics = [forty.eval, l.artworkInfo, l.restorationQuote, l.appointment];
   $$('#cf-topic option').forEach((option,i) => { option.textContent = topics[i]; });
-  set('#contact-form button[type="submit"]',l.send);
+  set('#contact-form button[type="submit"]',window.DERCOLE_COMMERCE_LOCALES[code].draft_email);
   const info = $$('#contact-modal .info-list > div');
   [[t.nav3,'Via di Leuca, 57 — 73100 Lecce'],[t.pShop,forty.hours+' / '+forty.pm],[forty.eval,l.photoAppraisal]].forEach(([title,value],i)=>{
     if (!info[i]) return;
@@ -3662,7 +3728,7 @@ syncAuthUI();
 const LEGAL_DOCS = {
   terms: {
     title: 'Termini e Condizioni di Vendita',
-    html: '<h4>1. Oggetto</h4><p>I presenti termini regolano l’acquisto online e su prenotazione di opere d’arte, mobili antichi, sculture e oggetti vintage offerti da D’Ercole Antichità & Vintage (Via di Leuca, 57 — 73100 Lecce, P.IVA IT 00000000000).</p><h4>2. Autenticità e Garanzia</h4><p>Ogni opera è accompagnata da certificato di autenticità e scheda tecnica di restauro conservativo. I restauri eseguiti in bottega godono di garanzia di 24 mesi.</p><h4>3. Spedizioni e Diritto di Recesso</h4><p>Le spedizioni avvengono con casse museali assicurate. Per acquisti a distanza dei consumatori UE si applica il diritto di recesso entro 14 giorni dalla consegna.</p>'
+    html: '<h4>1. Oggetto</h4><p>I presenti termini regolano l’acquisto online e su prenotazione di opere d’arte, mobili antichi, sculture e oggetti vintage offerti da D’Ercole Antichità & Vintage (Via di Leuca, 57 — 73100 Lecce).</p><h4>2. Autenticità e Garanzia</h4><p>Ogni opera è accompagnata da certificato di autenticità e scheda tecnica di restauro conservativo. I restauri eseguiti in bottega godono di garanzia di 24 mesi.</p><h4>3. Spedizioni e Diritto di Recesso</h4><p>Le spedizioni avvengono con casse museali assicurate. Per acquisti a distanza dei consumatori UE si applica il diritto di recesso entro 14 giorni dalla consegna.</p>'
   },
   privacy: {
     title: 'Privacy Policy (GDPR)',

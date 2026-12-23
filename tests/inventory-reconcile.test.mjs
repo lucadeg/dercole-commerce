@@ -1,0 +1,10 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {reconcileInventory} from "../scripts/reconcile-inventory.mjs";
+const v={id:"variant_fixture",sku:"SKU-FIXTURE",sellable:true,inventoryTracked:true,allowBackorder:false,stocked:1,available:1,priceMinor:120000,currency:"EUR"};
+const data=()=>({authority:"medusa",expected:[{artworkId:"q1",sku:v.sku}],shopify:{sourceId:"shopify-fixture",readAt:new Date().toISOString(),variants:[{...v,id:"shopify_variant_fixture",sellable:false}]},medusa:{sourceId:"medusa-fixture",readAt:new Date().toISOString(),variants:[v]}});
+test("one authoritative sellable channel, matched canonical SKU",()=>assert.equal(reconcileInventory(data()).releaseEligible,true));
+test("dual selling cannot pass release gate",()=>{const x=data();x.shopify.variants[0]={...v};assert.ok(reconcileInventory(x).errors.some(e=>e.code==="secondary_channel_sellable"))});
+test("backorder, stock above one and mismatched totals fail",()=>{const x=data();x.medusa.variants[0]={...v,allowBackorder:true,stocked:2,priceMinor:100};const r=reconcileInventory(x);assert.ok(r.errors.some(e=>e.code==="unique_inventory_violation"));assert.ok(r.errors.some(e=>e.code==="price_mismatch"))});
+test("duplicate SKU and stale inputs fail closed",()=>{const x=data();x.medusa.variants.push({...v,id:"duplicate"});x.shopify.readAt="2020-01-01";const r=reconcileInventory(x);assert.equal(r.releaseEligible,false);assert.ok(r.errors.some(e=>e.code==="duplicate_sku"));assert.ok(r.errors.some(e=>e.code==="stale_snapshot"))});
+test("missing canonical source and invalid authority cannot pass",()=>{const x=data();x.medusa.variants=[];assert.equal(reconcileInventory(x).releaseEligible,false);assert.throws(()=>reconcileInventory({...x,authority:"both"}))});

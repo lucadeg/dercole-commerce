@@ -122,3 +122,28 @@ test("source fails closed, no fake order or fabricated customer login",()=>{
  assert.ok(index.includes("validateConfig(config)"));
  assert.ok(fs.readFileSync(new URL("assets/commerce-config.js",root),"utf8").includes('provider: "reservation"'));
 });
+
+test("Stripe is explicitly sandbox-only and cannot coexist with manual payment",()=>{
+  const stripe={...config,medusa:{...config.medusa,manualPayments:false,stripeTestPublishableKey:"pk_test_fixture"}};
+  assert.equal(validateConfig(stripe).stripeTestPublishableKey,"pk_test_fixture");
+  assert.throws(()=>validateConfig({...stripe,medusa:{...stripe.medusa,stripeTestPublishableKey:"pk_live_fixture"}}),/stripe_test_key_required/);
+  assert.throws(()=>validateConfig({...stripe,medusa:{...stripe.medusa,manualPayments:true}}),/ambiguous_payment_mode/);
+});
+test("Stripe session originates from the configured region provider, not a client-created charge",async()=>{
+  const stripe={...config,medusa:{...config.medusa,manualPayments:false,stripeTestPublishableKey:"pk_test_fixture"}};
+  const calls=[];
+  const cart={...fixtureCart,items:[{variant_id:"variant_fixture_1",quantity:1}]};
+  const api=createMedusaClient(stripe,async(url,request)=>{
+    const p=new URL(url).pathname;
+    calls.push({p,body:request.body?JSON.parse(request.body):undefined});
+    if(p.includes("payment-providers"))return response({payment_providers:[{id:"pp_stripe_stripe"}]});
+    if(p.endsWith("/payment-collections"))return response({payment_collection:{id:"pay_fixture"}});
+    if(p.endsWith("/payment-sessions"))return response({payment_collection:{payment_sessions:[{provider_id:"pp_stripe_stripe",status:"pending",data:{client_secret:"pi_test_secret_fixture"}}]}});
+    if(p.endsWith("/complete"))return response({type:"cart",cart});
+    return response({cart});
+  });
+  const result=await api.prepareStripePayment("cart_fixture");
+  assert.equal(result.clientSecret,"pi_test_secret_fixture");
+  assert.deepEqual(calls.find(c=>c.p.endsWith("/payment-sessions")).body,{provider_id:"pp_stripe_stripe"});
+  await assert.rejects(api.completeStripeOrder("cart_fixture"),/order_not_confirmed/);
+});

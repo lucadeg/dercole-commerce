@@ -7,9 +7,9 @@
   <meta name="referrer" content="no-referrer">
   <title>D’Ercole Antichità — Checkout</title>
   <link rel="stylesheet" href="assets/checkout.css">
-  <script src="assets/commerce-config.js"></script>
-  <script src="assets/commerce-locales.js"></script>
-  <script type="module" src="assets/checkout.mjs"></script>
+  <script src="assets/commerce-config.js?v=payment-test-1"></script>
+  <script src="assets/commerce-locales.js?v=payment-test-1"></script>
+  <script type="module" src="assets/checkout.mjs?v=payment-test-1"></script>
 </head>
 <body>
   <header><a class="brand" href="./">D’Ercole Antichità</a><a href="./" data-label="continue_shopping">Continue shopping</a></header>
@@ -45,8 +45,9 @@
           <button type="submit" data-label="checkout">Checkout</button>
         </form>
         <form id="payment-form" hidden>
-          <p data-label="manual">Manual payment (no online charge)</p>
-          <label class="confirm"><input type="checkbox" required><span data-label="manual">Manual payment (no online charge)</span></label>
+          <p id="payment-description" data-label="manual">Manual payment (no online charge)</p>
+          <div id="stripe-card" hidden></div>
+          <label class="confirm"><input type="checkbox" required><span id="payment-confirmation" data-label="manual">Manual payment (no online charge)</span></label>
           <button type="submit" data-label="confirm_order">Place order</button>
         </form>
       </section>
