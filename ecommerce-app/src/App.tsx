@@ -32,6 +32,7 @@ function destination(raw:string|undefined, lang:string, items?:string[]) {
 }
 
 export function App(){
+  const [menu,setMenu]=useState(false);
   const [code,setCode]=useState(initialLanguage);
   const langRequest=useRef(0);
   const changeLanguage=async (next:string)=>{const ticket=++langRequest.current;try{await loadLocale(next);if(ticket===langRequest.current)setCode(next)}catch{if(ticket===langRequest.current)setStatus(l.labels.unavailable)}};
@@ -73,16 +74,17 @@ export function App(){
     const body=selected.map(p=>p.title+' ('+p.id+')').join('\n');
     location.href='mailto:'+contactEmail+'?subject='+encodeURIComponent(t.contact)+'&body='+encodeURIComponent(body);
   };
-  return <div dir={lang.dir}>
+  return <div dir={lang.dir} onClick={e=>{if(!(e.target as Element).closest('.tour-menu'))setMenu(false)}} onKeyDown={e=>{if(e.key==='Escape')setMenu(false)}}>
     <a className="skip-link" href="#collezione">{t.skip}</a>
     <header className="site-header">
+      <button type="button" className="tour-menu" aria-label={t.pRooms} aria-controls="tour-nav" aria-expanded={menu} onClick={()=>setMenu(!menu)}/>
       <a href="#la-soglia" className="brand-mark"><strong>D’ERCOLE</strong><span>{t.brandSub}</span></a>
-      <nav className="main-nav" aria-label={t.pRooms}>
+      <nav id="tour-nav" className="main-nav" aria-label={t.pRooms}>
         <a href="#la-soglia">{t.navDoor}</a><a href="#collezione">{t.navCatalog}</a>
         <a href="#restauro">{t.navRestoration}</a><a href="#storie-faq">{t.navBlog}</a>
         <button type="button" onClick={()=>setContact(true)}>{t.navContact}</button>
       </nav>
-      <div className="header-tools">
+      <div className="header-tools" data-locale={code.toUpperCase()}>
         <select className="lang-select" aria-label={t.chooseLanguage} value={code} onChange={e=>void changeLanguage(e.target.value)}>
           {LANGUAGES.map(x=><option key={x.code} value={x.code}>{x.native}</option>)}
         </select>

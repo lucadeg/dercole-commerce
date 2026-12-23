@@ -1,2 +1,12 @@
 :root{color-scheme:dark;--bg:#181310;--ink:#eeeadf;--gold:#d8b366;--line:#544532;--card:#211b16}*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.6 system-ui,sans-serif}main,header{width:min(100% - 2rem,1000px);margin-inline:auto}header{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;padding:1.4rem 0;border-bottom:1px solid var(--line)}.brand,h1,h2{font-family:Georgia,serif;font-weight:400}.brand{font-size:1.6rem;color:var(--gold);text-decoration:none}a{color:inherit}main{padding-block:2rem}h1{font-size:clamp(2rem,4vw,3rem)}.checkout-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem}section{border:1px solid var(--line);background:var(--card);padding:clamp(1rem,3vw,2rem);min-width:0}form{display:grid;gap:1rem;border-block-end:1px solid var(--line);padding-block:1rem}label{display:grid;gap:.3rem}.two{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}input,select,button{font:inherit;background:var(--bg);color:var(--ink);border:1px solid var(--line);padding:.7rem;min-height:44px;width:100%;min-width:0}button{background:var(--gold);color:#17120e;font-weight:600;cursor:pointer}button:disabled{opacity:.6;cursor:not-allowed}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}.line{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:1rem;border-block-end:1px solid var(--line);padding:1rem 0}.line button{width:auto}.confirm{display:flex;align-items:center;gap:.6rem}.confirm input{width:24px;min-height:24px}#cart-total{font-weight:bold;color:var(--gold)}#status:not(:empty),#order{border:1px solid var(--line);padding:1rem;margin-block:1rem;overflow-wrap:anywhere}#retry{width:auto}@media(max-width:750px){.checkout-grid,.two{grid-template-columns:1fr}}
 #stripe-card{padding:14px;background:#fff;border:1px solid #aa8b50;border-radius:4px;margin-block:12px}
+@media(max-width:750px){
+  body{overflow-wrap:anywhere}
+  header{gap:.65rem;padding:1rem 0}
+  header a{display:flex;align-items:center;min-height:44px}
+  input,select,textarea,button{font-size:16px;min-width:0;max-width:100%;white-space:normal}
+  form,.line,.two{min-width:0;grid-template-columns:minmax(0,1fr)}
+  .line{gap:.5rem}
+  .line button{justify-self:start}
+  main{padding-block:1rem calc(1rem + env(safe-area-inset-bottom))}
+}

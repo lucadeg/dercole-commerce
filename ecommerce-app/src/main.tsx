@@ -3,6 +3,7 @@ import ReactDOM from 'react-dom/client';
 import { App, initialLanguage } from './App';
 import { LANGUAGES, loadLocale } from './i18n/languages';
 import './styles/app.css';
+import '../../assets/mobile.css';
 
 const root=document.getElementById('root')!;
 const code=initialLanguage();
