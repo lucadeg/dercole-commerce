@@ -37,6 +37,8 @@ function audit({html, forty, ui, extra, restoration, commerce}, assert) {
       window, doc, () => [], code => window.DERCOLE_UI_LABELS[code], getters.getModalCopy
     );
   let locales = 0, products = 0, supplementalChecks = 0, legalDocuments = 0, narratives = 0, scripts = 0, timelineSteps = 0;
+  const measurements = specs => Object.values(specs)[1].match(/[0-9]+/g);
+  const stillLifeStories = new Set();
   const nonempty = s => typeof s === 'string' && s.trim().length > 0;
   for (const [code, , direction] of LANGS_40) {
     const t = I18N_MAP[code], l = window.DERCOLE_I18N_40[code];
@@ -73,6 +75,10 @@ function audit({html, forty, ui, extra, restoration, commerce}, assert) {
       assert(Object.keys(item.specs).length === 4 && Object.values(item.specs).every(nonempty), 'Incomplete specifications: ' + code + '/' + raw.id);
       assert([item.title,item.epoch,item.short].every(nonempty), 'Incomplete catalog card: ' + code + '/' + raw.id);
       assert((item.storyLang || item.detailLang || code) === code && [item.story,item.videoTeaser].every(nonempty), 'Unexpected story or teaser fallback: ' + code + '/' + raw.id);
+      const reference = measurements(raw.specs);
+      assert(reference && reference.length >= 2, 'Missing reference dimensions ' + raw.id);
+      assert.deepEqual(measurements(item.specs),reference,'Dimensions differ: '+code+'/'+raw.id);
+      if (raw.id === 'q1') stillLifeStories.add(item.story);
       narratives += 2;
       assert((item.restorationLang || item.detailLang || code) === code, 'Unexpected restoration fallback: ' + code + '/' + raw.id);
       assert(nonempty(item.videoScript) && item.timeline.length === 4 && item.timeline.every(row => row.length === 2 && row.every(nonempty)), 'Incomplete restoration content: ' + code + '/' + raw.id);
@@ -87,7 +93,8 @@ function audit({html, forty, ui, extra, restoration, commerce}, assert) {
     locales++;
   }
   assert(/\.wood-beams-stage\s*\{[^}]*\btop:23\.8%/.test(html), 'Wood sample resting anchor regression');
-  return {locales, products, supplementalChecks, legalDocuments, narratives, scripts, timelineSteps, rtl:4};
+  assert.equal(stillLifeStories.size,40,'Repeated still life description');
+  return {locales, products, stillLifeStories:stillLifeStories.size, supplementalChecks, legalDocuments, narratives, scripts, timelineSteps, rtl:4};
 }
 
 const result = audit({html: read("index.html"), commerce: read("assets/commerce-locales.js"), forty: read("assets/i18n-40.js"), ui: read("assets/i18n-ui.js"), extra: read("assets/i18n-extra.js"), restoration: read("assets/i18n-restoration.js")}, assert);

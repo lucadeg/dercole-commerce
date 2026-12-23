@@ -301,7 +301,7 @@ window.DERCOLE_I18N_EXTRA = {
         short: 'Oil on canvas with Caravaggesque light and baroque frame gilded in pure gold leaf.',
         videoTeaser: '“Look at the glow on the copper: I’ll show you the authentic 17th-century craquelure.”',
         videoScript: '<strong>Jonathan’s video note:</strong> “When I inspect a canvas like this under magnification, I first check the original folded tacking edge and the natural spiderweb craquelure. The raking light on the copper vessel reveals dense brushstrokes intact after three hundred years. The water-gilded frame preserves its warm antique patina.”',
-        story: 'From a private estate in the Salento countryside, this canvas radiates intimate drama: weathered copper and figs emerge from a dark umber ground through remarkably preserved original glazes.',
+        story: 'This painting comes from a private home in inland Salento. The original glazes remain clearly visible, bringing the patina of the copper and the figs out of the brown background in a scene of quiet drama.',
         specs: { Material: 'Oil on canvas, gilded wood', Dimensions: '94 × 76 cm', Provenance: 'Private collection, Lecce', Condition: 'Restored & lined' },
         timeline: [['Surface cleaning','Gradual removal of yellowed varnish.'],['Conservative lining','Textile consolidation without altering craquelure.'],['Pictorial integration','Reversible retouching on micro-losses.'],['Frame restoration','Bole touch-up and beeswax finish.']]
       },
@@ -321,7 +321,7 @@ window.DERCOLE_I18N_EXTRA = {
         short: 'Bow-front serpentine silhouette with floral maple and olive inlays and burnished bronze pulls.',
         videoTeaser: '“Eighteen coats of hand-rubbed shellac: let me show you inside the drawers.”',
         videoScript: '<strong>Jonathan’s video note:</strong> “To recognize a true 18th-century commode, don’t just look at the front: check the hand-cut dovetails and oxidized drawer bottoms. I preserved every hidden patina and finished the piece with eighteen light coats of hand-rubbed shellac.”',
-        story: 'A masterpiece of southern Italian cabinetmaking from a historic Lecce palazzo, where national walnut converses with Salento olive-burl reserves.',
+        story: 'This chest of drawers comes from a historic palazzo in Lecce. A fine example of southern Italian cabinetmaking, it pairs Italian walnut with panels of olive burl from Salento.',
         specs: { Material: 'Walnut, olive & maple inlay', Dimensions: '126 × 60 × 94 cm', Provenance: 'Noble palazzo, Lecce', Condition: 'Full restoration' },
         timeline: [['Wood diagnostics','Anoxic chamber & dovetail inspection.'],['Consolidation','Veneer re-adhesion with hot animal glue.'],['Selective cleaning','Preservation of original interior patina.'],['French polish','18 manual shellac passes to a silky sheen.']]
       },
@@ -383,7 +383,7 @@ window.DERCOLE_I18N_EXTRA = {
         short: 'Huile sur toile à lumière caravagesque et cadre baroque doré à la feuille d’or pur.',
         videoTeaser: '« Regardez le reflet sur le cuivre : je vous montre la craquelure authentique du XVIIe siècle. »',
         videoScript: '<strong>Note vidéo de Jonathan :</strong> « Lorsque j’examine une telle toile à la loupe, je vérifie d’abord le bord d’origine replié sur le châssis et la micro-craquelure naturelle. La lumière rasante sur le cuivre révèle des touches denses intactes après trois siècles. »',
-        story: 'Issue d’une demeure privée de l’arrière-pays salentin, cette toile dégage une théâtralité intime : le cuivre patiné et les figues émergent d’un fond brun grâce à des glacis d’origine parfaitement lisibles.',
+        story: 'Cette toile provient d’une demeure privée de l’arrière-pays du Salento. Les glacis d’origine, encore bien lisibles, font ressortir la patine du cuivre et les figues sur le fond brun, donnant à la scène une théâtralité intime.',
         specs: { Matériau: 'Huile sur toile, bois doré', Dimensions: '94 × 76 cm', Provenance: 'Collection privée, Lecce', État: 'Restauré et rentoilé' },
         timeline: [['Nettoyage du recto','Retrait progressif des vernis jaunis.'],['Rentoilage conservatoire','Consolidation textile sans altérer la craquelure.'],['Intégration picturale','Retouche réversible des micro-lacunes.'],['Restauration du cadre','Reprise au bol et cire d’abeille finale.']]
       },
@@ -403,7 +403,7 @@ window.DERCOLE_I18N_EXTRA = {
         short: 'Façade galbée en arbalète à marqueterie florale d’érable et d’olivier, poignées en bronze bruni.',
         videoTeaser: '« Dix-huit couches de gomme-laque au tampon : regardez l’intérieur des tiroirs. »',
         videoScript: '<strong>Note vidéo de Jonathan :</strong> « Pour reconnaître une vraie commode du XVIIIe siècle, regardez les queues d’aronde des tiroirs et le fond oxydé. J’ai préservé chaque patine cachée et conclu par dix-huit fines couches de gomme-laque au tampon. »',
-        story: 'Un chef-d’œuvre d’ébénisterie méridionale provenant d’un palais historique de Lecce, où le noyer national dialogue avec des réserves en loupe d’olivier du Salento.',
+        story: 'Cette commode provient d’un palais historique de Lecce. Dans ce chef-d’œuvre de l’ébénisterie du sud de l’Italie, le noyer italien côtoie des panneaux en loupe d’olivier du Salento.',
         specs: { Matériau: 'Noyer, marqueterie olivier et érable', Dimensions: '126 × 60 × 94 cm', Provenance: 'Palais noble, Lecce', État: 'Restauration intégrale' },
         timeline: [['Diagnostic du bois','Chambre anoxique et contrôle des assemblages.'],['Consolidation','Fixation des placages à la colle animale chaude.'],['Nettoyage sélectif','Préservation de la patine intérieure d’origine.'],['Gomme-laque au tampon','18 passes manuelles jusqu’au brillant soyeux.']]
       },
@@ -444,7 +444,7 @@ window.DERCOLE_I18N_EXTRA = {
         videoTeaser: '« Antiquités et vintage dialoguent parfaitement lorsque la lumière est chaude. »',
         videoScript: '<strong>Note vidéo de Jonathan :</strong> « Beaucoup me demandent comment associer une pièce des années 60 à une commode du XVIIIe. Le secret, c’est la matière : verre ambré et laiton bruni réchauffent le noyer ancien. »',
         story: 'Diffuse un halo couleur miel ; installation électrique révisée aux normes CE avec câble en tissu brun tressé.',
-        specs: { Matériau: 'Verre Murano ambré, laiton', Dimensions: 'Ø 28 × H 44 cm', Provenance: 'Venise', État: 'Recâblée norme CE' },
+        specs: { Matériau: 'Verre de Murano ambré, laiton', Dimensions: 'Ø 28 × H 44 cm', Provenance: 'Venise', État: 'Câblage refait selon les normes CE' },
         timeline: [['Démontage','Nettoyage séparé du verre et du laiton.'],['Patine du laiton','Protection à la cire microcristalline.'],['Recâblage CE','Câble en soie brune et douille neuve.'],['Test lumineux','Ampoule LED chaude 2200K.']]
       },
       o2: {
@@ -465,7 +465,7 @@ window.DERCOLE_I18N_EXTRA = {
         short: 'Öl auf Leinwand mit caravaggeskem Licht und barockem Blattgoldrahmen.',
         videoTeaser: '„Sehen Sie den Glanz auf dem Kupfer: Ich zeige Ihnen die echte Krakelee.“',
         videoScript: '<strong>Jonathans Videonotiz:</strong> „Unter der Lupe prüfe ich zuerst den umgeschlagenen Originalrand und die feine Alterskrakelee. Das Streiflicht auf dem Kupfer zeigt lebendige Pinselstriche nach dreihundert Jahren.“',
-        story: 'Aus einem privaten Anwesen im Salento stammend, vereint dieses Gemälde intime Dramatik und feine Originallasuren.',
+        story: 'Das Gemälde stammt aus einem Privathaus im Hinterland des Salento. Die noch deutlich erkennbaren ursprünglichen Lasuren lassen die Patina des Kupfers und die Feigen vor dem braunen Grund hervortreten und verleihen der Szene eine stille Dramatik.',
         specs: { Material: 'Öl auf Leinwand, vergoldetes Holz', Maße: '94 × 76 cm', Provenienz: 'Privatsammlung, Lecce', Zustand: 'Restauriert & doubliert' },
         timeline: [['Oberflächenreinigung','Entfernung vergilbter Firnisschichten.'],['Doublierung','Konservatorische Festigung der Leinwand.'],['Retusche','Reversible Integration von Mikrolücken.'],['Rahmenpflege','Poliment-Ausbesserung und Bienenwachs.']]
       },
@@ -485,7 +485,7 @@ window.DERCOLE_I18N_EXTRA = {
         short: 'Geschwungene Front mit floralen Ahorn- und Olivenintarsien und brünierten Bronzegriffen.',
         videoTeaser: '„Achtzehn Lagen Schellackpolitur: Schauen Sie in die Schubladen.“',
         videoScript: '<strong>Jonathans Videonotiz:</strong> „Eine echte Kommode des 18. Jahrhunderts erkennt man an den Schwalbenschwanzzinken und der gewachsenen Innenpatina.“',
-        story: 'Ein Meisterwerk süditalienischer Tischlerei aus einem historischen Palazzo in Lecce.',
+        story: 'Diese Kommode aus einem historischen Palazzo in Lecce ist ein Meisterwerk süditalienischer Möbelkunst. Italienisches Nussbaumholz trifft auf Felder aus Olivenmaserholz aus dem Salento.',
         specs: { Material: 'Nussbaum, Oliven- & Ahornintarsien', Maße: '126 × 60 × 94 cm', Provenienz: 'Adelspalast, Lecce', Zustand: 'Vollständig restauriert' },
         timeline: [['Holzdiagnose','Sauerstofffreie Kammer & Zinkenprüfung.'],['Festigung','Furnierverleimung mit Warmleim.'],['Schonende Reinigung','Erhalt der Innenpatina.'],['Schellackpolitur','18 manuelle Poliergänge.']]
       },
@@ -506,7 +506,7 @@ window.DERCOLE_I18N_EXTRA = {
         videoTeaser: '„Lecce-Stein atmet — deshalb darf er niemals versiegelt werden.“',
         videoScript: '<strong>Jonathans Videonotiz:</strong> „Nach der Entsalzung festigen wir den Stein mit atmungsaktiven Mineralprodukten auf einem reversiblen Basaltsockel.“',
         story: 'Trägt noch die feinen Meißelspuren der Meister, die Lecces Barockfassaden schufen.',
-        specs: { Material: 'Lecce-Kalkstein', Maße: '42 × 28 × 64 cm', Provenienz: 'Historischer Kreuzgang', Zustand: 'Auf Basaltsockel' },
+        specs: { Material: 'Lecce-Kalkstein', Maße: '42 × 28 × 64 cm', Provenienz: 'Historischer Kreuzgang im Salento', Zustand: 'Auf Basaltsockel' },
         timeline: [['Mikrobürsten','Entfernung von Ablagerungen.'],['Entsalzung','Deionisierte Kompressen.'],['Mineralische Festigung','Atmungsaktive Konservierung.'],['Sockelbau','Reversibler Basaltsockel.']]
       },
       s2: {
@@ -516,7 +516,7 @@ window.DERCOLE_I18N_EXTRA = {
         videoTeaser: '„Beachten Sie die Feinheit des Halses und der Falten.“',
         videoScript: '<strong>Jonathans Videonotiz:</strong> „Alte vergilbte Wachse wurden entfernt, um den samtigen Elfenbeinton des Marmors zurückzuholen.“',
         story: 'Inspiriert von römischer Skulptur verbindet diese Büste klare Proportionen mit sanftem Ausdruck.',
-        specs: { Material: 'Carrara-Marmor', Maße: '36 × 24 × 58 cm', Provenienz: 'Privatsammlung, Apulien', Zustand: 'Unversehrt & stabil' },
+        specs: { Material: 'Statuario-Marmor aus Carrara', Maße: '36 × 24 × 58 cm', Provenienz: 'Privatsammlung, Apulien', Zustand: 'Unversehrt & stabil' },
         timeline: [['Aderprüfung','Integritätskontrolle des Blocks.'],['Neutrale Wäsche','Entfernung alter Wachse.'],['Handpolitur','Seidiger Glanz ohne Plastikoptik.'],['Museumssockel','Sicherer Stand auf dunklem Stein.']]
       },
       o1: {
@@ -526,7 +526,7 @@ window.DERCOLE_I18N_EXTRA = {
         videoTeaser: '„Antikes und Vintage harmonieren perfekt bei warmem Licht.“',
         videoScript: '<strong>Jonathans Videonotiz:</strong> „Bernsteinfarbenes Glas und brüniertes Messing wärmen dunkles Nussbaumholz wunderbar auf.“',
         story: 'Verbreitet einen warmen Honigschein; CE-konform neu verkabelt mit braunem Textilkabel.',
-        specs: { Material: 'Murano-Glas, Messing', Maße: 'Ø 28 × H 44 cm', Provenienz: 'Venedig', Zustand: 'CE-neu verkabelt' },
+        specs: { Material: 'Bernsteinfarbenes Muranoglas, Messing', Maße: 'Ø 28 × H 44 cm', Provenienz: 'Venedig', Zustand: 'CE-konform neu verkabelt' },
         timeline: [['Zerlegung','Separate Reinigung von Glas und Messing.'],['Patina-Schutz','Mikrokristallines Wachs.'],['CE-Verkabelung','Braunes Seidenkabel & neue Fassung.'],['Lichttest','Warmweißes 2200K-Leuchtmittel.']]
       },
       o2: {
@@ -536,7 +536,7 @@ window.DERCOLE_I18N_EXTRA = {
         videoTeaser: '„Hören Sie den revidierten Gang der Uhr und sehen Sie das alte Gold.“',
         videoScript: '<strong>Jonathans Videonotiz:</strong> „Das Uhrwerk wurde komplett gewartet und die vergoldeten Tropfschalen konservatorisch gefestigt.“',
         story: 'Ein Sammler-Ensemble für Kamin oder Konsole mit reizvollem Kontrast aus Gold und dunkler Bronze.',
-        specs: { Material: 'Vergoldetes Holz, Bronze', Maße: 'Leuchter H 48 cm · Uhr 32 cm', Provenienz: 'Privatsammlung', Zustand: 'Revidiert & funktionsfähig' },
+        specs: { Material: 'Vergoldetes Holz, patinierte Bronze', Maße: 'Leuchter H 48 cm · Uhr 32 cm', Provenienz: 'Privatsammlung', Zustand: 'Revidiert & funktionsfähig' },
         timeline: [['Uhrenservice','Reinigung & Ölung des Werks.'],['Bronzepflege','Schutz der Patina.'],['Goldfestigung','Sicherung der Basis & Schalen.'],['Arrangement','Harmonische Präsentation.']]
       }
     },
@@ -547,7 +547,7 @@ window.DERCOLE_I18N_EXTRA = {
         short: 'Óleo sobre lienzo con luz caravaggesca y marco barroco dorado en pan de oro puro.',
         videoTeaser: '«Mira el reflejo del cobre: te muestro el craquelado auténtico del siglo XVII.»',
         videoScript: '<strong>Nota de Jonathan:</strong> «Con la lupa compruebo primero el borde original y el craquelado natural. La luz rasante sobre el cobre revela pinceladas intactas tras tres siglos.»',
-        story: 'Procedente de una residencia privada del interior de Salento, expresa una teatralidad íntima gracias a veladuras originales perfectamente legibles.',
+        story: 'Este lienzo procede de una residencia privada del interior del Salento. Las veladuras originales, aún claramente visibles, destacan la pátina del cobre y los higos sobre el fondo pardo y dan a la escena una íntima teatralidad.',
         specs: { Material: 'Óleo sobre lienzo, madera dorada', Dimensiones: '94 × 76 cm', Procedencia: 'Colección privada, Lecce', Estado: 'Restaurado y reentelado' },
         timeline: [['Limpieza superficial','Retirada gradual de barnices amarillentos.'],['Reentelado','Consolidación textil respetando el craquelado.'],['Retoque pictórico','Integración reversible de micro-lagunas.'],['Restauración del marco','Bolo y cera de abeja final.']]
       },
@@ -567,7 +567,7 @@ window.DERCOLE_I18N_EXTRA = {
         short: 'Frente abombado con marquetería floral de arce y olivo y tiradores de bronce bruñido.',
         videoTeaser: '«Dieciocho manos de goma laca a muñequilla: mira el interior de los cajones.»',
         videoScript: '<strong>Nota de Jonathan:</strong> «Para reconocer una auténtica cómoda del XVIII mira las colas de milano y el fondo oxidado de los cajones.»',
-        story: 'Una obra maestra de la ebanistería del sur de Italia procedente de un palacio histórico de Lecce.',
+        story: 'Esta cómoda procede de un palacio histórico de Lecce. En esta obra maestra de la ebanistería del sur de Italia, el nogal italiano se combina con paneles de raíz de olivo del Salento.',
         specs: { Material: 'Nogal, intarsia de olivo y arce', Dimensiones: '126 × 60 × 94 cm', Procedencia: 'Palacio noble, Lecce', Estado: 'Restauración integral' },
         timeline: [['Diagnóstico de madera','Cámara anóxica y revisión de ensambles.'],['Consolidación','Fijación de chapas con cola animal caliente.'],['Limpieza selectiva','Conservación de la pátina interior.'],['Goma laca manual','18 pasadas hasta un brillo sedoso.']]
       },
@@ -608,7 +608,7 @@ window.DERCOLE_I18N_EXTRA = {
         videoTeaser: '«Antigüedades y vintage dialogan perfectamente cuando la luz es cálida.»',
         videoScript: '<strong>Nota de Jonathan:</strong> «El vidrio ámbar y el latón bruñido aportan calidez al nogal antiguo creando un interior contemporáneo y auténtico.»',
         story: 'Difunde un halo color miel; instalación eléctrica revisada según normativa CE con cable textil marrón.',
-        specs: { Material: 'Vidrio Murano ámbar, latón', Dimensiones: 'Ø 28 × H 44 cm', Procedencia: 'Venecia', Estado: 'Recableada CE' },
+        specs: { Material: 'Vidrio de Murano de color ámbar, latón', Dimensiones: 'Ø 28 × H 44 cm', Procedencia: 'Venecia', Estado: 'Cableado renovado conforme a las normas CE' },
         timeline: [['Desmontaje','Limpieza separada de vidrio y latón.'],['Pátina de latón','Protección con cera microcristalina.'],['Recableado CE','Cable de seda marrón y portalámparas nuevo.'],['Prueba de luz','LED cálido 2200K.']]
       },
       o2: {

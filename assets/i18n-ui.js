@@ -6733,7 +6733,7 @@ window.DERCOLE_LEGAL_LOCALES = {
 window.DERCOLE_STORY_LOCALES = {
   "pt": {
     "q1": {
-      "story": "De uma propriedade privada no campo do Salento, esta tela irradia um drama intimista: o cobre envelhecido e os figos emergem de um fundo umber escuro através de velaturas originais notavelmente preservadas.",
+      "story": "Esta tela provém de uma residência privada do interior do Salento. As velaturas originais, ainda bem visíveis, fazem sobressair a pátina do cobre e os figos sobre o fundo castanho, conferindo à cena uma teatralidade intimista.",
       "videoTeaser": "«Observe o brilho do cobre: vou mostrar-lhe o craquelado autêntico do século XVII.»"
     },
     "q2": {
@@ -6767,7 +6767,7 @@ window.DERCOLE_STORY_LOCALES = {
   },
   "nl": {
     "q1": {
-      "story": "Afkomstig van een privélandgoed op het platteland van Salento straalt dit doek een intiem drama uit: verweerd koper en vijgen komen uit een donkere ombergrond tevoorschijn dankzij opvallend goed bewaarde originele glacislagen.",
+      "story": "Dit schilderij komt uit een privéwoning in het binnenland van Salento. De oorspronkelijke glacislagen zijn nog duidelijk zichtbaar. Ze laten het patina van het koper en de vijgen afsteken tegen de bruine achtergrond en geven het tafereel een ingetogen dramatiek.",
       "videoTeaser": "“Kijk naar de glans op het koper: ik laat u het authentieke 17e-eeuwse craquelé zien.”"
     },
     "q2": {
@@ -6801,7 +6801,7 @@ window.DERCOLE_STORY_LOCALES = {
   },
   "pl": {
     "q1": {
-      "story": "Pochodzące z prywatnej posiadłości na wsi Salento płótno emanuje intymnym dramatyzmem: spatynowana miedź i figi wyłaniają się z ciemnego umbrowego tła dzięki doskonale zachowanym oryginalnym laserunkom.",
+      "story": "Płótno pochodzi z prywatnej rezydencji w głębi Salento. Wciąż dobrze widoczne oryginalne laserunki wydobywają z brązowego tła patynę miedzi i figi, nadając scenie kameralny dramatyzm.",
       "videoTeaser": "„Spójrz na blask miedzi: pokażę autentyczną XVII-wieczną krakelurę.”"
     },
     "q2": {
@@ -6835,7 +6835,7 @@ window.DERCOLE_STORY_LOCALES = {
   },
   "ro": {
     "q1": {
-      "story": "Provenită dintr-un domeniu privat din zona rurală Salento, această pânză emană un dramatism intim: cuprul îmbătrânit și smochinele răsar dintr-un fond brun-umbră întunecat prin glasiurile originale remarcabil păstrate.",
+      "story": "Pânza provine dintr-o reședință privată din interiorul regiunii Salento. Glasiurile originale, încă ușor de distins, scot în evidență patina cuprului și smochinele pe fundalul brun, conferind scenei un dramatism intim.",
       "videoTeaser": "„Priviți strălucirea cuprului: vă voi arăta craclurile autentice din secolul al XVII-lea.”"
     },
     "q2": {
@@ -6869,7 +6869,7 @@ window.DERCOLE_STORY_LOCALES = {
   },
   "el": {
     "q1": {
-      "story": "Προερχόμενος από ιδιωτικό κτήμα στην ύπαιθρο του Σαλέντο, αυτός ο καμβάς αποπνέει οικείο δράμα: ο παλαιωμένος χαλκός και τα σύκα αναδύονται από σκούρο φόντο όμπρας μέσα από εξαιρετικά διατηρημένα αυθεντικά γλασαρίσματα.",
+      "story": "Ο πίνακας προέρχεται από ιδιωτική κατοικία στην ενδοχώρα του Σαλέντο. Οι αρχικές λαζούρες, που διακρίνονται ακόμη καθαρά, αναδεικνύουν την πατίνα του χαλκού και τα σύκα στο καστανό φόντο, δίνοντας στη σκηνή μια διακριτική θεατρικότητα.",
       "videoTeaser": "«Κοιτάξτε τη λάμψη του χαλκού: θα σας δείξω τις αυθεντικές ρωγμές του 17ου αιώνα.»"
     },
     "q2": {
@@ -6903,7 +6903,7 @@ window.DERCOLE_STORY_LOCALES = {
   },
   "sv": {
     "q1": {
-      "story": "Från ett privat gods på Salentos landsbygd utstrålar duken intim dramatik: åldrad koppar och fikon framträder ur en mörk umbrabotten genom anmärkningsvärt välbevarade ursprungliga lasyrer.",
+      "story": "Målningen kommer från ett privat hem i Salentos inland. De ursprungliga lasyrerna syns fortfarande tydligt och får kopparns patina och fikonen att framträda mot den bruna bakgrunden. Det ger scenen en lågmäld dramatik.",
       "videoTeaser": "”Se glansen på kopparn: jag visar den autentiska krackeleringen från 1600-talet.”"
     },
     "q2": {
@@ -6937,7 +6937,7 @@ window.DERCOLE_STORY_LOCALES = {
   },
   "da": {
     "q1": {
-      "story": "Fra en privat ejendom på Salentos land stråler lærredet af intim dramatik: ældet kobber og figner træder frem af en mørk umbrabaggrund gennem bemærkelsesværdigt velbevarede originale lasurer.",
+      "story": "Maleriet stammer fra et privat hjem i Salentos indland. De oprindelige lasurer er stadig tydelige og fremhæver kobberets patina og fignerne mod den brune baggrund. Det giver scenen en afdæmpet dramatik.",
       "videoTeaser": "»Se gløden på kobberet: jeg viser dig den autentiske krakelering fra 1600-tallet.«"
     },
     "q2": {
@@ -6971,7 +6971,7 @@ window.DERCOLE_STORY_LOCALES = {
   },
   "fi": {
     "q1": {
-      "story": "Salenton maaseudun yksityiskartanosta peräisin oleva maalaus huokuu intiimiä dramatiikkaa: patinoitunut kupari ja viikunat nousevat tummasta umbrapohjasta poikkeuksellisen hyvin säilyneiden alkuperäisten lasuurien läpi.",
+      "story": "Maalaus on peräisin yksityiskodista Salenton sisämaasta. Yhä selvästi erottuvat alkuperäiset lasuurikerrokset tuovat kuparin patinan ja viikunat esiin ruskeaa taustaa vasten ja antavat näkymälle hillittyä dramatiikkaa.",
       "videoTeaser": "”Katso kuparin hehkua: näytän aidon 1600-luvun krakeloitumisen.”"
     },
     "q2": {
@@ -7005,7 +7005,7 @@ window.DERCOLE_STORY_LOCALES = {
   },
   "no": {
     "q1": {
-      "story": "Fra en privat eiendom på Salentos landsbygd utstråler lerretet intim dramatikk: eldet kobber og fiken trer frem fra en mørk umbrabunn gjennom bemerkelsesverdig godt bevarte originale lasurer.",
+      "story": "Maleriet kommer fra et privat hjem i innlandet i Salento. De opprinnelige lasurene er fortsatt tydelige og fremhever kobberets patina og fikenene mot den brune bakgrunnen. Det gir motivet en lavmælt dramatikk.",
       "videoTeaser": "«Se gløden i kobberet: jeg viser deg autentisk krakelering fra 1600-tallet.»"
     },
     "q2": {
@@ -7039,7 +7039,7 @@ window.DERCOLE_STORY_LOCALES = {
   },
   "cs": {
     "q1": {
-      "story": "Plátno ze soukromého venkovského sídla v Salentu vyzařuje intimní dramatičnost: zašlá měď a fíky vystupují z tmavého umbrového pozadí díky pozoruhodně zachovaným původním lazurám.",
+      "story": "Plátno pochází ze soukromého sídla ve vnitrozemí Salenta. Dodnes zřetelné původní lazury dávají na hnědém pozadí vyniknout patině mědi a fíkům a propůjčují scéně komorní dramatičnost.",
       "videoTeaser": "„Pohlédněte na lesk mědi: ukážu vám autentickou krakeláž ze 17. století.“"
     },
     "q2": {
@@ -7073,7 +7073,7 @@ window.DERCOLE_STORY_LOCALES = {
   },
   "sk": {
     "q1": {
-      "story": "Plátno zo súkromného vidieckeho sídla v Salente vyžaruje intímnu dramatickosť: zostarnutá meď a figy vystupujú z tmavého umbového pozadia cez pozoruhodne zachované pôvodné lazúry.",
+      "story": "Plátno pochádza zo súkromného sídla vo vnútrozemí Salenta. Dodnes zreteľné pôvodné lazúry nechávajú na hnedom pozadí vyniknúť patinu medi a figy a dodávajú scéne komornú dramatickosť.",
       "videoTeaser": "„Pozrite sa na lesk medi: ukážem vám autentickú krakeláž zo 17. storočia.“"
     },
     "q2": {
@@ -7107,7 +7107,7 @@ window.DERCOLE_STORY_LOCALES = {
   },
   "hu": {
     "q1": {
-      "story": "A Salento vidéki magánbirtokáról származó vászon bensőséges drámát sugároz: az elöregedett réz és a fügék sötét umbra háttérből tűnnek elő a figyelemre méltóan megőrzött eredeti lazúrok révén.",
+      "story": "A festmény Salento belső vidékének egyik magánházából származik. A ma is jól kivehető eredeti lazúrrétegek kiemelik a barna háttérből a réz patináját és a fügéket, bensőséges drámaiságot kölcsönözve a jelenetnek.",
       "videoTeaser": "„Nézze a réz ragyogását: megmutatom a valódi 17. századi repedéshálót.”"
     },
     "q2": {
@@ -7141,7 +7141,7 @@ window.DERCOLE_STORY_LOCALES = {
   },
   "bg": {
     "q1": {
-      "story": "От частно имение в селските райони на Саленто, платното излъчва интимна драматичност: състарената мед и смокините се открояват върху тъмен умбров фон благодарение на забележително запазените оригинални лазури.",
+      "story": "Платното произхожда от частен дом във вътрешността на Саленто. Все още ясно различимите оригинални лазурни слоеве открояват патината на медта и смокините на кафявия фон и придават на сцената сдържан драматизъм.",
       "videoTeaser": "„Вижте сиянието на медта: ще ви покажа автентичния кракелюр от XVII век.“"
     },
     "q2": {
@@ -7175,7 +7175,7 @@ window.DERCOLE_STORY_LOCALES = {
   },
   "hr": {
     "q1": {
-      "story": "S privatnog imanja u ruralnom Salentu, ovo platno odiše intimnom dramatičnošću: patinirani bakar i smokve izranjaju iz tamne umbra podloge kroz izvanredno očuvane originalne lazure.",
+      "story": "Slika potječe iz privatne kuće u unutrašnjosti Salenta. Izvorne lazure, još uvijek jasno vidljive, ističu patinu bakra i smokve na smeđoj pozadini te prizoru daju prigušenu dramatičnost.",
       "videoTeaser": "„Pogledajte sjaj bakra: pokazat ću vam autentične krakelure iz 17. stoljeća.”"
     },
     "q2": {
@@ -7209,7 +7209,7 @@ window.DERCOLE_STORY_LOCALES = {
   },
   "sl": {
     "q1": {
-      "story": "Platno z zasebnega podeželskega posestva v Salentu izžareva intimno dramatičnost: postaran baker in fige se iz temne umbraste podlage razkrivajo skozi izjemno ohranjene prvotne lazure.",
+      "story": "Slika izvira iz zasebne hiše v notranjosti Salenta. Še vedno jasno vidne prvotne lazure na rjavem ozadju poudarjajo patino bakra in fige ter prizoru dajejo zadržano dramatičnost.",
       "videoTeaser": "»Poglejte sijaj bakra: pokazal vam bom pristno razpokanost iz 17. stoletja.«"
     },
     "q2": {
@@ -7243,7 +7243,7 @@ window.DERCOLE_STORY_LOCALES = {
   },
   "et": {
     "q1": {
-      "story": "Salento maapiirkonna eravaldusest pärit lõuend õhkab intiimset dramaatilisust: vananenud vask ja viigimarjad kerkivad tumedalt umbrapinnalt esile tänu erakordselt hästi säilinud algupärastele lasuuridele.",
+      "story": "Maal pärineb Salento sisemaa erakodust. Siiani selgelt eristatavad algsed lasuurikihid toovad pruunil taustal esile vase paatina ja viigimarjad ning annavad stseenile vaoshoitud dramaatilisuse.",
       "videoTeaser": "„Vaadake vase kuma: näitan teile ehtsat 17. sajandi krakleed.”"
     },
     "q2": {
@@ -7277,7 +7277,7 @@ window.DERCOLE_STORY_LOCALES = {
   },
   "lv": {
     "q1": {
-      "story": "No privāta lauku īpašuma Salento nākušais audekls izstaro intīmu dramatismu: novecojis varš un vīģes izceļas no tumša umbras fona caur izcili saglabātām oriģinālajām lazūrām.",
+      "story": "Glezna nāk no privātmājas Salento iekšzemē. Joprojām skaidri saskatāmie sākotnējie lazējumi uz brūnā fona izceļ vara patinu un vīģes, piešķirot ainai klusinātu dramatismu.",
       "videoTeaser": "„Paskatieties uz vara mirdzumu: parādīšu autentisko 17. gadsimta krakelūru.”"
     },
     "q2": {
@@ -7311,7 +7311,7 @@ window.DERCOLE_STORY_LOCALES = {
   },
   "lt": {
     "q1": {
-      "story": "Iš privataus Salento kaimo dvaro kilusi drobė spinduliuoja intymia drama: sendintas varis ir figos išnyra iš tamsaus umbros fono per nepaprastai gerai išlikusias originalias lazūras.",
+      "story": "Paveikslas atkeliavo iš privačių namų Salento krašto gilumoje. Iki šiol aiškiai matomi originalūs lesiruotės sluoksniai rudame fone išryškina vario patiną ir figas, suteikdami scenai santūraus dramatizmo.",
       "videoTeaser": "„Pažvelkite į vario spindesį: parodysiu autentišką XVII amžiaus krakeliūrą.“"
     },
     "q2": {
@@ -7345,7 +7345,7 @@ window.DERCOLE_STORY_LOCALES = {
   },
   "mt": {
     "q1": {
-      "story": "Minn proprjetà privata fil-kampanja tas-Salento, din it-tila xxerred dramm intimu: ram imqadded u tin joħorġu minn sfond kannella skur permezz ta’ velaturi oriġinali ppreservati b’mod notevoli.",
+      "story": "Din il-pittura ġejja minn dar privata fl-intern tas-Salento. Is-saffi oriġinali ta’ żebgħa trasparenti għadhom jidhru sew u joħorġu l-patina tar-ram u t-tin fuq l-isfond kannella, u jagħtu lix-xena sens ta’ drama intima.",
       "videoTeaser": "“Ara d-dija tar-ram: nurik ix-xquq awtentiċi tas-seklu sbatax.”"
     },
     "q2": {
@@ -7379,7 +7379,7 @@ window.DERCOLE_STORY_LOCALES = {
   },
   "ga": {
     "q1": {
-      "story": "Ó eastát príobháideach faoin tuath in Salento, léiríonn an chanbhás seo drámaíocht dhlúth: tagann copar síondaite agus figí chun cinn ó chúlra dorcha ombra trí ghlónraí bunaidh atá caomhnaithe go hiontach.",
+      "story": "Is as teach príobháideach i gcúlchríoch Salento don phictiúr seo. Tá na sraitheanna bunaidh de phéint thrédhearcach le feiceáil go soiléir fós. Cuireann siad paitine an chopair agus na figí i bhfaoiseamh ar an gcúlra donn agus tugann siad teannas ciúin don radharc.",
       "videoTeaser": "“Féach ar lonradh an chopair: taispeánfaidh mé duit na scoilteanna barántúla ón 17ú haois.”"
     },
     "q2": {
@@ -7413,7 +7413,7 @@ window.DERCOLE_STORY_LOCALES = {
   },
   "tr": {
     "q1": {
-      "story": "Salento kırsalındaki özel bir mülkten gelen bu tuval içten bir dramatizm yayar: eskimiş bakır ve incirler, olağanüstü korunmuş özgün sır katmanlarıyla koyu umbra zemininden belirir.",
+      "story": "Bu tablo Salento’nun iç kesimlerindeki özel bir konuttan geliyor. Hâlâ açıkça seçilebilen özgün saydam boya katmanları, kahverengi zemin üzerinde bakırın patinasını ve incirleri öne çıkararak sahneye incelikli bir dramatik etki katıyor.",
       "videoTeaser": "“Bakırın parıltısına bakın: size 17. yüzyılın özgün çatlaklarını göstereceğim.”"
     },
     "q2": {
@@ -7447,7 +7447,7 @@ window.DERCOLE_STORY_LOCALES = {
   },
   "ru": {
     "q1": {
-      "story": "Холст из частного поместья в сельской местности Саленто излучает камерный драматизм: состаренная медь и инжир проступают из тёмного умбрового фона сквозь замечательно сохранившиеся оригинальные лессировки.",
+      "story": "Полотно происходит из частного дома в глубине Саленто. Хорошо различимые авторские лессировки выделяют на коричневом фоне патину меди и плоды инжира, придавая сцене камерный драматизм.",
       "videoTeaser": "«Посмотрите на сияние меди: я покажу вам подлинный кракелюр XVII века»."
     },
     "q2": {
@@ -7481,7 +7481,7 @@ window.DERCOLE_STORY_LOCALES = {
   },
   "uk": {
     "q1": {
-      "story": "Полотно з приватного маєтку в сільській місцевості Саленто випромінює камерний драматизм: зістарена мідь та інжир проступають із темного умбрового тла крізь напрочуд добре збережені оригінальні лесування.",
+      "story": "Полотно походить із приватного будинку в глибині Саленто. Досі виразні авторські лесування підкреслюють на коричневому тлі патину міді й плоди інжиру, надаючи сцені камерного драматизму.",
       "videoTeaser": "«Подивіться на сяйво міді: покажу вам автентичний кракелюр XVII століття»."
     },
     "q2": {
@@ -7515,7 +7515,7 @@ window.DERCOLE_STORY_LOCALES = {
   },
   "zh": {
     "q1": {
-      "story": "这幅画来自萨伦托乡村的一处私人庄园，散发着亲密而富戏剧性的气息：历经岁月的铜器和无花果透过保存完好的原始罩染层，从深赭色背景中浮现。",
+      "story": "这幅画原藏于萨伦托内陆的一处私人住宅。画家最初的透明罩染层至今清晰可辨，衬托出棕色背景前铜器的古旧色泽和无花果，令画面在静谧中透出戏剧感。",
       "videoTeaser": "“看看铜器上的光泽：我会展示真实的十七世纪龟裂纹。”"
     },
     "q2": {
@@ -7549,7 +7549,7 @@ window.DERCOLE_STORY_LOCALES = {
   },
   "ja": {
     "q1": {
-      "story": "サレントの田園地帯の個人邸宅に由来するこの絵画は、親密なドラマを感じさせます。驚くほど保存の良いオリジナルのグレーズを通して、風化した銅器とイチジクが暗いアンバー色の地から浮かび上がります。",
+      "story": "サレント内陸部の個人邸に伝わった作品です。今もはっきりと見て取れる当初の透明な絵の具の重ね塗りが、褐色の背景から銅器の古色とイチジクを浮かび上がらせ、静かな劇的効果を生んでいます。",
       "videoTeaser": "「銅器の輝きをご覧ください。本物の17世紀のひび割れをお見せします。」"
     },
     "q2": {
@@ -7557,7 +7557,7 @@ window.DERCOLE_STORY_LOCALES = {
       "videoTeaser": "「反りを防ぐため、オリジナルの木製パネルにどのように栄養を与えたかお見せします。」"
     },
     "m1": {
-      "story": "歴史あるレッチェの邸宅から伝わる南イタリア家具木工の傑作。国産ウォールナットとサレント産オリーブの根瘤材の象嵌が響き合います。",
+      "story": "レッチェの歴史ある邸宅に伝わった南イタリアの家具工芸の傑作です。イタリア産のクルミ材に、サレント産オリーブの根瘤材を使った装飾パネルが映えます。",
       "videoTeaser": "「18層の手磨きシェラックです。引き出しの内側をご覧ください。」"
     },
     "m2": {
@@ -7583,7 +7583,7 @@ window.DERCOLE_STORY_LOCALES = {
   },
   "ko": {
     "q1": {
-      "story": "살렌토 시골의 개인 영지에서 전해진 이 캔버스는 내밀한 극적 분위기를 풍깁니다. 놀라울 만큼 잘 보존된 원래의 글레이즈를 통해 세월이 묻은 구리와 무화과가 짙은 엄버색 배경에서 드러납니다.",
+      "story": "살렌토 내륙의 개인 저택에서 전해진 그림입니다. 지금도 뚜렷이 보이는 원래의 투명한 덧칠 덕분에 갈색 배경 위로 구리 기물의 녹청과 무화과가 도드라지며 은은한 극적 분위기를 자아냅니다.",
       "videoTeaser": "“구리의 빛을 보세요. 17세기의 진짜 크라켈뤼르를 보여 드리겠습니다.”"
     },
     "q2": {
@@ -7617,7 +7617,7 @@ window.DERCOLE_STORY_LOCALES = {
   },
   "ar": {
     "q1": {
-      "story": "تنبعث من هذه اللوحة القادمة من ضيعة خاصة في ريف سالينتو دراما حميمة، إذ يبرز النحاس المعتّق والتين من خلفية بنية داكنة عبر طبقات تزجيج أصلية محفوظة على نحو رائع.",
+      "story": "جاءت هذه اللوحة من منزل خاص في المناطق الداخلية من سالينتو. ولا تزال طبقات اللون الشفافة الأصلية واضحة، فتُبرز عتق النحاس وثمرات التين على الخلفية البنية وتضفي على المشهد طابعًا مسرحيًا حميمًا.",
       "videoTeaser": "«انظر إلى بريق النحاس: سأريك التشققات الأصيلة من القرن السابع عشر.»"
     },
     "q2": {
@@ -7651,7 +7651,7 @@ window.DERCOLE_STORY_LOCALES = {
   },
   "he": {
     "q1": {
-      "story": "הבד שמקורו באחוזה פרטית באזור הכפרי של סלנטו מקרין דרמה אינטימית: נחושת שהתיישנה ותאנים מגיחות מרקע אומברה כהה דרך שכבות זיגוג מקוריות שנשמרו להפליא.",
+      "story": "מקורו של הציור בבית פרטי בפנים חבל סלנטו. שכבות הצבע השקופות המקוריות עדיין ניכרות היטב. הן מבליטות את הפטינה של הנחושת ואת התאנים על הרקע החום ומעניקות למראה דרמטיות מאופקת.",
       "videoTeaser": "״הביטו בזוהר הנחושת: אראה לכם את הסדקים האותנטיים מן המאה ה־17.״"
     },
     "q2": {
@@ -7685,7 +7685,7 @@ window.DERCOLE_STORY_LOCALES = {
   },
   "fa": {
     "q1": {
-      "story": "این تابلو، از ملکی خصوصی در روستاهای سالنتو، درامی صمیمی دارد: مس کهنه و انجیرها از زمینه‌ای تیره به‌رنگ آمبر، از میان لعاب‌های اصلی به‌طرز چشمگیری حفظ‌شده، بیرون می‌آیند.",
+      "story": "این تابلو از خانه‌ای خصوصی در نواحی داخلی سالنتو آمده است. لایه‌های شفاف رنگِ اصلی هنوز به‌روشنی دیده می‌شوند و با برجسته کردن زنگار مس و انجیرها در برابر زمینهٔ قهوه‌ای، حال‌وهوایی نمایشی و صمیمی به صحنه می‌بخشند.",
       "videoTeaser": "«درخشش مس را ببینید؛ ترک‌های اصیل قرن هفدهم را به شما نشان می‌دهم.»"
     },
     "q2": {
@@ -7719,7 +7719,7 @@ window.DERCOLE_STORY_LOCALES = {
   },
   "ur": {
     "q1": {
-      "story": "سالینٹو کے دیہی علاقے کی ایک نجی جاگیر سے آنے والا یہ کینوس گہری اور قریب تر ڈرامائیت پیش کرتا ہے: پرانا تانبا اور انجیر گہرے بھورے پس منظر سے غیر معمولی طور پر محفوظ اصل شفاف تہوں کے ذریعے ابھرتے ہیں۔",
+      "story": "یہ تصویر سالینٹو کے اندرونی علاقے میں ایک نجی گھر سے آئی ہے۔ رنگ کی اصل شفاف تہیں اب بھی صاف دکھائی دیتی ہیں۔ ان سے بھورے پس منظر پر تانبے کی قدیمی سطح اور انجیر نمایاں ہوتے ہیں اور منظر میں ایک لطیف ڈرامائی کیفیت پیدا ہوتی ہے۔",
       "videoTeaser": "«تانبے کی چمک دیکھیں؛ میں آپ کو سترہویں صدی کی اصلی قدرتی دراڑیں دکھاؤں گا۔»"
     },
     "q2": {
@@ -7753,7 +7753,7 @@ window.DERCOLE_STORY_LOCALES = {
   },
   "hi": {
     "q1": {
-      "story": "सालेंतो के ग्रामीण क्षेत्र के एक निजी एस्टेट से आया यह कैनवास अंतरंग नाटकीयता बिखेरता है: पुराना तांबा और अंजीर गहरे अम्बर-भूरे धरातल से असाधारण रूप से संरक्षित मूल ग्लेज़ परतों के माध्यम से उभरते हैं।",
+      "story": "यह चित्र सालेंतो के भीतरी क्षेत्र के एक निजी घर से आया है। रंग की मूल पारदर्शी परतें आज भी साफ़ दिखाई देती हैं। इनसे भूरी पृष्ठभूमि पर ताँबे की पुरानी आभा और अंजीर उभर आते हैं और दृश्य में एक सूक्ष्म नाटकीयता आती है।",
       "videoTeaser": "“तांबे पर चमक देखिए: मैं आपको सत्रहवीं शताब्दी की असली दरारें दिखाऊँगा।”"
     },
     "q2": {
@@ -7787,7 +7787,7 @@ window.DERCOLE_STORY_LOCALES = {
   },
   "bn": {
     "q1": {
-      "story": "সালেন্তোর গ্রামীণ এলাকার একটি ব্যক্তিগত জমিদারি থেকে আসা এই ক্যানভাসে অন্তরঙ্গ নাটকীয়তা ফুটে ওঠে: কালচে আম্বার পটভূমি থেকে অত্যন্ত ভালোভাবে সংরক্ষিত মূল স্বচ্ছ রঙের স্তরের মধ্য দিয়ে পুরোনো তামা ও ডুমুর ফুটে উঠেছে।",
+      "story": "এই ছবিটি সালেন্তোর অভ্যন্তরীণ অঞ্চলের একটি ব্যক্তিগত বাড়ি থেকে এসেছে। রঙের মূল স্বচ্ছ স্তরগুলি আজও স্পষ্ট দেখা যায়। বাদামি পটভূমিতে তামার গায়ের পুরোনো আভা আর ডুমুরগুলিকে ফুটিয়ে তুলে এগুলি দৃশ্যে এক কোমল নাটকীয়তা আনে।",
       "videoTeaser": "“তামার দীপ্তি দেখুন: সপ্তদশ শতাব্দীর আসল ফাটলের জাল দেখাব।”"
     },
     "q2": {
@@ -7821,7 +7821,7 @@ window.DERCOLE_STORY_LOCALES = {
   },
   "th": {
     "q1": {
-      "story": "ภาพผ้าใบจากคฤหาสน์ส่วนตัวในชนบทซาเลนโตถ่ายทอดความเข้มข้นอย่างใกล้ชิด ทองแดงเก่าและผลมะเดื่อปรากฏขึ้นจากพื้นสีอัมเบอร์เข้มผ่านชั้นเคลือบสีดั้งเดิมที่คงสภาพได้อย่างน่าทึ่ง",
+      "story": "ภาพนี้มาจากบ้านส่วนตัวในเขตตอนในของซาเลนโต ชั้นสีโปร่งใสดั้งเดิมที่ยังเห็นได้ชัดช่วยขับให้ผิวทองแดงที่เปลี่ยนไปตามกาลเวลาและผลมะเดื่อฝรั่งเด่นขึ้นจากพื้นหลังสีน้ำตาล ให้บรรยากาศชวนสะเทือนใจอย่างเงียบงัน",
       "videoTeaser": "“ชมแสงสะท้อนบนทองแดง ผมจะแสดงรอยแตกลายดั้งเดิมจากศตวรรษที่ 17 ให้ดู”"
     },
     "q2": {
@@ -7855,7 +7855,7 @@ window.DERCOLE_STORY_LOCALES = {
   },
   "vi": {
     "q1": {
-      "story": "Xuất thân từ một điền trang tư nhân ở vùng nông thôn Salento, bức tranh tỏa ra vẻ kịch tính thân mật: đồng nhuốm màu thời gian và quả sung hiện lên từ nền nâu umber tối qua những lớp màu trong nguyên bản được bảo tồn đáng kinh ngạc.",
+      "story": "Bức tranh đến từ một tư gia ở vùng nội địa Salento. Những lớp màu trong suốt nguyên bản vẫn hiện rõ, làm nổi bật lớp patin trên đồ đồng và những quả sung trên nền nâu, tạo nên vẻ kịch tính kín đáo cho khung cảnh.",
       "videoTeaser": "“Hãy nhìn ánh sáng trên đồng: tôi sẽ cho bạn xem những vết rạn nguyên bản của thế kỷ XVII.”"
     },
     "q2": {
@@ -7889,7 +7889,7 @@ window.DERCOLE_STORY_LOCALES = {
   },
   "id": {
     "q1": {
-      "story": "Berasal dari perkebunan pribadi di pedesaan Salento, kanvas ini memancarkan drama yang intim: tembaga yang menua dan buah ara muncul dari latar umber gelap melalui lapisan glasir asli yang terawat dengan menakjubkan.",
+      "story": "Lukisan ini berasal dari kediaman pribadi di pedalaman Salento. Lapisan tipis cat transparan asli masih terlihat jelas, menonjolkan patina tembaga dan buah tin dengan latar cokelat serta memberi kesan dramatis yang halus.",
       "videoTeaser": "“Lihat kilau tembaga itu: saya akan menunjukkan retakan autentik abad ke-17.”"
     },
     "q2": {
