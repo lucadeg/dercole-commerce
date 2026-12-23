@@ -13,3 +13,4 @@ ecommerce-app/src/i18n/generated/
 tests/qualification/postgres-qa-*/
 tests/qualification/commerce-qa*.json
 tests/qualification/tmp/
+tests/qualification/qa-config-*/

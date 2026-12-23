@@ -1,7 +1,7 @@
 import EmbeddedPostgres from 'embedded-postgres';
 import { spawn, spawnSync } from 'node:child_process';
 import { randomBytes } from 'node:crypto';
-import { readFile, rm } from 'node:fs/promises';
+import { readFile, rm, mkdir, writeFile, mkdtemp } from 'node:fs/promises';
 import assert from 'node:assert/strict';
 import {createMedusaClient} from '../../assets/medusa-store.mjs';
 import { resolve } from 'node:path';
@@ -11,7 +11,10 @@ const password=generated(), jwt=generated(), cookie=generated();
 const port=55439, apiPort=19001, db='dercole_qa';
 const pg=new EmbeddedPostgres({databaseDir:resolve('postgres-qa-'+Date.now()),user:'qa',password,port,persistent:false,autoRehydrateSymlinks:true,postgresFlags:['-h','127.0.0.1','-k',''],onLog:m=>{if(/FATAL|ERROR|ready to accept/i.test(String(m))) console.log(String(m).slice(0,1000))},onError:e=>console.error('postgres error',String(e))});
 const keepAlive=setInterval(()=>{},1000);let server;const redact=s=>String(s||'').replaceAll(password,'[redacted]').replaceAll(jwt,'[redacted]').replaceAll(cookie,'[redacted]');
-const env={...process.env,REDIS_URL:"",DATABASE_URL:'postgres://qa:'+password+'@127.0.0.1:'+port+'/'+db,STORE_CORS:'http://127.0.0.1:4173',ADMIN_CORS:'http://127.0.0.1:'+apiPort,AUTH_CORS:'http://127.0.0.1:4173,http://127.0.0.1:'+apiPort,JWT_SECRET:jwt,COOKIE_SECRET:cookie,STRIPE_MODE:'disabled',MEDUSA_RUNTIME_PROFILE:'isolated-qa',MEDUSA_TELEMETRY_DISABLED:'true',QA_EXPORT_PATH:resolve('commerce-qa-'+generated()+'.json'),PORT:String(apiPort),HOST:'127.0.0.1',NODE_ENV:'development'};
+const configHome=await mkdtemp(resolve('qa-config-'));
+await mkdir(resolve(configHome,'medusa'),{mode:0o700});
+await writeFile(resolve(configHome,'medusa/config.json'),JSON.stringify({telemetry:{enabled:false}}),{mode:0o600});
+const env={...process.env,REDIS_URL:"",DATABASE_URL:'postgres://qa:'+password+'@127.0.0.1:'+port+'/'+db,STORE_CORS:'http://127.0.0.1:4173',ADMIN_CORS:'http://127.0.0.1:'+apiPort,AUTH_CORS:'http://127.0.0.1:4173,http://127.0.0.1:'+apiPort,JWT_SECRET:jwt,COOKIE_SECRET:cookie,STRIPE_MODE:'disabled',MEDUSA_RUNTIME_PROFILE:'isolated-qa',XDG_CONFIG_HOME:configHome,MEDUSA_DISABLE_TELEMETRY:'true',MEDUSA_TELEMETRY_HOST:'http://127.0.0.1:1',QA_EXPORT_PATH:resolve('commerce-qa-'+generated()+'.json'),PORT:String(apiPort),HOST:'127.0.0.1',NODE_ENV:'development'};
 const cli=resolve(cwd,'node_modules/@medusajs/cli/cli.js');
 function run(args){
   const r=spawnSync(process.execPath,[cli,...args],{cwd,env,encoding:'utf8',timeout:240000,maxBuffer:20*1024*1024});
@@ -20,6 +23,9 @@ function run(args){
   console.log(redact(r.stdout).split('\n').filter(l=>/migrat|build|success|complete/i.test(l)).slice(-8).join('\n'));
 }
 try{
+  const privacy=spawnSync(process.execPath,['-e',`const t=require('@medusajs/telemetry');if(t.flush || new t.Telemeter().isTrackingEnabled())process.exit(1)`],{env,cwd});
+  assert.equal(privacy.status,0,'Medusa telemetry must be disabled before starting QA');
+  console.log('Medusa telemetry disabled');
   console.log('Initializing isolated PostgreSQL');await pg.initialise();console.log('Initialized');await pg.start();console.log('Started');await pg.createDatabase(db);console.log('Real PostgreSQL started on isolated loopback');
   run(['db:migrate']);
   run(['exec','./src/scripts/seed-isolated-qa.ts']);
@@ -57,4 +63,4 @@ try{
   assert.equal(restored.items.length,1);
   console.log('Checkout, reservation, cancellation and stock release PASS');
 }catch(e){console.error(redact(e?.message||e||'unknown failure'));process.exitCode=1}
-finally{await rm(env.QA_EXPORT_PATH,{force:true});clearInterval(keepAlive);if(server&&server.exitCode===null){server.kill('SIGTERM');await new Promise(r=>server.once('exit',r));}try{await pg.stop()}catch{}}
+finally{await rm(env.QA_EXPORT_PATH,{force:true});clearInterval(keepAlive);if(server&&server.exitCode===null){server.kill('SIGTERM');await new Promise(r=>server.once('exit',r));}try{await pg.stop()}catch{}await rm(configHome,{recursive:true,force:true})}

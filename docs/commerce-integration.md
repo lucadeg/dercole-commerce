@@ -38,3 +38,5 @@ This brownfield candidate preserves the existing static exhibition and Shopify L
 - `node tests/locale-coverage.cjs`: canonical static content coverage.
 - `cd tests/qualification && npm ci --ignore-scripts && npm run browser`: Chromium interaction test over 40 locales and responsive widths against a built React candidate. This check includes decoding the eight catalog photographs.
 - `cd tests/qualification && npm ci --ignore-scripts && npm run backend`: isolated PostgreSQL fixture database, migrations, QA seed, build and actual Store API checkout. The QA seed rejects non-loopback or non-QA databases. Test data is synthetic, never entered into a merchant environment. No Stripe charge is attempted by this script.
+- Run `npm run exhibition` from the installed qualification directory to switch the static exhibition through every locale and check the contact draft labels without accessing external services.
+- The backend test uses a dedicated configuration directory and checks that Medusa tracking and its exit handler are disabled before launching the CLI. Scope the test to a disposable environment. The QA profile builds the API without the administration UI.
