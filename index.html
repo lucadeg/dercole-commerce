@@ -1742,6 +1742,11 @@ function getUiExtra(code){
   const local = Boolean(ex && ex[code]);
   return {
     ...base, ...forty,
+    sortFeatured: forty.sort?.[0] || base.sortFeatured,
+    sortAsc: forty.sort?.[1] || base.sortAsc,
+    sortDesc: forty.sort?.[2] || base.sortDesc,
+    footerHours: forty.hours || base.footerHours,
+    footerPm: forty.pm || base.footerPm,
     noResults: forty.noResults || labels.noResults,
     bttLabel: forty.bttLabel || labels.backTop,
     prodTimelineTitle: forty.prodTimelineTitle || labels.timeline,

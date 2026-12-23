@@ -43,6 +43,10 @@ function audit({html, forty, ui, extra, restoration, commerce}, assert) {
     assert(nonempty(window.DERCOLE_COMMERCE_LOCALES[code].draft_email), "Missing email draft label " + code);
     const ux = getters.getUiExtra(code), copy = getters.getModalCopy(code);
     assert(t && l && window.DERCOLE_UI_LABELS[code], 'Missing locale ' + code);
+    assert(l.sort?.length === 3 && l.sort.every(nonempty), 'Missing sort translations: ' + code);
+    assert([l.hours,l.pm].every(nonempty), 'Missing opening hours: ' + code);
+    assert(ux.sortFeatured === l.sort[0] && ux.sortAsc === l.sort[1] && ux.sortDesc === l.sort[2], 'Sort alias mismatch: ' + code);
+    assert(ux.footerHours === l.hours && ux.footerPm === l.pm, 'Opening hours alias mismatch: ' + code);
     assert(direction === (['ar','he','fa','ur'].includes(code) ? 'rtl' : 'ltr'), 'Invalid direction: ' + code);
     assert(ux.blogLang === code && ux.faqLang === code, 'Unexpected editorial fallback: ' + code);
     assert(ux.blog.length === 3 && ux.blog.every(b => [b.tag,b.title,b.desc].every(nonempty)), 'Incomplete journal: ' + code);
