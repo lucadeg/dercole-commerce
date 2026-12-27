@@ -36,3 +36,7 @@ Use Medusa Admin Orders for order lookup, payments, fulfillment, shipment tracki
 ## Customer review submission
 
 Run the same idempotent setup command after deploying the review routes. A signed-in customer with a completed, non-draft order can request the original artwork SKUs on that order and submit one rated review per artwork, with explicit permission to publish the specified display name and review. Pending and rejected submissions are not public. The moderation queue under Artwork media allows staff to approve or reject; approval updates the public content revision atomically and invalidates concurrent editor writes. The public listing does not expose customer or order identifiers. Staff can withdraw published text through the artwork editor. This workflow does not claim that completion proves delivery or payment, and it does not display a verified-purchase badge. Configure retention and customer deletion procedures before launching the review service. Existing curated testimonials remain separate in the editor workflow.
+
+## Shopify order monitoring
+
+After the existing schema setup script, the separate **Shopify orders** admin page displays the tracked Shopify order snapshots and potential overlaps with Medusa orders. The page is an audit, not an order fulfillment system. See [shopify-order-reconciliation.md](shopify-order-reconciliation.md) for deployment and recovery.
