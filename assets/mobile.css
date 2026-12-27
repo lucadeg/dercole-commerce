@@ -293,3 +293,22 @@ body.in-catalog :is(#phase-rail,#gallery-guide,#cicerone-badge,#gallery-bar,#roo
   #stage *,#scroll-hint *,.door-hero-section *{transition:none!important;animation:none!important}
   #dust{display:none}
 }
+
+/* Product status and optional click-to-load films */
+.artwork-media{grid-column:1/-1;min-width:0}
+.artwork-media:empty{display:none}
+.film-controls{display:flex;flex-wrap:wrap;gap:8px;margin-block:12px}
+.film-controls button,.ec-card-foot button{min-height:44px;white-space:normal;overflow-wrap:anywhere;cursor:pointer}
+.film-controls button{border:1px solid #d5b67c;background:#21160f;color:#f7dfb3;padding:10px}
+.film-controls button[aria-pressed=true]{color:#1c120a;background:#efd198}
+.artwork-media iframe{display:block;width:100%;margin:auto;border:0;background:#100b09;aspect-ratio:16/9}
+.artwork-media iframe.short-film{max-width:390px;height:min(72svh,690px);aspect-ratio:auto}
+.ec-card[data-open-ec]{cursor:pointer;scroll-margin-block:110px 48px}
+.ec-card .pill-btn{touch-action:manipulation;scroll-margin-block:120px 54px}
+.ec-card-foot,.ex-foot{flex-wrap:wrap}
+.sold-label{display:block;width:fit-content;padding:4px 8px;font-size:12px;line-height:1.35;color:#f7d8a1;border:1px solid #a48a61;letter-spacing:.05em;overflow-wrap:anywhere}
+.ex-price .sold-label{margin-block-start:4px}
+#prod-add:disabled,.p-actions .btn-gold:disabled,.artwork-detail .btn-gold:disabled,#cart-checkout:disabled{background:#30241a;color:#f5d69c;border:1px solid #957b55;cursor:not-allowed;opacity:1;white-space:normal;overflow-wrap:anywhere}
+#product-modal .modal-card{overscroll-behavior:contain}
+.artwork-review{margin:16px 0;padding:12px 16px;border-inline-start:2px solid #c9ab72;line-height:1.55;overflow-wrap:anywhere}
+.artwork-review cite{display:block;color:#e8c88c;margin-top:8px;font-size:13px}

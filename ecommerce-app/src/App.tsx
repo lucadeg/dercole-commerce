@@ -1,5 +1,19 @@
 'use client';
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
+import '../../assets/commerce-config.js';
+import '../../assets/product-media.js';
+import archiveContent from '../../assets/artwork-content.json';
+Object.assign(window,{dercoleLocalContent:archiveContent});
+function ArtworkMedia({id,title,labels}:{id:string;title:string;labels:Record<string,string>}){
+  const host=useRef<HTMLDivElement>(null);
+  useEffect(()=>{
+    const node=host.current;
+    if(!node)return;
+    (window as Window & {renderArtworkMedia?:(el:HTMLElement,id:string,labels:Record<string,string>,title:string)=>void}).renderArtworkMedia?.(node,id,labels,title);
+    return ()=>node.replaceChildren();
+  },[id,title,labels]);
+  return <div ref={host} className="artwork-media"/>;
+}
 import { ShoppingBag, User, Search, X, ArrowUp } from 'lucide-react';
 import { LANGUAGES, categories, locale, loadLocale, formatPrice, assetUrl, type CategoryId } from './i18n/languages';
 import { ImmersiveDoorHero } from './components/ImmersiveDoorHero';
@@ -129,7 +143,7 @@ export function App(){
     </main>
     <footer className="site-footer"><div className="footer-grid"><div><strong>D’ERCOLE</strong><p>{t.footerDesc}</p></div><div><h4>{t.pShop}</h4><ul><li>Via di Leuca, 57</li><li>{t.footerCountry}</li><li>{l.hours}</li><li>{l.pm}</li></ul></div><div><h4>{t.pRooms}</h4><ul>{categories.map(c=><li key={c}><button type="button" onClick={()=>jump(c)}>{l.cats[c]}</button></li>)}</ul></div><div><h4>{t.pContacts}</h4><button type="button" className="btn-outline" onClick={()=>setContact(true)}>{t.contact}</button></div></div></footer>
     <div className="sticky-fab"><button type="button" className="icon-pill" aria-label={t.backToTop} onClick={()=>window.scrollTo({top:0})}><ArrowUp size={16}/></button></div>
-    {item && <Dialog label={item.title} onClose={()=>setActive(null)}><button type="button" className="close-x" aria-label={t.close} onClick={()=>setActive(null)}><X/></button><div className="artwork-detail"><img src={assetUrl(item.img)} alt={item.title}/><div><small>{item.epoch}</small><h2>{item.title}</h2><p>{item.story}</p><p className="artwork-price">{price(item.priceEur)}</p><dl>{Object.entries(item.specs).map(([k,v])=><div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl><button type="button" className="btn-gold" disabled={!item.available} onClick={()=>add(item.id)}>{item.available?t.addToCart:t.sold_out}</button></div></div><h3>{t.jvEye}</h3><p>{item.videoScript}</p><h3>{t.prodTimelineTitle}</h3><ol>{item.timeline.map(([heading,desc],i)=><li key={i}><strong>{heading}</strong><p>{desc}</p></li>)}</ol></Dialog>}
+    {item && <Dialog label={item.title} onClose={()=>setActive(null)}><button type="button" className="close-x" aria-label={t.close} onClick={()=>setActive(null)}><X/></button><div className="artwork-detail"><img src={assetUrl(item.img)} alt={item.title}/><div><small>{item.epoch}</small><h2>{item.title}</h2><p>{item.story}</p><p className="artwork-price">{price(item.priceEur)}</p><dl>{Object.entries(item.specs).map(([k,v])=><div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl><button type="button" className="btn-gold" disabled={!item.available} onClick={()=>add(item.id)}>{item.available?t.addToCart:t.sold_out}</button></div></div><ArtworkMedia id={item.id} title={item.title} labels={t}/><h3>{t.jvEye}</h3><p>{item.videoScript}</p><h3>{t.prodTimelineTitle}</h3><ol>{item.timeline.map(([heading,desc],i)=><li key={i}><strong>{heading}</strong><p>{desc}</p></li>)}</ol></Dialog>}
     {drawer && <Dialog label={t.cart} drawer onClose={()=>setDrawer(false)}><button type="button" className="close-x" aria-label={t.close} onClick={()=>setDrawer(false)}><X/></button><h2>{t.cart}</h2>{!selected.length?<p>{t.empty}</p>:selected.map(p=><div key={p.id} className="selection-row"><img src={assetUrl(p.img)} alt=""/><div><h3>{p.title}</h3><p>{price(p.priceEur)}</p></div><button type="button" aria-label={t.remove+': '+p.title} onClick={()=>setSelection(prev=>prev.filter(id=>id!==p.id))}><X/></button></div>)}<p>{t.estimated}: <strong>{price(selected.reduce((n,p)=>n+p.priceEur,0))}</strong></p><button type="button" className="btn-gold" disabled={!selected.length} onClick={()=>{if(checkout)location.assign(checkout);else{setDrawer(false);setContact(true)}}}>{checkout?t.checkout:t.reserve}</button></Dialog>}
     {account && <Dialog label={t.account} onClose={()=>setAccount(false)}><button type="button" className="close-x" aria-label={t.close} onClick={()=>setAccount(false)}><X/></button><h2>{t.account}</h2>{accountUrl?<a className="btn-gold" href={accountUrl}>{t.login}</a>:<p>{t.account_unavailable}</p>}</Dialog>}
     {contact && <Dialog label={t.contact} onClose={()=>setContact(false)}><button type="button" className="close-x" aria-label={t.close} onClick={()=>setContact(false)}><X/></button><h2>{t.contact}</h2><p>{t.contactQuote}</p>{canContact?<button type="button" className="btn-gold" onClick={contactDraft}>{t.draft_email}</button>:<p>{t.contactDemo}</p>}</Dialog>}

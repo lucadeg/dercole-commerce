@@ -6,12 +6,18 @@
   {% else %}
     {% form 'cart', cart %}
       <div class="cart-lines">
+        {% assign blocked = false %}
         {% for item in cart.items %}
+          {% capture archive %}{% render 'archive-status', artwork: item.product %}{% endcapture %}
           <article class="cart-line">
             {% if item.image %}{{ item.image | image_url: width: 240 | image_tag: widths: '120, 240', sizes: '120px', loading: 'lazy' }}{% endif %}
             <div>
               <a href="{{ item.url }}">{{ item.product.title | escape }}</a>
               {% unless item.product.has_only_default_variant %}<p>{{ item.variant.title | escape }}</p>{% endunless %}
+              {% if archive != blank or item.variant.available == false %}
+                {% assign blocked = true %}
+                <p>{{ 'commerce.sold_out' | t }}</p>
+              {% endif %}
               <p>{{ item.final_line_price | money_with_currency }}</p>
               <a href="{{ item.url_to_remove }}">{{ 'commerce.remove' | t }}</a>
             </div>
@@ -24,7 +30,7 @@
       </div>
       <p class="cart-subtotal">{{ 'commerce.subtotal' | t }}: {{ cart.total_price | money_with_currency }}</p>
       <button class="button outline" type="submit" name="update">{{ 'commerce.update' | t }}</button>
-      <button class="button" type="submit" name="checkout">{{ 'commerce.checkout' | t }}</button>
+      <button class="button" type="submit" name="checkout"{% if blocked %} disabled{% endif %}>{{ 'commerce.checkout' | t }}</button>
     {% endform %}
   {% endif %}
 </section>

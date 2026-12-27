@@ -903,7 +903,7 @@ a{color:inherit;text-decoration:none}
 /* Father & son unified transparent portrait handles Chapter 0 cleanly without overlapping wood props */
 
 </style>
-<link rel="stylesheet" href="assets/mobile.css?v=tour-2">
+<link rel="stylesheet" href="assets/mobile.css?v=archive1">
 </head>
 <body>
 <div class="promo-ribbon" role="region" aria-label="Promozione">
@@ -1220,7 +1220,7 @@ a{color:inherit;text-decoration:none}
     <div class="prod-grid">
       <div>
         <div class="prod-img-frame">
-          <img id="prod-img" src="" alt="">
+          <img id="prod-img" alt="">
         </div>
 
         <!-- Jonathan Video Explanation Panel for THIS exact piece -->
@@ -1234,7 +1234,7 @@ a{color:inherit;text-decoration:none}
             <p id="jv-teaser"></p>
             <button type="button" class="jv-play-btn" id="jv-toggle-btn">▶ Guarda la spiegazione del maestro</button>
           </div>
-          <video class="jv-video-el" id="jv-video-el" controls playsinline></video>
+          <div class="artwork-media" id="product-media"></div>
           <div class="jv-script" id="jv-script"></div>
         </div>
       </div>
@@ -1265,7 +1265,7 @@ a{color:inherit;text-decoration:none}
     <small style="font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)">Dal Laboratorio di Lecce</small>
     <h2 id="video-title" style="font-family:var(--serif);font-weight:400;font-size:clamp(28px,3vw,40px);margin-top:4px">Video Gallery del Restauro</h2>
     <p style="font-size:13.5px;color:var(--muted);margin-top:6px;max-width:64ch">
-      Ogni video racconta le tecniche rare tramandate da padre in figlio. Collega gli MP4 reali dei reel dentro <code>ASSET_URLS.piecesVideo</code> e <code>ASSET_URLS.videos</code> in cima allo script.
+      Ogni video racconta le tecniche rare tramandate da padre in figlio. I filmati saranno disponibili dopo la pubblicazione.
     </p>
     <div class="video-grid" id="video-grid"></div>
   </div>
@@ -1499,8 +1499,9 @@ a{color:inherit;text-decoration:none}
   </div>
 </div>
 
-<script src="assets/commerce-config.js"></script>
-<script src="assets/commerce-locales.js?v=20261223-1"></script>
+<script src="assets/commerce-config.js?v=archive1"></script>
+<script src="assets/product-media.js"></script>
+<script src="assets/commerce-locales.js?v=archive1"></script>
 <script src="assets/i18n-extra.js?v=20261224-1"></script>
 <script src="assets/i18n-40.js?v=11f9528377b1"></script>
 <script src="assets/i18n-ui.js?v=20261224-1"></script>
@@ -1529,10 +1530,6 @@ const ASSET_URLS = {
   mobili:  ['assets/mobili-1.jpg', 'assets/mobili-2.jpg'],
   statue:  ['assets/statue-1.jpg', 'assets/statue-2.jpg'],
   oggetti: ['assets/oggetti-1.jpg', 'assets/oggetti-2.jpg'],
-  // Inserisci qui eventuali URL MP4 reali per ciascun pezzo (es. 'q1': 'assets/video/q1.mp4')
-  piecesVideo: {
-    q1: '', q2: '', m1: '', m2: '', s1: '', s2: '', o1: '', o2: ''
-  },
   videos: [
     {
       title: 'Lucidatura a Gommalacca a Tampone',
@@ -1792,6 +1789,12 @@ function formatLocalPrice(priceNum, code){
 }
 
 /* ---------- Build ordered exhibits inside 3D corridor ---------- */
+function soldOut(id){
+  return window.DERCOLE_COMMERCE_CONFIG?.soldOut?.includes(id) ?? true;
+}
+function statusLabel(id,code){
+  return soldOut(id) ? '<span class="sold-label">'+window.DERCOLE_COMMERCE_LOCALES[code].sold_out+'</span>' : '';
+}
 function rebuildExhibits(order){
   catOrder = [...order];
   orderedItems = [];
@@ -1808,7 +1811,7 @@ function rebuildExhibits(order){
     return `
     <article class="exhibit" hidden inert data-id="${raw.id}" data-idx="${idx}" tabindex="0" role="button" aria-label="${exBtn}: ${item.title}">
       <div class="ex-img-wrap">
-        <img src="${raw.img}" alt="${item.title}" loading="lazy">
+        <img data-src="${raw.img}" alt="${item.title}" decoding="async">
         <span class="ex-video-tag">${exTag}</span>
       </div>
       <div class="ex-meta">
@@ -1817,7 +1820,7 @@ function rebuildExhibits(order){
         <div class="ex-epoch">${item.epoch}</div>
         <p>${item.short}</p>
         <div class="ex-foot">
-          <span class="ex-price">${priceStr}</span>
+          <span class="ex-price">${priceStr}${statusLabel(raw.id,code)}</span>
           <span class="ex-btn">${exBtn}</span>
         </div>
       </div>
@@ -1835,12 +1838,12 @@ function rebuildExhibits(order){
 }
 
 /* ---------- Populate Video Gallery ---------- */
-$('#video-grid').innerHTML = ASSET_URLS.videos.map(v => `
+$('#video-grid').innerHTML = ASSET_URLS.videos.map((v,i) => `
   <div class="video-card">
     <div class="v-thumb">
-      <img class="bg" src="${v.thumb}" alt="${v.title}">
-      <img class="jon-overlay" src="${v.jon}" alt="">
-      <div class="v-play" aria-hidden="true">▶</div>
+      <img class="bg" loading="lazy" decoding="async" src="${v.thumb}" alt="${v.title}">
+      <img class="jon-overlay" loading="lazy" decoding="async" src="${v.jon}" alt="">
+      <button type="button" class="v-play" data-video-piece="${['m1','q1','s1'][i]}">↗</button>
     </div>
     <div class="v-body">
       <small>${v.tag}</small>
@@ -1849,6 +1852,13 @@ $('#video-grid').innerHTML = ASSET_URLS.videos.map(v => `
     </div>
   </div>
 `).join('');
+
+$('#video-grid').addEventListener('click',event=>{
+  const button=event.target.closest('[data-video-piece]');
+  if (!button) return;
+  closeModal('video-modal');
+  openProduct(button.dataset.videoPiece);
+});
 
 /* ---------- Scroll helpers ---------- */
 function scrollToProgress(p){
@@ -2076,6 +2086,8 @@ function render(){
     if(el.inert===visible)el.inert=!visible;
     if(el.hidden===visible)el.hidden=!visible;
     if(!visible)return;
+    const photo=el.querySelector('img[data-src]');
+    if(photo && !photo.hasAttribute('src'))photo.src=photo.dataset.src;
     const distance=Math.min(1,Math.abs(travel-i)/.56);
     const depth=motionReduced.matches?0:distance*distance*(compact?38:86);
     el.style.transform='translate3d(-50%,-50%,'+(-depth).toFixed(2)+'px)';
@@ -2184,7 +2196,7 @@ function toast(msg){
 function openModal(id){ const modal=document.getElementById(id); modal.classList.add('open'); modal.querySelector('.modal-card').scrollTop=0; modal.querySelector('.modal-close').focus({preventScroll:true}); document.body.classList.add('modal-open'); }
 function closeModal(id){
   document.getElementById(id).classList.remove('open');
-  if (id === 'product-modal') { const v = $('#jv-video-el'); v.pause(); v.style.display = 'none'; $('#jv-script').classList.remove('open'); }
+  if (id === 'product-modal') { window.renderArtworkMedia?.($('#product-media'),null); $('#prod-img').removeAttribute('src'); $('#jv-script').classList.remove('open'); }
   if (!$$('.modal.open').length) document.body.classList.remove('modal-open');
 }
 $$('[data-close]').forEach(b => b.addEventListener('click', () => closeModal(b.dataset.close)));
@@ -2220,32 +2232,24 @@ function openProduct(id, refreshOnly = false){
   $('#jv-pose-img').src = ASSET_URLS.jonathan[raw.cat] || ASSET_URLS.jonathan.quadri;
   $('#jv-teaser').textContent = item.videoTeaser;
   $('#jv-script').innerHTML = item.videoScript;
-  if (!refreshOnly) {
-  $('#jv-script').classList.remove('open');
-  const vEl = $('#jv-video-el');
-  vEl.pause(); vEl.style.display = 'none';
-  vEl.src = ASSET_URLS.piecesVideo[raw.id] || '';
-  }
-  const hasVid = !!ASSET_URLS.piecesVideo[raw.id];
-  $('#jv-toggle-btn').textContent = ux ? (hasVid ? ux.jvTogglePlay : ux.jvToggleRead) : (hasVid ? '▶ Riproduci il video del maestro' : '▶ Leggi & guarda la spiegazione');
+  if (!refreshOnly) $('#jv-script').classList.remove('open');
+  $('#jv-toggle-btn').textContent = ux.jvToggleRead;
+  $('#jv-toggle-btn').setAttribute('aria-expanded',String($('#jv-script').classList.contains('open')));
+  const labels=window.DERCOLE_COMMERCE_LOCALES[code];
+  $('#prod-add').disabled=soldOut(id);
+  $('#prod-add').textContent=soldOut(id)?labels.sold_out:I18N_MAP[code].addCart;
+  $('#prod-inquire').textContent=soldOut(id)?getLabels(code).artworkInfo:I18N_MAP[code].askInfo;
   if (!refreshOnly) openModal('product-modal');
+  window.renderArtworkMedia?.($('#product-media'), id, labels, item.title);
 }
-
-$('#jv-toggle-btn').addEventListener('click', () => {
-  if (!activeProduct) return;
-  const realUrl = ASSET_URLS.piecesVideo[activeProduct.id];
-  if (realUrl) {
-    const vEl = $('#jv-video-el');
-    vEl.style.display = 'block';
-    vEl.play().catch(()=>{});
-  } else {
-    $('#jv-script').classList.toggle('open');
-    // The expanded transcript is already visible; no developer-facing message.
-  }
+$('#jv-toggle-btn').addEventListener('click', event => {
+  event.currentTarget.setAttribute('aria-expanded',String($('#jv-script').classList.toggle('open')));
 });
 
 /* ---------- Cart ---------- */
 function renderCart(){
+  cart=cart.filter(item=>!soldOut(item.id));
+  $('#cart-checkout').disabled=!cart.length;
   $('#cart-count').textContent = cart.length;
   $('#open-cart').setAttribute('aria-label',$('[data-i18n="cart"]').textContent+' '+cart.length);
   const list = $('#cart-items');
@@ -2269,7 +2273,7 @@ function renderCart(){
   $('#cart-total').textContent = formatLocalPrice(cart.reduce((s, x) => s + x.priceNum, 0), code);
 }
 $('#prod-add').addEventListener('click', () => {
-  if (!activeProduct) return;
+  if (!activeProduct || soldOut(activeProduct.id)) return;
   if (cart.some(x => x.id === activeProduct.id)) toast(getLabels().duplicate);
   else { cart.push(activeProduct); renderCart(); toast(getLabels().added); }
   closeModal('product-modal'); $('#cart-drawer').classList.add('open');
@@ -2298,6 +2302,7 @@ $('#prod-inquire').addEventListener('click', () => {
 $('#open-cart').addEventListener('click', () => { renderCart(); $('#cart-drawer').classList.add('open'); });
 $('#close-cart').addEventListener('click', () => $('#cart-drawer').classList.remove('open'));
 $('#cart-checkout').addEventListener('click', async () => {
+  if (cart.some(item=>soldOut(item.id))) renderCart();
   if (!cart.length) { toast(getLabels().addFirst); return; }
   const config = window.DERCOLE_COMMERCE_CONFIG;
   if (config?.provider === 'medusa') {
@@ -3681,6 +3686,7 @@ function applySupplementalLabels(code, t, forty, ux, ec){
   $$('#video-grid .video-card').forEach((card,i)=>{
     const data = copy.video[i]; if (!data) return;
     card.lang = copyLang;
+    card.querySelector('[data-video-piece]').setAttribute('aria-label',t.inspect+' · '+data[1]);
     card.querySelector('.v-body small').textContent = data[0];
     card.querySelector('.v-body h4').textContent = data[1];
     card.querySelector('.v-body p').textContent = data[2];
@@ -3819,14 +3825,14 @@ updateScroll();
     const code = window.__currentLang || 'it';
     const t = (typeof I18N_MAP !== 'undefined' && (I18N_MAP[code] || I18N_MAP.en)) || null;
     const ux = getUiExtra(code);
-    const q = ($('#ec-search')?.value || '').trim().toLowerCase();
+    const q = ($('#ec-search')?.value || '').trim().toLocaleLowerCase(code);
     const cf = $('#ec-cat-filter')?.value || 'all';
     const so = $('#ec-sort')?.value || 'featured';
     let list = CATALOG.filter(raw => {
       if (cf !== 'all' && raw.cat !== cf) return false;
       const item = getItemLoc(raw, code);
       const catLbl = (t && t.cats && t.cats[raw.cat]) || raw.cat;
-      if (q && !(`${item.title} ${item.epoch} ${item.short} ${raw.cat} ${catLbl}`).toLowerCase().includes(q)) return false;
+      if (q && !(`${item.title} ${item.epoch} ${item.short} ${catLbl} ${Object.values(item.specs).join(" ")}`).toLocaleLowerCase(code).includes(q)) return false;
       return true;
     });
     if (so === 'asc') list = [...list].sort((a,b) => a.priceNum - b.priceNum);
@@ -3840,22 +3846,25 @@ updateScroll();
       const catLbl = (t && t.cats && t.cats[raw.cat]) || raw.cat;
       const btnLbl = (getLang40(code) && getLang40(code).detailsBtn) || (ux ? ux.detailsBtn : 'Dettagli');
       return `
-      <article class="ec-card">
-        <img src="${raw.img}" alt="${item.title}" loading="lazy" data-open-ec="${raw.id}">
+      <article class="ec-card" data-open-ec="${raw.id}">
+        <img src="${raw.img}" alt="${item.title}" loading="lazy" decoding="async">
         <div class="ec-card-body">
           <small>${catLbl} · ${item.epoch}</small>
           <h3>${item.title}</h3>
           <p style="font-size:12px;color:var(--muted);line-height:1.5">${item.short}</p>
           <div class="ec-card-foot">
-            <span class="ec-price">${formatLocalPrice(raw.priceNum, code)}</span>
-            <button type="button" class="pill-btn" data-open-ec="${raw.id}" style="padding:6px 10px">${btnLbl}</button>
+            <span class="ec-price">${formatLocalPrice(raw.priceNum, code)}${statusLabel(raw.id,code)}</span>
+            <button type="button" class="pill-btn" aria-haspopup="dialog" style="padding:6px 10px">${btnLbl}</button>
           </div>
         </div>
       </article>
     `;
     }).join('');
-    $$('[data-open-ec]').forEach(el => el.addEventListener('click', () => openProduct(el.dataset.openEc)));
   }
+  $('#ec-grid').addEventListener('click',event=>{
+    const card=event.target.closest('[data-open-ec]');
+    if(card)openProduct(card.dataset.openEc);
+  });
   window.__renderEcGrid = renderEcGrid;
   $('#ec-search')?.addEventListener('input', renderEcGrid);
   $('#ec-cat-filter')?.addEventListener('change', renderEcGrid);

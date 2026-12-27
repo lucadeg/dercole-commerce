@@ -36,8 +36,8 @@ try{
     assert.equal(await page.locator('html').getAttribute('dir'),entry.dir);
     assert.equal(await page.locator('.p-card').count(),8);
     assert.equal(await page.locator('.p-body h3').first().innerText(),l.items[0].title);
-    assert.equal(await page.locator('.p-actions button:disabled').count(),1);
-    assert.equal(await page.locator('.p-actions button:disabled').textContent(),l.labels.sold_out);
+    assert.equal(await page.locator('.p-actions button:disabled').count(),8);
+    assert.deepEqual(await page.locator('.p-actions button:disabled').allTextContents(),Array(8).fill(l.labels.sold_out));
     assert.equal(await page.locator('.faq-item').count(),4);
     await page.locator('.p-actions button').first().click();
     assert.equal(await page.locator('dialog h2').innerText(),l.items[0].title);
@@ -49,14 +49,11 @@ try{
   }
   await page.locator('select').first().selectOption('ja');
   await page.waitForFunction(()=>document.documentElement.lang==='ja');
-  await page.locator('.p-actions button').nth(1).click();
-  assert.equal(await page.locator('dialog .selection-row').count(),1);
-  await page.keyboard.press('Escape');
-  await page.locator('.p-actions button').nth(1).click();
-  assert.equal(await page.locator('.badge-cnt').innerText(),'1');
+  await page.locator('.p-actions button').nth(1).evaluate(el=>el.click());
+  assert.equal(await page.locator('.badge-cnt').innerText(),'0');
   const label=JSON.parse(await fs.readFile(join(langDir,'ja.json'),'utf8')).labels;
   await page.getByRole('button',{name:label.cart,exact:true}).click();
-  await page.locator('dialog .selection-row button').click();
+  assert.ok(await page.isDisabled('dialog.drawer .btn-gold'));
   assert.equal(await page.locator('dialog .selection-row').count(),0);
   await page.keyboard.press('Escape');
   const widths=[];
@@ -66,6 +63,6 @@ try{
     widths.push({width,scrollWidth:await page.evaluate(()=>document.documentElement.scrollWidth)});
   }
   assert.deepEqual(failures,[]);
-  console.log(JSON.stringify({locales:tested,productCards:tested*8,restorationSteps:tested*4,rtl:4,selectionUniqueness:true,keyboardEscape:true,widths,pageErrors:failures.length,decodedCatalogImages:decoded}))
+  console.log(JSON.stringify({locales:tested,productCards:tested*8,restorationSteps:tested*4,rtl:4,soldOut:tested*8,keyboardEscape:true,widths,pageErrors:failures.length,decodedCatalogImages:decoded}))
 }catch(e){console.error('E2E failure at locale',tested,e.message,failures);process.exitCode=1}
 finally{await browser.close();await new Promise(r=>server.close(r))}

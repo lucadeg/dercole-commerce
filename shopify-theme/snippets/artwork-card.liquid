@@ -15,5 +15,6 @@ Renders a real Shopify product using server-rendered media and pricing.
     <h3>{{ artwork.title | escape }}</h3>
   </a>
   <p>{{ artwork.price | money_with_currency }}</p>
-  {% unless artwork.available %}<p>{{ 'commerce.sold_out' | t }}</p>{% endunless %}
+  {% capture archive %}{% render 'archive-status', artwork: artwork %}{% endcapture %}
+  {% unless artwork.available and archive == blank %}<p>{{ 'commerce.sold_out' | t }}</p>{% endunless %}
 </article>

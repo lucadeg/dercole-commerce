@@ -69,13 +69,19 @@ try {
       check(message.value.includes(item.title) && message.value.startsWith(getLabels(code).artworkInfo),'inquiry');
       closeModal('contact-modal');
       change(previous);
-      if (!cart.length) {
-        openProduct(CATALOG[0].id);
-        document.querySelector('#prod-add').click();
-      }
-      document.querySelector('#cart-checkout').click();
       change(code);
-      check(message.value.startsWith(I18N_MAP[code].cartBtn) && message.value.includes(item.title),'reservation');
+      for(const selector of ['.ec-card .sold-label','.exhibit .sold-label']){
+        const states=[...document.querySelectorAll(selector)];
+        check(states.length===8 && states.every(el=>el.textContent===labels.sold_out),selector);
+      }
+      for(const raw of CATALOG){
+        openProduct(raw.id);
+        const button=document.querySelector('#prod-add');
+        check(button.disabled && button.textContent===labels.sold_out && document.querySelector('#prod-title').textContent===getItemLoc(raw,code).title,raw.id);
+        button.dispatchEvent(new Event('click'));
+        closeModal('product-modal');
+      }
+      check(cart.length===0 && document.querySelector('#cart-checkout').disabled,'sale blocked');
       message.value = 'Customer input';
       message.dispatchEvent(new Event('input'));
       change(previous);

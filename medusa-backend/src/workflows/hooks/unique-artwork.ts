@@ -2,6 +2,8 @@ import { addToCartWorkflow, updateLineItemInCartWorkflow, completeCartWorkflow }
 import { MedusaError, Modules } from "@medusajs/framework/utils";
 import type { MedusaContainer } from "@medusajs/framework/types";
 
+import {skus} from "../../lib/artwork-content";
+const archived = new Set<string>(Object.values(skus));
 type Line = { variant_id?: string | null; quantity?: unknown; id?: string };
 function reject(): never {
   throw new MedusaError(MedusaError.Types.INVALID_DATA, "Unique artwork requires one tracked, non-backorderable variant per cart");
@@ -14,7 +16,7 @@ async function validate(lines: Line[], container: MedusaContainer) {
   }
   if (!ids.size) return;
   const variants = await container.resolve(Modules.PRODUCT).listProductVariants({id:[...ids]});
-  if (variants.length !== ids.size || variants.some(v => v.manage_inventory !== true || v.allow_backorder !== false)) reject();
+  if (variants.length !== ids.size || variants.some(v => archived.has(v.sku || "") || v.manage_inventory !== true || v.allow_backorder !== false)) reject();
 }
 
 // Validate, do not mutate cart snapshots or totals. Native inventory still owns

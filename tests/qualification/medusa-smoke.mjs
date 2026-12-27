@@ -29,6 +29,7 @@ try{
   console.log('Initializing isolated PostgreSQL');await pg.initialise();console.log('Initialized');await pg.start();console.log('Started');await pg.createDatabase(db);console.log('Real PostgreSQL started on isolated loopback');
   run(['db:migrate']);
   run(['exec','./src/scripts/seed-isolated-qa.ts']);
+  run(['exec','./src/scripts/setup-artwork-content.ts']);
   run(['build']);
   const buildDir=resolve(cwd,'.medusa/server');
   server=spawn(process.execPath,[cli,'start','--port',String(apiPort),'--host','127.0.0.1'],{cwd:buildDir,env:{...env,NODE_ENV:'production'},stdio:['ignore','pipe','pipe']});
@@ -44,6 +45,15 @@ try{
   const config=JSON.parse(await readFile(env.QA_EXPORT_PATH,'utf8'));
   const api=createMedusaClient(config,(url,init)=>fetch(url,{...init,headers:{...init.headers,connection:'close'}}));
   assert.equal(config.medusa.baseUrl,'http://127.0.0.1:'+apiPort);
+  const contentUrl=config.medusa.baseUrl+'/store/artwork-content';
+  const secured=await fetch(config.medusa.baseUrl+'/admin/artwork-content');
+  assert.ok([401,403].includes(secured.status));
+  const content=await fetch(contentUrl,{headers:{'x-publishable-api-key':config.medusa.publishableKey}});
+  assert.equal(content.status,200);
+  const records=await content.json();
+  assert.equal(Object.keys(records).length,8);
+  assert.deepEqual(records.q1,{reviews:[]});
+  console.log('Private media administration and public catalog projection PASS');
   async function createCustomer(email) {
     const password=generated();
     const post=async(path,body,token)=>{

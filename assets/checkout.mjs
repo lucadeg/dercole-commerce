@@ -72,6 +72,8 @@ function render(){
   $("cart-total").textContent=t.total+": "+money(cart.total,cart.currency_code);
 }
 async function init(){
+  const requested=normalizeSelection((query.get("items")||"").split(",").filter(Boolean));
+  if(requested.some(id=>config.soldOut?.includes(id))){status(t.sold_out);return}
   api=createMedusaClient(config);
   storeKey="dercole_medusa_"+api.configuration.baseUrl+"_"+api.configuration.regionId;
   const region=await api.region();
@@ -85,6 +87,9 @@ async function init(){
     catch(error){if(error.status!==404)throw error;sessionStorage.removeItem(storeKey)}
   }
   if(!cart){if(!selected.length)throw new CommerceError("empty_selection");cart=await api.createCart();sessionStorage.setItem(storeKey,cart.id)}
+  if(cart.items.some(line=>config.soldOut?.some(id=>api.configuration.variants[id] && api.configuration.variants[id]===line.variant_id))){
+    status(t.sold_out);return;
+  }
   for(const artwork of selected)cart=await api.addArtwork(cart.id,artwork);
   const countries=$("address-form").elements.country_code;
   countries.replaceChildren();

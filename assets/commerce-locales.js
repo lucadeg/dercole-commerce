@@ -47,7 +47,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "account_unavailable": "Area clienti non disponibile.",
     "no_orders": "Non hai ancora effettuato ordini.",
     "shipping_unavailable": "Spedizione non disponibile per questo indirizzo.",
-    "order_pending": "Conferma dell’ordine non ricevuta. Contatta la bottega prima di riprovare."
+    "order_pending": "Conferma dell’ordine non ricevuta. Contatta la bottega prima di riprovare.",
+    "short_video": "Presentazione breve",
+    "full_video": "Video completo"
   },
   "en": {
     "add": "Add to cart",
@@ -97,7 +99,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "account_unavailable": "Customer accounts are unavailable.",
     "no_orders": "You have no orders yet.",
     "shipping_unavailable": "Shipping is unavailable for this address.",
-    "order_pending": "Order confirmation not received. Contact the shop before trying again."
+    "order_pending": "Order confirmation not received. Contact the shop before trying again.",
+    "short_video": "Short introduction",
+    "full_video": "Full video"
   },
   "fr": {
     "add": "Ajouter au panier",
@@ -147,7 +151,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "account_unavailable": "L’espace client est indisponible.",
     "no_orders": "Vous n’avez pas encore passé de commande.",
     "shipping_unavailable": "La livraison est indisponible à cette adresse.",
-    "order_pending": "Confirmation de commande non reçue. Contactez la boutique avant de réessayer."
+    "order_pending": "Confirmation de commande non reçue. Contactez la boutique avant de réessayer.",
+    "short_video": "Présentation courte",
+    "full_video": "Vidéo complète"
   },
   "de": {
     "add": "In den Warenkorb",
@@ -197,7 +203,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "account_unavailable": "Der Kundenbereich ist nicht verfügbar.",
     "no_orders": "Sie haben noch keine Bestellungen aufgegeben.",
     "shipping_unavailable": "An diese Adresse kann nicht geliefert werden.",
-    "order_pending": "Keine Bestellbestätigung erhalten. Kontaktieren Sie das Geschäft, bevor Sie es erneut versuchen."
+    "order_pending": "Keine Bestellbestätigung erhalten. Kontaktieren Sie das Geschäft, bevor Sie es erneut versuchen.",
+    "short_video": "Kurzvorstellung",
+    "full_video": "Vollständiges Video"
   },
   "es": {
     "add": "Añadir al carrito",
@@ -247,7 +255,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "account_unavailable": "El área de clientes no está disponible.",
     "no_orders": "Aún no has realizado ningún pedido.",
     "shipping_unavailable": "No hay envíos disponibles para esta dirección.",
-    "order_pending": "No se ha recibido la confirmación del pedido. Contacta con la tienda antes de volver a intentarlo."
+    "order_pending": "No se ha recibido la confirmación del pedido. Contacta con la tienda antes de volver a intentarlo.",
+    "short_video": "Presentación breve",
+    "full_video": "Vídeo completo"
   },
   "pt": {
     "add": "Adicionar ao carrinho",
@@ -297,7 +307,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "account_unavailable": "A área de cliente está indisponível.",
     "no_orders": "Ainda não fez nenhuma encomenda.",
     "shipping_unavailable": "Não há entregas disponíveis para esta morada.",
-    "order_pending": "Não foi recebida a confirmação da encomenda. Contacte a loja antes de tentar novamente."
+    "order_pending": "Não foi recebida a confirmação da encomenda. Contacte a loja antes de tentar novamente.",
+    "short_video": "Apresentação breve",
+    "full_video": "Vídeo completo"
   },
   "nl": {
     "add": "In winkelwagen",
@@ -347,7 +359,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "account_unavailable": "Het klantportaal is niet beschikbaar.",
     "no_orders": "U hebt nog geen bestellingen geplaatst.",
     "shipping_unavailable": "Bezorging op dit adres is niet mogelijk.",
-    "order_pending": "Geen bestelbevestiging ontvangen. Neem contact op met de winkel voordat u het opnieuw probeert."
+    "order_pending": "Geen bestelbevestiging ontvangen. Neem contact op met de winkel voordat u het opnieuw probeert.",
+    "short_video": "Korte introductie",
+    "full_video": "Volledige video"
   },
   "pl": {
     "add": "Dodaj do koszyka",
@@ -397,7 +411,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "account_unavailable": "Panel klienta jest niedostępny.",
     "no_orders": "Nie masz jeszcze żadnych zamówień.",
     "shipping_unavailable": "Dostawa pod ten adres jest niedostępna.",
-    "order_pending": "Nie otrzymano potwierdzenia zamówienia. Przed ponowną próbą skontaktuj się ze sklepem."
+    "order_pending": "Nie otrzymano potwierdzenia zamówienia. Przed ponowną próbą skontaktuj się ze sklepem.",
+    "short_video": "Krótka prezentacja",
+    "full_video": "Pełny film"
   },
   "ro": {
     "add": "Adaugă în coș",
@@ -447,7 +463,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "account_unavailable": "Contul de client nu este disponibil.",
     "no_orders": "Nu ai plasat încă nicio comandă.",
     "shipping_unavailable": "Livrarea la această adresă nu este disponibilă.",
-    "order_pending": "Nu s-a primit confirmarea comenzii. Contactează magazinul înainte de a încerca din nou."
+    "order_pending": "Nu s-a primit confirmarea comenzii. Contactează magazinul înainte de a încerca din nou.",
+    "short_video": "Prezentare scurtă",
+    "full_video": "Videoclip complet"
   },
   "el": {
     "add": "Προσθήκη στο καλάθι",
@@ -497,7 +515,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "account_unavailable": "Η περιοχή πελατών δεν είναι διαθέσιμη.",
     "no_orders": "Δεν έχετε κάνει ακόμη καμία παραγγελία.",
     "shipping_unavailable": "Δεν είναι δυνατή η αποστολή σε αυτή τη διεύθυνση.",
-    "order_pending": "Δεν λάβαμε επιβεβαίωση της παραγγελίας. Επικοινωνήστε με το κατάστημα πριν δοκιμάσετε ξανά."
+    "order_pending": "Δεν λάβαμε επιβεβαίωση της παραγγελίας. Επικοινωνήστε με το κατάστημα πριν δοκιμάσετε ξανά.",
+    "short_video": "Σύντομη παρουσίαση",
+    "full_video": "Πλήρες βίντεο"
   },
   "sv": {
     "add": "Lägg i varukorgen",
@@ -547,7 +567,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "account_unavailable": "Kundsidan är inte tillgänglig.",
     "no_orders": "Du har inte gjort några beställningar än.",
     "shipping_unavailable": "Leverans till den här adressen är inte möjlig.",
-    "order_pending": "Ingen orderbekräftelse har tagits emot. Kontakta butiken innan du försöker igen."
+    "order_pending": "Ingen orderbekräftelse har tagits emot. Kontakta butiken innan du försöker igen.",
+    "short_video": "Kort presentation",
+    "full_video": "Hela videon"
   },
   "da": {
     "add": "Læg i kurv",
@@ -597,7 +619,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "account_unavailable": "Kundeområdet er ikke tilgængeligt.",
     "no_orders": "Du har endnu ikke afgivet nogen ordrer.",
     "shipping_unavailable": "Levering til denne adresse er ikke mulig.",
-    "order_pending": "Ordrebekræftelsen er ikke modtaget. Kontakt butikken, før du prøver igen."
+    "order_pending": "Ordrebekræftelsen er ikke modtaget. Kontakt butikken, før du prøver igen.",
+    "short_video": "Kort præsentation",
+    "full_video": "Hele videoen"
   },
   "fi": {
     "add": "Lisää ostoskoriin",
@@ -647,7 +671,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "account_unavailable": "Asiakastili ei ole käytettävissä.",
     "no_orders": "Et ole vielä tehnyt tilauksia.",
     "shipping_unavailable": "Tähän osoitteeseen ei voi toimittaa.",
-    "order_pending": "Tilausvahvistusta ei saatu. Ota yhteyttä myymälään ennen kuin yrität uudelleen."
+    "order_pending": "Tilausvahvistusta ei saatu. Ota yhteyttä myymälään ennen kuin yrität uudelleen.",
+    "short_video": "Lyhyt esittely",
+    "full_video": "Koko video"
   },
   "no": {
     "add": "Legg i handlekurven",
@@ -697,7 +723,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "account_unavailable": "Kundesiden er ikke tilgjengelig.",
     "no_orders": "Du har ingen bestillinger ennå.",
     "shipping_unavailable": "Levering til denne adressen er ikke mulig.",
-    "order_pending": "Ordrebekreftelsen er ikke mottatt. Kontakt butikken før du prøver igjen."
+    "order_pending": "Ordrebekreftelsen er ikke mottatt. Kontakt butikken før du prøver igjen.",
+    "short_video": "Kort presentasjon",
+    "full_video": "Hele videoen"
   },
   "cs": {
     "add": "Přidat do košíku",
@@ -747,7 +775,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "account_unavailable": "Zákaznická sekce není dostupná.",
     "no_orders": "Zatím nemáte žádné objednávky.",
     "shipping_unavailable": "Na tuto adresu nelze doručit zásilku.",
-    "order_pending": "Potvrzení objednávky nedorazilo. Než to zkusíte znovu, kontaktujte obchod."
+    "order_pending": "Potvrzení objednávky nedorazilo. Než to zkusíte znovu, kontaktujte obchod.",
+    "short_video": "Krátké představení",
+    "full_video": "Celé video"
   },
   "sk": {
     "add": "Pridať do košíka",
@@ -797,7 +827,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "account_unavailable": "Zákaznícka zóna nie je dostupná.",
     "no_orders": "Zatiaľ nemáte žiadne objednávky.",
     "shipping_unavailable": "Na túto adresu nie je možné doručiť zásielku.",
-    "order_pending": "Potvrdenie objednávky neprišlo. Pred ďalším pokusom kontaktujte obchod."
+    "order_pending": "Potvrdenie objednávky neprišlo. Pred ďalším pokusom kontaktujte obchod.",
+    "short_video": "Krátke predstavenie",
+    "full_video": "Celé video"
   },
   "hu": {
     "add": "Kosárba teszem",
@@ -847,7 +879,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "account_unavailable": "Az ügyfélfiók nem érhető el.",
     "no_orders": "Még nincs rendelése.",
     "shipping_unavailable": "Erre a címre nem tudunk szállítani.",
-    "order_pending": "Nem érkezett rendelés-visszaigazolás. Újabb próbálkozás előtt vegye fel a kapcsolatot az üzlettel."
+    "order_pending": "Nem érkezett rendelés-visszaigazolás. Újabb próbálkozás előtt vegye fel a kapcsolatot az üzlettel.",
+    "short_video": "Rövid bemutató",
+    "full_video": "Teljes videó"
   },
   "bg": {
     "add": "Добави в количката",
@@ -897,7 +931,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "account_unavailable": "Клиентският профил е недостъпен.",
     "no_orders": "Все още нямате поръчки.",
     "shipping_unavailable": "Доставката до този адрес не е възможна.",
-    "order_pending": "Не е получено потвърждение на поръчката. Свържете се с магазина, преди да опитате отново."
+    "order_pending": "Не е получено потвърждение на поръчката. Свържете се с магазина, преди да опитате отново.",
+    "short_video": "Кратко представяне",
+    "full_video": "Пълен видеоклип"
   },
   "hr": {
     "add": "Dodaj u košaricu",
@@ -947,7 +983,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "account_unavailable": "Korisnički račun nije dostupan.",
     "no_orders": "Još nemate narudžbi.",
     "shipping_unavailable": "Dostava na ovu adresu nije dostupna.",
-    "order_pending": "Potvrda narudžbe nije primljena. Obratite se trgovini prije ponovnog pokušaja."
+    "order_pending": "Potvrda narudžbe nije primljena. Obratite se trgovini prije ponovnog pokušaja.",
+    "short_video": "Kratko predstavljanje",
+    "full_video": "Cijeli video"
   },
   "sl": {
     "add": "Dodaj v košarico",
@@ -997,7 +1035,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "account_unavailable": "Uporabniški račun ni na voljo.",
     "no_orders": "Nimate še nobenega naročila.",
     "shipping_unavailable": "Dostava na ta naslov ni na voljo.",
-    "order_pending": "Potrditve naročila nismo prejeli. Pred ponovnim poskusom se obrnite na trgovino."
+    "order_pending": "Potrditve naročila nismo prejeli. Pred ponovnim poskusom se obrnite na trgovino.",
+    "short_video": "Kratka predstavitev",
+    "full_video": "Celoten videoposnetek"
   },
   "et": {
     "add": "Lisa ostukorvi",
@@ -1047,7 +1087,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "account_unavailable": "Kliendikonto pole saadaval.",
     "no_orders": "Teil pole veel tellimusi.",
     "shipping_unavailable": "Sellele aadressile ei saa tarnida.",
-    "order_pending": "Tellimuse kinnitust ei saadud. Enne uuesti proovimist võtke kauplusega ühendust."
+    "order_pending": "Tellimuse kinnitust ei saadud. Enne uuesti proovimist võtke kauplusega ühendust.",
+    "short_video": "Lühitutvustus",
+    "full_video": "Täispikk video"
   },
   "lv": {
     "add": "Pievienot grozam",
@@ -1097,7 +1139,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "account_unavailable": "Klienta konts nav pieejams.",
     "no_orders": "Jums vēl nav pasūtījumu.",
     "shipping_unavailable": "Piegāde uz šo adresi nav pieejama.",
-    "order_pending": "Pasūtījuma apstiprinājums nav saņemts. Pirms mēģināt vēlreiz, sazinieties ar veikalu."
+    "order_pending": "Pasūtījuma apstiprinājums nav saņemts. Pirms mēģināt vēlreiz, sazinieties ar veikalu.",
+    "short_video": "Īss ievads",
+    "full_video": "Pilns video"
   },
   "lt": {
     "add": "Įdėti į krepšelį",
@@ -1147,7 +1191,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "account_unavailable": "Kliento paskyra nepasiekiama.",
     "no_orders": "Kol kas neturite užsakymų.",
     "shipping_unavailable": "Šiuo adresu pristatyti negalime.",
-    "order_pending": "Užsakymo patvirtinimas negautas. Prieš bandydami dar kartą susisiekite su parduotuve."
+    "order_pending": "Užsakymo patvirtinimas negautas. Prieš bandydami dar kartą susisiekite su parduotuve.",
+    "short_video": "Trumpas pristatymas",
+    "full_video": "Visas vaizdo įrašas"
   },
   "mt": {
     "add": "Żid mal-basket",
@@ -1197,7 +1243,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "account_unavailable": "Iż-żona tal-klijenti mhix disponibbli.",
     "no_orders": "Għad m’għandekx ordnijiet.",
     "shipping_unavailable": "Il-kunsinna mhix disponibbli għal dan l-indirizz.",
-    "order_pending": "Ma waslitx il-konferma tal-ordni. Ikkuntattja l-ħanut qabel terġa’ tipprova."
+    "order_pending": "Ma waslitx il-konferma tal-ordni. Ikkuntattja l-ħanut qabel terġa’ tipprova.",
+    "short_video": "Preżentazzjoni qasira",
+    "full_video": "Vidjow sħiħ"
   },
   "ga": {
     "add": "Cuir sa chiseán",
@@ -1247,7 +1295,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "account_unavailable": "Níl an limistéar do chustaiméirí ar fáil.",
     "no_orders": "Níl aon ordú déanta agat fós.",
     "shipping_unavailable": "Níl seachadadh ar fáil ag an seoladh seo.",
-    "order_pending": "Ní bhfuarthas deimhniú an ordaithe. Déan teagmháil leis an siopa sula mbainfidh tú triail eile as."
+    "order_pending": "Ní bhfuarthas deimhniú an ordaithe. Déan teagmháil leis an siopa sula mbainfidh tú triail eile as.",
+    "short_video": "Cur i láthair gairid",
+    "full_video": "Físeán iomlán"
   },
   "tr": {
     "add": "Sepete ekle",
@@ -1297,7 +1347,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "account_unavailable": "Müşteri hesabına erişilemiyor.",
     "no_orders": "Henüz siparişiniz yok.",
     "shipping_unavailable": "Bu adrese teslimat yapılamıyor.",
-    "order_pending": "Sipariş onayı alınamadı. Tekrar denemeden önce mağazayla iletişime geçin."
+    "order_pending": "Sipariş onayı alınamadı. Tekrar denemeden önce mağazayla iletişime geçin.",
+    "short_video": "Kısa tanıtım",
+    "full_video": "Videonun tamamı"
   },
   "ru": {
     "add": "В корзину",
@@ -1347,7 +1399,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "account_unavailable": "Личный кабинет недоступен.",
     "no_orders": "У вас пока нет заказов.",
     "shipping_unavailable": "Доставка по этому адресу недоступна.",
-    "order_pending": "Подтверждение заказа не получено. Перед повторной попыткой свяжитесь с магазином."
+    "order_pending": "Подтверждение заказа не получено. Перед повторной попыткой свяжитесь с магазином.",
+    "short_video": "Краткий обзор",
+    "full_video": "Полное видео"
   },
   "uk": {
     "add": "Додати до кошика",
@@ -1397,7 +1451,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "account_unavailable": "Особистий кабінет недоступний.",
     "no_orders": "У вас ще немає замовлень.",
     "shipping_unavailable": "Доставка за цією адресою недоступна.",
-    "order_pending": "Підтвердження замовлення не отримано. Перш ніж повторити спробу, зв’яжіться з магазином."
+    "order_pending": "Підтвердження замовлення не отримано. Перш ніж повторити спробу, зв’яжіться з магазином.",
+    "short_video": "Короткий огляд",
+    "full_video": "Повне відео"
   },
   "zh": {
     "add": "加入购物车",
@@ -1447,7 +1503,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "account_unavailable": "客户中心暂时无法使用。",
     "no_orders": "您还没有订单。",
     "shipping_unavailable": "此地址暂不支持配送。",
-    "order_pending": "尚未收到订单确认。请先联系店铺，再重试。"
+    "order_pending": "尚未收到订单确认。请先联系店铺，再重试。",
+    "short_video": "简短介绍",
+    "full_video": "完整视频"
   },
   "ja": {
     "add": "カートに入れる",
@@ -1497,7 +1555,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "account_unavailable": "現在、マイページをご利用いただけません。",
     "no_orders": "まだご注文はありません。",
     "shipping_unavailable": "この住所には配送できません。",
-    "order_pending": "注文の確認が取れていません。再度お試しになる前に店舗にお問い合わせください。"
+    "order_pending": "注文の確認が取れていません。再度お試しになる前に店舗にお問い合わせください。",
+    "short_video": "ショート紹介",
+    "full_video": "全編動画"
   },
   "ko": {
     "add": "장바구니에 담기",
@@ -1547,7 +1607,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "account_unavailable": "현재 고객 계정을 이용할 수 없습니다.",
     "no_orders": "아직 주문 내역이 없습니다.",
     "shipping_unavailable": "이 주소로는 배송할 수 없습니다.",
-    "order_pending": "주문 확인을 받지 못했습니다. 다시 시도하기 전에 매장에 문의해 주세요."
+    "order_pending": "주문 확인을 받지 못했습니다. 다시 시도하기 전에 매장에 문의해 주세요.",
+    "short_video": "짧은 소개",
+    "full_video": "전체 영상"
   },
   "ar": {
     "add": "أضف إلى السلة",
@@ -1597,7 +1659,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "account_unavailable": "منطقة العملاء غير متاحة.",
     "no_orders": "ليس لديك أي طلبات حتى الآن.",
     "shipping_unavailable": "الشحن غير متاح لهذا العنوان.",
-    "order_pending": "لم يصل تأكيد الطلب. تواصل مع المتجر قبل المحاولة مرة أخرى."
+    "order_pending": "لم يصل تأكيد الطلب. تواصل مع المتجر قبل المحاولة مرة أخرى.",
+    "short_video": "عرض موجز",
+    "full_video": "الفيديو الكامل"
   },
   "he": {
     "add": "הוספה לסל",
@@ -1647,7 +1711,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "account_unavailable": "אזור הלקוחות אינו זמין.",
     "no_orders": "עדיין אין לך הזמנות.",
     "shipping_unavailable": "אין אפשרות למשלוח לכתובת זו.",
-    "order_pending": "לא התקבל אישור להזמנה. יש לפנות לחנות לפני ניסיון נוסף."
+    "order_pending": "לא התקבל אישור להזמנה. יש לפנות לחנות לפני ניסיון נוסף.",
+    "short_video": "הצגה קצרה",
+    "full_video": "הסרטון המלא"
   },
   "fa": {
     "add": "افزودن به سبد",
@@ -1697,7 +1763,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "account_unavailable": "حساب کاربری در دسترس نیست.",
     "no_orders": "هنوز سفارشی ثبت نکرده‌اید.",
     "shipping_unavailable": "ارسال به این نشانی امکان‌پذیر نیست.",
-    "order_pending": "تأیید سفارش دریافت نشد. پیش از تلاش دوباره با فروشگاه تماس بگیرید."
+    "order_pending": "تأیید سفارش دریافت نشد. پیش از تلاش دوباره با فروشگاه تماس بگیرید.",
+    "short_video": "معرفی کوتاه",
+    "full_video": "ویدیوی کامل"
   },
   "ur": {
     "add": "ٹوکری میں شامل کریں",
@@ -1747,7 +1815,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "account_unavailable": "صارف کا اکاؤنٹ دستیاب نہیں ہے۔",
     "no_orders": "آپ نے ابھی تک کوئی آرڈر نہیں دیا۔",
     "shipping_unavailable": "اس پتے پر ترسیل دستیاب نہیں ہے۔",
-    "order_pending": "آرڈر کی تصدیق موصول نہیں ہوئی۔ دوبارہ کوشش کرنے سے پہلے دکان سے رابطہ کریں۔"
+    "order_pending": "آرڈر کی تصدیق موصول نہیں ہوئی۔ دوبارہ کوشش کرنے سے پہلے دکان سے رابطہ کریں۔",
+    "short_video": "مختصر تعارف",
+    "full_video": "مکمل ویڈیو"
   },
   "hi": {
     "add": "कार्ट में जोड़ें",
@@ -1797,7 +1867,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "account_unavailable": "ग्राहक खाता उपलब्ध नहीं है।",
     "no_orders": "आपने अभी तक कोई ऑर्डर नहीं दिया है।",
     "shipping_unavailable": "इस पते पर डिलीवरी उपलब्ध नहीं है।",
-    "order_pending": "ऑर्डर की पुष्टि नहीं मिली। दोबारा कोशिश करने से पहले दुकान से संपर्क करें।"
+    "order_pending": "ऑर्डर की पुष्टि नहीं मिली। दोबारा कोशिश करने से पहले दुकान से संपर्क करें।",
+    "short_video": "संक्षिप्त परिचय",
+    "full_video": "पूरा वीडियो"
   },
   "bn": {
     "add": "কার্টে যোগ করুন",
@@ -1847,7 +1919,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "account_unavailable": "গ্রাহক অ্যাকাউন্ট এখন উপলব্ধ নয়।",
     "no_orders": "আপনি এখনও কোনো অর্ডার করেননি।",
     "shipping_unavailable": "এই ঠিকানায় পণ্য পৌঁছে দেওয়া সম্ভব নয়।",
-    "order_pending": "অর্ডারের নিশ্চিতকরণ পাওয়া যায়নি। আবার চেষ্টা করার আগে দোকানে যোগাযোগ করুন।"
+    "order_pending": "অর্ডারের নিশ্চিতকরণ পাওয়া যায়নি। আবার চেষ্টা করার আগে দোকানে যোগাযোগ করুন।",
+    "short_video": "সংক্ষিপ্ত পরিচিতি",
+    "full_video": "সম্পূর্ণ ভিডিও"
   },
   "th": {
     "add": "เพิ่มลงตะกร้า",
@@ -1897,7 +1971,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "account_unavailable": "ไม่สามารถใช้งานบัญชีลูกค้าได้",
     "no_orders": "คุณยังไม่มีคำสั่งซื้อ",
     "shipping_unavailable": "ไม่สามารถจัดส่งไปยังที่อยู่นี้ได้",
-    "order_pending": "ยังไม่ได้รับการยืนยันคำสั่งซื้อ โปรดติดต่อร้านค้าก่อนลองอีกครั้ง"
+    "order_pending": "ยังไม่ได้รับการยืนยันคำสั่งซื้อ โปรดติดต่อร้านค้าก่อนลองอีกครั้ง",
+    "short_video": "แนะนำสั้น ๆ",
+    "full_video": "วิดีโอฉบับเต็ม"
   },
   "vi": {
     "add": "Thêm vào giỏ hàng",
@@ -1947,7 +2023,9 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "account_unavailable": "Không thể truy cập tài khoản khách hàng.",
     "no_orders": "Bạn chưa có đơn hàng nào.",
     "shipping_unavailable": "Không thể giao hàng đến địa chỉ này.",
-    "order_pending": "Chưa nhận được xác nhận đơn hàng. Vui lòng liên hệ với cửa hàng trước khi thử lại."
+    "order_pending": "Chưa nhận được xác nhận đơn hàng. Vui lòng liên hệ với cửa hàng trước khi thử lại.",
+    "short_video": "Giới thiệu ngắn",
+    "full_video": "Video đầy đủ"
   },
   "id": {
     "add": "Tambahkan ke keranjang",
@@ -1997,6 +2075,8 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "account_unavailable": "Akun pelanggan tidak tersedia.",
     "no_orders": "Anda belum memiliki pesanan.",
     "shipping_unavailable": "Pengiriman ke alamat ini tidak tersedia.",
-    "order_pending": "Konfirmasi pesanan belum diterima. Hubungi toko sebelum mencoba lagi."
+    "order_pending": "Konfirmasi pesanan belum diterima. Hubungi toko sebelum mencoba lagi.",
+    "short_video": "Pengantar singkat",
+    "full_video": "Video lengkap"
   }
 };

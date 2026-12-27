@@ -1,3 +1,4 @@
+import {skus} from "./artwork-content";
 import {randomUUID} from "node:crypto";
 import type {IInventoryService} from "@medusajs/framework/types";
 
@@ -68,6 +69,7 @@ export async function mirror(source:Inventory,config:Config,token:string,apply=f
   for(const v of variants){
     const current=await read(v);
     const target=await availability(source,v.sku,sourceLocation);
+    check(!Object.values(skus).includes(v.sku)||target===0,"Archived artwork must have zero stock");
     plan.push({...v,current,target});
   }
   const changes=plan.filter(v=>v.current!==v.target);

@@ -17,7 +17,8 @@
     <p>{{ product.selected_or_first_available_variant.price | money_with_currency }}</p>
     <div class="rte">{{ product.description }}</div>
     {% form 'product', product %}
-      {% if product.available %}
+      {% capture archive %}{% render 'archive-status', artwork: product %}{% endcapture %}
+      {% if product.available and archive == blank %}
         {% if product.has_only_default_variant %}
           <input type="hidden" name="id" value="{{ product.selected_or_first_available_variant.id }}">
         {% else %}

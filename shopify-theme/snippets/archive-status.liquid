@@ -1,0 +1,8 @@
+{% doc %}
+Return a marker for archived artworks, independent of Shopify availability.
+@param {product} artwork - Product to check
+{% enddoc %}
+{%- assign archived_skus = 'DE-Q-1690,DE-Q-1855,DE-M-1750,DE-M-1820,DE-S-1670,DE-S-1790,DE-O-1965,DE-O-1780' | split: ',' -%}
+{%- for variant in artwork.variants -%}
+  {%- if archived_skus contains variant.sku -%}archived{%- break -%}{%- endif -%}
+{%- endfor -%}

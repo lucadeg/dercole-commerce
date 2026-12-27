@@ -56,9 +56,7 @@ async function run(site,width,height,lang){
    await tap('.lab-copy .btn-outline');
    await tap('.p-actions button');
    await check(p,['dialog','.close-x']);
-   await tap('.artwork-detail .btn-gold');
-   await check(p,['dialog.drawer','.selection-row']);
-   await tap('.selection-row button');
+   assert.ok(await p.isDisabled('.artwork-detail .btn-gold'));
    await tap('.close-x');
    assert.equal(await p.locator('.badge-cnt').textContent(),'0');
   }else{
@@ -88,15 +86,14 @@ async function run(site,width,height,lang){
    await check(p,['#product-modal .modal-card','#product-modal .modal-close']);
    if(process.env.QA_CAPTURE)await p.waitForTimeout(550);
    await snap('detail');
-   await tap('#prod-add');
-   await p.waitForFunction(()=>Math.abs(document.querySelector('#cart-drawer').getBoundingClientRect().left)<1);
-   await check(p,['#cart-drawer','.cart-item','#cart-checkout']);
-   await snap('cart');
-   await tap('#cart-checkout');
+   assert.ok(await p.isDisabled('#prod-add'));
+   await tap('#prod-inquire');
    await check(p,['#contact-modal .modal-card']);
    assert.ok((await p.locator('#cf-msg').inputValue()).length);
    await tap('[data-close="contact-modal"]');
-   await tap('#open-cart');await tap('[data-rm]');await tap('#close-cart');
+   await tap('#open-cart');
+   assert.ok(await p.isDisabled('#cart-checkout'));
+   await tap('#close-cart');
    assert.equal(await p.locator('#cart-count').textContent(),'0');
    await p.locator('#ec-catalogo').evaluate(el=>el.scrollIntoView());
    await p.waitForTimeout(750);
