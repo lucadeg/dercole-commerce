@@ -18,9 +18,10 @@ try {
    if(url.origin!==config.medusa.baseUrl)return route.abort();
    if(path==='/assets/commerce-config.js')return route.fulfill({contentType:'text/javascript',body:'window.DERCOLE_COMMERCE_CONFIG='+JSON.stringify(config)});
    if(path==='/auth/customer/emailpass')return route.fulfill({json:{token}});
+   if(path==='/store/artwork-reviews'&&route.request().headers().authorization==='Bearer '+token) return route.fulfill({json:route.request().method()==='POST'?{status:'pending'}:{choices:[{artwork:'q1',sku:'DE-Q-1690'}]}});
    if(path==='/store/orders'&&route.request().headers().authorization==='Bearer '+token){
      const offset=Number(url.searchParams.get('offset'));
-     return route.fulfill({json:{offset,count:2,orders:[{id:'order_'+offset,status:offset?'canceled':'pending',total:105,currency_code:'eur'}]}});
+     return route.fulfill({json:{offset,count:2,orders:[{id:'order_'+offset,status:offset?'canceled':'completed',total:105,currency_code:'eur'}]}});
    }
    if(['/account.html','/assets/account.mjs','/assets/medusa-store.mjs','/assets/checkout.css','/assets/commerce-locales.js'].includes(path))return route.fulfill({path:resolve('../..'+path)});
    return route.abort();
@@ -29,11 +30,17 @@ try {
  await p.fill('[name=email]','fixture@example.invalid');
  await p.fill('[name=password]',randomUUID());
  await p.tap('#login button');
- await p.waitForSelector('#order-list article:nth-child(2)');
- assert.deepEqual(await p.locator('#order-list article p:last-child').allTextContents(),['قيد الانتظار','ملغى']);
+ await p.waitForSelector('#order-list article:nth-of-type(2)');
+ assert.deepEqual(await p.locator('#order-list article p:last-child').allTextContents(),['مكتمل','ملغى']);
  assert.equal(await p.locator('html').getAttribute('dir'),'rtl');
  assert.equal(await p.inputValue('[name=password]'),'');
  assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+ await p.getByRole('button',{name:'مراجعة',exact:true}).tap();
+ await p.fill('[name=author]','QA');
+ await p.fill('[name=text]','QA fixture');
+ await p.check('[name=confirmed]');
+ await p.getByRole('button',{name:'إرسال المراجعة',exact:true}).tap();
+ await p.waitForSelector('text=تم إرسال المراجعة للمراجعة الإشرافية.');
  await p.evaluate(()=>dispatchEvent(new PageTransitionEvent('pagehide',{persisted:true})));
  assert.equal(await p.locator('#order-list article').count(),0);
  assert.ok(await p.isVisible('#login'));

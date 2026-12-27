@@ -32,3 +32,7 @@ For optional Shopify draft inventory checks follow inventory-mirror.md. The sche
 ## Orders
 
 Use Medusa Admin Orders for order lookup, payments, fulfillment, shipment tracking, returns and cancellation. Reconcile the payment provider before retrying an ambiguous charge. The public site stays in reservation mode until production stock, shipping and payment configuration are verified. No social feed can modify an order or enable checkout.
+
+## Customer review submission
+
+Run the same idempotent setup command after deploying the review routes. A signed-in customer with a completed, non-draft order can request the original artwork SKUs on that order and submit one rated review per artwork, with explicit permission to publish the specified display name and review. Pending and rejected submissions are not public. The moderation queue under Artwork media allows staff to approve or reject; approval updates the public content revision atomically and invalidates concurrent editor writes. The public listing does not expose customer or order identifiers. Staff can withdraw published text through the artwork editor. This workflow does not claim that completion proves delivery or payment, and it does not display a verified-purchase badge. Configure retention and customer deletion procedures before launching the review service. Existing curated testimonials remain separate in the editor workflow.

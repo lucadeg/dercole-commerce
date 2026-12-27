@@ -13,6 +13,34 @@ let api;
 try{api=createMedusaClient(window.DERCOLE_COMMERCE_CONFIG);$("login").hidden=false}
 catch{$("status").textContent=t.account_unavailable}
 let busy=false, view=0;
+function reviewForm(host,order,choice,current){
+  const form=document.createElement("form");
+  const heading=document.createElement("strong");heading.textContent=t.review_text+" · "+choice.sku;
+  form.append(heading);
+  const field=(tag,label,name)=>{
+    const wrapper=document.createElement("label"),input=document.createElement(tag);
+    wrapper.textContent=label;input.name=name;input.required=true;
+    wrapper.append(input);form.append(wrapper);return input;
+  };
+  const author=field("input",t.review_name,"author");author.maxLength=60;
+  const rating=field("select",t.review_rating,"rating");
+  for(let n=5;n>=1;n--){const option=document.createElement("option");option.value=n;option.textContent=n+"/5";rating.append(option)}
+  const quote=field("textarea",t.review_text,"text");quote.maxLength=1000;quote.rows=4;
+  const consent=field("input",t.review_consent,"confirmed");consent.type="checkbox";consent.parentElement.className="confirm";
+  const send=document.createElement("button");send.type="submit";send.textContent=t.review_send;
+  const status=document.createElement("p");status.setAttribute("role","status");form.append(send,status);
+  form.onsubmit=async e=>{
+    e.preventDefault();if(send.disabled||!consent.checked||view!==current)return;
+    send.disabled=true;status.textContent="";
+    try{
+      await api.submitReview(order.id,choice.artwork,{author:author.value,text:quote.value,lang,rating:Number(rating.value)});
+      if(view!==current)return;
+      const notice=document.createElement("p");notice.setAttribute("role","status");notice.textContent=t.review_received;
+      form.replaceWith(notice);
+    }catch{if(view===current){status.textContent=t.retry;send.disabled=false}}
+  };
+  host.append(form);
+}
 $("login").addEventListener("submit",async event=>{
   event.preventDefault();
   if(busy||!api)return;
@@ -42,6 +70,19 @@ $("login").addEventListener("submit",async event=>{
         row.append(status);
       }
       list.append(row);
+      if(order.status==="completed"){
+        const reviewHost=document.createElement("div");list.append(reviewHost);
+        const load=document.createElement("button");load.type="button";load.textContent=t.review_text;reviewHost.append(load);
+        load.onclick=async()=>{
+          load.disabled=true;
+          try{
+            const {choices}=await api.reviewChoices(order.id);
+            if(view!==current)return;
+            reviewHost.replaceChildren();
+            for(const choice of choices)reviewForm(reviewHost,order,choice,current);
+          }catch{if(view===current){load.disabled=false;$("status").textContent=t.retry}}
+        };
+      }
     }
     form.reset();form.hidden=true;$("orders").hidden=false;
   }catch{if(view===current){api.logout();$("status").textContent=t.retry}}

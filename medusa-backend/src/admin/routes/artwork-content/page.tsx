@@ -46,12 +46,43 @@ function Editor({row,sku}:{row:Row;sku:string}){
  <button type="submit" className="rounded-md bg-ui-bg-interactive text-white px-4 py-2">Publish changes</button>
  </fieldset><p role="status">{message}</p></form>
 }
+function Moderation(){
+ const [rows,setRows]=useState<{id:string;artwork:string;review:Entry["reviews"][number]}[]>([])
+ const [error,setError]=useState("")
+ const [busy,setBusy]=useState(false)
+ useEffect(()=>{fetch("/admin/artwork-reviews",{credentials:"same-origin",cache:"no-store"}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(data=>setRows(data.rows)).catch(()=>setError("Could not load review queue."))},[])
+ async function decide(id:string,action:"approve"|"reject"){
+  if(busy)return
+  setBusy(true);setError("")
+  try{
+   const response=await fetch("/admin/artwork-reviews",{method:"POST",credentials:"same-origin",headers:{"Content-Type":"application/json"},body:JSON.stringify({id,action})})
+   if(!response.ok)throw Error()
+   setRows(previous=>previous.filter(row=>row.id!==id))
+   setError("Decision saved. Reload the artwork editor before editing published reviews.")
+  }catch{setError("Could not confirm decision. Reload and retry.")}
+  finally{setBusy(false)}
+ }
+ return <section className="space-y-3">
+  <h2 className="font-semibold">Customer review moderation</h2>
+  {!rows.length&&!error&&<p>No pending reviews.</p>}
+  {rows.map(row=><article key={row.id} className="border rounded-md p-3 space-y-3 break-words">
+   <h3>{row.artwork} · {row.review.rating}/5 · {row.review.author}</h3>
+   <p dir="auto" lang={row.review.lang}>{row.review.text}</p>
+   <div className="flex flex-wrap gap-3">
+    <button type="button" disabled={busy} onClick={()=>decide(row.id,"approve")}>Approve and publish</button>
+    <button type="button" disabled={busy} onClick={()=>decide(row.id,"reject")}>Reject</button>
+   </div>
+  </article>)}
+  <p role="status">{error}</p>
+ </section>
+}
 export default function ArtworkContent(){
  const [data,setData]=useState<{rows:Row[];skus:Record<string,string>}|null>(null)
  const [error,setError]=useState(false)
  useEffect(()=>{fetch(endpoint,{credentials:"same-origin"}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(setData).catch(()=>setError(true))},[])
  return <main className="space-y-5"><h1 className="text-xl font-semibold">Artwork media</h1>
  <p>Match each film to its SKU. Only published links are visible on the storefront.</p>
+ <Moderation/>
  {error?"Check the admin session and content database.":data?data.rows.map(row=><Editor key={row.artwork} row={row} sku={data.skus[row.artwork]}/>):"Loading…"}</main>
 }
 export const config=defineRouteConfig({label:"Artwork media"})

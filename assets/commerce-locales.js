@@ -55,7 +55,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "status_completed": "Completato",
     "status_canceled": "Annullato",
     "status_draft": "Bozza",
-    "status_archived": "Archiviato"
+    "status_archived": "Archiviato",
+    "review_text": "Recensione",
+    "review_name": "Nome pubblico",
+    "review_rating": "Valutazione",
+    "review_send": "Invia recensione",
+    "review_consent": "Acconsento alla pubblicazione del nome e del testo.",
+    "review_received": "Recensione inviata per moderazione."
   },
   "en": {
     "add": "Add to cart",
@@ -113,7 +119,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "status_completed": "Completed",
     "status_canceled": "Canceled",
     "status_draft": "Draft",
-    "status_archived": "Archived"
+    "status_archived": "Archived",
+    "review_text": "Review",
+    "review_name": "Public name",
+    "review_rating": "Rating",
+    "review_send": "Submit review",
+    "review_consent": "I consent to publication of my name and review.",
+    "review_received": "Review submitted for moderation."
   },
   "fr": {
     "add": "Ajouter au panier",
@@ -171,7 +183,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "status_completed": "Terminée",
     "status_canceled": "Annulée",
     "status_draft": "Brouillon",
-    "status_archived": "Archivée"
+    "status_archived": "Archivée",
+    "review_text": "Avis",
+    "review_name": "Nom public",
+    "review_rating": "Note",
+    "review_send": "Envoyer l’avis",
+    "review_consent": "J’accepte la publication de mon nom et de mon avis.",
+    "review_received": "Avis envoyé pour modération."
   },
   "de": {
     "add": "In den Warenkorb",
@@ -229,7 +247,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "status_completed": "Abgeschlossen",
     "status_canceled": "Storniert",
     "status_draft": "Entwurf",
-    "status_archived": "Archiviert"
+    "status_archived": "Archiviert",
+    "review_text": "Bewertung",
+    "review_name": "Öffentlicher Name",
+    "review_rating": "Bewertung",
+    "review_send": "Bewertung senden",
+    "review_consent": "Ich stimme der Veröffentlichung meines Namens und meiner Bewertung zu.",
+    "review_received": "Bewertung zur Moderation eingereicht."
   },
   "es": {
     "add": "Añadir al carrito",
@@ -287,7 +311,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "status_completed": "Completado",
     "status_canceled": "Cancelado",
     "status_draft": "Borrador",
-    "status_archived": "Archivado"
+    "status_archived": "Archivado",
+    "review_text": "Reseña",
+    "review_name": "Nombre público",
+    "review_rating": "Valoración",
+    "review_send": "Enviar reseña",
+    "review_consent": "Acepto la publicación de mi nombre y reseña.",
+    "review_received": "Reseña enviada para moderación."
   },
   "pt": {
     "add": "Adicionar ao carrinho",
@@ -345,7 +375,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "status_completed": "Concluído",
     "status_canceled": "Cancelado",
     "status_draft": "Rascunho",
-    "status_archived": "Arquivado"
+    "status_archived": "Arquivado",
+    "review_text": "Avaliação",
+    "review_name": "Nome público",
+    "review_rating": "Classificação",
+    "review_send": "Enviar avaliação",
+    "review_consent": "Autorizo a publicação do meu nome e da avaliação.",
+    "review_received": "Avaliação enviada para moderação."
   },
   "nl": {
     "add": "In winkelwagen",
@@ -403,7 +439,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "status_completed": "Voltooid",
     "status_canceled": "Geannuleerd",
     "status_draft": "Concept",
-    "status_archived": "Gearchiveerd"
+    "status_archived": "Gearchiveerd",
+    "review_text": "Beoordeling",
+    "review_name": "Openbare naam",
+    "review_rating": "Score",
+    "review_send": "Beoordeling versturen",
+    "review_consent": "Ik stem in met publicatie van mijn naam en beoordeling.",
+    "review_received": "Beoordeling ingediend ter moderatie."
   },
   "pl": {
     "add": "Dodaj do koszyka",
@@ -461,7 +503,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "status_completed": "Zrealizowane",
     "status_canceled": "Anulowane",
     "status_draft": "Wersja robocza",
-    "status_archived": "Zarchiwizowane"
+    "status_archived": "Zarchiwizowane",
+    "review_text": "Opinia",
+    "review_name": "Nazwa publiczna",
+    "review_rating": "Ocena",
+    "review_send": "Wyślij opinię",
+    "review_consent": "Wyrażam zgodę na publikację nazwy i opinii.",
+    "review_received": "Opinia przesłana do moderacji."
   },
   "ro": {
     "add": "Adaugă în coș",
@@ -519,7 +567,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "status_completed": "Finalizată",
     "status_canceled": "Anulată",
     "status_draft": "Ciornă",
-    "status_archived": "Arhivată"
+    "status_archived": "Arhivată",
+    "review_text": "Recenzie",
+    "review_name": "Nume public",
+    "review_rating": "Evaluare",
+    "review_send": "Trimite recenzia",
+    "review_consent": "Accept publicarea numelui și recenziei mele.",
+    "review_received": "Recenzie trimisă spre moderare."
   },
   "el": {
     "add": "Προσθήκη στο καλάθι",
@@ -577,7 +631,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "status_completed": "Ολοκληρώθηκε",
     "status_canceled": "Ακυρώθηκε",
     "status_draft": "Πρόχειρο",
-    "status_archived": "Αρχειοθετημένη"
+    "status_archived": "Αρχειοθετημένη",
+    "review_text": "Κριτική",
+    "review_name": "Δημόσιο όνομα",
+    "review_rating": "Βαθμολογία",
+    "review_send": "Υποβολή κριτικής",
+    "review_consent": "Συναινώ στη δημοσίευση του ονόματος και της κριτικής μου.",
+    "review_received": "Η κριτική υποβλήθηκε προς έλεγχο."
   },
   "sv": {
     "add": "Lägg i varukorgen",
@@ -635,7 +695,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "status_completed": "Slutförd",
     "status_canceled": "Avbruten",
     "status_draft": "Utkast",
-    "status_archived": "Arkiverad"
+    "status_archived": "Arkiverad",
+    "review_text": "Recension",
+    "review_name": "Offentligt namn",
+    "review_rating": "Betyg",
+    "review_send": "Skicka recension",
+    "review_consent": "Jag godkänner publicering av mitt namn och recension.",
+    "review_received": "Recension skickad för granskning."
   },
   "da": {
     "add": "Læg i kurv",
@@ -693,7 +759,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "status_completed": "Gennemført",
     "status_canceled": "Annulleret",
     "status_draft": "Kladde",
-    "status_archived": "Arkiveret"
+    "status_archived": "Arkiveret",
+    "review_text": "Anmeldelse",
+    "review_name": "Offentligt navn",
+    "review_rating": "Bedømmelse",
+    "review_send": "Send anmeldelse",
+    "review_consent": "Jeg accepterer offentliggørelse af mit navn og min anmeldelse.",
+    "review_received": "Anmeldelse sendt til moderering."
   },
   "fi": {
     "add": "Lisää ostoskoriin",
@@ -751,7 +823,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "status_completed": "Valmis",
     "status_canceled": "Peruutettu",
     "status_draft": "Luonnos",
-    "status_archived": "Arkistoitu"
+    "status_archived": "Arkistoitu",
+    "review_text": "Arvostelu",
+    "review_name": "Julkinen nimi",
+    "review_rating": "Arvosana",
+    "review_send": "Lähetä arvostelu",
+    "review_consent": "Suostun nimeni ja arvosteluni julkaisemiseen.",
+    "review_received": "Arvostelu lähetetty tarkistettavaksi."
   },
   "no": {
     "add": "Legg i handlekurven",
@@ -809,7 +887,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "status_completed": "Fullført",
     "status_canceled": "Kansellert",
     "status_draft": "Utkast",
-    "status_archived": "Arkivert"
+    "status_archived": "Arkivert",
+    "review_text": "Anmeldelse",
+    "review_name": "Offentlig navn",
+    "review_rating": "Vurdering",
+    "review_send": "Send anmeldelse",
+    "review_consent": "Jeg samtykker til publisering av navn og anmeldelse.",
+    "review_received": "Anmeldelse sendt til moderering."
   },
   "cs": {
     "add": "Přidat do košíku",
@@ -867,7 +951,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "status_completed": "Dokončeno",
     "status_canceled": "Zrušeno",
     "status_draft": "Koncept",
-    "status_archived": "Archivováno"
+    "status_archived": "Archivováno",
+    "review_text": "Recenze",
+    "review_name": "Veřejné jméno",
+    "review_rating": "Hodnocení",
+    "review_send": "Odeslat recenzi",
+    "review_consent": "Souhlasím se zveřejněním jména a recenze.",
+    "review_received": "Recenze odeslána ke schválení."
   },
   "sk": {
     "add": "Pridať do košíka",
@@ -925,7 +1015,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "status_completed": "Dokončené",
     "status_canceled": "Zrušené",
     "status_draft": "Koncept",
-    "status_archived": "Archivované"
+    "status_archived": "Archivované",
+    "review_text": "Recenzia",
+    "review_name": "Verejné meno",
+    "review_rating": "Hodnotenie",
+    "review_send": "Odoslať recenziu",
+    "review_consent": "Súhlasím so zverejnením mena a recenzie.",
+    "review_received": "Recenzia odoslaná na schválenie."
   },
   "hu": {
     "add": "Kosárba teszem",
@@ -983,7 +1079,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "status_completed": "Teljesítve",
     "status_canceled": "Törölve",
     "status_draft": "Piszkozat",
-    "status_archived": "Archiválva"
+    "status_archived": "Archiválva",
+    "review_text": "Vélemény",
+    "review_name": "Nyilvános név",
+    "review_rating": "Értékelés",
+    "review_send": "Vélemény elküldése",
+    "review_consent": "Hozzájárulok nevem és véleményem közzétételéhez.",
+    "review_received": "Vélemény elküldve moderálásra."
   },
   "bg": {
     "add": "Добави в количката",
@@ -1041,7 +1143,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "status_completed": "Завършена",
     "status_canceled": "Отменена",
     "status_draft": "Чернова",
-    "status_archived": "Архивирана"
+    "status_archived": "Архивирана",
+    "review_text": "Отзив",
+    "review_name": "Публично име",
+    "review_rating": "Оценка",
+    "review_send": "Изпрати отзив",
+    "review_consent": "Съгласен съм с публикуването на името и отзива ми.",
+    "review_received": "Отзивът е изпратен за проверка."
   },
   "hr": {
     "add": "Dodaj u košaricu",
@@ -1099,7 +1207,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "status_completed": "Dovršeno",
     "status_canceled": "Otkazano",
     "status_draft": "Skica",
-    "status_archived": "Arhivirano"
+    "status_archived": "Arhivirano",
+    "review_text": "Recenzija",
+    "review_name": "Javno ime",
+    "review_rating": "Ocjena",
+    "review_send": "Pošalji recenziju",
+    "review_consent": "Pristajem na objavu svojeg imena i recenzije.",
+    "review_received": "Recenzija poslana na moderiranje."
   },
   "sl": {
     "add": "Dodaj v košarico",
@@ -1157,7 +1271,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "status_completed": "Zaključeno",
     "status_canceled": "Preklicano",
     "status_draft": "Osnutek",
-    "status_archived": "Arhivirano"
+    "status_archived": "Arhivirano",
+    "review_text": "Mnenje",
+    "review_name": "Javno ime",
+    "review_rating": "Ocena",
+    "review_send": "Pošlji mnenje",
+    "review_consent": "Soglašam z objavo svojega imena in mnenja.",
+    "review_received": "Mnenje poslano v pregled."
   },
   "et": {
     "add": "Lisa ostukorvi",
@@ -1215,7 +1335,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "status_completed": "Lõpetatud",
     "status_canceled": "Tühistatud",
     "status_draft": "Mustand",
-    "status_archived": "Arhiveeritud"
+    "status_archived": "Arhiveeritud",
+    "review_text": "Arvustus",
+    "review_name": "Avalik nimi",
+    "review_rating": "Hinnang",
+    "review_send": "Saada arvustus",
+    "review_consent": "Nõustun oma nime ja arvustuse avaldamisega.",
+    "review_received": "Arvustus saadetud modereerimiseks."
   },
   "lv": {
     "add": "Pievienot grozam",
@@ -1273,7 +1399,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "status_completed": "Pabeigts",
     "status_canceled": "Atcelts",
     "status_draft": "Melnraksts",
-    "status_archived": "Arhivēts"
+    "status_archived": "Arhivēts",
+    "review_text": "Atsauksme",
+    "review_name": "Publiskais vārds",
+    "review_rating": "Vērtējums",
+    "review_send": "Iesniegt atsauksmi",
+    "review_consent": "Piekrītu sava vārda un atsauksmes publicēšanai.",
+    "review_received": "Atsauksme iesniegta pārbaudei."
   },
   "lt": {
     "add": "Įdėti į krepšelį",
@@ -1331,7 +1463,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "status_completed": "Užbaigta",
     "status_canceled": "Atšaukta",
     "status_draft": "Juodraštis",
-    "status_archived": "Archyvuota"
+    "status_archived": "Archyvuota",
+    "review_text": "Atsiliepimas",
+    "review_name": "Viešas vardas",
+    "review_rating": "Įvertinimas",
+    "review_send": "Siųsti atsiliepimą",
+    "review_consent": "Sutinku, kad būtų paskelbtas mano vardas ir atsiliepimas.",
+    "review_received": "Atsiliepimas pateiktas moderuoti."
   },
   "mt": {
     "add": "Żid mal-basket",
@@ -1389,7 +1527,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "status_completed": "Tlestiet",
     "status_canceled": "Ikkanċellata",
     "status_draft": "Abbozz",
-    "status_archived": "Arkivjata"
+    "status_archived": "Arkivjata",
+    "review_text": "Reċensjoni",
+    "review_name": "Isem pubbliku",
+    "review_rating": "Klassifikazzjoni",
+    "review_send": "Ibgħat ir-reċensjoni",
+    "review_consent": "Naqbel mal-pubblikazzjoni ta’ ismi u r-reċensjoni tiegħi.",
+    "review_received": "Ir-reċensjoni ntbagħtet għall-moderazzjoni."
   },
   "ga": {
     "add": "Cuir sa chiseán",
@@ -1447,7 +1591,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "status_completed": "Críochnaithe",
     "status_canceled": "Cealaithe",
     "status_draft": "Dréacht",
-    "status_archived": "Curtha sa chartlann"
+    "status_archived": "Curtha sa chartlann",
+    "review_text": "Léirmheas",
+    "review_name": "Ainm poiblí",
+    "review_rating": "Rátáil",
+    "review_send": "Seol léirmheas",
+    "review_consent": "Toilím le foilsiú m’ainm agus mo léirmheasa.",
+    "review_received": "Cuireadh an léirmheas isteach lena mhodhnú."
   },
   "tr": {
     "add": "Sepete ekle",
@@ -1505,7 +1655,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "status_completed": "Tamamlandı",
     "status_canceled": "İptal edildi",
     "status_draft": "Taslak",
-    "status_archived": "Arşivlendi"
+    "status_archived": "Arşivlendi",
+    "review_text": "Yorum",
+    "review_name": "Görünen ad",
+    "review_rating": "Puan",
+    "review_send": "Yorumu gönder",
+    "review_consent": "Adımın ve yorumumun yayımlanmasına izin veriyorum.",
+    "review_received": "Yorum denetime gönderildi."
   },
   "ru": {
     "add": "В корзину",
@@ -1563,7 +1719,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "status_completed": "Завершён",
     "status_canceled": "Отменён",
     "status_draft": "Черновик",
-    "status_archived": "В архиве"
+    "status_archived": "В архиве",
+    "review_text": "Отзыв",
+    "review_name": "Публичное имя",
+    "review_rating": "Оценка",
+    "review_send": "Отправить отзыв",
+    "review_consent": "Я согласен на публикацию имени и отзыва.",
+    "review_received": "Отзыв отправлен на модерацию."
   },
   "uk": {
     "add": "Додати до кошика",
@@ -1621,7 +1783,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "status_completed": "Завершено",
     "status_canceled": "Скасовано",
     "status_draft": "Чернетка",
-    "status_archived": "В архіві"
+    "status_archived": "В архіві",
+    "review_text": "Відгук",
+    "review_name": "Публічне ім’я",
+    "review_rating": "Оцінка",
+    "review_send": "Надіслати відгук",
+    "review_consent": "Я погоджуюся на публікацію імені й відгуку.",
+    "review_received": "Відгук надіслано на модерацію."
   },
   "zh": {
     "add": "加入购物车",
@@ -1679,7 +1847,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "status_completed": "已完成",
     "status_canceled": "已取消",
     "status_draft": "草稿",
-    "status_archived": "已归档"
+    "status_archived": "已归档",
+    "review_text": "评价",
+    "review_name": "公开名称",
+    "review_rating": "评分",
+    "review_send": "提交评价",
+    "review_consent": "我同意公开我的名称和评价。",
+    "review_received": "评价已提交审核。"
   },
   "ja": {
     "add": "カートに入れる",
@@ -1737,7 +1911,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "status_completed": "完了",
     "status_canceled": "キャンセル済み",
     "status_draft": "下書き",
-    "status_archived": "アーカイブ済み"
+    "status_archived": "アーカイブ済み",
+    "review_text": "レビュー",
+    "review_name": "公開名",
+    "review_rating": "評価",
+    "review_send": "レビューを送信",
+    "review_consent": "名前とレビューの公開に同意します。",
+    "review_received": "レビューを審査に提出しました。"
   },
   "ko": {
     "add": "장바구니에 담기",
@@ -1795,7 +1975,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "status_completed": "완료",
     "status_canceled": "취소됨",
     "status_draft": "초안",
-    "status_archived": "보관됨"
+    "status_archived": "보관됨",
+    "review_text": "리뷰",
+    "review_name": "공개 이름",
+    "review_rating": "평점",
+    "review_send": "리뷰 제출",
+    "review_consent": "이름과 리뷰 공개에 동의합니다.",
+    "review_received": "리뷰가 검토를 위해 제출되었습니다."
   },
   "ar": {
     "add": "أضف إلى السلة",
@@ -1853,7 +2039,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "status_completed": "مكتمل",
     "status_canceled": "ملغى",
     "status_draft": "مسودة",
-    "status_archived": "مؤرشف"
+    "status_archived": "مؤرشف",
+    "review_text": "مراجعة",
+    "review_name": "الاسم العلني",
+    "review_rating": "التقييم",
+    "review_send": "إرسال المراجعة",
+    "review_consent": "أوافق على نشر اسمي ومراجعتي.",
+    "review_received": "تم إرسال المراجعة للمراجعة الإشرافية."
   },
   "he": {
     "add": "הוספה לסל",
@@ -1911,7 +2103,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "status_completed": "הושלמה",
     "status_canceled": "בוטלה",
     "status_draft": "טיוטה",
-    "status_archived": "הועברה לארכיון"
+    "status_archived": "הועברה לארכיון",
+    "review_text": "ביקורת",
+    "review_name": "שם ציבורי",
+    "review_rating": "דירוג",
+    "review_send": "שליחת ביקורת",
+    "review_consent": "אני מסכים לפרסום שמי והביקורת שלי.",
+    "review_received": "הביקורת נשלחה לבדיקה."
   },
   "fa": {
     "add": "افزودن به سبد",
@@ -1969,7 +2167,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "status_completed": "تکمیل شده",
     "status_canceled": "لغو شده",
     "status_draft": "پیش‌نویس",
-    "status_archived": "بایگانی شده"
+    "status_archived": "بایگانی شده",
+    "review_text": "نظر",
+    "review_name": "نام عمومی",
+    "review_rating": "امتیاز",
+    "review_send": "ارسال نظر",
+    "review_consent": "با انتشار نام و نظرم موافقم.",
+    "review_received": "نظر برای بررسی ارسال شد."
   },
   "ur": {
     "add": "ٹوکری میں شامل کریں",
@@ -2027,7 +2231,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "status_completed": "مکمل",
     "status_canceled": "منسوخ",
     "status_draft": "مسودہ",
-    "status_archived": "محفوظ شدہ"
+    "status_archived": "محفوظ شدہ",
+    "review_text": "جائزہ",
+    "review_name": "عوامی نام",
+    "review_rating": "درجہ بندی",
+    "review_send": "جائزہ بھیجیں",
+    "review_consent": "میں اپنا نام اور جائزہ شائع کرنے کی اجازت دیتا ہوں۔",
+    "review_received": "جائزہ جانچ کے لیے بھیج دیا گیا۔"
   },
   "hi": {
     "add": "कार्ट में जोड़ें",
@@ -2085,7 +2295,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "status_completed": "पूरा हुआ",
     "status_canceled": "रद्द किया गया",
     "status_draft": "मसौदा",
-    "status_archived": "संग्रहीत"
+    "status_archived": "संग्रहीत",
+    "review_text": "समीक्षा",
+    "review_name": "सार्वजनिक नाम",
+    "review_rating": "रेटिंग",
+    "review_send": "समीक्षा भेजें",
+    "review_consent": "मैं अपना नाम और समीक्षा प्रकाशित करने की सहमति देता हूँ।",
+    "review_received": "समीक्षा जाँच के लिए भेजी गई।"
   },
   "bn": {
     "add": "কার্টে যোগ করুন",
@@ -2143,7 +2359,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "status_completed": "সম্পন্ন",
     "status_canceled": "বাতিল",
     "status_draft": "খসড়া",
-    "status_archived": "সংরক্ষিত"
+    "status_archived": "সংরক্ষিত",
+    "review_text": "পর্যালোচনা",
+    "review_name": "প্রকাশ্য নাম",
+    "review_rating": "রেটিং",
+    "review_send": "পর্যালোচনা পাঠান",
+    "review_consent": "আমি আমার নাম ও পর্যালোচনা প্রকাশে সম্মতি দিচ্ছি।",
+    "review_received": "পর্যালোচনা যাচাইয়ের জন্য পাঠানো হয়েছে।"
   },
   "th": {
     "add": "เพิ่มลงตะกร้า",
@@ -2201,7 +2423,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "status_completed": "เสร็จสมบูรณ์",
     "status_canceled": "ยกเลิกแล้ว",
     "status_draft": "ฉบับร่าง",
-    "status_archived": "เก็บเข้าคลังแล้ว"
+    "status_archived": "เก็บเข้าคลังแล้ว",
+    "review_text": "รีวิว",
+    "review_name": "ชื่อที่แสดงสาธารณะ",
+    "review_rating": "คะแนน",
+    "review_send": "ส่งรีวิว",
+    "review_consent": "ฉันยินยอมให้เผยแพร่ชื่อและรีวิวของฉัน",
+    "review_received": "ส่งรีวิวเพื่อตรวจสอบแล้ว"
   },
   "vi": {
     "add": "Thêm vào giỏ hàng",
@@ -2259,7 +2487,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "status_completed": "Đã hoàn tất",
     "status_canceled": "Đã hủy",
     "status_draft": "Bản nháp",
-    "status_archived": "Đã lưu trữ"
+    "status_archived": "Đã lưu trữ",
+    "review_text": "Đánh giá",
+    "review_name": "Tên công khai",
+    "review_rating": "Điểm đánh giá",
+    "review_send": "Gửi đánh giá",
+    "review_consent": "Tôi đồng ý công khai tên và đánh giá của mình.",
+    "review_received": "Đánh giá đã được gửi để kiểm duyệt."
   },
   "id": {
     "add": "Tambahkan ke keranjang",
@@ -2317,6 +2551,12 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "status_completed": "Selesai",
     "status_canceled": "Dibatalkan",
     "status_draft": "Draf",
-    "status_archived": "Diarsipkan"
+    "status_archived": "Diarsipkan",
+    "review_text": "Ulasan",
+    "review_name": "Nama publik",
+    "review_rating": "Penilaian",
+    "review_send": "Kirim ulasan",
+    "review_consent": "Saya menyetujui publikasi nama dan ulasan saya.",
+    "review_received": "Ulasan dikirim untuk moderasi."
   }
 };

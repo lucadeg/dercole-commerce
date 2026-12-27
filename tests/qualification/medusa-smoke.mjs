@@ -9,7 +9,8 @@ const cwd=resolve('../../medusa-backend');
 const generated=()=>randomBytes(32).toString('hex');
 const editorPassword=generated(),password=generated(), jwt=generated(), cookie=generated();
 const port=55439, apiPort=19001, db='dercole_qa';
-const pg=new EmbeddedPostgres({databaseDir:resolve('postgres-qa-'+Date.now()),user:'qa',password,port,persistent:false,autoRehydrateSymlinks:true,postgresFlags:['-h','127.0.0.1','-k',''],onLog:m=>{if(/FATAL|ERROR|ready to accept/i.test(String(m))) console.log(String(m).slice(0,1000))},onError:e=>console.error('postgres error',String(e))});
+const databaseDir=resolve('postgres-qa-'+generated());
+const pg=new EmbeddedPostgres({databaseDir,user:'qa',password,port,persistent:false,autoRehydrateSymlinks:true,postgresFlags:['-h','127.0.0.1','-k',''],onLog:m=>{if(/FATAL|ERROR|ready to accept/i.test(String(m))) console.log(String(m).slice(0,1000))},onError:e=>console.error('postgres error',String(e))});
 const keepAlive=setInterval(()=>{},1000);let server;const redact=s=>String(s||'').replaceAll(editorPassword,'[redacted]').replaceAll(password,'[redacted]').replaceAll(jwt,'[redacted]').replaceAll(cookie,'[redacted]');
 const configHome=await mkdtemp(resolve('qa-config-'));
 await mkdir(resolve(configHome,'medusa'),{mode:0o700});
@@ -35,7 +36,7 @@ try{
   run(['build']);
   const buildDir=resolve(cwd,'.medusa/server');
   server=spawn(process.execPath,[cli,'start','--port',String(apiPort),'--host','127.0.0.1'],{cwd:buildDir,env:{...env,NODE_ENV:'production'},stdio:['ignore','pipe','pipe']});
-  let logs='';server.stdout.on('data',d=>logs+=redact(d));server.stderr.on('data',d=>logs+=redact(d));
+  let logs='';server.stdout.on('data',d=>logs=(logs+redact(d)).slice(-16000));server.stderr.on('data',d=>logs=(logs+redact(d)).slice(-16000));
   let response;for(let i=0;i<60;i++){try{response=await fetch('http://127.0.0.1:'+apiPort+'/health');if(response.ok)break}catch{}if(server.exitCode!==null)break;await new Promise(r=>setTimeout(r,1000))}
   if(!response?.ok){console.error(logs.slice(-5000));throw Error('Backend health failed')}
   console.log('Medusa real health HTTP',response.status);
@@ -81,6 +82,10 @@ try{
   assert.equal((await save({reviews:[]},2)).status,200);
   assert.deepEqual((await getPublic()).q1,{instagram:'',youtube:'',tiktok:'',reviews:[]});
   console.log('Authenticated editor, conflict handling, review publication and withdrawal PASS');
+  const reviewUrl=config.medusa.baseUrl+'/admin/artwork-reviews';
+  assert.ok([401,403].includes((await fetch(reviewUrl)).status));
+  const queue=await fetch(reviewUrl,{headers:auth});
+  assert.equal(queue.status,200);assert.deepEqual((await queue.json()).rows,[]);
   async function createCustomer(email) {
     const password=generated();
     const post=async(path,body,token)=>{
@@ -116,10 +121,15 @@ try{
   const history=await api.listCustomerOrders();
   assert.equal(history.length,1);
   assert.equal(history[0].id,order.id);
+  assert.deepEqual((await api.reviewChoices(order.id)).choices,[]);
+  await assert.rejects(api.submitReview(order.id,"q1",{author:"QA",text:"Fixture review",lang:"en",rating:5}),e=>e.status===403);
+
   api.logout();
   await assert.rejects(api.listCustomerOrders(),e=>e.code==='authentication_required');
   await api.login(other.email,other.password);
   assert.equal((await api.listCustomerOrders()).length,0);
+  assert.deepEqual((await api.reviewChoices(order.id)).choices,[]);
+  await assert.rejects(api.submitReview(order.id,"q1",{author:"QA",text:"Fixture review",lang:"en",rating:5}),e=>e.status===403);
   api.logout();
   console.log('Order ownership, logout and customer separation PASS');
   const b=await api.createCart();await assert.rejects(api.addArtwork(b.id,'q1'),e=>e.code==='request_failed'&&[400,409,422].includes(e.status));
@@ -134,5 +144,30 @@ try{
   const restored=await api.addArtwork(b.id,'q1');
   assert.equal(restored.items.length,1);
   console.log('Checkout, reservation, cancellation and stock release PASS');
+  run(['exec','./src/scripts/seed-review-isolated-qa.ts']);
+  await api.login(owner.email,owner.password);
+  const completed=(await api.listCustomerOrders()).find(v=>v.status==="completed");
+  assert.ok(completed);
+  const choices=(await api.reviewChoices(completed.id)).choices;
+  assert.deepEqual(choices.map(v=>v.artwork).sort(),["q1","q2"]);
+  const review={author:"QA",text:"Isolated review fixture",lang:"en",rating:5};
+  await assert.rejects(api.submitReview(completed.id,"m1",review),e=>e.status===403);
+  assert.equal((await api.submitReview(completed.id,"q1",review)).status,"pending");
+  await assert.rejects(api.submitReview(completed.id,"q1",review),e=>e.status===409);
+  await api.submitReview(completed.id,"q2",review);
+  assert.equal((await getPublic()).q1.reviews.length,0);
+  const pending=(await (await fetch(reviewUrl,{headers:auth})).json()).rows;
+  assert.equal(pending.length,2);
+  assert.ok(pending.every(row=>!row.customer_id&&!row.order_id));
+  const moderate=(id,action)=>fetch(reviewUrl,{method:"POST",headers:auth,body:JSON.stringify({id,action})});
+  assert.equal((await moderate(pending.find(v=>v.artwork==="q1").id,"approve")).status,200);
+  assert.equal((await moderate(pending.find(v=>v.artwork==="q2").id,"reject")).status,200);
+  assert.deepEqual((await getPublic()).q1.reviews,[review]);
+  assert.equal((await getPublic()).q2.reviews.length,0);
+  assert.equal((await moderate(pending.find(v=>v.artwork==="q1").id,"approve")).status,409);
+  assert.equal((await api.reviewChoices(completed.id)).choices.length,0);
+  api.logout();
+  console.log("Customer review consent, eligibility, duplicate prevention, moderation and public projection PASS");
+
 }catch(e){console.error(redact(e?.message||e||'unknown failure'));process.exitCode=1}
-finally{await rm(env.QA_EXPORT_PATH,{force:true});clearInterval(keepAlive);if(server&&server.exitCode===null){server.kill('SIGTERM');await new Promise(r=>server.once('exit',r));}try{await pg.stop()}catch{}await rm(configHome,{recursive:true,force:true})}
+finally{await rm(env.QA_EXPORT_PATH,{force:true});clearInterval(keepAlive);if(server&&server.exitCode===null){server.kill('SIGTERM');await new Promise(r=>server.once('exit',r));}try{await pg.stop();await rm(databaseDir,{recursive:true,force:true})}catch{}await rm(configHome,{recursive:true,force:true})}

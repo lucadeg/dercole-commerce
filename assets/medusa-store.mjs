@@ -151,6 +151,13 @@ export function createMedusaClient(config, fetcher = globalThis.fetch) {
       token = result.token;
     },
     logout(){ session++; token = ""; },
+    async reviewChoices(orderId){
+      return request("/store/artwork-reviews?order_id="+id(orderId),{authenticated:true});
+    },
+    async submitReview(orderId,artwork,review){
+      normalizeSelection([artwork]);
+      return request("/store/artwork-reviews",{method:"POST",authenticated:true,body:{order_id:orderId,artwork,review,confirmed:true}});
+    },
     async listCustomerOrders(){
       const active = session, orders = [], seen = new Set();
       let count;

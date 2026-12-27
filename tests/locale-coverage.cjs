@@ -47,6 +47,7 @@ function audit({html, forty, ui, extra, restoration, commerce}, assert) {
       assert(nonempty(dict[code][key]), code + '/' + key);
       if (code !== 'en') assert.notEqual(dict[code][key],dict.en[key],code + '/' + key);
     }
+    for(const key of ["review_text","review_name","review_rating","review_send","review_consent","review_received"]) assert(nonempty(window.DERCOLE_COMMERCE_LOCALES[code][key]),code+"/"+key);
     assert(nonempty(window.DERCOLE_COMMERCE_LOCALES[code].draft_email), "Missing email draft label " + code);
     const ux = getters.getUiExtra(code), copy = getters.getModalCopy(code);
     assert(t && l && window.DERCOLE_UI_LABELS[code], 'Missing locale ' + code);
