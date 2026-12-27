@@ -7,7 +7,9 @@ type Row={artwork:string;revision:number;content:Entry;suggestions:Partial<Recor
 const endpoint="/admin/artwork-content"
 const field="w-full rounded-md border p-2 text-ui-fg-base bg-ui-bg-field"
 function Editor({row,sku}:{row:Row;sku:string}){
- const [draft,setDraft]=useState(row.content)
+ const [draft,updateDraft]=useState(row.content)
+ const [confirmed,setConfirmed]=useState(false)
+ function setDraft(next:Entry){updateDraft(next);setMessage("");setConfirmed(false)}
  const [revision,setRevision]=useState(row.revision)
  const [message,setMessage]=useState("")
  const [busy,setBusy]=useState(false)
@@ -17,15 +19,13 @@ function Editor({row,sku}:{row:Row;sku:string}){
  }
  return <form className="bg-ui-bg-base rounded-lg p-5 space-y-3" onSubmit={async e=>{
    e.preventDefault()
-   if(busy)return
-   const form=e.currentTarget
+   if(busy||!confirmed)return
    setBusy(true)
    try{
     const response=await fetch(endpoint,{method:"POST",credentials:"same-origin",headers:{"Content-Type":"application/json"},body:JSON.stringify({artwork:row.artwork,revision,content:draft,confirmed:true})})
     if(!response.ok){setMessage(response.status===409?"Changed elsewhere. Reload before editing.":"Check the URLs, reviews and admin session.");return}
     const saved=await response.json()
     setRevision(saved.revision);setDraft(saved.content);setMessage("Published")
-    form.querySelector<HTMLInputElement>('[type=checkbox]')!.checked=false
    }catch{setMessage("Could not verify the save. Reload before retrying.")}
    finally{setBusy(false)}
  }}>
@@ -42,7 +42,7 @@ function Editor({row,sku}:{row:Row;sku:string}){
  <label>Original quotation<textarea className={field} required maxLength={1000} value={review.text} onChange={e=>change(i,{text:e.target.value})}/></label>
  <button type="button" onClick={()=>setDraft({...draft,reviews:reviews.filter((_,n)=>n!==i)})}>Remove</button></div>)}
  <button type="button" disabled={reviews.length>=12} onClick={()=>setDraft({...draft,reviews:[...reviews,{author:"",text:"",lang:"it",rating:0}]})}>+ Add review or testimonial</button>
- <label className="block"><input type="checkbox" required/> I verified the artwork, links and permission to publish the quotations and names.</label>
+ <label className="block"><input type="checkbox" required checked={confirmed} onChange={e=>setConfirmed(e.target.checked)}/> I verified the artwork, links and permission to publish the quotations and names.</label>
  <button type="submit" className="rounded-md bg-ui-bg-interactive text-white px-4 py-2">Publish changes</button>
  </fieldset><p role="status">{message}</p></form>
 }

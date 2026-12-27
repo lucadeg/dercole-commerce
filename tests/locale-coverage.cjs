@@ -42,7 +42,7 @@ function audit({html, forty, ui, extra, restoration, commerce}, assert) {
   const nonempty = s => typeof s === 'string' && s.trim().length > 0;
   for (const [code, , direction] of LANGS_40) {
     const t = I18N_MAP[code], l = window.DERCOLE_I18N_40[code];
-    for (const key of ['account_unavailable','no_orders','shipping_unavailable','order_pending']) {
+    for (const key of ['account_unavailable','no_orders','shipping_unavailable','order_pending','status_pending','status_requires_action','status_completed','status_canceled','status_draft','status_archived','short_video','full_video']) {
       const dict = window.DERCOLE_COMMERCE_LOCALES;
       assert(nonempty(dict[code][key]), code + '/' + key);
       if (code !== 'en') assert.notEqual(dict[code][key],dict.en[key],code + '/' + key);

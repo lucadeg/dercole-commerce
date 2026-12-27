@@ -34,7 +34,14 @@ $("login").addEventListener("submit",async event=>{
       const title=document.createElement("strong");title.textContent="#"+(order.display_id||order.id);
       const amount=document.createElement("p");
       if(Number.isFinite(order.total)&&order.currency_code)amount.textContent=new Intl.NumberFormat(lang,{style:"currency",currency:order.currency_code.toUpperCase()}).format(order.total);
-      row.append(title,amount);list.append(row);
+      row.append(title,amount);
+      const label=t["status_"+order.status];
+      if(label){
+        const status=document.createElement("p");
+        status.textContent=label;
+        row.append(status);
+      }
+      list.append(row);
     }
     form.reset();form.hidden=true;$("orders").hidden=false;
   }catch{if(view===current){api.logout();$("status").textContent=t.retry}}

@@ -49,7 +49,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "shipping_unavailable": "Spedizione non disponibile per questo indirizzo.",
     "order_pending": "Conferma dell’ordine non ricevuta. Contatta la bottega prima di riprovare.",
     "short_video": "Presentazione breve",
-    "full_video": "Video completo"
+    "full_video": "Video completo",
+    "status_pending": "In attesa",
+    "status_requires_action": "Intervento richiesto",
+    "status_completed": "Completato",
+    "status_canceled": "Annullato",
+    "status_draft": "Bozza",
+    "status_archived": "Archiviato"
   },
   "en": {
     "add": "Add to cart",
@@ -101,7 +107,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "shipping_unavailable": "Shipping is unavailable for this address.",
     "order_pending": "Order confirmation not received. Contact the shop before trying again.",
     "short_video": "Short introduction",
-    "full_video": "Full video"
+    "full_video": "Full video",
+    "status_pending": "Pending",
+    "status_requires_action": "Action required",
+    "status_completed": "Completed",
+    "status_canceled": "Canceled",
+    "status_draft": "Draft",
+    "status_archived": "Archived"
   },
   "fr": {
     "add": "Ajouter au panier",
@@ -153,7 +165,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "shipping_unavailable": "La livraison est indisponible à cette adresse.",
     "order_pending": "Confirmation de commande non reçue. Contactez la boutique avant de réessayer.",
     "short_video": "Présentation courte",
-    "full_video": "Vidéo complète"
+    "full_video": "Vidéo complète",
+    "status_pending": "En attente",
+    "status_requires_action": "Action requise",
+    "status_completed": "Terminée",
+    "status_canceled": "Annulée",
+    "status_draft": "Brouillon",
+    "status_archived": "Archivée"
   },
   "de": {
     "add": "In den Warenkorb",
@@ -205,7 +223,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "shipping_unavailable": "An diese Adresse kann nicht geliefert werden.",
     "order_pending": "Keine Bestellbestätigung erhalten. Kontaktieren Sie das Geschäft, bevor Sie es erneut versuchen.",
     "short_video": "Kurzvorstellung",
-    "full_video": "Vollständiges Video"
+    "full_video": "Vollständiges Video",
+    "status_pending": "Ausstehend",
+    "status_requires_action": "Aktion erforderlich",
+    "status_completed": "Abgeschlossen",
+    "status_canceled": "Storniert",
+    "status_draft": "Entwurf",
+    "status_archived": "Archiviert"
   },
   "es": {
     "add": "Añadir al carrito",
@@ -257,7 +281,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "shipping_unavailable": "No hay envíos disponibles para esta dirección.",
     "order_pending": "No se ha recibido la confirmación del pedido. Contacta con la tienda antes de volver a intentarlo.",
     "short_video": "Presentación breve",
-    "full_video": "Vídeo completo"
+    "full_video": "Vídeo completo",
+    "status_pending": "Pendiente",
+    "status_requires_action": "Acción necesaria",
+    "status_completed": "Completado",
+    "status_canceled": "Cancelado",
+    "status_draft": "Borrador",
+    "status_archived": "Archivado"
   },
   "pt": {
     "add": "Adicionar ao carrinho",
@@ -309,7 +339,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "shipping_unavailable": "Não há entregas disponíveis para esta morada.",
     "order_pending": "Não foi recebida a confirmação da encomenda. Contacte a loja antes de tentar novamente.",
     "short_video": "Apresentação breve",
-    "full_video": "Vídeo completo"
+    "full_video": "Vídeo completo",
+    "status_pending": "Pendente",
+    "status_requires_action": "Ação necessária",
+    "status_completed": "Concluído",
+    "status_canceled": "Cancelado",
+    "status_draft": "Rascunho",
+    "status_archived": "Arquivado"
   },
   "nl": {
     "add": "In winkelwagen",
@@ -361,7 +397,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "shipping_unavailable": "Bezorging op dit adres is niet mogelijk.",
     "order_pending": "Geen bestelbevestiging ontvangen. Neem contact op met de winkel voordat u het opnieuw probeert.",
     "short_video": "Korte introductie",
-    "full_video": "Volledige video"
+    "full_video": "Volledige video",
+    "status_pending": "In afwachting",
+    "status_requires_action": "Actie vereist",
+    "status_completed": "Voltooid",
+    "status_canceled": "Geannuleerd",
+    "status_draft": "Concept",
+    "status_archived": "Gearchiveerd"
   },
   "pl": {
     "add": "Dodaj do koszyka",
@@ -413,7 +455,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "shipping_unavailable": "Dostawa pod ten adres jest niedostępna.",
     "order_pending": "Nie otrzymano potwierdzenia zamówienia. Przed ponowną próbą skontaktuj się ze sklepem.",
     "short_video": "Krótka prezentacja",
-    "full_video": "Pełny film"
+    "full_video": "Pełny film",
+    "status_pending": "Oczekuje",
+    "status_requires_action": "Wymagane działanie",
+    "status_completed": "Zrealizowane",
+    "status_canceled": "Anulowane",
+    "status_draft": "Wersja robocza",
+    "status_archived": "Zarchiwizowane"
   },
   "ro": {
     "add": "Adaugă în coș",
@@ -465,7 +513,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "shipping_unavailable": "Livrarea la această adresă nu este disponibilă.",
     "order_pending": "Nu s-a primit confirmarea comenzii. Contactează magazinul înainte de a încerca din nou.",
     "short_video": "Prezentare scurtă",
-    "full_video": "Videoclip complet"
+    "full_video": "Videoclip complet",
+    "status_pending": "În așteptare",
+    "status_requires_action": "Acțiune necesară",
+    "status_completed": "Finalizată",
+    "status_canceled": "Anulată",
+    "status_draft": "Ciornă",
+    "status_archived": "Arhivată"
   },
   "el": {
     "add": "Προσθήκη στο καλάθι",
@@ -517,7 +571,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "shipping_unavailable": "Δεν είναι δυνατή η αποστολή σε αυτή τη διεύθυνση.",
     "order_pending": "Δεν λάβαμε επιβεβαίωση της παραγγελίας. Επικοινωνήστε με το κατάστημα πριν δοκιμάσετε ξανά.",
     "short_video": "Σύντομη παρουσίαση",
-    "full_video": "Πλήρες βίντεο"
+    "full_video": "Πλήρες βίντεο",
+    "status_pending": "Σε αναμονή",
+    "status_requires_action": "Απαιτείται ενέργεια",
+    "status_completed": "Ολοκληρώθηκε",
+    "status_canceled": "Ακυρώθηκε",
+    "status_draft": "Πρόχειρο",
+    "status_archived": "Αρχειοθετημένη"
   },
   "sv": {
     "add": "Lägg i varukorgen",
@@ -569,7 +629,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "shipping_unavailable": "Leverans till den här adressen är inte möjlig.",
     "order_pending": "Ingen orderbekräftelse har tagits emot. Kontakta butiken innan du försöker igen.",
     "short_video": "Kort presentation",
-    "full_video": "Hela videon"
+    "full_video": "Hela videon",
+    "status_pending": "Väntar",
+    "status_requires_action": "Åtgärd krävs",
+    "status_completed": "Slutförd",
+    "status_canceled": "Avbruten",
+    "status_draft": "Utkast",
+    "status_archived": "Arkiverad"
   },
   "da": {
     "add": "Læg i kurv",
@@ -621,7 +687,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "shipping_unavailable": "Levering til denne adresse er ikke mulig.",
     "order_pending": "Ordrebekræftelsen er ikke modtaget. Kontakt butikken, før du prøver igen.",
     "short_video": "Kort præsentation",
-    "full_video": "Hele videoen"
+    "full_video": "Hele videoen",
+    "status_pending": "Afventer",
+    "status_requires_action": "Handling påkrævet",
+    "status_completed": "Gennemført",
+    "status_canceled": "Annulleret",
+    "status_draft": "Kladde",
+    "status_archived": "Arkiveret"
   },
   "fi": {
     "add": "Lisää ostoskoriin",
@@ -673,7 +745,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "shipping_unavailable": "Tähän osoitteeseen ei voi toimittaa.",
     "order_pending": "Tilausvahvistusta ei saatu. Ota yhteyttä myymälään ennen kuin yrität uudelleen.",
     "short_video": "Lyhyt esittely",
-    "full_video": "Koko video"
+    "full_video": "Koko video",
+    "status_pending": "Odottaa",
+    "status_requires_action": "Toimia tarvitaan",
+    "status_completed": "Valmis",
+    "status_canceled": "Peruutettu",
+    "status_draft": "Luonnos",
+    "status_archived": "Arkistoitu"
   },
   "no": {
     "add": "Legg i handlekurven",
@@ -725,7 +803,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "shipping_unavailable": "Levering til denne adressen er ikke mulig.",
     "order_pending": "Ordrebekreftelsen er ikke mottatt. Kontakt butikken før du prøver igjen.",
     "short_video": "Kort presentasjon",
-    "full_video": "Hele videoen"
+    "full_video": "Hele videoen",
+    "status_pending": "Venter",
+    "status_requires_action": "Handling kreves",
+    "status_completed": "Fullført",
+    "status_canceled": "Kansellert",
+    "status_draft": "Utkast",
+    "status_archived": "Arkivert"
   },
   "cs": {
     "add": "Přidat do košíku",
@@ -777,7 +861,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "shipping_unavailable": "Na tuto adresu nelze doručit zásilku.",
     "order_pending": "Potvrzení objednávky nedorazilo. Než to zkusíte znovu, kontaktujte obchod.",
     "short_video": "Krátké představení",
-    "full_video": "Celé video"
+    "full_video": "Celé video",
+    "status_pending": "Čeká na zpracování",
+    "status_requires_action": "Vyžaduje zásah",
+    "status_completed": "Dokončeno",
+    "status_canceled": "Zrušeno",
+    "status_draft": "Koncept",
+    "status_archived": "Archivováno"
   },
   "sk": {
     "add": "Pridať do košíka",
@@ -829,7 +919,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "shipping_unavailable": "Na túto adresu nie je možné doručiť zásielku.",
     "order_pending": "Potvrdenie objednávky neprišlo. Pred ďalším pokusom kontaktujte obchod.",
     "short_video": "Krátke predstavenie",
-    "full_video": "Celé video"
+    "full_video": "Celé video",
+    "status_pending": "Čaká na spracovanie",
+    "status_requires_action": "Vyžaduje zásah",
+    "status_completed": "Dokončené",
+    "status_canceled": "Zrušené",
+    "status_draft": "Koncept",
+    "status_archived": "Archivované"
   },
   "hu": {
     "add": "Kosárba teszem",
@@ -881,7 +977,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "shipping_unavailable": "Erre a címre nem tudunk szállítani.",
     "order_pending": "Nem érkezett rendelés-visszaigazolás. Újabb próbálkozás előtt vegye fel a kapcsolatot az üzlettel.",
     "short_video": "Rövid bemutató",
-    "full_video": "Teljes videó"
+    "full_video": "Teljes videó",
+    "status_pending": "Függőben",
+    "status_requires_action": "Beavatkozás szükséges",
+    "status_completed": "Teljesítve",
+    "status_canceled": "Törölve",
+    "status_draft": "Piszkozat",
+    "status_archived": "Archiválva"
   },
   "bg": {
     "add": "Добави в количката",
@@ -933,7 +1035,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "shipping_unavailable": "Доставката до този адрес не е възможна.",
     "order_pending": "Не е получено потвърждение на поръчката. Свържете се с магазина, преди да опитате отново.",
     "short_video": "Кратко представяне",
-    "full_video": "Пълен видеоклип"
+    "full_video": "Пълен видеоклип",
+    "status_pending": "В изчакване",
+    "status_requires_action": "Необходимо е действие",
+    "status_completed": "Завършена",
+    "status_canceled": "Отменена",
+    "status_draft": "Чернова",
+    "status_archived": "Архивирана"
   },
   "hr": {
     "add": "Dodaj u košaricu",
@@ -985,7 +1093,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "shipping_unavailable": "Dostava na ovu adresu nije dostupna.",
     "order_pending": "Potvrda narudžbe nije primljena. Obratite se trgovini prije ponovnog pokušaja.",
     "short_video": "Kratko predstavljanje",
-    "full_video": "Cijeli video"
+    "full_video": "Cijeli video",
+    "status_pending": "Na čekanju",
+    "status_requires_action": "Potrebna je radnja",
+    "status_completed": "Dovršeno",
+    "status_canceled": "Otkazano",
+    "status_draft": "Skica",
+    "status_archived": "Arhivirano"
   },
   "sl": {
     "add": "Dodaj v košarico",
@@ -1037,7 +1151,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "shipping_unavailable": "Dostava na ta naslov ni na voljo.",
     "order_pending": "Potrditve naročila nismo prejeli. Pred ponovnim poskusom se obrnite na trgovino.",
     "short_video": "Kratka predstavitev",
-    "full_video": "Celoten videoposnetek"
+    "full_video": "Celoten videoposnetek",
+    "status_pending": "Na čakanju",
+    "status_requires_action": "Potrebno je ukrepanje",
+    "status_completed": "Zaključeno",
+    "status_canceled": "Preklicano",
+    "status_draft": "Osnutek",
+    "status_archived": "Arhivirano"
   },
   "et": {
     "add": "Lisa ostukorvi",
@@ -1089,7 +1209,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "shipping_unavailable": "Sellele aadressile ei saa tarnida.",
     "order_pending": "Tellimuse kinnitust ei saadud. Enne uuesti proovimist võtke kauplusega ühendust.",
     "short_video": "Lühitutvustus",
-    "full_video": "Täispikk video"
+    "full_video": "Täispikk video",
+    "status_pending": "Ootel",
+    "status_requires_action": "Vajab sekkumist",
+    "status_completed": "Lõpetatud",
+    "status_canceled": "Tühistatud",
+    "status_draft": "Mustand",
+    "status_archived": "Arhiveeritud"
   },
   "lv": {
     "add": "Pievienot grozam",
@@ -1141,7 +1267,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "shipping_unavailable": "Piegāde uz šo adresi nav pieejama.",
     "order_pending": "Pasūtījuma apstiprinājums nav saņemts. Pirms mēģināt vēlreiz, sazinieties ar veikalu.",
     "short_video": "Īss ievads",
-    "full_video": "Pilns video"
+    "full_video": "Pilns video",
+    "status_pending": "Gaida apstrādi",
+    "status_requires_action": "Nepieciešama rīcība",
+    "status_completed": "Pabeigts",
+    "status_canceled": "Atcelts",
+    "status_draft": "Melnraksts",
+    "status_archived": "Arhivēts"
   },
   "lt": {
     "add": "Įdėti į krepšelį",
@@ -1193,7 +1325,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "shipping_unavailable": "Šiuo adresu pristatyti negalime.",
     "order_pending": "Užsakymo patvirtinimas negautas. Prieš bandydami dar kartą susisiekite su parduotuve.",
     "short_video": "Trumpas pristatymas",
-    "full_video": "Visas vaizdo įrašas"
+    "full_video": "Visas vaizdo įrašas",
+    "status_pending": "Laukiama",
+    "status_requires_action": "Reikia imtis veiksmų",
+    "status_completed": "Užbaigta",
+    "status_canceled": "Atšaukta",
+    "status_draft": "Juodraštis",
+    "status_archived": "Archyvuota"
   },
   "mt": {
     "add": "Żid mal-basket",
@@ -1245,7 +1383,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "shipping_unavailable": "Il-kunsinna mhix disponibbli għal dan l-indirizz.",
     "order_pending": "Ma waslitx il-konferma tal-ordni. Ikkuntattja l-ħanut qabel terġa’ tipprova.",
     "short_video": "Preżentazzjoni qasira",
-    "full_video": "Vidjow sħiħ"
+    "full_video": "Vidjow sħiħ",
+    "status_pending": "Pendenti",
+    "status_requires_action": "Jeħtieġ azzjoni",
+    "status_completed": "Tlestiet",
+    "status_canceled": "Ikkanċellata",
+    "status_draft": "Abbozz",
+    "status_archived": "Arkivjata"
   },
   "ga": {
     "add": "Cuir sa chiseán",
@@ -1297,7 +1441,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "shipping_unavailable": "Níl seachadadh ar fáil ag an seoladh seo.",
     "order_pending": "Ní bhfuarthas deimhniú an ordaithe. Déan teagmháil leis an siopa sula mbainfidh tú triail eile as.",
     "short_video": "Cur i láthair gairid",
-    "full_video": "Físeán iomlán"
+    "full_video": "Físeán iomlán",
+    "status_pending": "Ar feitheamh",
+    "status_requires_action": "Gníomh de dhíth",
+    "status_completed": "Críochnaithe",
+    "status_canceled": "Cealaithe",
+    "status_draft": "Dréacht",
+    "status_archived": "Curtha sa chartlann"
   },
   "tr": {
     "add": "Sepete ekle",
@@ -1349,7 +1499,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "shipping_unavailable": "Bu adrese teslimat yapılamıyor.",
     "order_pending": "Sipariş onayı alınamadı. Tekrar denemeden önce mağazayla iletişime geçin.",
     "short_video": "Kısa tanıtım",
-    "full_video": "Videonun tamamı"
+    "full_video": "Videonun tamamı",
+    "status_pending": "Beklemede",
+    "status_requires_action": "İşlem gerekli",
+    "status_completed": "Tamamlandı",
+    "status_canceled": "İptal edildi",
+    "status_draft": "Taslak",
+    "status_archived": "Arşivlendi"
   },
   "ru": {
     "add": "В корзину",
@@ -1401,7 +1557,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "shipping_unavailable": "Доставка по этому адресу недоступна.",
     "order_pending": "Подтверждение заказа не получено. Перед повторной попыткой свяжитесь с магазином.",
     "short_video": "Краткий обзор",
-    "full_video": "Полное видео"
+    "full_video": "Полное видео",
+    "status_pending": "В ожидании",
+    "status_requires_action": "Требуется действие",
+    "status_completed": "Завершён",
+    "status_canceled": "Отменён",
+    "status_draft": "Черновик",
+    "status_archived": "В архиве"
   },
   "uk": {
     "add": "Додати до кошика",
@@ -1453,7 +1615,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "shipping_unavailable": "Доставка за цією адресою недоступна.",
     "order_pending": "Підтвердження замовлення не отримано. Перш ніж повторити спробу, зв’яжіться з магазином.",
     "short_video": "Короткий огляд",
-    "full_video": "Повне відео"
+    "full_video": "Повне відео",
+    "status_pending": "В очікуванні",
+    "status_requires_action": "Потрібна дія",
+    "status_completed": "Завершено",
+    "status_canceled": "Скасовано",
+    "status_draft": "Чернетка",
+    "status_archived": "В архіві"
   },
   "zh": {
     "add": "加入购物车",
@@ -1505,7 +1673,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "shipping_unavailable": "此地址暂不支持配送。",
     "order_pending": "尚未收到订单确认。请先联系店铺，再重试。",
     "short_video": "简短介绍",
-    "full_video": "完整视频"
+    "full_video": "完整视频",
+    "status_pending": "待处理",
+    "status_requires_action": "需要操作",
+    "status_completed": "已完成",
+    "status_canceled": "已取消",
+    "status_draft": "草稿",
+    "status_archived": "已归档"
   },
   "ja": {
     "add": "カートに入れる",
@@ -1557,7 +1731,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "shipping_unavailable": "この住所には配送できません。",
     "order_pending": "注文の確認が取れていません。再度お試しになる前に店舗にお問い合わせください。",
     "short_video": "ショート紹介",
-    "full_video": "全編動画"
+    "full_video": "全編動画",
+    "status_pending": "保留中",
+    "status_requires_action": "対応が必要です",
+    "status_completed": "完了",
+    "status_canceled": "キャンセル済み",
+    "status_draft": "下書き",
+    "status_archived": "アーカイブ済み"
   },
   "ko": {
     "add": "장바구니에 담기",
@@ -1609,7 +1789,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "shipping_unavailable": "이 주소로는 배송할 수 없습니다.",
     "order_pending": "주문 확인을 받지 못했습니다. 다시 시도하기 전에 매장에 문의해 주세요.",
     "short_video": "짧은 소개",
-    "full_video": "전체 영상"
+    "full_video": "전체 영상",
+    "status_pending": "대기 중",
+    "status_requires_action": "조치 필요",
+    "status_completed": "완료",
+    "status_canceled": "취소됨",
+    "status_draft": "초안",
+    "status_archived": "보관됨"
   },
   "ar": {
     "add": "أضف إلى السلة",
@@ -1661,7 +1847,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "shipping_unavailable": "الشحن غير متاح لهذا العنوان.",
     "order_pending": "لم يصل تأكيد الطلب. تواصل مع المتجر قبل المحاولة مرة أخرى.",
     "short_video": "عرض موجز",
-    "full_video": "الفيديو الكامل"
+    "full_video": "الفيديو الكامل",
+    "status_pending": "قيد الانتظار",
+    "status_requires_action": "يلزم اتخاذ إجراء",
+    "status_completed": "مكتمل",
+    "status_canceled": "ملغى",
+    "status_draft": "مسودة",
+    "status_archived": "مؤرشف"
   },
   "he": {
     "add": "הוספה לסל",
@@ -1713,7 +1905,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "shipping_unavailable": "אין אפשרות למשלוח לכתובת זו.",
     "order_pending": "לא התקבל אישור להזמנה. יש לפנות לחנות לפני ניסיון נוסף.",
     "short_video": "הצגה קצרה",
-    "full_video": "הסרטון המלא"
+    "full_video": "הסרטון המלא",
+    "status_pending": "בהמתנה",
+    "status_requires_action": "נדרשת פעולה",
+    "status_completed": "הושלמה",
+    "status_canceled": "בוטלה",
+    "status_draft": "טיוטה",
+    "status_archived": "הועברה לארכיון"
   },
   "fa": {
     "add": "افزودن به سبد",
@@ -1765,7 +1963,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "shipping_unavailable": "ارسال به این نشانی امکان‌پذیر نیست.",
     "order_pending": "تأیید سفارش دریافت نشد. پیش از تلاش دوباره با فروشگاه تماس بگیرید.",
     "short_video": "معرفی کوتاه",
-    "full_video": "ویدیوی کامل"
+    "full_video": "ویدیوی کامل",
+    "status_pending": "در انتظار",
+    "status_requires_action": "نیاز به اقدام دارد",
+    "status_completed": "تکمیل شده",
+    "status_canceled": "لغو شده",
+    "status_draft": "پیش‌نویس",
+    "status_archived": "بایگانی شده"
   },
   "ur": {
     "add": "ٹوکری میں شامل کریں",
@@ -1817,7 +2021,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "shipping_unavailable": "اس پتے پر ترسیل دستیاب نہیں ہے۔",
     "order_pending": "آرڈر کی تصدیق موصول نہیں ہوئی۔ دوبارہ کوشش کرنے سے پہلے دکان سے رابطہ کریں۔",
     "short_video": "مختصر تعارف",
-    "full_video": "مکمل ویڈیو"
+    "full_video": "مکمل ویڈیو",
+    "status_pending": "زیر التوا",
+    "status_requires_action": "کارروائی درکار ہے",
+    "status_completed": "مکمل",
+    "status_canceled": "منسوخ",
+    "status_draft": "مسودہ",
+    "status_archived": "محفوظ شدہ"
   },
   "hi": {
     "add": "कार्ट में जोड़ें",
@@ -1869,7 +2079,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "shipping_unavailable": "इस पते पर डिलीवरी उपलब्ध नहीं है।",
     "order_pending": "ऑर्डर की पुष्टि नहीं मिली। दोबारा कोशिश करने से पहले दुकान से संपर्क करें।",
     "short_video": "संक्षिप्त परिचय",
-    "full_video": "पूरा वीडियो"
+    "full_video": "पूरा वीडियो",
+    "status_pending": "लंबित",
+    "status_requires_action": "कार्रवाई आवश्यक है",
+    "status_completed": "पूरा हुआ",
+    "status_canceled": "रद्द किया गया",
+    "status_draft": "मसौदा",
+    "status_archived": "संग्रहीत"
   },
   "bn": {
     "add": "কার্টে যোগ করুন",
@@ -1921,7 +2137,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "shipping_unavailable": "এই ঠিকানায় পণ্য পৌঁছে দেওয়া সম্ভব নয়।",
     "order_pending": "অর্ডারের নিশ্চিতকরণ পাওয়া যায়নি। আবার চেষ্টা করার আগে দোকানে যোগাযোগ করুন।",
     "short_video": "সংক্ষিপ্ত পরিচিতি",
-    "full_video": "সম্পূর্ণ ভিডিও"
+    "full_video": "সম্পূর্ণ ভিডিও",
+    "status_pending": "অপেক্ষমাণ",
+    "status_requires_action": "পদক্ষেপ প্রয়োজন",
+    "status_completed": "সম্পন্ন",
+    "status_canceled": "বাতিল",
+    "status_draft": "খসড়া",
+    "status_archived": "সংরক্ষিত"
   },
   "th": {
     "add": "เพิ่มลงตะกร้า",
@@ -1973,7 +2195,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "shipping_unavailable": "ไม่สามารถจัดส่งไปยังที่อยู่นี้ได้",
     "order_pending": "ยังไม่ได้รับการยืนยันคำสั่งซื้อ โปรดติดต่อร้านค้าก่อนลองอีกครั้ง",
     "short_video": "แนะนำสั้น ๆ",
-    "full_video": "วิดีโอฉบับเต็ม"
+    "full_video": "วิดีโอฉบับเต็ม",
+    "status_pending": "รอดำเนินการ",
+    "status_requires_action": "ต้องดำเนินการ",
+    "status_completed": "เสร็จสมบูรณ์",
+    "status_canceled": "ยกเลิกแล้ว",
+    "status_draft": "ฉบับร่าง",
+    "status_archived": "เก็บเข้าคลังแล้ว"
   },
   "vi": {
     "add": "Thêm vào giỏ hàng",
@@ -2025,7 +2253,13 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "shipping_unavailable": "Không thể giao hàng đến địa chỉ này.",
     "order_pending": "Chưa nhận được xác nhận đơn hàng. Vui lòng liên hệ với cửa hàng trước khi thử lại.",
     "short_video": "Giới thiệu ngắn",
-    "full_video": "Video đầy đủ"
+    "full_video": "Video đầy đủ",
+    "status_pending": "Đang chờ",
+    "status_requires_action": "Cần xử lý",
+    "status_completed": "Đã hoàn tất",
+    "status_canceled": "Đã hủy",
+    "status_draft": "Bản nháp",
+    "status_archived": "Đã lưu trữ"
   },
   "id": {
     "add": "Tambahkan ke keranjang",
@@ -2077,6 +2311,12 @@ window.DERCOLE_COMMERCE_LOCALES = {
     "shipping_unavailable": "Pengiriman ke alamat ini tidak tersedia.",
     "order_pending": "Konfirmasi pesanan belum diterima. Hubungi toko sebelum mencoba lagi.",
     "short_video": "Pengantar singkat",
-    "full_video": "Video lengkap"
+    "full_video": "Video lengkap",
+    "status_pending": "Menunggu",
+    "status_requires_action": "Perlu tindakan",
+    "status_completed": "Selesai",
+    "status_canceled": "Dibatalkan",
+    "status_draft": "Draf",
+    "status_archived": "Diarsipkan"
   }
 };

@@ -10,6 +10,14 @@ export default async function seed({container}:ExecArgs) {
   // Synthetic inventory only in a dedicated local test DB; never seed a real store.
   const db=new URL(process.env.DATABASE_URL || "postgres://invalid.invalid");
   if(process.env.MEDUSA_RUNTIME_PROFILE!=="isolated-qa"||!["localhost","127.0.0.1"].includes(db.hostname)||db.pathname!=="/dercole_qa"||!process.env.QA_EXPORT_PATH)throw new Error("QA database only");
+  if(process.env.QA_EDITOR_PASSWORD){
+    const email="editor@example.invalid"
+    const user=await container.resolve(Modules.USER).createUsers({email})
+    const auth=container.resolve(Modules.AUTH)
+    const result=await auth.register("emailpass",{body:{email,password:process.env.QA_EDITOR_PASSWORD}})
+    if(!result.authIdentity)throw Error("Isolated editor setup failed")
+    await auth.updateAuthIdentities({id:result.authIdentity.id,app_metadata:{user_id:user.id}})
+  }
   const link=container.resolve(ContainerRegistrationKeys.LINK);
   const query=container.resolve(ContainerRegistrationKeys.QUERY);
   const store=(await container.resolve(Modules.STORE).listStores())[0];

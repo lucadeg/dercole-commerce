@@ -7,10 +7,10 @@ import {createMedusaClient} from '../../assets/medusa-store.mjs';
 import { resolve } from 'node:path';
 const cwd=resolve('../../medusa-backend');
 const generated=()=>randomBytes(32).toString('hex');
-const password=generated(), jwt=generated(), cookie=generated();
+const editorPassword=generated(),password=generated(), jwt=generated(), cookie=generated();
 const port=55439, apiPort=19001, db='dercole_qa';
 const pg=new EmbeddedPostgres({databaseDir:resolve('postgres-qa-'+Date.now()),user:'qa',password,port,persistent:false,autoRehydrateSymlinks:true,postgresFlags:['-h','127.0.0.1','-k',''],onLog:m=>{if(/FATAL|ERROR|ready to accept/i.test(String(m))) console.log(String(m).slice(0,1000))},onError:e=>console.error('postgres error',String(e))});
-const keepAlive=setInterval(()=>{},1000);let server;const redact=s=>String(s||'').replaceAll(password,'[redacted]').replaceAll(jwt,'[redacted]').replaceAll(cookie,'[redacted]');
+const keepAlive=setInterval(()=>{},1000);let server;const redact=s=>String(s||'').replaceAll(editorPassword,'[redacted]').replaceAll(password,'[redacted]').replaceAll(jwt,'[redacted]').replaceAll(cookie,'[redacted]');
 const configHome=await mkdtemp(resolve('qa-config-'));
 await mkdir(resolve(configHome,'medusa'),{mode:0o700});
 await writeFile(resolve(configHome,'medusa/config.json'),JSON.stringify({telemetry:{enabled:false}}),{mode:0o600});
@@ -28,7 +28,9 @@ try{
   console.log('Medusa telemetry disabled');
   console.log('Initializing isolated PostgreSQL');await pg.initialise();console.log('Initialized');await pg.start();console.log('Started');await pg.createDatabase(db);console.log('Real PostgreSQL started on isolated loopback');
   run(['db:migrate']);
-  run(['exec','./src/scripts/seed-isolated-qa.ts']);
+  env.QA_EDITOR_PASSWORD=editorPassword;
+  try {run(['exec','./src/scripts/seed-isolated-qa.ts'])} finally {delete env.QA_EDITOR_PASSWORD}
+
   run(['exec','./src/scripts/setup-artwork-content.ts']);
   run(['build']);
   const buildDir=resolve(cwd,'.medusa/server');
@@ -54,6 +56,31 @@ try{
   assert.equal(Object.keys(records).length,8);
   assert.deepEqual(records.q1,{reviews:[]});
   console.log('Private media administration and public catalog projection PASS');
+  const editorUrl=config.medusa.baseUrl+'/admin/artwork-content';
+  const signIn=await fetch(config.medusa.baseUrl+'/auth/user/emailpass',{
+    method:'POST',headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({email:'editor@example.invalid',password:editorPassword})
+  });
+  assert.equal(signIn.status,200);
+  const auth={Authorization:'Bearer '+(await signIn.json()).token,'Content-Type':'application/json'};
+  const getEditor=async()=>{const r=await fetch(editorUrl,{headers:auth});assert.equal(r.status,200);return r.json()};
+  const getPublic=async()=>{const r=await fetch(contentUrl,{headers:{'x-publishable-api-key':config.medusa.publishableKey}});assert.equal(r.status,200);return r.json()};
+  const save=(content,revision=0,confirmed=true)=>fetch(editorUrl,{method:'POST',headers:auth,body:JSON.stringify({artwork:'q1',revision,content,confirmed})});
+  const fixture={instagram:'https://www.instagram.com/reel/FixtureCode/',youtube:'https://youtu.be/FixtureCode',tiktok:'https://www.tiktok.com/@fixture/video/1234567890123456789',reviews:[{author:'Test',text:'Local fixture',rating:5,lang:'it'}]};
+  assert.equal((await getEditor()).rows.length,8);
+  assert.equal((await save(fixture,0,false)).status,400);
+  assert.equal((await save({...fixture,youtube:'https://example.invalid/video'})).status,400);
+  const writes=await Promise.all([save(fixture),save({...fixture,reviews:[]})]);
+  assert.deepEqual(writes.map(r=>r.status).sort(),[200,409]);
+  const winner=await writes.find(r=>r.status===200).json();
+  assert.equal(winner.revision,1);
+  assert.deepEqual((await getPublic()).q1,winner.content);
+  assert.deepEqual((await getEditor()).rows.find(r=>r.artwork==='q1').content,winner.content);
+  assert.equal((await save(fixture,1)).status,200);
+  assert.deepEqual((await getPublic()).q1,fixture);
+  assert.equal((await save({reviews:[]},2)).status,200);
+  assert.deepEqual((await getPublic()).q1,{instagram:'',youtube:'',tiktok:'',reviews:[]});
+  console.log('Authenticated editor, conflict handling, review publication and withdrawal PASS');
   async function createCustomer(email) {
     const password=generated();
     const post=async(path,body,token)=>{

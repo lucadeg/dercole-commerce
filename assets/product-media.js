@@ -1,7 +1,7 @@
-// One request per catalog session. No third-party frame until a visitor chooses a film.
+// Share requests for up to one minute. No third-party frame until a visitor chooses a film.
 (() => {
   const versions = new WeakMap();
-  let pending;
+  let pending, expires=0;
   async function catalog() {
     const config = window.DERCOLE_COMMERCE_CONFIG?.medusa;
     const remote = config?.baseUrl && config?.publishableKey;
@@ -9,7 +9,7 @@
     const endpoint = remote ? new URL('/store/artwork-content',config.baseUrl) :
       new URL('./assets/artwork-content.json',document.baseURI);
     if(remote && endpoint.protocol!=='https:' && endpoint.hostname!=='127.0.0.1') throw Error('Invalid origin');
-    const response = await fetch(endpoint,{credentials:'omit',redirect:'error',
+    const response = await fetch(endpoint,{credentials:'omit',redirect:'error',cache:'no-cache',signal:AbortSignal.timeout(10000),
       headers:remote?{'x-publishable-api-key':config.publishableKey}:{}});
     if(!response.ok) throw Error('Content unavailable');
     return response.json();
@@ -21,7 +21,10 @@
     if(!id)return;
     let entry;
     try {
-      pending ||= catalog();
+      if(!pending || Date.now() >= expires){
+        expires=Date.now()+60000;
+        pending=catalog();
+      }
       entry = (await pending)[id];
     } catch { pending=undefined; return; }
     if (!entry || !host.isConnected || versions.get(host)!==ticket) return;

@@ -64,6 +64,14 @@ try{
  }
  await p.locator('[data-close="product-modal"]').tap();
  assert.equal(await p.locator('iframe').count(),0);
+ await p.route('**/assets/artwork-content.json',route=>route.fulfill({json:{q1:{reviews:[]}}}));
+ await p.evaluate(async()=>{
+   const before=Date.now;
+   Date.now=()=>before()+61000;
+   try{await window.renderArtworkMedia(document.querySelector('#product-media'),'q1',{},'Test')}
+   finally{Date.now=before}
+ });
+ assert.equal(await p.locator('.artwork-review,.film-controls').count(),0);
  console.log('Three isolated player sources, escaped review, teardown PASS');
  assert.deepEqual(errors,[]);
 }finally{await browser.close()}

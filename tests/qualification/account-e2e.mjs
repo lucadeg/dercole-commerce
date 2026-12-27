@@ -20,7 +20,7 @@ try {
    if(path==='/auth/customer/emailpass')return route.fulfill({json:{token}});
    if(path==='/store/orders'&&route.request().headers().authorization==='Bearer '+token){
      const offset=Number(url.searchParams.get('offset'));
-     return route.fulfill({json:{offset,count:2,orders:[{id:'order_'+offset,total:105,currency_code:'eur'}]}});
+     return route.fulfill({json:{offset,count:2,orders:[{id:'order_'+offset,status:offset?'canceled':'pending',total:105,currency_code:'eur'}]}});
    }
    if(['/account.html','/assets/account.mjs','/assets/medusa-store.mjs','/assets/checkout.css','/assets/commerce-locales.js'].includes(path))return route.fulfill({path:resolve('../..'+path)});
    return route.abort();
@@ -30,6 +30,7 @@ try {
  await p.fill('[name=password]',randomUUID());
  await p.tap('#login button');
  await p.waitForSelector('#order-list article:nth-child(2)');
+ assert.deepEqual(await p.locator('#order-list article p:last-child').allTextContents(),['قيد الانتظار','ملغى']);
  assert.equal(await p.locator('html').getAttribute('dir'),'rtl');
  assert.equal(await p.inputValue('[name=password]'),'');
  assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
