@@ -40,3 +40,7 @@ Run the same idempotent setup command after deploying the review routes. A signe
 ## Shopify order monitoring
 
 After the existing schema setup script, the separate **Shopify orders** admin page displays the tracked Shopify order snapshots and potential overlaps with Medusa orders. The page is an audit, not an order fulfillment system. See [shopify-order-reconciliation.md](shopify-order-reconciliation.md) for deployment and recovery.
+
+## Localized custom administration
+
+The **Artwork media** and **Shopify orders** pages share the 40 catalog locales. The language selector defaults to the browser language (English for unsupported locales) and remembers the selection in browser storage. Arabic, Hebrew, Persian and Urdu apply right-to-left direction locally to these pages. Video URLs remain left-to-right and original review quotations retain their own language. Translated interface messages do not modify product data or customer quotations. The native Medusa navigation and other built-in admin pages remain governed by Medusa's own locale support. Custom dictionary copy requires specialist linguistic review before international rollout.
