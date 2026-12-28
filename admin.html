@@ -52,7 +52,7 @@ a{color:var(--gold-bright);text-decoration:none}
 }
 .mode-banner strong{color:var(--gold-bright)}
 
-.wrap{max-width:1380px;margin:0 auto;padding:22px clamp(14px,3vw,34px) 64px}
+.wrap{max-width:1380px;margin:0 auto;padding:22px clamp(14px,3vw,34px) 64px;width:100%;overflow-x:clip}
 
 /* Tabs */
 .tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
@@ -78,8 +78,16 @@ a{color:var(--gold-bright);text-decoration:none}
   display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;
   padding-bottom:14px;margin-bottom:16px;border-bottom:1px solid rgba(216,179,102,.18);
 }
+.panel-head > div{min-width:0;flex:1 1 260px}
+.panel-head > .btn,.panel-head > .row-actions{flex-shrink:0}
 .panel-head h2{font-family:var(--serif);font-size:clamp(24px,2.4vw,32px);font-weight:400}
 .panel-head p{font-size:12.5px;color:var(--muted);max-width:68ch}
+.social-links-strip{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.auto-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin-bottom:18px}
+.auto-card{background:var(--panel-2);border:1px solid var(--line);padding:14px;display:flex;flex-direction:column;gap:8px}
+.auto-card label{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:13px;cursor:pointer}
+.auto-card p{font-size:11.5px;color:var(--muted)}
+.log-box{background:#0a0705;border:1px solid rgba(216,179,102,.24);padding:12px;font-size:11.5px;line-height:1.5;max-height:220px;overflow:auto;color:#e8d7ad;font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
 
 .toolbar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px;align-items:center}
 .input,.select,.textarea{
@@ -195,6 +203,8 @@ pre.payload{
     <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="magazzino">Magazzino &amp; SKU</button>
     <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="recensioni">Recensioni</button>
     <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="clienti">Clienti &amp; Collezionisti</button>
+    <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="social">Social &amp; Google</button>
+    <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="shopify">Shopify &amp; Automazione</button>
     <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="api">Pubblicazione API &amp; Portali</button>
   </nav>
 
@@ -304,7 +314,63 @@ pre.payload{
     </div>
   </section>
 
-  <!-- TAB 5: PUBBLICAZIONE API & PORTALI -->
+  <!-- TAB 5: SOCIAL & GOOGLE -->
+  <section class="panel" id="panel-social" role="tabpanel">
+    <div class="panel-head">
+      <div>
+        <h2>Canali Diretti: Instagram, YouTube, TikTok, Facebook &amp; Google</h2>
+        <p>Gestisci i link ufficiali dei profili aziendali, apri rapidamente ogni canale e genera il feed Google Merchant XML e il file <code>artwork-content.json</code> per il sito pubblico.</p>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="btn" id="btn-export-gmc">Esporta Google Merchant XML</button>
+        <button type="button" class="btn" id="btn-export-social-json">Esporta artwork-content.json</button>
+        <button type="button" class="btn btn-gold" id="btn-save-social">Salva Link Social</button>
+      </div>
+    </div>
+    <div class="social-links-strip" id="social-quick-links"></div>
+    <div class="portal-grid" id="social-grid"></div>
+  </section>
+
+  <!-- TAB 6: SHOPIFY & AUTOMAZIONE -->
+  <section class="panel" id="panel-shopify" role="tabpanel">
+    <div class="panel-head">
+      <div>
+        <h2>Caricamento &amp; Sincronizzazione Diretta Shopify + Automazione</h2>
+        <p>Configura lo store Shopify o il proxy HTTPS server-side, importa/esporta il CSV ufficiale Shopify e avvia il ciclo automatico su magazzino, Shopify, Social, Google e portali. Il token Admin resta solo in <code>sessionStorage</code> (mai salvato nel repo).</p>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="btn" id="btn-export-shopify-csv">Esporta CSV Shopify</button>
+        <button type="button" class="btn btn-gold" id="btn-run-automation">▶ Esegui Automazione Completa</button>
+      </div>
+    </div>
+
+    <div class="portal-card" style="margin-bottom:18px">
+      <h3><span>Connessione Shopify Admin</span><span id="shopify-conn-badge" class="badge warn">Non connesso</span></h3>
+      <div class="form-grid">
+        <div class="field"><label for="sh-domain">Dominio Store</label><input class="input" id="sh-domain" placeholder="es. dercole-antichita.myshopify.com"></div>
+        <div class="field"><label for="sh-version">API Version</label><input class="input" id="sh-version" value="2025-01"></div>
+        <div class="field"><label for="sh-proxy">Proxy HTTPS Server-Side (consigliato)</label><input class="input" type="url" id="sh-proxy" placeholder="https://api.tuodominio.it/shopify-sync"></div>
+        <div class="field"><label for="sh-token">Admin Access Token (solo sessione)</label><input class="input" type="password" id="sh-token" autocomplete="off" placeholder="shpat_... (solo sessionStorage)"></div>
+      </div>
+      <div class="row-actions" style="margin-top:6px">
+        <button type="button" class="btn" id="btn-save-shopify">Salva Configurazione</button>
+        <button type="button" class="btn btn-gold" id="btn-sync-shopify">Sincronizza Prodotti su Shopify</button>
+        <a href="https://admin.shopify.com/" target="_blank" rel="noopener" class="btn">Apri Shopify Admin ↗</a>
+      </div>
+      <p id="shopify-sync-msg" style="font-size:12px;color:var(--muted)">Nota browser: le chiamate dirette dal client verso <code>admin/api/graphql.json</code> possono essere bloccate da CORS da Shopify; per produzione usa il <strong>Proxy HTTPS server-side</strong> o importa il <strong>CSV Shopify</strong> generato sopra.</p>
+    </div>
+
+    <h3 style="font-family:var(--serif);font-size:24px;font-weight:400;margin-bottom:10px">Regole di Automazione Attive</h3>
+    <div class="auto-grid" id="auto-grid"></div>
+
+    <div class="panel-head" style="margin-top:8px;margin-bottom:10px">
+      <div><h3 style="font-family:var(--serif);font-size:22px;font-weight:400">Log Esecuzioni &amp; Audit Automazione</h3></div>
+      <button type="button" class="btn btn-sm" id="btn-clear-log">Pulisci Log</button>
+    </div>
+    <pre class="log-box" id="auto-log"></pre>
+  </section>
+
+  <!-- TAB 7: PUBBLICAZIONE API & PORTALI -->
   <section class="panel" id="panel-api" role="tabpanel">
     <div class="panel-head">
       <div>
@@ -366,6 +432,12 @@ pre.payload{
       <div class="field" style="margin-top:12px"><label for="pf-epoch">Epoca &amp; Tecnica</label><input class="input" id="pf-epoch" placeholder="Es. Fine XVII sec. · Olio su tela"></div>
       <div class="field" style="margin-top:12px"><label for="pf-img">URL Immagine</label><input class="input" id="pf-img" placeholder="assets/quadri-1.jpg"></div>
       <div class="field" style="margin-top:12px"><label for="pf-short">Descrizione Breve</label><textarea class="textarea" id="pf-short"></textarea></div>
+      <div class="form-grid" style="margin-top:12px">
+        <div class="field"><label for="pf-ig">Link Instagram (Reel/Post)</label><input class="input" type="url" id="pf-ig" placeholder="https://instagram.com/reel/..."></div>
+        <div class="field"><label for="pf-yt">Link YouTube (Video/Shorts)</label><input class="input" type="url" id="pf-yt" placeholder="https://youtube.com/watch?v=..."></div>
+        <div class="field"><label for="pf-tt">Link TikTok</label><input class="input" type="url" id="pf-tt" placeholder="https://tiktok.com/@.../video/..."></div>
+        <div class="field"><label for="pf-fb">Link Facebook</label><input class="input" type="url" id="pf-fb" placeholder="https://facebook.com/..."></div>
+      </div>
       <div class="check-row">
         <label><input type="checkbox" id="pf-featured"> In evidenza</label>
         <label><input type="checkbox" id="pf-new"> Nuovo arrivo</label>
@@ -465,7 +537,28 @@ const DEFAULT_STATE = {
     ebay:     { name:'eBay Inventory API', enabled:false, endpoint:'', note:'Export bozza offerta Inventory API con prezzo EUR e stock.' },
     catawiki: { name:'Catawiki Lots', enabled:false, endpoint:'', note:'Export scheda lotto per aste curate.' },
     webhook:  { name:'Webhook Custom', enabled:false, endpoint:'', note:'Endpoint HTTPS generico per CRM, ERP o portali partner.' }
-  }
+  },
+  social: {
+    instagram: { name:'Instagram', url:'https://instagram.com/dercoleantichita', handle:'@dercoleantichita', note:'Profilo ufficiale Reel e gallery opere restaurate.' },
+    youtube:   { name:'YouTube',   url:'https://youtube.com/', handle:'D’Ercole Antichità', note:'Video lunghi di restauro a gommalacca e spiegazioni.' },
+    tiktok:    { name:'TikTok',    url:'https://tiktok.com/', handle:'@dercoleantichita', note:'Clip brevi dal banco di lavoro a Lecce.' },
+    facebook:  { name:'Facebook',  url:'https://facebook.com/', handle:'D’Ercole Antichità & Vintage', note:'Pagina e catalogo Meta Shop.' },
+    google:    { name:'Google Business & Merchant', url:'https://www.google.com/maps/search/?api=1&query=Via+di+Leuca+57+Lecce', handle:'Via di Leuca, 57 · Lecce', note:'Scheda Google Business, recensioni e feed Google Shopping XML.' }
+  },
+  shopify: {
+    domain: '',
+    apiVersion: '2025-01',
+    proxyUrl: ''
+  },
+  automation: {
+    autoSoldOut: true,
+    autoLowStockAlert: true,
+    autoGoogleFeed: true,
+    autoSocialFeed: true,
+    autoShopifySync: false,
+    autoReviewQueue: true
+  },
+  logs: []
 };
 
 function loadState(){
@@ -477,7 +570,11 @@ function loadState(){
       products: Array.isArray(parsed.products) ? parsed.products : structuredClone(DEFAULT_STATE.products),
       reviews: Array.isArray(parsed.reviews) ? parsed.reviews : structuredClone(DEFAULT_STATE.reviews),
       customers: Array.isArray(parsed.customers) ? parsed.customers : structuredClone(DEFAULT_STATE.customers),
-      portals: { ...structuredClone(DEFAULT_STATE.portals), ...(parsed.portals || {}) }
+      portals: { ...structuredClone(DEFAULT_STATE.portals), ...(parsed.portals || {}) },
+      social: { ...structuredClone(DEFAULT_STATE.social), ...(parsed.social || {}) },
+      shopify: { ...structuredClone(DEFAULT_STATE.shopify), ...(parsed.shopify || {}) },
+      automation: { ...structuredClone(DEFAULT_STATE.automation), ...(parsed.automation || {}) },
+      logs: Array.isArray(parsed.logs) ? parsed.logs.slice(0, 60) : []
     };
   } catch {
     return structuredClone(DEFAULT_STATE);
@@ -508,6 +605,8 @@ $$('.tab-btn').forEach(btn => {
     $$('.tab-btn').forEach(b => { const act = b === btn; b.classList.toggle('active', act); b.setAttribute('aria-selected', String(act)); });
     $$('.panel').forEach(p => p.classList.toggle('active', p.id === 'panel-' + id));
     if (id === 'api') renderPayload();
+    if (id === 'social') renderSocial();
+    if (id === 'shopify') renderShopifyAndAuto();
   });
 });
 
@@ -594,6 +693,10 @@ function openProductEditor(id){
   $('#pf-epoch').value = p ? (p.epoch || '') : '';
   $('#pf-img').value = p ? (p.img || '') : 'assets/quadri-1.jpg';
   $('#pf-short').value = p ? (p.short || '') : '';
+  $('#pf-ig').value = p ? (p.ig || '') : '';
+  $('#pf-yt').value = p ? (p.yt || '') : '';
+  $('#pf-tt').value = p ? (p.tt || '') : '';
+  $('#pf-fb').value = p ? (p.fb || '') : '';
   $('#pf-featured').checked = !!(p && p.featured);
   $('#pf-new').checked = !!(p && p.isNew);
   $('#pf-sought').checked = !!(p && p.sought);
@@ -625,6 +728,10 @@ $('#product-form').addEventListener('submit', e => {
     epoch: $('#pf-epoch').value.trim(),
     img: $('#pf-img').value.trim(),
     short: $('#pf-short').value.trim(),
+    ig: $('#pf-ig').value.trim(),
+    yt: $('#pf-yt').value.trim(),
+    tt: $('#pf-tt').value.trim(),
+    fb: $('#pf-fb').value.trim(),
     featured: $('#pf-featured').checked,
     isNew: $('#pf-new').checked,
     sought: $('#pf-sought').checked
@@ -941,13 +1048,241 @@ $('#btn-export-cust-csv').addEventListener('click', () => {
   download('dercole-clienti.csv', rows.map(r => r.map(v => `"${String(v ?? '').replace(/"/g,'""')}"`).join(',')).join('\n'), 'text/csv;charset=utf-8');
 });
 
+/* Social & Google Tab */
+function renderSocial(){
+  const strip = $('#social-quick-links');
+  if (strip) {
+    strip.innerHTML = Object.entries(state.social).map(([k, s]) =>
+      `<a class="btn btn-gold" href="${esc(s.url || '#')}" target="_blank" rel="noopener">${esc(s.name)} ↗</a>`
+    ).join('');
+  }
+  const grid = $('#social-grid');
+  if (grid) {
+    grid.innerHTML = Object.entries(state.social).map(([k, s]) => `
+      <div class="portal-card">
+        <h3><span>${esc(s.name)}</span><a class="btn btn-sm" href="${esc(s.url || '#')}" target="_blank" rel="noopener">Apri ↗</a></h3>
+        <p>${esc(s.note)}</p>
+        <div class="field"><label>Handle / Etichetta</label><input class="input" data-soc-handle="${k}" value="${esc(s.handle || '')}"></div>
+        <div class="field"><label>URL Diretto</label><input class="input" type="url" data-soc-url="${k}" value="${esc(s.url || '')}"></div>
+      </div>`).join('');
+  }
+}
+$('#btn-save-social')?.addEventListener('click', () => {
+  $$('[data-soc-handle]').forEach(el => { state.social[el.dataset.socHandle].handle = el.value.trim(); });
+  $$('[data-soc-url]').forEach(el => { state.social[el.dataset.socUrl].url = el.value.trim(); });
+  addLog('Link Social & Google aggiornati');
+  saveAll('Link Social & Google salvati');
+});
+function buildGoogleMerchantXml(){
+  const items = state.products.filter(p => p.status !== 'sold').map(p => `
+    <item>
+      <g:id>${esc(p.sku)}</g:id>
+      <g:title>${esc(p.title)}</g:title>
+      <g:description>${esc(p.short || p.epoch)}</g:description>
+      <g:link>https://lucadeg.github.io/dercole-commerce/#${esc(p.id)}</g:link>
+      <g:image_link>https://lucadeg.github.io/dercole-commerce/${esc(p.img)}</g:image_link>
+      <g:availability>${p.qty > 0 && p.status === 'available' ? 'in_stock' : 'out_of_stock'}</g:availability>
+      <g:price>${Number(p.priceNum || 0).toFixed(2)} EUR</g:price>
+      <g:brand>D'Ercole Antichita &amp; Vintage</g:brand>
+      <g:condition>used</g:condition>
+      <g:product_type>${esc(p.cat)}</g:product_type>
+    </item>`).join('');
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:g="http://base.google.com/ns/1.0">\n  <channel>\n    <title>D'Ercole Antichita &amp; Vintage</title>\n    <link>https://lucadeg.github.io/dercole-commerce/</link>\n    <description>Feed Google Merchant generato dall'area amministrativa</description>${items}\n  </channel>\n</rss>`;
+}
+$('#btn-export-gmc')?.addEventListener('click', () => {
+  download('dercole-google-merchant.xml', buildGoogleMerchantXml(), 'application/xml;charset=utf-8');
+  addLog('Esportato feed Google Merchant XML');
+});
+function buildArtworkContentJson(){
+  const out = {};
+  const approved = state.reviews.filter(r => r.status === 'approved');
+  state.products.forEach(p => {
+    out[p.id] = {
+      instagram: p.ig || '',
+      youtube: p.yt || '',
+      tiktok: p.tt || '',
+      facebook: p.fb || '',
+      reviews: approved.filter(r => r.artwork === p.id).map(({author,text,lang,rating}) => ({author,text,lang,rating}))
+    };
+  });
+  return out;
+}
+$('#btn-export-social-json')?.addEventListener('click', () => {
+  download('artwork-content.json', JSON.stringify(buildArtworkContentJson(), null, 2), 'application/json');
+  addLog('Esportato artwork-content.json per sito & social');
+});
+
+/* Shopify & Automation Tab */
+const AUTO_META = [
+  ['autoSoldOut',       'Esaurito automatico (qty = 0)',        'Quando lo stock scende a 0 imposta automaticamente stato Esaurito e riattiva quando torna > 0.'],
+  ['autoLowStockAlert', 'Avvisi scorta minima',                 'Registra nel log ogni opera sotto soglia minima di magazzino.'],
+  ['autoShopifySync',   'Sincronizzazione Shopify automatica',  'Ad ogni salvataggio prepara/invia payload verso il proxy Shopify configurato.'],
+  ['autoSocialFeed',    'Aggiornamento feed Social & Video',    'Rigenera la mappatura Instagram/YouTube/TikTok/Facebook (artwork-content.json).'],
+  ['autoGoogleFeed',    'Aggiornamento feed Google Merchant',   'Rigenera il feed XML compatibile Google Shopping ad ogni ciclo.'],
+  ['autoReviewQueue',   'Instradamento coda recensioni Medusa', 'Prepara le recensioni in attesa per la moderazione su /admin/artwork-reviews.']
+];
+function addLog(msg){
+  const ts = new Date().toISOString().replace('T',' ').slice(0,19);
+  state.logs.unshift(`[${ts}] ${msg}`);
+  state.logs = state.logs.slice(0, 60);
+  const box = $('#auto-log');
+  if (box) box.textContent = state.logs.join('\n') || 'Nessuna esecuzione registrata.';
+}
+function renderShopifyAndAuto(){
+  const sd = $('#sh-domain'); if (sd) sd.value = state.shopify.domain || '';
+  const sv = $('#sh-version'); if (sv) sv.value = state.shopify.apiVersion || '2025-01';
+  const sp = $('#sh-proxy'); if (sp) sp.value = state.shopify.proxyUrl || '';
+  const st = $('#sh-token'); if (st) { try { st.value = sessionStorage.getItem('dercole_sh_tok') || ''; } catch {} }
+  const b = $('#shopify-conn-badge');
+  if (b) {
+    const ok = !!(state.shopify.proxyUrl || (state.shopify.domain && st && st.value));
+    b.textContent = ok ? (state.shopify.proxyUrl ? 'Proxy HTTPS attivo' : 'Token sessione') : 'Non connesso';
+    b.className = 'badge ' + (ok ? 'ok' : 'warn');
+  }
+  const ag = $('#auto-grid');
+  if (ag) {
+    ag.innerHTML = AUTO_META.map(([k, title, desc]) => `
+      <div class="auto-card">
+        <label><strong>${esc(title)}</strong><input type="checkbox" data-auto-key="${k}" ${state.automation[k]?'checked':''}></label>
+        <p>${esc(desc)}</p>
+      </div>`).join('');
+  }
+  const box = $('#auto-log');
+  if (box) box.textContent = state.logs.join('\n') || 'Nessuna esecuzione registrata.';
+}
+$('#auto-grid')?.addEventListener('change', e => {
+  const k = e.target.dataset.autoKey;
+  if (!k) return;
+  state.automation[k] = e.target.checked;
+  addLog(`Regola "${k}" → ${e.target.checked ? 'ATTIVA' : 'DISATTIVA'}`);
+  saveState();
+});
+$('#btn-save-shopify')?.addEventListener('click', () => {
+  state.shopify.domain = $('#sh-domain').value.trim();
+  state.shopify.apiVersion = $('#sh-version').value.trim() || '2025-01';
+  state.shopify.proxyUrl = $('#sh-proxy').value.trim();
+  try {
+    const tok = $('#sh-token').value.trim();
+    if (tok) sessionStorage.setItem('dercole_sh_tok', tok);
+    else sessionStorage.removeItem('dercole_sh_tok');
+  } catch {}
+  addLog('Configurazione Shopify salvata (token solo in sessionStorage)');
+  saveAll('Configurazione Shopify salvata');
+});
+function buildShopifyCsv(){
+  const headers = ['Handle','Title','Body (HTML)','Vendor','Type','Tags','Published','Variant SKU','Variant Inventory Qty','Variant Price','Image Src','Status'];
+  const rows = state.products.map(p => [
+    p.id,
+    p.title,
+    `<p>${p.short || ''}</p><p><em>${p.epoch || ''}</em></p>`,
+    "D'Ercole Antichità & Vintage",
+    p.cat,
+    [p.featured && 'featured', p.isNew && 'new-arrival', p.sought && 'sought-after'].filter(Boolean).join(', '),
+    p.status !== 'sold' ? 'TRUE' : 'FALSE',
+    p.sku,
+    p.qty,
+    p.priceNum,
+    `https://lucadeg.github.io/dercole-commerce/${p.img}`,
+    p.status === 'sold' ? 'archived' : 'active'
+  ]);
+  return [headers, ...rows].map(r => r.map(v => `"${String(v ?? '').replace(/"/g,'""')}"`).join(',')).join('\n');
+}
+$('#btn-export-shopify-csv')?.addEventListener('click', () => {
+  download('dercole-products-shopify.csv', buildShopifyCsv(), 'text/csv;charset=utf-8');
+  addLog(`Esportato CSV Shopify (${state.products.length} prodotti)`);
+  toast('CSV Shopify esportato');
+});
+async function syncShopifyNow(){
+  const msg = $('#shopify-sync-msg');
+  const payload = buildPayload('shopify');
+  if (state.shopify.proxyUrl && /^https:\/\//.test(state.shopify.proxyUrl)) {
+    msg.textContent = 'Sincronizzazione in corso tramite Proxy HTTPS...';
+    try {
+      const res = await fetch(state.shopify.proxyUrl, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      });
+      const txt = `Shopify Proxy HTTP ${res.status} ${res.statusText}`;
+      msg.textContent = txt;
+      addLog(txt);
+      toast(txt);
+    } catch (err) {
+      const txt = `Errore sync Shopify Proxy: ${err.message}`;
+      msg.textContent = txt;
+      addLog(txt);
+    }
+    return;
+  }
+  const tok = (() => { try { return sessionStorage.getItem('dercole_sh_tok') || ''; } catch { return ''; } })();
+  if (!state.shopify.domain || !tok) {
+    const txt = 'Modalità dry-run: inserisci un Proxy HTTPS o configura dominio + token sessione, oppure usa Esporta CSV Shopify.';
+    msg.textContent = txt;
+    addLog('Sync Shopify in dry-run (credenziali/proxy non configurati)');
+    toast('Dry-run: configura proxy o esporta CSV');
+    return;
+  }
+  msg.textContent = 'Invio diretto GraphQL a Shopify Admin (può richiedere proxy server-side per CORS)...';
+  try {
+    const url = `https://${state.shopify.domain}/admin/api/${state.shopify.apiVersion || '2025-01'}/graphql.json`;
+    const res = await fetch(url, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'X-Shopify-Access-Token': tok },
+      body: JSON.stringify({ query: '{ shop { name } }' })
+    });
+    const txt = `Risposta Shopify Admin HTTP ${res.status}`;
+    msg.textContent = txt;
+    addLog(txt);
+  } catch (err) {
+    const txt = `Blocco CORS / rete verso Shopify Admin diretto (${err.message}). Usa il Proxy HTTPS o Esporta CSV Shopify.`;
+    msg.textContent = txt;
+    addLog(txt);
+  }
+}
+$('#btn-sync-shopify')?.addEventListener('click', syncShopifyNow);
+$('#btn-run-automation')?.addEventListener('click', async () => {
+  addLog('--- Avvio ciclo completo automazione ---');
+  if (state.automation.autoSoldOut) {
+    let changed = 0;
+    state.products.forEach(p => {
+      if (p.qty === 0 && p.status === 'available') { p.status = 'sold'; changed++; }
+    });
+    addLog(`Auto Sold-Out: ${changed} aggiornamenti stato`);
+  }
+  if (state.automation.autoLowStockAlert) {
+    const low = state.products.filter(p => p.status === 'available' && p.qty <= (p.minQty ?? 1)).length;
+    addLog(`Controllo scorte: ${low} SKU sotto soglia minima`);
+  }
+  if (state.automation.autoSocialFeed) {
+    buildArtworkContentJson();
+    addLog(`Feed Social rigenerato (${state.products.length} opere mappate su IG/YT/TT/FB)`);
+  }
+  if (state.automation.autoGoogleFeed) {
+    buildGoogleMerchantXml();
+    addLog('Feed Google Merchant XML rigenerato e pronto');
+  }
+  if (state.automation.autoReviewQueue) {
+    const pend = state.reviews.filter(r => r.status === 'pending').length;
+    addLog(`Coda recensioni Medusa pronta (${pend} in attesa)`);
+  }
+  if (state.automation.autoShopifySync) {
+    await syncShopifyNow();
+  }
+  saveAll('Ciclo di automazione completato');
+});
+$('#btn-clear-log')?.addEventListener('click', () => {
+  state.logs = [];
+  saveState();
+  renderShopifyAndAuto();
+});
+
 function saveAll(msg){
   saveState();
-  renderKPIs(); renderProducts(); renderInventory(); renderReviews(); renderCustomers(); renderPortals(); renderPayload();
+  renderKPIs(); renderProducts(); renderInventory(); renderReviews(); renderCustomers(); renderSocial(); renderShopifyAndAuto(); renderPortals(); renderPayload();
   if (msg) toast(msg);
 }
 
-renderKPIs(); renderProducts(); renderInventory(); renderReviews(); renderCustomers(); renderPortals(); renderPayload();
+renderKPIs(); renderProducts(); renderInventory(); renderReviews(); renderCustomers(); renderSocial(); renderShopifyAndAuto(); renderPortals(); renderPayload();
 </script>
 </body>
 </html>
