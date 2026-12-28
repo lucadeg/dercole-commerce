@@ -1,0 +1,953 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Area Amministrativa — D’Ercole Antichità &amp; Vintage</title>
+<link rel="stylesheet" href="assets/fonts.css">
+<style>
+:root{
+  --bg:#0f0b09;
+  --panel:#18120e;
+  --panel-2:#201812;
+  --line:rgba(216,179,102,.28);
+  --gold:#d8b366;
+  --gold-bright:#f0cf82;
+  --cream:#f5efe4;
+  --muted:rgba(245,239,228,.74);
+  --dim:rgba(245,239,228,.48);
+  --ok:#6ed08b;
+  --warn:#f0c46c;
+  --bad:#e07777;
+  --serif:'Cormorant Garamond', Georgia, serif;
+  --sans:'Jost', system-ui, -apple-system, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  background:radial-gradient(circle at 18% 0%, #241b14 0%, var(--bg) 52%);
+  color:var(--cream);font-family:var(--sans);min-height:100vh;line-height:1.45;
+  -webkit-font-smoothing:antialiased;
+}
+button,input,select,textarea{font-family:inherit;color:inherit}
+button{cursor:pointer;background:none;border:none;touch-action:manipulation}
+a{color:var(--gold-bright);text-decoration:none}
+
+/* Layout */
+.topbar{
+  position:sticky;top:0;z-index:40;
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;
+  padding:14px clamp(16px,3vw,36px);
+  background:rgba(15,11,9,.94);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.brand strong{font-family:var(--serif);font-size:22px;letter-spacing:.26em;font-weight:400;display:block}
+.brand span{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+.top-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+
+.mode-banner{
+  background:rgba(216,179,102,.10);border-bottom:1px solid var(--line);
+  padding:8px clamp(16px,3vw,36px);font-size:12px;color:var(--muted);
+  display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;justify-content:space-between;
+}
+.mode-banner strong{color:var(--gold-bright)}
+
+.wrap{max-width:1380px;margin:0 auto;padding:22px clamp(14px,3vw,34px) 64px}
+
+/* Tabs */
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.tab-btn{
+  min-height:42px;padding:9px 16px;border:1px solid var(--line);background:var(--panel);
+  font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);
+  transition:background .2s,color .2s,border-color .2s;
+}
+.tab-btn:hover{border-color:var(--gold-bright);color:var(--cream)}
+.tab-btn.active{background:var(--gold);color:#140e0a;border-color:var(--gold-bright);font-weight:600}
+
+/* KPI Row */
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:12px;margin-bottom:22px}
+.kpi{background:var(--panel);border:1px solid var(--line);padding:14px 16px}
+.kpi small{display:block;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.kpi strong{display:block;font-family:var(--serif);font-size:30px;font-weight:400;margin-top:4px;color:var(--cream)}
+.kpi span{font-size:11.5px;color:var(--dim)}
+
+/* Sections */
+.panel{display:none;background:var(--panel);border:1px solid var(--line);padding:clamp(14px,2.4vw,24px)}
+.panel.active{display:block}
+.panel-head{
+  display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;
+  padding-bottom:14px;margin-bottom:16px;border-bottom:1px solid rgba(216,179,102,.18);
+}
+.panel-head h2{font-family:var(--serif);font-size:clamp(24px,2.4vw,32px);font-weight:400}
+.panel-head p{font-size:12.5px;color:var(--muted);max-width:68ch}
+
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px;align-items:center}
+.input,.select,.textarea{
+  background:#110c09;border:1px solid var(--line);color:var(--cream);
+  padding:9px 11px;font-size:13px;min-height:40px;outline:none;max-width:100%;
+}
+.input:focus,.select:focus,.textarea:focus{border-color:var(--gold-bright)}
+.toolbar .input{flex:1;min-width:190px}
+.textarea{width:100%;min-height:86px;resize:vertical}
+
+.btn{
+  min-height:40px;padding:8px 14px;border:1px solid var(--line);background:var(--panel-2);
+  font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--cream);
+  transition:background .2s,color .2s,border-color .2s;display:inline-flex;align-items:center;gap:6px;
+}
+.btn:hover{border-color:var(--gold-bright);color:var(--gold-bright)}
+.btn-gold{background:var(--gold);color:#140e0a;border-color:var(--gold-bright);font-weight:600}
+.btn-gold:hover{background:var(--gold-bright);color:#140e0a}
+.btn-danger{border-color:rgba(224,119,119,.45);color:#f3a0a0}
+.btn-danger:hover{background:rgba(224,119,119,.18);border-color:var(--bad);color:#ffd0d0}
+.btn-sm{min-height:32px;padding:5px 10px;font-size:9.5px}
+
+/* Tables */
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{width:100%;border-collapse:collapse;font-size:13px;min-width:680px}
+th,td{padding:10px 10px;border-bottom:1px solid rgba(216,179,102,.15);text-align:left;vertical-align:middle}
+th{font-size:9.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);white-space:nowrap}
+tr:hover td{background:rgba(216,179,102,.04)}
+.thumb{width:54px;height:40px;object-fit:cover;border:1px solid rgba(216,179,102,.28);background:#0c0907}
+.badge{
+  display:inline-block;padding:3px 8px;border:1px solid var(--line);border-radius:2px;
+  font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap;
+}
+.badge.ok{color:var(--ok);border-color:rgba(110,208,139,.45);background:rgba(110,208,139,.08)}
+.badge.warn{color:var(--warn);border-color:rgba(240,196,108,.45);background:rgba(240,196,108,.08)}
+.badge.bad{color:var(--bad);border-color:rgba(224,119,119,.45);background:rgba(224,119,119,.08)}
+.badge.gold{color:var(--gold-bright);border-color:rgba(240,207,130,.5);background:rgba(216,179,102,.12)}
+.row-actions{display:flex;flex-wrap:wrap;gap:6px}
+.qty-ctrl{display:inline-flex;align-items:center;gap:6px}
+.qty-ctrl strong{min-width:24px;text-align:center}
+
+/* Forms & Grids */
+.form-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.field label{display:block;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:5px}
+.field .input,.field .select{width:100%}
+.check-row{display:flex;flex-wrap:wrap;gap:14px;align-items:center;padding-top:8px}
+.check-row label{display:inline-flex;gap:6px;align-items:center;font-size:12px;color:var(--cream);text-transform:none;letter-spacing:0;margin:0}
+
+/* Cards inside API Tab */
+.portal-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px;margin-bottom:18px}
+.portal-card{background:var(--panel-2);border:1px solid var(--line);padding:16px;display:flex;flex-direction:column;gap:10px}
+.portal-card h3{font-family:var(--serif);font-size:22px;font-weight:400;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.portal-card p{font-size:12px;color:var(--muted)}
+pre.payload{
+  background:#0a0705;border:1px solid rgba(216,179,102,.24);padding:14px;
+  font-size:11.5px;line-height:1.48;color:#f2dfae;overflow:auto;max-height:360px;white-space:pre-wrap;word-break:break-word;
+}
+
+/* Modal */
+.modal{
+  position:fixed;inset:0;z-index:80;background:rgba(8,6,4,.84);backdrop-filter:blur(8px);
+  display:none;align-items:center;justify-content:center;padding:16px;
+}
+.modal.open{display:flex}
+.modal-card{
+  width:min(760px,100%);max-height:92vh;overflow-y:auto;background:var(--panel);
+  border:1px solid var(--line);padding:20px;box-shadow:0 30px 90px rgba(0,0,0,.85);
+}
+.modal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;padding-bottom:10px;border-bottom:1px solid rgba(216,179,102,.18)}
+.modal-head h3{font-family:var(--serif);font-size:26px;font-weight:400}
+
+#toast{
+  position:fixed;bottom:20px;left:50%;transform:translateX(-50%) translateY(14px);z-index:100;
+  padding:10px 18px;background:#1e1610;border:1px solid var(--gold);color:var(--gold-bright);
+  font-size:11px;letter-spacing:.14em;text-transform:uppercase;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;
+}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+@media(max-width:720px){
+  .topbar{padding:12px 14px}
+  .btn,.tab-btn{min-height:42px}
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <strong>D’ERCOLE</strong>
+    <span>Area Amministrativa · Galleria &amp; Portali</span>
+  </div>
+  <div class="top-actions">
+    <a href="index.html" class="btn">← Torna alla Galleria</a>
+    <button type="button" class="btn" id="btn-export-all">Esporta Backup JSON</button>
+    <label class="btn" style="cursor:pointer">Importa JSON<input type="file" id="inp-import-all" accept="application/json" hidden></label>
+    <button type="button" class="btn btn-danger" id="btn-reset-demo">Ripristina Base</button>
+  </div>
+</header>
+
+<div class="mode-banner">
+  <div><strong>Modalità Locale Browser (`localStorage`)</strong> — Le modifiche restano salvate su questo dispositivo. Per la sincronizzazione reale verso production configura gli endpoint HTTPS nella scheda <strong>Pubblicazione API</strong> (o usa le route Medusa esistenti: <code>/admin/artwork-content</code>, <code>/admin/artwork-reviews</code>, <code>/admin/shopify-orders</code>).</div>
+  <div id="sync-status" class="badge warn">Offline / Draft</div>
+</div>
+
+<main class="wrap">
+  <!-- KPI Summary -->
+  <section class="kpis" id="kpi-row" aria-label="Riepilogo rapido"></section>
+
+  <!-- Main Navigation Tabs -->
+  <nav class="tabs" role="tablist" aria-label="Sezioni area amministrativa">
+    <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="prodotti">Prodotti</button>
+    <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="magazzino">Magazzino &amp; SKU</button>
+    <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="recensioni">Recensioni</button>
+    <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="clienti">Clienti &amp; Collezionisti</button>
+    <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="api">Pubblicazione API &amp; Portali</button>
+  </nav>
+
+  <!-- TAB 1: PRODOTTI -->
+  <section class="panel active" id="panel-prodotti" role="tabpanel">
+    <div class="panel-head">
+      <div>
+        <h2>Gestione Prodotti &amp; Catalogo</h2>
+        <p>Crea, modifica, archivia opere e assegna i tag vetrina (In evidenza, Nuovo arrivo, Pezzo ricercato).</p>
+      </div>
+      <button type="button" class="btn btn-gold" id="btn-new-product">+ Nuovo Prodotto</button>
+    </div>
+    <div class="toolbar">
+      <input type="search" class="input" id="prod-search" placeholder="Cerca per titolo, SKU, epoca, categoria...">
+      <select class="select" id="prod-cat-filter">
+        <option value="all">Tutte le categorie</option>
+        <option value="quadri">Quadri</option>
+        <option value="mobili">Mobili</option>
+        <option value="statue">Statue</option>
+        <option value="oggetti">Oggetti</option>
+      </select>
+      <select class="select" id="prod-status-filter">
+        <option value="all">Tutti gli stati</option>
+        <option value="available">Disponibile</option>
+        <option value="reserved">Riservato</option>
+        <option value="sold">Venduto / Esaurito</option>
+      </select>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Foto</th><th>SKU / ID</th><th>Opera &amp; Epoca</th><th>Categoria</th><th>Prezzo EUR</th><th>Stato</th><th>Vetrina</th><th>Azioni</th></tr>
+        </thead>
+        <tbody id="prod-tbody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- TAB 2: MAGAZZINO -->
+  <section class="panel" id="panel-magazzino" role="tabpanel">
+    <div class="panel-head">
+      <div>
+        <h2>Magazzino, Stock &amp; Ubicazione Fisica</h2>
+        <p>Controllo quantità per SKU, posizione nelle sale di Via di Leuca 57 (Lecce) e avvisi sotto scorta.</p>
+      </div>
+      <button type="button" class="btn" id="btn-export-inv-csv">Esporta CSV Magazzino</button>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>SKU</th><th>Opera</th><th>Ubicazione</th><th>Quantità</th><th>Soglia Min.</th><th>Disponibilità</th><th>Azioni Rapide</th></tr>
+        </thead>
+        <tbody id="inv-tbody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- TAB 3: RECENSIONI -->
+  <section class="panel" id="panel-recensioni" role="tabpanel">
+    <div class="panel-head">
+      <div>
+        <h2>Moderazione Recensioni</h2>
+        <p>Approva, metti in attesa o rimuovi le recensioni collegate alle opere. Allineato alla struttura <code>/admin/artwork-reviews</code> di Medusa.</p>
+      </div>
+      <button type="button" class="btn btn-gold" id="btn-new-review">+ Nuova Recensione</button>
+    </div>
+    <div class="toolbar">
+      <select class="select" id="rev-filter">
+        <option value="all">Tutti gli stati</option>
+        <option value="approved">Approvate</option>
+        <option value="pending">In attesa</option>
+        <option value="rejected">Rifiutate</option>
+      </select>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Opera</th><th>Autore</th><th>Lingua</th><th>Voto</th><th>Testo</th><th>Stato</th><th>Azioni</th></tr>
+        </thead>
+        <tbody id="rev-tbody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- TAB 4: CLIENTI -->
+  <section class="panel" id="panel-clienti" role="tabpanel">
+    <div class="panel-head">
+      <div>
+        <h2>Anagrafica Clienti &amp; Collezionisti</h2>
+        <p>Gestisci clienti privati, architetti, interior designer e richieste di valutazione/restauro.</p>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="btn" id="btn-export-cust-csv">Esporta CSV Clienti</button>
+        <button type="button" class="btn btn-gold" id="btn-new-customer">+ Nuovo Cliente</button>
+      </div>
+    </div>
+    <div class="toolbar">
+      <input type="search" class="input" id="cust-search" placeholder="Cerca per nome, email, città, interesse...">
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Nome</th><th>Contatti</th><th>Città</th><th>Profilo</th><th>Note</th><th>Azioni</th></tr>
+        </thead>
+        <tbody id="cust-tbody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- TAB 5: PUBBLICAZIONE API & PORTALI -->
+  <section class="panel" id="panel-api" role="tabpanel">
+    <div class="panel-head">
+      <div>
+        <h2>Pubblicazione tramite API &amp; Portali Esterni</h2>
+        <p>Configura le connessioni HTTPS verso il backend Medusa, Shopify e marketplace (1stDibs, Pamono, Catawiki, eBay o Webhook custom). I token non vengono mai salvati in chiaro nel codice del repository.</p>
+      </div>
+      <button type="button" class="btn btn-gold" id="btn-save-api">Salva Configurazione Locale</button>
+    </div>
+
+    <div class="portal-grid" id="portal-grid"></div>
+
+    <div class="panel-head" style="margin-top:8px">
+      <div>
+        <h2 style="font-size:24px">Anteprima Payload JSON di Pubblicazione</h2>
+        <p>Seleziona il portale per generare il payload aggiornato col catalogo, stock e recensioni approvate.</p>
+      </div>
+      <div class="row-actions">
+        <select class="select" id="payload-target">
+          <option value="medusa">Medusa Admin (/admin/artwork-content)</option>
+          <option value="shopify">Shopify GraphQL (productCreate/Update)</option>
+          <option value="dibs">1stDibs / Pamono Feed JSON</option>
+          <option value="ebay">eBay Inventory Offer JSON</option>
+          <option value="catawiki">Catawiki Lot Draft JSON</option>
+          <option value="webhook">Webhook Custom JSON</option>
+        </select>
+        <button type="button" class="btn" id="btn-copy-payload">Copia JSON</button>
+        <button type="button" class="btn btn-gold" id="btn-send-payload">Invia / Testa Endpoint</button>
+      </div>
+    </div>
+    <pre class="payload" id="payload-preview"></pre>
+    <p id="api-result" style="margin-top:10px;font-size:12.5px;color:var(--muted)"></p>
+  </section>
+</main>
+
+<!-- Product Editor Modal -->
+<div class="modal" id="product-modal" role="dialog" aria-modal="true">
+  <div class="modal-card">
+    <div class="modal-head">
+      <h3 id="pm-title">Nuovo Prodotto</h3>
+      <button type="button" class="btn btn-sm" data-close="product-modal">Chiudi ×</button>
+    </div>
+    <form id="product-form">
+      <input type="hidden" id="pf-orig-id">
+      <div class="form-grid">
+        <div class="field"><label for="pf-id">ID / Codice</label><input class="input" id="pf-id" required placeholder="es. q3"></div>
+        <div class="field"><label for="pf-sku">SKU</label><input class="input" id="pf-sku" required placeholder="es. DER-Q003"></div>
+        <div class="field"><label for="pf-cat">Categoria</label>
+          <select class="select" id="pf-cat"><option value="quadri">Quadri</option><option value="mobili">Mobili</option><option value="statue">Statue</option><option value="oggetti">Oggetti</option></select>
+        </div>
+        <div class="field"><label for="pf-price">Prezzo (EUR)</label><input class="input" id="pf-price" type="number" min="0" required></div>
+        <div class="field"><label for="pf-qty">Quantità</label><input class="input" id="pf-qty" type="number" min="0" value="1" required></div>
+        <div class="field"><label for="pf-min">Soglia Min.</label><input class="input" id="pf-min" type="number" min="0" value="1"></div>
+        <div class="field"><label for="pf-status">Stato</label>
+          <select class="select" id="pf-status"><option value="available">Disponibile</option><option value="reserved">Riservato</option><option value="sold">Venduto / Esaurito</option></select>
+        </div>
+        <div class="field"><label for="pf-loc">Ubicazione</label><input class="input" id="pf-loc" placeholder="Via di Leuca 57 · Sala I"></div>
+      </div>
+      <div class="field" style="margin-top:12px"><label for="pf-title">Titolo Opera</label><input class="input" id="pf-title" required></div>
+      <div class="field" style="margin-top:12px"><label for="pf-epoch">Epoca &amp; Tecnica</label><input class="input" id="pf-epoch" placeholder="Es. Fine XVII sec. · Olio su tela"></div>
+      <div class="field" style="margin-top:12px"><label for="pf-img">URL Immagine</label><input class="input" id="pf-img" placeholder="assets/quadri-1.jpg"></div>
+      <div class="field" style="margin-top:12px"><label for="pf-short">Descrizione Breve</label><textarea class="textarea" id="pf-short"></textarea></div>
+      <div class="check-row">
+        <label><input type="checkbox" id="pf-featured"> In evidenza</label>
+        <label><input type="checkbox" id="pf-new"> Nuovo arrivo</label>
+        <label><input type="checkbox" id="pf-sought"> Pezzo ricercato</label>
+      </div>
+      <div class="row-actions" style="margin-top:16px;justify-content:flex-end">
+        <button type="button" class="btn" data-close="product-modal">Annulla</button>
+        <button type="submit" class="btn btn-gold">Salva Prodotto</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- Review Modal -->
+<div class="modal" id="review-modal" role="dialog" aria-modal="true">
+  <div class="modal-card">
+    <div class="modal-head">
+      <h3>Nuova Recensione</h3>
+      <button type="button" class="btn btn-sm" data-close="review-modal">Chiudi ×</button>
+    </div>
+    <form id="review-form">
+      <div class="form-grid">
+        <div class="field"><label for="rf-artwork">Opera (ID)</label><select class="select" id="rf-artwork"></select></div>
+        <div class="field"><label for="rf-author">Autore</label><input class="input" id="rf-author" required maxlength="60"></div>
+        <div class="field"><label for="rf-lang">Lingua (ISO 2)</label><input class="input" id="rf-lang" value="it" pattern="[a-z]{2}" required></div>
+        <div class="field"><label for="rf-rating">Voto</label>
+          <select class="select" id="rf-rating"><option value="5">5 / 5</option><option value="4">4 / 5</option><option value="3">3 / 5</option><option value="2">2 / 5</option><option value="1">1 / 5</option></select>
+        </div>
+        <div class="field"><label for="rf-status">Stato</label>
+          <select class="select" id="rf-status"><option value="pending">In attesa</option><option value="approved">Approvata</option><option value="rejected">Rifiutata</option></select>
+        </div>
+      </div>
+      <div class="field" style="margin-top:12px"><label for="rf-text">Testo Recensione</label><textarea class="textarea" id="rf-text" required maxlength="1000"></textarea></div>
+      <div class="row-actions" style="margin-top:16px;justify-content:flex-end">
+        <button type="button" class="btn" data-close="review-modal">Annulla</button>
+        <button type="submit" class="btn btn-gold">Salva Recensione</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- Customer Modal -->
+<div class="modal" id="customer-modal" role="dialog" aria-modal="true">
+  <div class="modal-card">
+    <div class="modal-head">
+      <h3 id="cm-title">Nuovo Cliente</h3>
+      <button type="button" class="btn btn-sm" data-close="customer-modal">Chiudi ×</button>
+    </div>
+    <form id="customer-form">
+      <input type="hidden" id="cf-orig-id">
+      <div class="form-grid">
+        <div class="field"><label for="cf-name">Nome e Cognome</label><input class="input" id="cf-name" required></div>
+        <div class="field"><label for="cf-email">Email</label><input class="input" id="cf-email" type="email" required></div>
+        <div class="field"><label for="cf-phone">Telefono / WA</label><input class="input" id="cf-phone"></div>
+        <div class="field"><label for="cf-city">Città / Paese</label><input class="input" id="cf-city"></div>
+        <div class="field"><label for="cf-tier">Profilo</label>
+          <select class="select" id="cf-tier"><option value="Collezionista">Collezionista</option><option value="Architetto">Architetto</option><option value="Privato">Privato</option><option value="VIP">VIP</option></select>
+        </div>
+      </div>
+      <div class="field" style="margin-top:12px"><label for="cf-notes">Note / Opere di interesse</label><textarea class="textarea" id="cf-notes"></textarea></div>
+      <div class="row-actions" style="margin-top:16px;justify-content:flex-end">
+        <button type="button" class="btn" data-close="customer-modal">Annulla</button>
+        <button type="submit" class="btn btn-gold">Salva Cliente</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+const STORAGE_KEY = 'dercole_admin_state_v1';
+
+const DEFAULT_STATE = {
+  products: [
+    { id:'q1', sku:'DER-Q001', cat:'quadri', title:'Natura Morta Barocca con Rame e Fichi', epoch:'Fine XVII sec. · Scuola Napoletana', priceNum:4800, qty:1, minQty:1, status:'available', location:'Via di Leuca 57 · Sala I', img:'assets/quadri-1.jpg', short:'Olio su tela con luce caravaggesca e cornice barocca dorata a foglia d’oro zecchino.', featured:true, isNew:false, sought:true },
+    { id:'q2', sku:'DER-Q002', cat:'quadri', title:'Tramonto sulla Costa del Salento', epoch:'Metà XIX sec. · Olio su tavola', priceNum:2950, qty:1, minQty:1, status:'available', location:'Via di Leuca 57 · Sala I', img:'assets/quadri-2.jpg', short:'Paesaggio romantico di ulivi secolari e rovine calcaree in cornice coeva in noce e oro.', featured:false, isNew:true, sought:false },
+    { id:'m1', sku:'DER-M001', cat:'mobili', title:'Comò Barocco Salentino Intarsiato', epoch:'Metà XVIII sec. · Noce e Ulivo', priceNum:6400, qty:1, minQty:1, status:'available', location:'Via di Leuca 57 · Sala II', img:'assets/mobili-1.jpg', short:'Fronte mosso a balestra con intarsi floreali in acero e ulivo, maniglie in bronzo brunito.', featured:true, isNew:false, sought:true },
+    { id:'m2', sku:'DER-M002', cat:'mobili', title:'Consolle Dorata con Piano in Carrara', epoch:'Inizio XIX sec. · Legno scolpito e marmo', priceNum:3850, qty:1, minQty:1, status:'reserved', location:'Via di Leuca 57 · Sala II', img:'assets/mobili-2.jpg', short:'Gambe cabriolé intagliate, doratura a foglia d’oro anticata e lastra originale venata.', featured:false, isNew:true, sought:true },
+    { id:'s1', sku:'DER-S001', cat:'statue', title:'Busto Barocco in Pietra Leccese', epoch:'XVII sec. · Maestranze Salentine', priceNum:3200, qty:1, minQty:1, status:'available', location:'Via di Leuca 57 · Sala III', img:'assets/statue-1.jpg', short:'Scultura architettonica in pietra calcarea color miele con morbido drappeggio barocco.', featured:false, isNew:true, sought:false },
+    { id:'s2', sku:'DER-S002', cat:'statue', title:'Busto Neoclassico in Marmo di Carrara', epoch:'Fine XVIII sec. · Scultura Italiana', priceNum:5100, qty:1, minQty:1, status:'available', location:'Via di Leuca 57 · Sala III', img:'assets/statue-2.jpg', short:'Ritratto classicheggiante scolpito a tutto tondo in marmo avorio dalla grana vellutata.', featured:true, isNew:false, sought:true },
+    { id:'o1', sku:'DER-O001', cat:'oggetti', title:'Lampada da Tavolo Murano Anni ’60', epoch:'Circa 1965 · Vetro soffiato & Ottone', priceNum:1250, qty:1, minQty:1, status:'available', location:'Via di Leuca 57 · Sala IV', img:'assets/oggetti-1.jpg', short:'Vetro ambra costolato soffiato a mano con montatura in ottone brunito originale.', featured:true, isNew:false, sought:false },
+    { id:'o2', sku:'DER-O002', cat:'oggetti', title:'Candelabri Barocchi & Pendola in Bronzo', epoch:'XVIII – XIX sec. · Legno dorato & Bronzo', priceNum:2150, qty:1, minQty:1, status:'sold', location:'Archivio Bottega', img:'assets/oggetti-2.jpg', short:'Coppia di candelieri d’altare intagliati e orologio da camino francese in bronzo patinato.', featured:false, isNew:true, sought:false }
+  ],
+  reviews: [
+    { id:'rev-1', artwork:'m1', author:'Elena R.', lang:'it', rating:5, text:'Restauro impeccabile a gommalacca, si vede la mano di una bottega storica.', status:'approved' },
+    { id:'rev-2', artwork:'q1', author:'Marc D.', lang:'fr', rating:5, text:'Emballage muséal parfait et certificat très détaillé.', status:'pending' }
+  ],
+  customers: [
+    { id:'c-1', name:'Arch. Giulia Moretti', email:'giulia.moretti@example.it', phone:'+39 333 0000001', city:'Milano, IT', tier:'Architetto', notes:'Interessata a mobili del Settecento e lampade Murano.' },
+    { id:'c-2', name:'Jean-Luc Bernard', email:'jl.bernard@example.fr', phone:'+33 6 00 00 00 00', city:'Lione, FR', tier:'VIP', notes:'Richiesta spedizione assicurata per busto in pietra leccese.' }
+  ],
+  portals: {
+    medusa:   { name:'Medusa Admin API', enabled:true,  endpoint:'', note:'Route già presenti nel repo: /admin/artwork-content, /admin/artwork-reviews, /admin/shopify-orders.' },
+    shopify:  { name:'Shopify Admin GraphQL', enabled:false, endpoint:'', note:'Pubblicazione prodotti e sincronizzazione stock SKU via Admin GraphQL.' },
+    dibs:     { name:'1stDibs / Pamono', enabled:false, endpoint:'', note:'Feed JSON strutturato per portali internazionali di antiquariato.' },
+    ebay:     { name:'eBay Inventory API', enabled:false, endpoint:'', note:'Export bozza offerta Inventory API con prezzo EUR e stock.' },
+    catawiki: { name:'Catawiki Lots', enabled:false, endpoint:'', note:'Export scheda lotto per aste curate.' },
+    webhook:  { name:'Webhook Custom', enabled:false, endpoint:'', note:'Endpoint HTTPS generico per CRM, ERP o portali partner.' }
+  }
+};
+
+function loadState(){
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (!raw) return structuredClone(DEFAULT_STATE);
+    const parsed = JSON.parse(raw);
+    return {
+      products: Array.isArray(parsed.products) ? parsed.products : structuredClone(DEFAULT_STATE.products),
+      reviews: Array.isArray(parsed.reviews) ? parsed.reviews : structuredClone(DEFAULT_STATE.reviews),
+      customers: Array.isArray(parsed.customers) ? parsed.customers : structuredClone(DEFAULT_STATE.customers),
+      portals: { ...structuredClone(DEFAULT_STATE.portals), ...(parsed.portals || {}) }
+    };
+  } catch {
+    return structuredClone(DEFAULT_STATE);
+  }
+}
+let state = loadState();
+function saveState(){
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch {}
+}
+
+const $ = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+function esc(v){ return String(v ?? '').replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m])); }
+function fmtEur(n){ return '€ ' + Number(n || 0).toLocaleString('it-IT'); }
+function toast(msg){
+  const t = $('#toast'); t.textContent = msg; t.classList.add('show');
+  clearTimeout(toast._t); toast._t = setTimeout(() => t.classList.remove('show'), 2600);
+}
+function openModal(id){ document.getElementById(id).classList.add('open'); }
+function closeModal(id){ document.getElementById(id).classList.remove('open'); }
+$$('[data-close]').forEach(b => b.addEventListener('click', () => closeModal(b.dataset.close)));
+$$('.modal').forEach(m => m.addEventListener('click', e => { if (e.target === m) closeModal(m.id); }));
+
+/* Tabs */
+$$('.tab-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const id = btn.dataset.tab;
+    $$('.tab-btn').forEach(b => { const act = b === btn; b.classList.toggle('active', act); b.setAttribute('aria-selected', String(act)); });
+    $$('.panel').forEach(p => p.classList.toggle('active', p.id === 'panel-' + id));
+    if (id === 'api') renderPayload();
+  });
+});
+
+/* KPIs */
+function renderKPIs(){
+  const total = state.products.length;
+  const avail = state.products.filter(p => p.status === 'available' && p.qty > 0).length;
+  const stockVal = state.products.filter(p => p.status !== 'sold').reduce((s, p) => s + (Number(p.priceNum)||0) * Math.max(1, Number(p.qty)||0), 0);
+  const pendingRev = state.reviews.filter(r => r.status === 'pending').length;
+  const activePortals = Object.values(state.portals).filter(x => x.enabled && x.endpoint).length;
+  $('#kpi-row').innerHTML = `
+    <div class="kpi"><small>Opere in Catalogo</small><strong>${total}</strong><span>${avail} disponibili ora</span></div>
+    <div class="kpi"><small>Valore Magazzino</small><strong>${fmtEur(stockVal)}</strong><span>Escluso archivio venduto</span></div>
+    <div class="kpi"><small>Recensioni</small><strong>${state.reviews.length}</strong><span>${pendingRev} in attesa di verifica</span></div>
+    <div class="kpi"><small>Clienti &amp; VIP</small><strong>${state.customers.length}</strong><span>Anagrafica salvata</span></div>
+    <div class="kpi"><small>Portali API Attivi</small><strong>${activePortals}</strong><span>Con endpoint HTTPS</span></div>
+  `;
+  const st = $('#sync-status');
+  st.textContent = activePortals ? `${activePortals} Portali Configurati` : 'Offline / Draft';
+  st.className = 'badge ' + (activePortals ? 'ok' : 'warn');
+}
+
+/* Status helpers */
+const STATUS_META = {
+  available: ['Disponibile', 'ok'],
+  reserved:  ['Riservato', 'warn'],
+  sold:      ['Venduto / Esaurito', 'bad']
+};
+const REV_META = {
+  approved: ['Approvata', 'ok'],
+  pending:  ['In attesa', 'warn'],
+  rejected: ['Rifiutata', 'bad']
+};
+
+/* Products Tab */
+function renderProducts(){
+  const q = ($('#prod-search').value || '').trim().toLowerCase();
+  const cat = $('#prod-cat-filter').value;
+  const st = $('#prod-status-filter').value;
+  const list = state.products.filter(p => {
+    if (cat !== 'all' && p.cat !== cat) return false;
+    if (st !== 'all' && p.status !== st) return false;
+    if (q && !`${p.id} ${p.sku} ${p.title} ${p.epoch} ${p.cat}`.toLowerCase().includes(q)) return false;
+    return true;
+  });
+  $('#prod-tbody').innerHTML = list.map(p => {
+    const [sl, sc] = STATUS_META[p.status] || ['—', 'warn'];
+    const tags = [p.featured && 'Evidenza', p.isNew && 'Nuovo', p.sought && 'Ricercato'].filter(Boolean);
+    return `
+      <tr>
+        <td><img class="thumb" src="${esc(p.img || 'assets/hero-bottega.jpg')}" alt=""></td>
+        <td><strong>${esc(p.sku)}</strong><br><span style="font-size:11px;color:var(--dim)">${esc(p.id)}</span></td>
+        <td><strong>${esc(p.title)}</strong><br><span style="font-size:11.5px;color:var(--dim)">${esc(p.epoch)}</span></td>
+        <td>${esc(p.cat)}</td>
+        <td>${fmtEur(p.priceNum)}</td>
+        <td><span class="badge ${sc}">${sl}</span></td>
+        <td>${tags.map(t => `<span class="badge gold" style="margin:2px">${t}</span>`).join('') || '<span style="color:var(--dim)">—</span>'}</td>
+        <td>
+          <div class="row-actions">
+            <button type="button" class="btn btn-sm" data-edit-prod="${esc(p.id)}">Modifica</button>
+            <button type="button" class="btn btn-sm btn-danger" data-del-prod="${esc(p.id)}">Elimina</button>
+          </div>
+        </td>
+      </tr>`;
+  }).join('') || '<tr><td colspan="8" style="color:var(--dim)">Nessun prodotto trovato.</td></tr>';
+}
+$('#prod-search').addEventListener('input', renderProducts);
+$('#prod-cat-filter').addEventListener('change', renderProducts);
+$('#prod-status-filter').addEventListener('change', renderProducts);
+
+function openProductEditor(id){
+  const p = id ? state.products.find(x => x.id === id) : null;
+  $('#pm-title').textContent = p ? `Modifica ${p.sku}` : 'Nuovo Prodotto';
+  $('#pf-orig-id').value = p ? p.id : '';
+  $('#pf-id').value = p ? p.id : '';
+  $('#pf-sku').value = p ? p.sku : '';
+  $('#pf-cat').value = p ? p.cat : 'quadri';
+  $('#pf-price').value = p ? p.priceNum : 0;
+  $('#pf-qty').value = p ? p.qty : 1;
+  $('#pf-min').value = p ? (p.minQty ?? 1) : 1;
+  $('#pf-status').value = p ? p.status : 'available';
+  $('#pf-loc').value = p ? (p.location || '') : 'Via di Leuca 57 · Sala I';
+  $('#pf-title').value = p ? p.title : '';
+  $('#pf-epoch').value = p ? (p.epoch || '') : '';
+  $('#pf-img').value = p ? (p.img || '') : 'assets/quadri-1.jpg';
+  $('#pf-short').value = p ? (p.short || '') : '';
+  $('#pf-featured').checked = !!(p && p.featured);
+  $('#pf-new').checked = !!(p && p.isNew);
+  $('#pf-sought').checked = !!(p && p.sought);
+  openModal('product-modal');
+}
+$('#btn-new-product').addEventListener('click', () => openProductEditor(null));
+$('#prod-tbody').addEventListener('click', e => {
+  const ed = e.target.closest('[data-edit-prod]');
+  if (ed) return openProductEditor(ed.dataset.editProd);
+  const del = e.target.closest('[data-del-prod]');
+  if (del && confirm('Eliminare questo prodotto dal pannello locale?')) {
+    state.products = state.products.filter(x => x.id !== del.dataset.delProd);
+    saveAll('Prodotto eliminato');
+  }
+});
+$('#product-form').addEventListener('submit', e => {
+  e.preventDefault();
+  const orig = $('#pf-orig-id').value;
+  const obj = {
+    id: $('#pf-id').value.trim(),
+    sku: $('#pf-sku').value.trim(),
+    cat: $('#pf-cat').value,
+    priceNum: Number($('#pf-price').value) || 0,
+    qty: Math.max(0, Number($('#pf-qty').value) || 0),
+    minQty: Math.max(0, Number($('#pf-min').value) || 0),
+    status: $('#pf-status').value,
+    location: $('#pf-loc').value.trim(),
+    title: $('#pf-title').value.trim(),
+    epoch: $('#pf-epoch').value.trim(),
+    img: $('#pf-img').value.trim(),
+    short: $('#pf-short').value.trim(),
+    featured: $('#pf-featured').checked,
+    isNew: $('#pf-new').checked,
+    sought: $('#pf-sought').checked
+  };
+  if (obj.qty === 0 && obj.status === 'available') obj.status = 'sold';
+  if (orig) {
+    const idx = state.products.findIndex(x => x.id === orig);
+    if (idx >= 0) state.products[idx] = obj;
+  } else {
+    if (state.products.some(x => x.id === obj.id)) { toast('ID prodotto già esistente'); return; }
+    state.products.push(obj);
+  }
+  closeModal('product-modal');
+  saveAll('Prodotto salvato');
+});
+
+/* Inventory Tab */
+function renderInventory(){
+  $('#inv-tbody').innerHTML = state.products.map(p => {
+    const low = p.qty > 0 && p.qty <= (p.minQty ?? 1) && p.status === 'available';
+    const [sl, sc] = STATUS_META[p.status] || ['—', 'warn'];
+    return `
+      <tr>
+        <td><strong>${esc(p.sku)}</strong></td>
+        <td>${esc(p.title)}</td>
+        <td>${esc(p.location || '—')}</td>
+        <td>
+          <div class="qty-ctrl">
+            <button type="button" class="btn btn-sm" data-qty="${esc(p.id)}:-1">−</button>
+            <strong>${p.qty}</strong>
+            <button type="button" class="btn btn-sm" data-qty="${esc(p.id)}:1">+</button>
+          </div>
+        </td>
+        <td>${p.minQty ?? 1}</td>
+        <td><span class="badge ${low ? 'warn' : sc}">${low ? 'Sotto soglia' : sl}</span></td>
+        <td>
+          <div class="row-actions">
+            <button type="button" class="btn btn-sm" data-mark-avail="${esc(p.id)}">Disponibile</button>
+            <button type="button" class="btn btn-sm btn-danger" data-mark-sold="${esc(p.id)}">Esaurito</button>
+          </div>
+        </td>
+      </tr>`;
+  }).join('');
+}
+$('#inv-tbody').addEventListener('click', e => {
+  const qb = e.target.closest('[data-qty]');
+  if (qb) {
+    const [id, delta] = qb.dataset.qty.split(':');
+    const p = state.products.find(x => x.id === id);
+    if (!p) return;
+    p.qty = Math.max(0, (Number(p.qty)||0) + Number(delta));
+    if (p.qty === 0) p.status = 'sold';
+    else if (p.status === 'sold') p.status = 'available';
+    saveAll('Stock aggiornato');
+    return;
+  }
+  const av = e.target.closest('[data-mark-avail]');
+  if (av) {
+    const p = state.products.find(x => x.id === av.dataset.markAvail);
+    if (p) { p.status = 'available'; if (p.qty === 0) p.qty = 1; saveAll('Segnato disponibile'); }
+    return;
+  }
+  const so = e.target.closest('[data-mark-sold]');
+  if (so) {
+    const p = state.products.find(x => x.id === so.dataset.markSold);
+    if (p) { p.status = 'sold'; p.qty = 0; saveAll('Segnato esaurito'); }
+  }
+});
+
+/* Reviews Tab */
+function renderReviews(){
+  const f = $('#rev-filter').value;
+  const list = state.reviews.filter(r => f === 'all' || r.status === f);
+  $('#rev-tbody').innerHTML = list.map(r => {
+    const [rl, rc] = REV_META[r.status] || ['—', 'warn'];
+    const prod = state.products.find(p => p.id === r.artwork);
+    return `
+      <tr>
+        <td><strong>${esc(r.artwork)}</strong><br><span style="font-size:11px;color:var(--dim)">${esc(prod ? prod.title : '')}</span></td>
+        <td>${esc(r.author)}</td>
+        <td>${esc(r.lang)}</td>
+        <td>${'★'.repeat(r.rating)}${'☆'.repeat(5 - r.rating)}</td>
+        <td style="max-width:340px">${esc(r.text)}</td>
+        <td><span class="badge ${rc}">${rl}</span></td>
+        <td>
+          <div class="row-actions">
+            <button type="button" class="btn btn-sm" data-rev="${esc(r.id)}:approved">Approva</button>
+            <button type="button" class="btn btn-sm" data-rev="${esc(r.id)}:rejected">Rifiuta</button>
+            <button type="button" class="btn btn-sm btn-danger" data-del-rev="${esc(r.id)}">Elimina</button>
+          </div>
+        </td>
+      </tr>`;
+  }).join('') || '<tr><td colspan="7" style="color:var(--dim)">Nessuna recensione.</td></tr>';
+}
+$('#rev-filter').addEventListener('change', renderReviews);
+$('#rev-tbody').addEventListener('click', e => {
+  const act = e.target.closest('[data-rev]');
+  if (act) {
+    const [id, st] = act.dataset.rev.split(':');
+    const r = state.reviews.find(x => x.id === id);
+    if (r) { r.status = st; saveAll('Stato recensione aggiornato'); }
+    return;
+  }
+  const del = e.target.closest('[data-del-rev]');
+  if (del && confirm('Eliminare questa recensione?')) {
+    state.reviews = state.reviews.filter(x => x.id !== del.dataset.delRev);
+    saveAll('Recensione eliminata');
+  }
+});
+$('#btn-new-review').addEventListener('click', () => {
+  $('#rf-artwork').innerHTML = state.products.map(p => `<option value="${esc(p.id)}">${esc(p.id)} · ${esc(p.title)}</option>`).join('');
+  $('#review-form').reset();
+  openModal('review-modal');
+});
+$('#review-form').addEventListener('submit', e => {
+  e.preventDefault();
+  state.reviews.unshift({
+    id: 'rev-' + Date.now(),
+    artwork: $('#rf-artwork').value,
+    author: $('#rf-author').value.trim(),
+    lang: $('#rf-lang').value.trim().toLowerCase(),
+    rating: Number($('#rf-rating').value) || 5,
+    status: $('#rf-status').value,
+    text: $('#rf-text').value.trim()
+  });
+  closeModal('review-modal');
+  saveAll('Recensione salvata');
+});
+
+/* Customers Tab */
+function renderCustomers(){
+  const q = ($('#cust-search').value || '').trim().toLowerCase();
+  const list = state.customers.filter(c => !q || `${c.name} ${c.email} ${c.city} ${c.tier} ${c.notes}`.toLowerCase().includes(q));
+  $('#cust-tbody').innerHTML = list.map(c => `
+    <tr>
+      <td><strong>${esc(c.name)}</strong></td>
+      <td>${esc(c.email)}<br><span style="font-size:11.5px;color:var(--dim)">${esc(c.phone || '')}</span></td>
+      <td>${esc(c.city || '—')}</td>
+      <td><span class="badge gold">${esc(c.tier || 'Privato')}</span></td>
+      <td style="max-width:300px">${esc(c.notes || '')}</td>
+      <td>
+        <div class="row-actions">
+          <button type="button" class="btn btn-sm" data-edit-cust="${esc(c.id)}">Modifica</button>
+          <button type="button" class="btn btn-sm btn-danger" data-del-cust="${esc(c.id)}">Elimina</button>
+        </div>
+      </td>
+    </tr>`).join('') || '<tr><td colspan="6" style="color:var(--dim)">Nessun cliente trovato.</td></tr>';
+}
+$('#cust-search').addEventListener('input', renderCustomers);
+function openCustomerEditor(id){
+  const c = id ? state.customers.find(x => x.id === id) : null;
+  $('#cm-title').textContent = c ? 'Modifica Cliente' : 'Nuovo Cliente';
+  $('#cf-orig-id').value = c ? c.id : '';
+  $('#cf-name').value = c ? c.name : '';
+  $('#cf-email').value = c ? c.email : '';
+  $('#cf-phone').value = c ? (c.phone || '') : '';
+  $('#cf-city').value = c ? (c.city || '') : '';
+  $('#cf-tier').value = c ? (c.tier || 'Collezionista') : 'Collezionista';
+  $('#cf-notes').value = c ? (c.notes || '') : '';
+  openModal('customer-modal');
+}
+$('#btn-new-customer').addEventListener('click', () => openCustomerEditor(null));
+$('#cust-tbody').addEventListener('click', e => {
+  const ed = e.target.closest('[data-edit-cust]');
+  if (ed) return openCustomerEditor(ed.dataset.editCust);
+  const del = e.target.closest('[data-del-cust]');
+  if (del && confirm('Eliminare questo cliente?')) {
+    state.customers = state.customers.filter(x => x.id !== del.dataset.delCust);
+    saveAll('Cliente eliminato');
+  }
+});
+$('#customer-form').addEventListener('submit', e => {
+  e.preventDefault();
+  const orig = $('#cf-orig-id').value;
+  const obj = {
+    id: orig || ('c-' + Date.now()),
+    name: $('#cf-name').value.trim(),
+    email: $('#cf-email').value.trim(),
+    phone: $('#cf-phone').value.trim(),
+    city: $('#cf-city').value.trim(),
+    tier: $('#cf-tier').value,
+    notes: $('#cf-notes').value.trim()
+  };
+  if (orig) {
+    const idx = state.customers.findIndex(x => x.id === orig);
+    if (idx >= 0) state.customers[idx] = obj;
+  } else {
+    state.customers.unshift(obj);
+  }
+  closeModal('customer-modal');
+  saveAll('Cliente salvato');
+});
+
+/* API & Portals Tab */
+function renderPortals(){
+  $('#portal-grid').innerHTML = Object.entries(state.portals).map(([key, p]) => `
+    <div class="portal-card">
+      <h3><span>${esc(p.name)}</span><label style="font-size:11px;font-family:var(--sans);display:inline-flex;gap:6px;align-items:center"><input type="checkbox" data-p-en="${key}" ${p.enabled?'checked':''}> Attivo</label></h3>
+      <p>${esc(p.note)}</p>
+      <div class="field">
+        <label>Endpoint HTTPS</label>
+        <input class="input" type="url" data-p-url="${key}" placeholder="https://..." value="${esc(p.endpoint || '')}">
+      </div>
+    </div>`).join('');
+}
+$('#btn-save-api').addEventListener('click', () => {
+  $$('[data-p-en]').forEach(el => { state.portals[el.dataset.pEn].enabled = el.checked; });
+  $$('[data-p-url]').forEach(el => { state.portals[el.dataset.pUrl].endpoint = el.value.trim(); });
+  saveAll('Configurazione API salvata');
+  renderPayload();
+});
+
+function buildPayload(target){
+  const approvedReviews = state.reviews.filter(r => r.status === 'approved');
+  const active = state.products.filter(p => p.status !== 'sold');
+  if (target === 'medusa') {
+    return {
+      source: 'dercole-admin-local',
+      routes: ['/admin/artwork-content', '/admin/artwork-reviews', '/admin/shopify-orders'],
+      artworks: state.products.map(p => ({
+        artwork: p.id, sku: p.sku, status: p.status, inventory_quantity: p.qty,
+        reviews: approvedReviews.filter(r => r.artwork === p.id).map(({author,text,lang,rating}) => ({author,text,lang,rating}))
+      }))
+    };
+  }
+  if (target === 'shopify') {
+    return {
+      api: 'Shopify Admin GraphQL',
+      mutations: active.map(p => ({
+        mutation: 'productSet',
+        variables: { input: { title: p.title, productType: p.cat, status: 'ACTIVE', tags: [p.featured && 'featured', p.isNew && 'new-arrival', p.sought && 'sought-after'].filter(Boolean), variants: [{ sku: p.sku, price: String(p.priceNum), inventoryQuantity: p.qty }] } }
+      }))
+    };
+  }
+  return {
+    channel: target,
+    generatedAt: new Date().toISOString(),
+    merchant: "D'Ercole Antichità & Vintage — Lecce",
+    currency: 'EUR',
+    items: active.map(p => ({
+      sku: p.sku, id: p.id, title: p.title, category: p.cat, era: p.epoch,
+      price: p.priceNum, quantity: p.qty, location: p.location,
+      description: p.short, image: p.img,
+      badges: [p.featured && 'featured', p.isNew && 'new', p.sought && 'sought'].filter(Boolean)
+    }))
+  };
+}
+function renderPayload(){
+  const target = $('#payload-target').value;
+  $('#payload-preview').textContent = JSON.stringify(buildPayload(target), null, 2);
+}
+$('#payload-target').addEventListener('change', renderPayload);
+$('#btn-copy-payload').addEventListener('click', async () => {
+  try { await navigator.clipboard.writeText($('#payload-preview').textContent); toast('Payload copiato negli appunti'); }
+  catch { toast('Copia non disponibile dal browser'); }
+});
+$('#btn-send-payload').addEventListener('click', async () => {
+  const target = $('#payload-target').value;
+  const portal = state.portals[target];
+  const out = $('#api-result');
+  if (!portal || !portal.endpoint) {
+    out.textContent = 'Dry-run locale: inserisci prima un endpoint HTTPS valido e salva per inviare realmente.';
+    toast('Modalità dry-run: nessun endpoint configurato');
+    return;
+  }
+  if (!/^https:\/\//.test(portal.endpoint)) {
+    out.textContent = 'Errore sicurezza: sono ammessi solo endpoint HTTPS.';
+    return;
+  }
+  if (!confirm(`Inviare il payload JSON a ${portal.endpoint}?`)) return;
+  out.textContent = 'Invio in corso...';
+  try {
+    const res = await fetch(portal.endpoint, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: $('#payload-preview').textContent
+    });
+    out.textContent = `Risposta HTTP ${res.status} ${res.statusText}`;
+    toast(`Risposta API: HTTP ${res.status}`);
+  } catch (err) {
+    out.textContent = `Invio bloccato o fallito (verifica CORS/rete): ${err.message}`;
+  }
+});
+
+/* Export / Import / Reset */
+function download(name, text, mime){
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([text], { type: mime }));
+  a.download = name; a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1500);
+}
+$('#btn-export-all').addEventListener('click', () => download('dercole-admin-backup.json', JSON.stringify(state, null, 2), 'application/json'));
+$('#inp-import-all').addEventListener('change', async e => {
+  const f = e.target.files?.[0]; if (!f) return;
+  try {
+    const next = JSON.parse(await f.text());
+    if (!Array.isArray(next.products)) throw Error('Formato non valido');
+    state = { ...structuredClone(DEFAULT_STATE), ...next };
+    saveAll('Backup importato');
+  } catch (err) { toast('Import fallito: ' + err.message); }
+  e.target.value = '';
+});
+$('#btn-reset-demo').addEventListener('click', () => {
+  if (!confirm('Ripristinare i dati base locali? Le modifiche non esportate andranno perse.')) return;
+  state = structuredClone(DEFAULT_STATE);
+  saveAll('Dati base ripristinati');
+});
+$('#btn-export-inv-csv').addEventListener('click', () => {
+  const rows = [['SKU','ID','Opera','Ubicazione','Quantita','SogliaMin','Stato'], ...state.products.map(p => [p.sku, p.id, p.title, p.location, p.qty, p.minQty ?? 1, p.status])];
+  download('dercole-magazzino.csv', rows.map(r => r.map(v => `"${String(v ?? '').replace(/"/g,'""')}"`).join(',')).join('\n'), 'text/csv;charset=utf-8');
+});
+$('#btn-export-cust-csv').addEventListener('click', () => {
+  const rows = [['Nome','Email','Telefono','Citta','Profilo','Note'], ...state.customers.map(c => [c.name, c.email, c.phone, c.city, c.tier, c.notes])];
+  download('dercole-clienti.csv', rows.map(r => r.map(v => `"${String(v ?? '').replace(/"/g,'""')}"`).join(',')).join('\n'), 'text/csv;charset=utf-8');
+});
+
+function saveAll(msg){
+  saveState();
+  renderKPIs(); renderProducts(); renderInventory(); renderReviews(); renderCustomers(); renderPortals(); renderPayload();
+  if (msg) toast(msg);
+}
+
+renderKPIs(); renderProducts(); renderInventory(); renderReviews(); renderCustomers(); renderPortals(); renderPayload();
+</script>
+</body>
+</html>
