@@ -867,6 +867,25 @@ a{color:inherit;text-decoration:none}
   flex:1;min-width:210px;padding:9px 12px;background:#100b08;
   border:1px solid rgba(216,179,102,.32);color:var(--cream);font-size:13px;
 }
+/* Curated Showcase: Featured, New Arrivals & Sought-After */
+.ec-vit-tabs{
+  display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 22px;
+}
+.ec-vit-tab{
+  padding:9px 18px;border:1px solid rgba(216,179,102,.32);background:rgba(20,14,10,.72);
+  color:var(--muted);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;
+  transition:background .25s,color .25s,border-color .25s;min-height:42px;touch-action:manipulation;
+}
+.ec-vit-tab:hover,.ec-vit-tab.active{
+  background:var(--gold);color:#140e0a;border-color:var(--gold-bright);
+}
+.ec-vit-img-wrap{position:relative;overflow:hidden;background:#120d0a}
+.ec-vit-badge{
+  position:absolute;top:10px;inset-inline-start:10px;
+  padding:4px 10px;background:rgba(16,11,8,.88);border:1px solid rgba(240,207,130,.65);
+  color:var(--gold-bright);font-size:9px;letter-spacing:.18em;text-transform:uppercase;
+  pointer-events:none;
+}
 .ec-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(268px,1fr));gap:20px}
 .ec-card{
   border:1px solid rgba(216,179,102,.24);background:#18120d;display:flex;flex-direction:column;
@@ -1360,6 +1379,19 @@ a{color:inherit;text-decoration:none}
     <div><strong id="tr4t">III Generazione · Lecce</strong><span id="tr4d">Via di Leuca, 57</span></div>
   </section>
   <div class="ec-press"><span>AD ITALIA</span><span>ELLE DECOR</span><span>ART &amp; ANTIQUES</span><span>SALENTO STORICO</span><span>CASA VOGUE</span></div>
+
+  <section class="ec-sec" id="ec-vetrina" style="padding-bottom:0">
+    <div class="ec-head">
+      <small id="ec-vit-eye">Selezione Curata · Jonathan D’Ercole</small>
+      <h2 id="ec-vit-title">In Evidenza, Nuovi Arrivi &amp; Pezzi Ricercati</h2>
+    </div>
+    <div class="ec-vit-tabs" role="tablist" aria-label="Collezioni in vetrina">
+      <button type="button" class="ec-vit-tab active" role="tab" aria-selected="true" data-vit-tab="featured" id="vit-tab-featured">In evidenza</button>
+      <button type="button" class="ec-vit-tab" role="tab" aria-selected="false" data-vit-tab="new" id="vit-tab-new">Nuovi arrivi</button>
+      <button type="button" class="ec-vit-tab" role="tab" aria-selected="false" data-vit-tab="sought" id="vit-tab-sought">Pezzi ricercati</button>
+    </div>
+    <div class="ec-grid" id="ec-vit-grid"></div>
+  </section>
 
   <section class="ec-sec" id="ec-catalogo">
     <div class="ec-head">
@@ -3707,7 +3739,8 @@ if (langSel) {
       openProduct(activeProduct.id, true);
     }
 
-    // Re-render catalog grid & 3D exhibits & cart in the newly selected language
+    // Re-render curated showcase, catalog grid & 3D exhibits & cart in the newly selected language
+    if (window.__renderShowcase) window.__renderShowcase();
     if (window.__renderEcGrid) window.__renderEcGrid();
     if (typeof orderedItems !== 'undefined' && orderedItems.length) rebuildExhibits(catOrder);
     renderCart();
@@ -3885,6 +3918,109 @@ updateScroll();
 
 /* ---------- CATALOG DISCOVERY, BEFORE/AFTER & BACK TO TOP ---------- */
 (function initEnterpriseExtras(){
+  // Curated Showcase: Featured, New Arrivals & Sought-After Pieces (40 languages)
+  const SHOWCASE_IDS = {
+    featured: ['q1', 'm1', 's2', 'o1'],
+    new: ['q2', 'm2', 's1', 'o2'],
+    sought: ['m1', 's2', 'q1', 'm2']
+  };
+  const SHOWCASE_I18N = {
+    it:{eye:'Selezione Curata · Jonathan D’Ercole',title:'In Evidenza, Nuovi Arrivi & Pezzi Ricercati',tabs:{featured:'In evidenza',new:'Nuovi arrivi',sought:'Pezzi ricercati'},badges:{featured:'In evidenza',new:'Nuovo arrivo',sought:'Pezzo ricercato'}},
+    en:{eye:'Curated Selection · Jonathan D’Ercole',title:'Featured, New Arrivals & Sought-After Pieces',tabs:{featured:'Featured',new:'New arrivals',sought:'Sought-after'},badges:{featured:'Featured',new:'New arrival',sought:'Sought-after'}},
+    fr:{eye:'Sélection · Jonathan D’Ercole',title:'À la Une, Nouveautés & Pièces Recherchées',tabs:{featured:'À la une',new:'Nouveautés',sought:'Pièces recherchées'},badges:{featured:'À la une',new:'Nouveauté',sought:'Recherché'}},
+    de:{eye:'Kuratierte Auswahl · Jonathan D’Ercole',title:'Empfohlen, Neuheiten & Gesuchte Stücke',tabs:{featured:'Empfohlen',new:'Neuheiten',sought:'Gesucht'},badges:{featured:'Empfohlen',new:'Neuheit',sought:'Gesucht'}},
+    es:{eye:'Selección · Jonathan D’Ercole',title:'Destacados, Novedades y Piezas Buscadas',tabs:{featured:'Destacados',new:'Novedades',sought:'Más buscados'},badges:{featured:'Destacado',new:'Novedad',sought:'Buscado'}},
+    pt:{eye:'Seleção · Jonathan D’Ercole',title:'Destaques, Novidades e Peças Procuradas',tabs:{featured:'Destaques',new:'Novidades',sought:'Procuradas'},badges:{featured:'Destaque',new:'Novidade',sought:'Procurada'}},
+    nl:{eye:'Selectie · Jonathan D’Ercole',title:'Uitgelicht, Nieuw Binnen & Gezochte Stukken',tabs:{featured:'Uitgelicht',new:'Nieuw binnen',sought:'Gezocht'},badges:{featured:'Uitgelicht',new:'Nieuw',sought:'Gezocht'}},
+    pl:{eye:'Wybór · Jonathan D’Ercole',title:'Polecane, Nowości i Poszukiwane Dzieła',tabs:{featured:'Polecane',new:'Nowości',sought:'Poszukiwane'},badges:{featured:'Polecane',new:'Nowość',sought:'Poszukiwane'}},
+    ro:{eye:'Selecție · Jonathan D’Ercole',title:'Recomandate, Noutăți și Piese Căutate',tabs:{featured:'Recomandate',new:'Noutăți',sought:'Piese căutate'},badges:{featured:'Recomandat',new:'Noutate',sought:'Căutat'}},
+    el:{eye:'Επιλογή · Jonathan D’Ercole',title:'Προτεινόμενα, Νέες Αφίξεις & Σπάνια Κομμάτια',tabs:{featured:'Προτεινόμενα',new:'Νέες αφίξεις',sought:'Περιζήτητα'},badges:{featured:'Προτεινόμενο',new:'Νέο',sought:'Περιζήτητο'}},
+    sv:{eye:'Urval · Jonathan D’Ercole',title:'Utvalda, Nyheter & Eftertraktade Verk',tabs:{featured:'Utvalda',new:'Nyheter',sought:'Eftertraktade'},badges:{featured:'Utvalt',new:'Nyhet',sought:'Eftertraktat'}},
+    da:{eye:'Udvalg · Jonathan D’Ercole',title:'Udvalgte, Nyheder & Eftertragtede Værker',tabs:{featured:'Udvalgte',new:'Nyheder',sought:'Eftertragtede'},badges:{featured:'Udvalgt',new:'Nyhed',sought:'Eftertragtet'}},
+    fi:{eye:'Valikoima · Jonathan D’Ercole',title:'Suositellut, Uutuudet & Halutut Teokset',tabs:{featured:'Suositellut',new:'Uutuudet',sought:'Halutut'},badges:{featured:'Suositeltu',new:'Uutuus',sought:'Haluttu'}},
+    no:{eye:'Utvalg · Jonathan D’Ercole',title:'Utvalgte, Nyheter & Ettertraktede Stykker',tabs:{featured:'Utvalgte',new:'Nyheter',sought:'Ettertraktede'},badges:{featured:'Utvalgt',new:'Nyhet',sought:'Ettertraktet'}},
+    cs:{eye:'Výběr · Jonathan D’Ercole',title:'Doporučené, Novinky & Vyhledávané Kusy',tabs:{featured:'Doporučené',new:'Novinky',sought:'Vyhledávané'},badges:{featured:'Doporučeno',new:'Novinka',sought:'Vyhledávané'}},
+    sk:{eye:'Výber · Jonathan D’Ercole',title:'Odporúčané, Novinky & Vyhľadávané Kusy',tabs:{featured:'Odporúčané',new:'Novinky',sought:'Vyhľadávané'},badges:{featured:'Odporúčané',new:'Novinka',sought:'Vyhľadávané'}},
+    hu:{eye:'Válogatás · Jonathan D’Ercole',title:'Kiemelt, Újdonságok & Keresett Darabok',tabs:{featured:'Kiemelt',new:'Újdonságok',sought:'Keresett'},badges:{featured:'Kiemelt',new:'Újdonság',sought:'Keresett'}},
+    bg:{eye:'Селекция · Jonathan D’Ercole',title:'Избрани, Нови Постъпления & Търсени Творби',tabs:{featured:'Избрани',new:'Нови',sought:'Търсени'},badges:{featured:'Избрано',new:'Ново',sought:'Търсено'}},
+    hr:{eye:'Izbor · Jonathan D’Ercole',title:'Izdvojeno, Noviteti & Traženi Komadi',tabs:{featured:'Izdvojeno',new:'Noviteti',sought:'Traženo'},badges:{featured:'Izdvojeno',new:'Novo',sought:'Traženo'}},
+    sl:{eye:'Izbor · Jonathan D’Ercole',title:'Izpostavljeno, Novosti & Iskani Kosi',tabs:{featured:'Izpostavljeno',new:'Novosti',sought:'Iskano'},badges:{featured:'Izpostavljeno',new:'Novo',sought:'Iskano'}},
+    et:{eye:'Valik · Jonathan D’Ercole',title:'Esiletõstetud, Uued & Otsitud Teosed',tabs:{featured:'Esiletõstetud',new:'Uued',sought:'Otsitud'},badges:{featured:'Esiletõstetud',new:'Uus',sought:'Otsitud'}},
+    lv:{eye:'Izlase · Jonathan D’Ercole',title:'Ieteiktie, Jaunumi & Pieprasītie Darbi',tabs:{featured:'Ieteiktie',new:'Jaunumi',sought:'Pieprasītie'},badges:{featured:'Ieteikts',new:'Jaunums',sought:'Pieprasīts'}},
+    lt:{eye:'Atranka · Jonathan D’Ercole',title:'Rekomenduojami, Naujienos & Ieškomi Kūriniai',tabs:{featured:'Rekomenduojami',new:'Naujienos',sought:'Ieškomi'},badges:{featured:'Rekomenduojama',new:'Naujiena',sought:'Ieškoma'}},
+    mt:{eye:'Għażla · Jonathan D’Ercole',title:'Dehrin, Wasliet Ġodda & Biċċiet Imfittxija',tabs:{featured:'Dehrin',new:'Ġodda',sought:'Imfittxija'},badges:{featured:'Deher',new:'Ġdid',sought:'Imfittex'}},
+    ga:{eye:'Rogha · Jonathan D’Ercole',title:'Roghnaithe, Teacht Isteach Nua & Píosaí Éilithe',tabs:{featured:'Roghnaithe',new:'Nua',sought:'Éilithe'},badges:{featured:'Roghnaithe',new:'Nua',sought:'Éilithe'}},
+    tr:{eye:'Seçki · Jonathan D’Ercole',title:'Öne Çıkanlar, Yeni Gelenler & Aranan Parçalar',tabs:{featured:'Öne çıkanlar',new:'Yeni gelenler',sought:'Arananlar'},badges:{featured:'Öne çıkan',new:'Yeni',sought:'Aranan'}},
+    ru:{eye:'Выбор · Jonathan D’Ercole',title:'Избранное, Новые Поступления и Редкие Вещи',tabs:{featured:'Избранное',new:'Новинки',sought:'Редкие'},badges:{featured:'Избранное',new:'Новинка',sought:'Редкость'}},
+    uk:{eye:'Добірка · Jonathan D’Ercole',title:'Обране, Нові Надходження та Рідкісні Речі',tabs:{featured:'Обране',new:'Новинки',sought:'Рідкісні'},badges:{featured:'Обране',new:'Новинка',sought:'Рідкість'}},
+    zh:{eye:'精选 · Jonathan D’Ercole',title:'精选藏品、新品上架与珍稀臻品',tabs:{featured:'精选',new:'新品上架',sought:'珍稀臻品'},badges:{featured:'精选',new:'新品',sought:'珍稀'}},
+    ja:{eye:'厳選 · Jonathan D’Ercole',title:'注目作品・新着・お探しの名品',tabs:{featured:'注目',new:'新着',sought:'希少'},badges:{featured:'注目',new:'新着',sought:'希少'}},
+    ko:{eye:'엄선 · Jonathan D’Ercole',title:'추천 작품, 신상품 & 희귀 소장품',tabs:{featured:'추천',new:'신상품',sought:'희귀작'},badges:{featured:'추천',new:'신상품',sought:'희귀'}},
+    ar:{eye:'مختارات · Jonathan D’Ercole',title:'قطع مميزة، وصل حديثاً وقطع مطلوبة',tabs:{featured:'مميزة',new:'وصل حديثاً',sought:'مطلوبة'},badges:{featured:'مميز',new:'جديد',sought:'مطلوب'}},
+    he:{eye:'מבחר · Jonathan D’Ercole',title:'מומלצים, חדשים ופריטים מבוקשים',tabs:{featured:'מומלצים',new:'חדשים',sought:'מבוקשים'},badges:{featured:'מומלץ',new:'חדש',sought:'מבוקש'}},
+    fa:{eye:'برگزیده · Jonathan D’Ercole',title:'آثار ویژه، تازه‌ها و آثار پرطرفدار',tabs:{featured:'ویژه',new:'تازه‌ها',sought:'پرطرفدار'},badges:{featured:'ویژه',new:'تازه',sought:'پرطرفدار'}},
+    ur:{eye:'انتخاب · Jonathan D’Ercole',title:'نمایاں، نئے آنے والے اور مطلوب فن پارے',tabs:{featured:'نمایاں',new:'نئے فن پارے',sought:'مطلوب'},badges:{featured:'نمایاں',new:'نیا',sought:'مطلوب'}},
+    hi:{eye:'चुनिंदा · Jonathan D’Ercole',title:'प्रमुख, नए आगमन और वांछित कृतियाँ',tabs:{featured:'प्रमुख',new:'नए आगमन',sought:'वांछित'},badges:{featured:'प्रमुख',new:'नया',sought:'वांछित'}},
+    bn:{eye:'বাছাই · Jonathan D’Ercole',title:'নির্বাচিত, নতুন আগমন ও চাহিদাসম্পন্ন শিল্পকর্ম',tabs:{featured:'নির্বাচিত',new:'নতুন',sought:'চাহিদাসম্পন্ন'},badges:{featured:'নির্বাচিত',new:'নতুন',sought:'দুর্লভ'}},
+    th:{eye:'คัดสรร · Jonathan D’Ercole',title:'แนะนำ มาใหม่ และผลงานหายาก',tabs:{featured:'แนะนำ',new:'มาใหม่',sought:'หายาก'},badges:{featured:'แนะนำ',new:'ใหม่',sought:'หายาก'}},
+    vi:{eye:'Tuyển chọn · Jonathan D’Ercole',title:'Nổi bật, Hàng mới về & Tác phẩm săn đón',tabs:{featured:'Nổi bật',new:'Mới về',sought:'Săn đón'},badges:{featured:'Nổi bật',new:'Mới',sought:'Săn đón'}},
+    id:{eye:'Pilihan · Jonathan D’Ercole',title:'Unggulan, Koleksi Baru & Karya Dicari',tabs:{featured:'Unggulan',new:'Baru tiba',sought:'Dicari'},badges:{featured:'Unggulan',new:'Baru',sought:'Dicari'}}
+  };
+  let activeVitTab = 'featured';
+  function renderShowcase(){
+    const grid = $('#ec-vit-grid'); if (!grid) return;
+    const code = window.__currentLang || 'it';
+    const sh = SHOWCASE_I18N[code] || SHOWCASE_I18N.en;
+    const t = (typeof I18N_MAP !== 'undefined' && (I18N_MAP[code] || I18N_MAP.en)) || null;
+    const ux = getUiExtra(code);
+    const eyeEl = $('#ec-vit-eye'); if (eyeEl) eyeEl.textContent = sh.eye;
+    const titleEl = $('#ec-vit-title'); if (titleEl) titleEl.textContent = sh.title;
+    $$('[data-vit-tab]').forEach(btn => {
+      const k = btn.dataset.vitTab;
+      btn.textContent = sh.tabs[k] || k;
+      const isAct = k === activeVitTab;
+      btn.classList.toggle('active', isAct);
+      btn.setAttribute('aria-selected', String(isAct));
+    });
+    const ids = SHOWCASE_IDS[activeVitTab] || SHOWCASE_IDS.featured;
+    const items = ids.map(id => CATALOG.find(x => x.id === id)).filter(Boolean);
+    const badgeLbl = sh.badges[activeVitTab] || '';
+    const btnLbl = (getLang40(code) && getLang40(code).detailsBtn) || (ux ? ux.detailsBtn : 'Dettagli');
+    grid.innerHTML = items.map(raw => {
+      const item = getItemLoc(raw, code);
+      const catLbl = (t && t.cats && t.cats[raw.cat]) || raw.cat;
+      return `
+      <article class="ec-card" data-open-ec="${raw.id}">
+        <div class="ec-vit-img-wrap">
+          <img src="${raw.img}" alt="${item.title}" loading="lazy" decoding="async">
+          <span class="ec-vit-badge">${badgeLbl}</span>
+        </div>
+        <div class="ec-card-body">
+          <small>${catLbl} · ${item.epoch}</small>
+          <h3>${item.title}</h3>
+          <p style="font-size:12px;color:var(--muted);line-height:1.5">${item.short}</p>
+          <div class="ec-card-foot">
+            <span class="ec-price">${formatLocalPrice(raw.priceNum, code)}${statusLabel(raw.id,code)}</span>
+            <button type="button" class="pill-btn" data-open-ec="${raw.id}" aria-haspopup="dialog" style="padding:6px 10px">${btnLbl}</button>
+          </div>
+        </div>
+      </article>
+      `;
+    }).join('');
+  }
+  $('#ec-vit-grid')?.addEventListener('click', event => {
+    const card = event.target.closest('[data-open-ec]');
+    if (card) openProduct(card.dataset.openEc);
+  });
+  $$('[data-vit-tab]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      activeVitTab = btn.dataset.vitTab;
+      renderShowcase();
+    });
+  });
+  window.__renderShowcase = renderShowcase;
+  renderShowcase();
+
   // Interactive Catalog Grid with Search, Category Filter & Price Sort (fully localized)
   function renderEcGrid(){
     const grid = $('#ec-grid'); if (!grid) return;
