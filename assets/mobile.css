@@ -1,6 +1,8 @@
 /* Compact exhibition. Keep the original camera path and stage order. */
 .tour-menu{display:none}
 html:has(.modal.open,.accessible-dialog[open],#cart-drawer.open){overflow:hidden}
+/* Fix Jonathan video preview portrait crop globally (face & chest, not boots/legs) */
+.jv-portrait img{inset:0;top:0;bottom:auto;left:0;width:100%;height:100%;max-width:100%;transform:none;object-fit:cover;object-position:center 8%}
 .modal:not(.open),#cart-drawer:not(.open){visibility:hidden}
 @media(max-width:1120px),(pointer:coarse) and (max-width:1366px){
   :root{--head:calc(58px + env(safe-area-inset-top));--safe:env(safe-area-inset-bottom);--screen:100svh;scroll-padding-top:var(--head)}
@@ -179,7 +181,7 @@ html:has(.modal.open,.accessible-dialog[open],#cart-drawer.open){overflow:hidden
 @media(max-width:1120px),(pointer:coarse) and (max-width:1366px){
   #lang-select{backdrop-filter:none;-webkit-backdrop-filter:none}
   .hdr-actions:before,.site-header .header-tools:before{z-index:1}
-  .jv-portrait img{inset:0;width:100%;height:100%;transform:none;object-fit:contain;object-position:center top}
+  .jv-portrait img{inset:0;width:100%;height:100%;transform:none;object-fit:cover;object-position:center 8%}
   .ec-card-body small,.spec-item small,.jv-body small{font-size:11px;letter-spacing:.1em}
   .ec-card-foot .pill-btn,.exhibit .ex-btn{font-size:12px;line-height:1.35}
   .artisan-grid,.lab-welcome,.modal-card,#cart-items,.accessible-dialog{-webkit-overflow-scrolling:touch}
