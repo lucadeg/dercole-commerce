@@ -491,7 +491,7 @@ a{color:inherit;text-decoration:none}
 }
 .artisan-photo-stage .pose.active{opacity:1;transform:translateX(-50%) scale(1)}
 .wood-beams-stage{
-  position:absolute;left:73.2%;top:30.5%;width:40%;aspect-ratio:620 / 240;
+  position:absolute;left:73.2%;top:26.5%;width:40%;aspect-ratio:620 / 240;
   transform:translate(-50%,-50%);pointer-events:none;z-index:5;
 }
 .scroll-beam{
@@ -604,7 +604,7 @@ a{color:inherit;text-decoration:none}
 #room-backdrops .room-trim.top{top:68px}
 #room-backdrops .room-trim.bot{bottom:68px}
 
-#corridor{position:absolute;inset:0;z-index:4;transform-style:preserve-3d}
+#corridor{position:absolute;inset:0;z-index:4;transform-style:flat}
 
 /* Live Guided Artisan Standing Inside the 3D Gallery */
 #gallery-guide{
@@ -631,7 +631,7 @@ a{color:inherit;text-decoration:none}
 .exhibit{
   position:absolute;left:55%;top:51%;
   width:min(68vw, 680px);
-  transform-style:preserve-3d;will-change:transform,opacity;
+  transform-style:flat;will-change:transform,opacity;
   display:grid;grid-template-columns:1.12fr .88fr;gap:clamp(16px,2.6vw,30px);
   align-items:center;padding:clamp(16px,2.2vw,26px);
   border:1px solid rgba(224,184,96,.62);
@@ -659,7 +659,7 @@ a{color:inherit;text-decoration:none}
 .exhibit .ex-meta p{font-size:12.5px;line-height:1.58;color:var(--muted);margin-top:10px}
 .exhibit .ex-foot{margin-top:14px;display:flex;align-items:center;justify-content:space-between;gap:10px}
 .exhibit .ex-price{font-family:var(--serif);font-size:19px;color:var(--cream)}
-.exhibit .ex-btn{padding:8px 13px;border:1px solid var(--gold);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-bright);transition:background .25s,color .25s}
+.exhibit .ex-btn{position:relative;z-index:3;padding:8px 14px;border:1px solid var(--gold);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-bright);background:rgba(20,14,10,.72);pointer-events:auto;touch-action:manipulation;transition:background .25s,color .25s}
 .exhibit:hover .ex-btn{background:var(--gold);color:#14100c}
 
 /* Bottom Gallery Switcher Bar */
@@ -943,7 +943,7 @@ a{color:inherit;text-decoration:none}
 /* Father & son unified transparent portrait handles Chapter 0 cleanly without overlapping wood props */
 
 </style>
-<link rel="stylesheet" href="assets/mobile.css?v=archive3">
+<link rel="stylesheet" href="assets/mobile.css?v=archive4">
 </head>
 <body>
 <div class="promo-ribbon" role="region" aria-label="Promozione">
@@ -2144,12 +2144,13 @@ function render(now){
     }
   }
 
-  /* FASE 4 (0.52 -> 1.00): 3D Perspective Walkthrough + Guided Cutout */
+  /* FASE 4 (0.52 -> 1.00): Opulent Museum Room Walkthrough + Guided Cutout */
   const gOp=phase===3;
+  const galleryCovered=footerRect.top<innerHeight*0.42;
   layerGallery.style.opacity=gOp?'1':'0';
   layerGallery.classList.toggle('active',gOp);
-  layerGallery.inert=!gOp;
-  layerGallery.style.pointerEvents=(gOp && !overFooter)?'auto':'none';
+  layerGallery.inert=!gOp||galleryCovered;
+  layerGallery.style.pointerEvents=(gOp && !galleryCovered)?'auto':'none';
   const travel=range(p,.56,.98)*Math.max(1,orderedItems.length-1);
   const exhibits=$$('#exhibits-root .exhibit');
   // One readable, interactive artwork. Depth changes never mix two text surfaces.
@@ -2163,14 +2164,10 @@ function render(now){
     const photo=el.querySelector('img[data-src]');
     if(photo && !photo.hasAttribute('src'))photo.src=photo.dataset.src;
     const distance=Math.min(1,Math.abs(travel-i)/.56);
-    const depth=motionReduced.matches?0:distance*distance*(compact?38:86);
-    // Use flat 2D transform on compact/touch screens so WebKit hit-testing on the button never drops
-    if(compact){
-      const sc=motionReduced.matches?1:(1-distance*distance*0.05);
-      el.style.transform='translate(-50%,-50%) scale('+sc.toFixed(3)+')';
-    } else {
-      el.style.transform='translate3d(-50%,-50%,'+(-depth).toFixed(2)+'px)';
-    }
+    // Flat 2D scale transform keeps text crisp and prevents negative-Z hit-testing failures across desktop & mobile
+    const sc=motionReduced.matches?1:(1-distance*distance*(compact?0.05:0.08));
+    el.style.transform='translate(-50%,-50%) scale('+sc.toFixed(3)+')';
+    el.style.pointerEvents=(visible && !galleryCovered)?'auto':'none';
   });
   layerArtisan.inert=!aOp;
   layerFrame.inert=uiFade<.25;
