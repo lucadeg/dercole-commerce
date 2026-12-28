@@ -210,8 +210,9 @@ body.in-catalog :is(#phase-rail,#gallery-guide,#cicerone-badge,#gallery-bar,#roo
 #gallery-bar{transition:none;transform:none}
 #layer-gallery .exhibit{top:50%;overflow-y:auto;scrollbar-width:thin}
 #layer-gallery #corridor{bottom:calc(var(--bar-height,54px) + 12px + env(safe-area-inset-bottom))}
-#layer-gallery #exhibits-root{position:absolute;inset:0;transform-style:preserve-3d}
-#layer-gallery .exhibit{max-height:100%}
+#layer-gallery #exhibits-root{position:absolute;inset:0;transform-style:flat}
+#layer-gallery .exhibit{max-height:100%;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+#layer-gallery .exhibit .ex-btn{cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;background:rgba(20,14,10,.72)}
 @media(min-width:1121px){
   .door-scrim,.door-feather-scrim{max-width:min(44vw,620px);padding:24px}
   .door-overlay-ui .hero-tag,.door-feather-scrim p{max-width:min(23vw,300px);letter-spacing:.13em;font-size:12px}
