@@ -175,12 +175,31 @@ a{color:inherit;text-decoration:none}
   font-size:clamp(13px,1.15vw,16.5px);letter-spacing:.18em;text-transform:uppercase;
   color:#fff3d2;text-shadow:0 2px 4px rgba(0,0,0,.85);
 }
-#scroll-hint .line{
-  width:18px;height:10px;background:none;
-  border-right:2px solid #f2d28b;border-bottom:2px solid #f2d28b;
-  transform:rotate(45deg);animation:matBounce 1.5s infinite ease-in-out;
+#scroll-hint .scroll-up-cue{
+  position:relative;display:flex;align-items:center;justify-content:center;
+  width:24px;height:30px;margin-bottom:2px;pointer-events:none;
 }
-@keyframes matBounce{0%,100%{transform:translateY(-2px) rotate(45deg);opacity:.65}50%{transform:translateY(3px) rotate(45deg);opacity:1}}
+#scroll-hint .scroll-up-cue::before{
+  content:'';position:absolute;left:50%;top:2px;bottom:2px;width:2px;
+  transform:translateX(-50%);border-radius:2px;
+  background:linear-gradient(0deg, rgba(242,210,139,.15) 0%, rgba(242,210,139,.85) 100%);
+}
+#scroll-hint .scroll-up-cue .line{
+  position:absolute;left:50%;bottom:4px;width:12px;height:12px;background:none;
+  border-left:2.5px solid #fff3d2;border-top:2.5px solid #fff3d2;
+  transform:translateX(-50%) rotate(45deg);
+  animation:swipeUpCue 1.45s cubic-bezier(.22,.61,.36,1) infinite;
+}
+#scroll-hint .scroll-dir{
+  font-size:clamp(9.5px,.8vw,11px);letter-spacing:.14em;text-transform:uppercase;
+  color:#f2d28b;opacity:.92;line-height:1.25;text-shadow:0 1px 3px rgba(0,0,0,.9);
+}
+@keyframes swipeUpCue{
+  0%{transform:translate(-50%,2px) rotate(45deg);opacity:0}
+  25%{opacity:1}
+  80%{transform:translate(-50%,-15px) rotate(45deg);opacity:1}
+  100%{transform:translate(-50%,-18px) rotate(45deg);opacity:0}
+}
 
 /* ---------- LAYER 1: Full-Width Real Pietra Leccese Facade + 3D Double Doors ---------- */
 #layer-frame{
@@ -903,7 +922,7 @@ a{color:inherit;text-decoration:none}
 /* Father & son unified transparent portrait handles Chapter 0 cleanly without overlapping wood props */
 
 </style>
-<link rel="stylesheet" href="assets/mobile.css?v=archive2">
+<link rel="stylesheet" href="assets/mobile.css?v=archive3">
 </head>
 <body>
 <div class="promo-ribbon" role="region" aria-label="Promozione">
@@ -1183,9 +1202,10 @@ a{color:inherit;text-decoration:none}
 </div>
 
 <!-- Scroll Hint -->
-<div id="scroll-hint">
+<div id="scroll-hint" role="button" tabindex="0" aria-label="Scorri dal basso verso l’alto per entrare">
+  <div class="scroll-up-cue" aria-hidden="true"><div class="line"></div></div>
   <span>Benvenuto, scorri per entrare</span>
-  <div class="line"></div>
+  <small class="scroll-dir" id="scroll-dir">↑ Scorri dal basso verso l’alto</small>
 </div>
 
 <!-- Persistent Cicerone Mini Badge with Real Jonathan Photo -->
@@ -3465,6 +3485,23 @@ if (langSel) {
       setT('#cicerone-badge .c-text small', l40.ciceroneRole);
       setT('.artisan-nameplate', l40.nameplate);
       setT('#scroll-hint span', l40.mat);
+      const dirMap = {
+        it:'↑ Scorri dal basso verso l’alto',en:'↑ Swipe from bottom to top',fr:'↑ Glissez de bas en haut',
+        de:'↑ Von unten nach oben wischen',es:'↑ Desliza de abajo hacia arriba',pt:'↑ Deslize de baixo para cima',
+        nl:'↑ Veeg van onder naar boven',pl:'↑ Przesuń z dołu do góry',ro:'↑ Glisează de jos în sus',
+        el:'↑ Σύρετε από κάτω προς τα πάνω',sv:'↑ Svep nerifrån och upp',da:'↑ Stryg nedefra og op',
+        fi:'↑ Pyyhkäise alhaalta ylös',no:'↑ Sveip nedenfra og opp',cs:'↑ Přejeďte zdola nahoru',
+        sk:'↑ Potiahnite zdola nahor',hu:'↑ Húzza lentről felfelé',bg:'↑ Плъзнете отдолу нагоре',
+        hr:'↑ Povucite odozdo prema gore',sl:'↑ Podrsajte od spodaj navzgor',et:'↑ Pühkige alt üles',
+        lv:'↑ Velciet no apakšas uz augšu',lt:'↑ Braukite iš apačios į viršų',mt:'↑ Skrollja minn isfel ’il fuq',
+        ga:'↑ Svaidhpeáil ó bhun go barr',tr:'↑ Aşağıdan yukarı kaydırın',ru:'↑ Листайте снизу вверх',
+        uk:'↑ Гортайте знизу вгору',zh:'↑ 从下向上滑动',ja:'↑ 下から上へスワイプ',
+        ko:'↑ 아래에서 위로 스와이프',ar:'↑ اسحب من الأسفل إلى الأعلى',he:'↑ החלק מלמטה למעלה',
+        fa:'↑ از پایین به بالا بکشید',ur:'↑ نیچے سے اوپر سوائپ کریں',hi:'↑ नीचे से ऊपर स्वाइप करें',
+        bn:'↑ নিচ থেকে উপরে সোয়াইপ করুন',th:'↑ ปัดจากล่างขึ้นบน',vi:'↑ Vuốt từ dưới lên trên',
+        id:'↑ Geser dari bawah ke atas'
+      };
+      setT('#scroll-dir', dirMap[code] || dirMap.en);
       $$('#gallery-choice-grid .g-choice').forEach((btn, idx) => {
         const sp = btn.querySelector('span:not(.go-arrow)');
         if (sp && l40.sub[idx]) sp.textContent = l40.sub[idx];
