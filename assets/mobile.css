@@ -3,22 +3,25 @@
 html:has(.modal.open,.accessible-dialog[open],#cart-drawer.open){overflow:hidden}
 /* Fix Jonathan video preview portrait crop globally (face & chest, not boots/legs) */
 .jv-portrait img{inset:0;top:0;bottom:auto;left:0;width:100%;height:100%;max-width:100%;transform:none;object-fit:cover;object-position:center 8%}
-/* High-contrast animated hover highlight for Ispeziona button (desktop & mobile) */
-.exhibit .ex-btn{
+/* High-contrast glowing hover highlight for Ispeziona button (desktop & mobile) */
+#layer-gallery .exhibit .ex-btn{
   position:relative;z-index:3;overflow:hidden;
-  background:rgba(20,14,10,.82);color:var(--gold-bright);border:1px solid var(--gold);
-  transition:background .28s ease,color .28s ease,border-color .28s ease,transform .25s ease,box-shadow .28s ease;
+  background:rgba(20,14,10,.86);color:#f7dfa0;border:1px solid #d8b366;
+  text-shadow:0 0 0 rgba(255,232,168,0);
+  transition:background .28s ease,color .28s ease,border-color .28s ease,transform .25s ease,box-shadow .28s ease,text-shadow .28s ease;
 }
-.exhibit:hover .ex-btn{
-  background:rgba(216,179,102,.18);color:var(--gold-bright);border-color:var(--gold-bright);
+#layer-gallery .exhibit:hover .ex-btn{
+  background:rgba(216,179,102,.20);color:#fff2cc;border-color:#f7dfa0;
+  text-shadow:0 0 10px rgba(247,223,160,.75);
+  box-shadow:0 0 14px rgba(216,179,102,.28);
 }
-.exhibit .ex-btn:hover,.exhibit .ex-btn:focus-visible{
-  background:linear-gradient(135deg,#f0cf82 0%,#d8b366 100%);
-  color:#140e0a;border-color:#f7dfa0;
-  transform:translateY(-2px) scale(1.03);
-  box-shadow:0 6px 20px rgba(216,179,102,.42),0 0 0 1px rgba(247,223,160,.45);
+#layer-gallery .exhibit .ex-btn:hover,#layer-gallery .exhibit .ex-btn:focus-visible{
+  background:rgba(216,179,102,.32);color:#ffffff;border-color:#ffe7a8;
+  text-shadow:0 0 12px rgba(255,240,185,.95),0 0 22px rgba(240,196,95,.85);
+  transform:translateY(-2px) scale(1.04);
+  box-shadow:0 0 22px rgba(240,207,130,.55),inset 0 0 12px rgba(255,234,170,.28);
 }
-.exhibit .ex-btn:active{transform:translateY(0) scale(.98)}
+#layer-gallery .exhibit .ex-btn:active{transform:translateY(0) scale(.98)}
 .modal:not(.open),#cart-drawer:not(.open){visibility:hidden}
 @media(max-width:1120px),(pointer:coarse) and (max-width:1366px){
   :root{--head:calc(58px + env(safe-area-inset-top));--safe:env(safe-area-inset-bottom);--screen:100svh;scroll-padding-top:var(--head)}
