@@ -1,0 +1,173 @@
+{
+  "merchant": "D'Ercole Antichità & Vintage — Via di Leuca, 57, Lecce",
+  "generatedAt": "2026-12-29T22:38:46.237Z",
+  "currency": "EUR",
+  "channels": [
+    "medusa",
+    "shopify",
+    "1stdibs",
+    "pamono",
+    "catawiki",
+    "ebay",
+    "google_merchant"
+  ],
+  "summary": {
+    "totalProducts": 8,
+    "available": 6,
+    "lowStock": 6,
+    "approvedReviews": 1
+  },
+  "items": [
+    {
+      "id": "q1",
+      "sku": "DER-Q001",
+      "title": "Natura Morta Barocca con Rame e Fichi",
+      "category": "quadri",
+      "era": "Fine XVII sec. · Scuola Napoletana",
+      "price": 4800,
+      "quantity": 1,
+      "location": "Via di Leuca 57 · Sala I",
+      "description": "Olio su tela con luce caravaggesca e cornice barocca dorata a foglia d’oro zecchino.",
+      "image": "https://lucadeg.github.io/dercole-commerce/assets/quadri-1.jpg",
+      "social": {
+        "instagram": "",
+        "youtube": "",
+        "tiktok": "",
+        "facebook": ""
+      },
+      "badges": [
+        "featured",
+        "sought"
+      ]
+    },
+    {
+      "id": "q2",
+      "sku": "DER-Q002",
+      "title": "Tramonto sulla Costa del Salento",
+      "category": "quadri",
+      "era": "Metà XIX sec. · Olio su tavola",
+      "price": 2950,
+      "quantity": 1,
+      "location": "Via di Leuca 57 · Sala I",
+      "description": "Paesaggio romantico di ulivi secolari e rovine calcaree in cornice coeva in noce e oro.",
+      "image": "https://lucadeg.github.io/dercole-commerce/assets/quadri-2.jpg",
+      "social": {
+        "instagram": "",
+        "youtube": "",
+        "tiktok": "",
+        "facebook": ""
+      },
+      "badges": [
+        "new"
+      ]
+    },
+    {
+      "id": "m1",
+      "sku": "DER-M001",
+      "title": "Comò Barocco Salentino Intarsiato",
+      "category": "mobili",
+      "era": "Metà XVIII sec. · Noce e Ulivo",
+      "price": 6400,
+      "quantity": 1,
+      "location": "Via di Leuca 57 · Sala II",
+      "description": "Fronte mosso a balestra con intarsi floreali in acero e ulivo, maniglie in bronzo brunito.",
+      "image": "https://lucadeg.github.io/dercole-commerce/assets/mobili-1.jpg",
+      "social": {
+        "instagram": "",
+        "youtube": "",
+        "tiktok": "",
+        "facebook": ""
+      },
+      "badges": [
+        "featured",
+        "sought"
+      ]
+    },
+    {
+      "id": "m2",
+      "sku": "DER-M002",
+      "title": "Consolle Dorata con Piano in Carrara",
+      "category": "mobili",
+      "era": "Inizio XIX sec. · Legno scolpito e marmo",
+      "price": 3850,
+      "quantity": 1,
+      "location": "Via di Leuca 57 · Sala II",
+      "description": "Gambe cabriolé intagliate, doratura a foglia d’oro anticata e lastra originale venata.",
+      "image": "https://lucadeg.github.io/dercole-commerce/assets/mobili-2.jpg",
+      "social": {
+        "instagram": "",
+        "youtube": "",
+        "tiktok": "",
+        "facebook": ""
+      },
+      "badges": [
+        "new",
+        "sought"
+      ]
+    },
+    {
+      "id": "s1",
+      "sku": "DER-S001",
+      "title": "Busto Barocco in Pietra Leccese",
+      "category": "statue",
+      "era": "XVII sec. · Maestranze Salentine",
+      "price": 3200,
+      "quantity": 1,
+      "location": "Via di Leuca 57 · Sala III",
+      "description": "Scultura architettonica in pietra calcarea color miele con morbido drappeggio barocco.",
+      "image": "https://lucadeg.github.io/dercole-commerce/assets/statue-1.jpg",
+      "social": {
+        "instagram": "",
+        "youtube": "",
+        "tiktok": "",
+        "facebook": ""
+      },
+      "badges": [
+        "new"
+      ]
+    },
+    {
+      "id": "s2",
+      "sku": "DER-S002",
+      "title": "Busto Neoclassico in Marmo di Carrara",
+      "category": "statue",
+      "era": "Fine XVIII sec. · Scultura Italiana",
+      "price": 5100,
+      "quantity": 1,
+      "location": "Via di Leuca 57 · Sala III",
+      "description": "Ritratto classicheggiante scolpito a tutto tondo in marmo avorio dalla grana vellutata.",
+      "image": "https://lucadeg.github.io/dercole-commerce/assets/statue-2.jpg",
+      "social": {
+        "instagram": "",
+        "youtube": "",
+        "tiktok": "",
+        "facebook": ""
+      },
+      "badges": [
+        "featured",
+        "sought"
+      ]
+    },
+    {
+      "id": "o1",
+      "sku": "DER-O001",
+      "title": "Lampada da Tavolo Murano Anni ’60",
+      "category": "oggetti",
+      "era": "Circa 1965 · Vetro soffiato & Ottone",
+      "price": 1250,
+      "quantity": 1,
+      "location": "Via di Leuca 57 · Sala IV",
+      "description": "Vetro ambra costolato soffiato a mano con montatura in ottone brunito originale.",
+      "image": "https://lucadeg.github.io/dercole-commerce/assets/oggetti-1.jpg",
+      "social": {
+        "instagram": "",
+        "youtube": "",
+        "tiktok": "",
+        "facebook": ""
+      },
+      "badges": [
+        "featured"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "q1": {
+    "instagram": "",
+    "youtube": "",
+    "tiktok": "",
+    "facebook": "",
+    "reviews": []
+  },
+  "q2": {
+    "instagram": "",
+    "youtube": "",
+    "tiktok": "",
+    "facebook": "",
+    "reviews": []
+  },
+  "m1": {
+    "instagram": "",
+    "youtube": "",
+    "tiktok": "",
+    "facebook": "",
+    "reviews": [
+      {
+        "author": "Elena R.",
+        "text": "Restauro impeccabile a gommalacca, si vede la mano di una bottega storica.",
+        "lang": "it",
+        "rating": 5
+      }
+    ]
+  },
+  "m2": {
+    "instagram": "",
+    "youtube": "",
+    "tiktok": "",
+    "facebook": "",
+    "reviews": []
+  },
+  "s1": {
+    "instagram": "",
+    "youtube": "",
+    "tiktok": "",
+    "facebook": "",
+    "reviews": []
+  },
+  "s2": {
+    "instagram": "",
+    "youtube": "",
+    "tiktok": "",
+    "facebook": "",
+    "reviews": []
+  },
+  "o1": {
+    "instagram": "",
+    "youtube": "",
+    "tiktok": "",
+    "facebook": "",
+    "reviews": []
+  },
+  "o2": {
+    "instagram": "",
+    "youtube": "",
+    "tiktok": "",
+    "facebook": "",
+    "reviews": []
+  }
+}

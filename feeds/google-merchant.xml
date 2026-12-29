@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:g="http://base.google.com/ns/1.0">
+  <channel>
+    <title>D'Ercole Antichità &amp; Vintage</title>
+    <link>https://lucadeg.github.io/dercole-commerce/</link>
+    <description>Feed Google Merchant generato automaticamente</description>
+    <item>
+      <g:id>DER-Q001</g:id>
+      <g:title>Natura Morta Barocca con Rame e Fichi</g:title>
+      <g:description>Olio su tela con luce caravaggesca e cornice barocca dorata a foglia d’oro zecchino.</g:description>
+      <g:link>https://lucadeg.github.io/dercole-commerce/#q1</g:link>
+      <g:image_link>https://lucadeg.github.io/dercole-commerce/assets/quadri-1.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>4800.00 EUR</g:price>
+      <g:brand>D'Ercole Antichità &amp; Vintage</g:brand>
+      <g:condition>used</g:condition>
+      <g:product_type>quadri</g:product_type>
+    </item>
+    <item>
+      <g:id>DER-Q002</g:id>
+      <g:title>Tramonto sulla Costa del Salento</g:title>
+      <g:description>Paesaggio romantico di ulivi secolari e rovine calcaree in cornice coeva in noce e oro.</g:description>
+      <g:link>https://lucadeg.github.io/dercole-commerce/#q2</g:link>
+      <g:image_link>https://lucadeg.github.io/dercole-commerce/assets/quadri-2.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>2950.00 EUR</g:price>
+      <g:brand>D'Ercole Antichità &amp; Vintage</g:brand>
+      <g:condition>used</g:condition>
+      <g:product_type>quadri</g:product_type>
+    </item>
+    <item>
+      <g:id>DER-M001</g:id>
+      <g:title>Comò Barocco Salentino Intarsiato</g:title>
+      <g:description>Fronte mosso a balestra con intarsi floreali in acero e ulivo, maniglie in bronzo brunito.</g:description>
+      <g:link>https://lucadeg.github.io/dercole-commerce/#m1</g:link>
+      <g:image_link>https://lucadeg.github.io/dercole-commerce/assets/mobili-1.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>6400.00 EUR</g:price>
+      <g:brand>D'Ercole Antichità &amp; Vintage</g:brand>
+      <g:condition>used</g:condition>
+      <g:product_type>mobili</g:product_type>
+    </item>
+    <item>
+      <g:id>DER-M002</g:id>
+      <g:title>Consolle Dorata con Piano in Carrara</g:title>
+      <g:description>Gambe cabriolé intagliate, doratura a foglia d’oro anticata e lastra originale venata.</g:description>
+      <g:link>https://lucadeg.github.io/dercole-commerce/#m2</g:link>
+      <g:image_link>https://lucadeg.github.io/dercole-commerce/assets/mobili-2.jpg</g:image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>3850.00 EUR</g:price>
+      <g:brand>D'Ercole Antichità &amp; Vintage</g:brand>
+      <g:condition>used</g:condition>
+      <g:product_type>mobili</g:product_type>
+    </item>
+    <item>
+      <g:id>DER-S001</g:id>
+      <g:title>Busto Barocco in Pietra Leccese</g:title>
+      <g:description>Scultura architettonica in pietra calcarea color miele con morbido drappeggio barocco.</g:description>
+      <g:link>https://lucadeg.github.io/dercole-commerce/#s1</g:link>
+      <g:image_link>https://lucadeg.github.io/dercole-commerce/assets/statue-1.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>3200.00 EUR</g:price>
+      <g:brand>D'Ercole Antichità &amp; Vintage</g:brand>
+      <g:condition>used</g:condition>
+      <g:product_type>statue</g:product_type>
+    </item>
+    <item>
+      <g:id>DER-S002</g:id>
+      <g:title>Busto Neoclassico in Marmo di Carrara</g:title>
+      <g:description>Ritratto classicheggiante scolpito a tutto tondo in marmo avorio dalla grana vellutata.</g:description>
+      <g:link>https://lucadeg.github.io/dercole-commerce/#s2</g:link>
+      <g:image_link>https://lucadeg.github.io/dercole-commerce/assets/statue-2.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>5100.00 EUR</g:price>
+      <g:brand>D'Ercole Antichità &amp; Vintage</g:brand>
+      <g:condition>used</g:condition>
+      <g:product_type>statue</g:product_type>
+    </item>
+    <item>
+      <g:id>DER-O001</g:id>
+      <g:title>Lampada da Tavolo Murano Anni ’60</g:title>
+      <g:description>Vetro ambra costolato soffiato a mano con montatura in ottone brunito originale.</g:description>
+      <g:link>https://lucadeg.github.io/dercole-commerce/#o1</g:link>
+      <g:image_link>https://lucadeg.github.io/dercole-commerce/assets/oggetti-1.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>1250.00 EUR</g:price>
+      <g:brand>D'Ercole Antichità &amp; Vintage</g:brand>
+      <g:condition>used</g:condition>
+      <g:product_type>oggetti</g:product_type>
+    </item>
+  </channel>
+</rss>
